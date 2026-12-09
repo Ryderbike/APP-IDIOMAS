@@ -1,0 +1,188 @@
+{
+  "id": "u01-l06",
+  "unit_id": "u01",
+  "position": 6,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Planes y ahorro",
+  "theme_es": "Inversiones",
+  "grammar_es": "going to, will, might, primer condicional",
+  "can_do_es": "Hablar de planes con dinero y de lo que pasará si...",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u01-l06",
+      "kind": "grammar",
+      "text_en": "going to, will, might, primer condicional",
+      "meaning_es": "Hablar de planes con dinero y de lo que pasará si..."
+    },
+    {
+      "id": "it-u01-l06-k1",
+      "kind": "chunk",
+      "text_en": "I'm going to save ten percent.",
+      "meaning_es": "Voy a ahorrar el diez por ciento."
+    },
+    {
+      "id": "it-u01-l06-k2",
+      "kind": "chunk",
+      "text_en": "If it rains, we'll stay home.",
+      "meaning_es": "Si llueve, nos quedamos en casa."
+    },
+    {
+      "id": "it-u01-l06-k3",
+      "kind": "chunk",
+      "text_en": "I might buy it. Maybe.",
+      "meaning_es": "Puede que lo compre. Quizás."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u01-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Here's my plan: I'm going to save ten percent of everything I earn.",
+        "If I keep doing it, I'll have a nice cushion in a year.",
+        "Will I buy shiny lab gear? I might. Maybe. Probably.",
+        "Okay, scientists also need discipline."
+      ],
+      "glossary": {
+        "earn": "gano",
+        "cushion": "colchón de ahorro",
+        "gear": "equipo",
+        "might": "puede que"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u01-l06-ex02",
+      "type": "listen",
+      "say": "If the market drops, what will you do?",
+      "question_es": "Elige la mejor respuesta",
+      "answers": [
+        "I'll stay calm and keep investing."
+      ],
+      "distractors": [
+        "I stayed calm.",
+        "If I will stay calm."
+      ],
+      "why_es": "Primer condicional: if + presente, y luego will + verbo.",
+      "item_ids": [
+        "gr-u01-l06"
+      ]
+    },
+    {
+      "id": "u01-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Si ahorro cada mes, tendré un colchón.",
+      "answers": [
+        "If I save every month I will have a cushion",
+        "If I save every month I'll have a cushion"
+      ],
+      "distractors": [
+        "saved",
+        "would",
+        "had"
+      ],
+      "item_ids": [
+        "gr-u01-l06",
+        "it-u01-l06-k1"
+      ]
+    },
+    {
+      "id": "u01-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "Look at those clouds. It's ___ rain.",
+      "answers": [
+        "going to"
+      ],
+      "distractors": [
+        "will",
+        "might to"
+      ],
+      "why_es": "\"Going to\" cuando ves la prueba ahora mismo.",
+      "item_ids": [
+        "gr-u01-l06"
+      ]
+    },
+    {
+      "id": "u01-l06-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "What are you going to do with your next bonus?",
+          "options": [
+            {
+              "text": "I'm going to put half of it in an index fund.",
+              "ok": true,
+              "reply": "Boring and smart. My favorite kind of experiment."
+            },
+            {
+              "text": "I will to invest it.",
+              "ok": false,
+              "reply": "After 'will', no 'to': I will invest it."
+            }
+          ]
+        },
+        {
+          "say": "And if you spend it all on gadgets?",
+          "options": [
+            {
+              "text": "Then I'll learn the hard way.",
+              "ok": true,
+              "reply": "Ha! Valid data."
+            },
+            {
+              "text": "Then I learn the hard way, will.",
+              "ok": false,
+              "reply": "Try: then I'll learn the hard way."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u01-l06",
+        "it-u01-l06-k2"
+      ]
+    },
+    {
+      "id": "u01-l06-ex06",
+      "type": "dictation",
+      "text": "If it rains tomorrow, we'll stay home.",
+      "item_ids": [
+        "it-u01-l06-k2"
+      ]
+    },
+    {
+      "id": "u01-l06-ex07",
+      "type": "spot_error",
+      "sentence": "If I will finish early, I'll call you.",
+      "wrong": [
+        2
+      ],
+      "fixed": "If I finish early, I'll call you.",
+      "why_es": "Después de \"if\" no va \"will\". El futuro va en la otra parte.",
+      "item_ids": [
+        "gr-u01-l06"
+      ]
+    },
+    {
+      "id": "u01-l06-ex08",
+      "type": "write",
+      "task_es": "Cuenta tu plan de ahorro y qué harás si algo sale mal. Usa \"going to\" y \"if\".",
+      "must": [
+        "going to",
+        "if"
+      ],
+      "answers": [
+        "I'm going to save ten percent of my salary. If I need the money, I'll use my emergency fund.",
+        "I'm going to invest every month, and if the market drops, I'll keep calm."
+      ],
+      "item_ids": [
+        "gr-u01-l06",
+        "it-u01-l06-k3"
+      ]
+    }
+  ]
+}

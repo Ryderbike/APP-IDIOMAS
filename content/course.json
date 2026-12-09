@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "published_at": "2026-12-09T00:00:00Z",
+  "notes": "Primera versión: 12 lecciones de la maqueta (6 B1 y 6 B2).",
+  "retired_ids": [],
+  "units": [
+    {
+      "id": "u01",
+      "position": 1,
+      "cefr": "B1",
+      "title_es": "Base sólida",
+      "note_es": "para moverte sin miedo",
+      "lessons": [
+        "u01-l01",
+        "u01-l02",
+        "u01-l03",
+        "u01-l04",
+        "u01-l05",
+        "u01-l06"
+      ]
+    },
+    {
+      "id": "u02",
+      "position": 2,
+      "cefr": "B2",
+      "title_es": "Soltura",
+      "note_es": "para matizar y convencer",
+      "lessons": [
+        "u02-l01",
+        "u02-l02",
+        "u02-l03",
+        "u02-l04",
+        "u02-l05",
+        "u02-l06"
+      ]
+    }
+  ]
+}

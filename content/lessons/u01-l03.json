@@ -1,0 +1,199 @@
+{
+  "id": "u01-l03",
+  "unit_id": "u01",
+  "position": 3,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "En la taquería",
+  "theme_es": "Pedir y charlar",
+  "grammar_es": "I'd like, Can I get, it's my first time",
+  "can_do_es": "Pedir comida, preguntar y hacer charla corta sin trabarte.",
+  "experiment_type": "misión real",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u01-l03",
+      "kind": "grammar",
+      "text_en": "I'd like, Can I get, it's my first time",
+      "meaning_es": "Pedir comida, preguntar y hacer charla corta sin trabarte."
+    },
+    {
+      "id": "it-u01-l03-k1",
+      "kind": "chunk",
+      "text_en": "Can I get two tacos, please?",
+      "meaning_es": "¿Me das dos tacos, por favor?"
+    },
+    {
+      "id": "it-u01-l03-k2",
+      "kind": "chunk",
+      "text_en": "I'd like something not too spicy.",
+      "meaning_es": "Quisiera algo no muy picante."
+    },
+    {
+      "id": "it-u01-l03-k3",
+      "kind": "chunk",
+      "text_en": "Could we get the check, please?",
+      "meaning_es": "¿Nos trae la cuenta, por favor?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u01-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Welcome to my truck! Today's special is spicy, but not dangerous.",
+        "Most people order three tacos and regret nothing.",
+        "If you're not sure, ask me. I'll recommend something.",
+        "And please, no ketchup on my salsa. We've been through this."
+      ],
+      "glossary": {
+        "special": "plato del día",
+        "regret": "arrepentirse",
+        "we've been through this": "ya hablamos de esto"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u01-l03-ex02",
+      "type": "listen",
+      "say": "What can I get you today?",
+      "question_es": "Elige la mejor respuesta",
+      "answers": [
+        "Can I get two tacos with no onion, please?"
+      ],
+      "distractors": [
+        "I am fine, thank you.",
+        "Yes, you can."
+      ],
+      "why_es": "\"What can I get you?\" = ¿qué te sirvo? Se responde pidiendo.",
+      "item_ids": [
+        "gr-u01-l03"
+      ]
+    },
+    {
+      "id": "u01-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Me puedes recomendar algo que no sea muy picante?",
+      "answers": [
+        "Can you recommend something that is not too spicy",
+        "Can you recommend something that isn't too spicy"
+      ],
+      "distractors": [
+        "me",
+        "much",
+        "for"
+      ],
+      "item_ids": [
+        "gr-u01-l03",
+        "it-u01-l03-k1"
+      ]
+    },
+    {
+      "id": "u01-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "I'd ___ the chicken taco, please.",
+      "answers": [
+        "like"
+      ],
+      "distractors": [
+        "want",
+        "liked"
+      ],
+      "why_es": "\"I'd like\" es la forma amable. \"I want\" suena brusco con desconocidos.",
+      "item_ids": [
+        "gr-u01-l03"
+      ]
+    },
+    {
+      "id": "u01-l03-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "First time here, amigo?",
+          "options": [
+            {
+              "text": "Yeah, a friend told me you make the best tacos in town.",
+              "ok": true,
+              "reply": "Your friend is smart. Free salsa next time."
+            },
+            {
+              "text": "Yes, is my first time.",
+              "ok": false,
+              "reply": "Almost: it's my first time. English needs that 'it'."
+            }
+          ]
+        },
+        {
+          "say": "Spicy level, from one to ten?",
+          "options": [
+            {
+              "text": "Let's go with a four. I want to survive.",
+              "ok": true,
+              "reply": "A wise choice. Respect."
+            },
+            {
+              "text": "I like spicy very much, ten.",
+              "ok": false,
+              "reply": "Ha, I think you mean: I really like spicy food. Ten it is!"
+            }
+          ]
+        },
+        {
+          "say": "That's twelve dollars. Cash or card?",
+          "options": [
+            {
+              "text": "Card, please. Can I tap?",
+              "ok": true,
+              "reply": "Tap away. Gracias!"
+            },
+            {
+              "text": "Card. Can I pay with tapping?",
+              "ok": false,
+              "reply": "Close! We just say: can I tap?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u01-l03",
+        "it-u01-l03-k2"
+      ]
+    },
+    {
+      "id": "u01-l03-ex06",
+      "type": "dictation",
+      "text": "Could we get the check, please?",
+      "item_ids": [
+        "it-u01-l03-k3"
+      ]
+    },
+    {
+      "id": "u01-l03-ex07",
+      "type": "spot_error",
+      "sentence": "This salsa is too much spicy for me.",
+      "wrong": [
+        4
+      ],
+      "fixed": "This salsa is too spicy for me.",
+      "why_es": "\"Too\" ya dice \"demasiado\". \"Too much\" va con sustantivos: too much salt.",
+      "item_ids": [
+        "gr-u01-l03"
+      ]
+    },
+    {
+      "id": "u01-l03-ex08",
+      "type": "write",
+      "task_es": "Pide algo en el camión de Pastor y pregunta por el picante, con educación.",
+      "must": [],
+      "answers": [
+        "Can I get two chicken tacos, please? I'd like them not too spicy.",
+        "Hi! I'd like a veggie taco. Is the green salsa very spicy?"
+      ],
+      "item_ids": [
+        "gr-u01-l03",
+        "it-u01-l03-k3"
+      ]
+    }
+  ]
+}
