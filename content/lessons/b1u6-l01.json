@@ -1,0 +1,192 @@
+{
+  "id": "b1u6-l01",
+  "unit_id": "b1u6",
+  "position": 1,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Pastor quiere un segundo truck",
+  "theme_es": "Inversiones básicas",
+  "grammar_es": "condicional 0 y 1 (primer contacto); vocabulario de dinero",
+  "can_do_es": "Entender a alguien que piensa en voz alta sobre una inversión.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l01",
+      "kind": "grammar",
+      "text_en": "condicional 0 y 1 (primer contacto); vocabulario de dinero",
+      "meaning_es": "Entender a alguien que piensa en voz alta sobre una inversión."
+    },
+    {
+      "id": "it-b1u6-l01-k1",
+      "kind": "chunk",
+      "text_en": "If I buy a second truck, I'll need a loan.",
+      "meaning_es": "Si compro un segundo camión, necesitaré un préstamo."
+    },
+    {
+      "id": "it-b1u6-l01-k2",
+      "kind": "chunk",
+      "text_en": "Can we afford it?",
+      "meaning_es": "¿Nos lo podemos permitir?"
+    },
+    {
+      "id": "it-b1u6-l01-k3",
+      "kind": "chunk",
+      "text_en": "It's a big risk.",
+      "meaning_es": "Es un gran riesgo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Big news. I want a second truck. On the east side of town.",
+        "If I buy it, I'll need a loan. Banks love me. Kind of.",
+        "If business is good, I'll pay it back in two years.",
+        "If business is bad, I'll cry inside the new truck.",
+        "Chispa says: first, the numbers. Can we afford it? I hate when she's right."
+      ],
+      "glossary": {
+        "east side": "lado este",
+        "loan": "préstamo",
+        "kind of": "más o menos",
+        "pay it back": "devolverlo",
+        "afford": "permitirse"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l01-ex02",
+      "type": "listen",
+      "say": "If business is good, I'll pay it back in two years.",
+      "question_es": "¿En cuánto tiempo pagaría Pastor el préstamo si va bien?",
+      "answers": [
+        "Two years"
+      ],
+      "distractors": [
+        "Two months",
+        "Ten years"
+      ],
+      "why_es": "\"If business is good, I'll pay it back in two years.\"",
+      "item_ids": [
+        "gr-b1u6-l01"
+      ]
+    },
+    {
+      "id": "b1u6-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Nos lo podemos permitir?",
+      "answers": [
+        "Can we afford it",
+        "Can we afford this"
+      ],
+      "distractors": [
+        "allow",
+        "affording",
+        "pay"
+      ],
+      "item_ids": [
+        "gr-b1u6-l01",
+        "it-b1u6-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "If I buy the truck, I ___ a loan.",
+      "answers": [
+        "'ll need"
+      ],
+      "distractors": [
+        "need will",
+        "needed"
+      ],
+      "why_es": "Condicional 1: if + presente, will + verbo.",
+      "item_ids": [
+        "gr-b1u6-l01",
+        "it-b1u6-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l01-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "What do you think? Second truck, yes or no?",
+          "options": [
+            {
+              "text": "It's a big risk. If sales drop, you'll have problems with the loan.",
+              "ok": true,
+              "reply": "Ay. You sound like Chispa."
+            },
+            {
+              "text": "It's a big risk. If sales will drop, you have problems.",
+              "ok": false,
+              "reply": "After \"if\", present: If sales drop, you'll have..."
+            }
+          ]
+        },
+        {
+          "say": "But if it works, I'll be the taco king!",
+          "options": [
+            {
+              "text": "True. If you make a plan first, I'll help you with the numbers.",
+              "ok": true,
+              "reply": "Deal! You're my financial amigo now."
+            },
+            {
+              "text": "True. If you will make a plan, I help you.",
+              "ok": false,
+              "reply": "Try: If you make a plan first, I'll help you."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l01",
+        "it-b1u6-l01-k3"
+      ]
+    },
+    {
+      "id": "b1u6-l01-ex06",
+      "type": "dictation",
+      "text": "If I buy a second truck, I'll need a loan.",
+      "item_ids": [
+        "it-b1u6-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l01-ex07",
+      "type": "spot_error",
+      "sentence": "If it will rain tomorrow, we'll close early.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "If it rains tomorrow, we'll close early.",
+      "why_es": "Después de if va presente, no will.",
+      "item_ids": [
+        "gr-b1u6-l01"
+      ]
+    },
+    {
+      "id": "b1u6-l01-ex08",
+      "type": "write",
+      "task_es": "Piensa en una compra grande que quieres hacer. Escribe dos frases con if: una si sale bien y otra si sale mal.",
+      "must": [
+        "If",
+        "'ll"
+      ],
+      "answers": [
+        "If I buy a new laptop, I'll work faster. If it's too expensive, I'll wait for a sale.",
+        "If I save for six months, I'll travel to Japan. If I don't save, I'll stay home again."
+      ],
+      "item_ids": [
+        "gr-b1u6-l01"
+      ]
+    }
+  ]
+}

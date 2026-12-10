@@ -1,0 +1,193 @@
+{
+  "id": "b1u6-l04",
+  "unit_id": "b1u6",
+  "position": 4,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Ingresos, gastos y presupuesto",
+  "theme_es": "Inversiones básicas",
+  "grammar_es": "vocabulario de presupuesto; spend on, save for, cut down on",
+  "can_do_es": "Hablar de cuánto ganas, gastas y ahorras.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l04",
+      "kind": "grammar",
+      "text_en": "vocabulario de presupuesto; spend on, save for, cut down on",
+      "meaning_es": "Hablar de cuánto ganas, gastas y ahorras."
+    },
+    {
+      "id": "it-b1u6-l04-k1",
+      "kind": "chunk",
+      "text_en": "I spend too much on eating out.",
+      "meaning_es": "Gasto demasiado en comer fuera."
+    },
+    {
+      "id": "it-b1u6-l04-k2",
+      "kind": "chunk",
+      "text_en": "I'm saving for a trip.",
+      "meaning_es": "Estoy ahorrando para un viaje."
+    },
+    {
+      "id": "it-b1u6-l04-k3",
+      "kind": "chunk",
+      "text_en": "I need to cut down on expenses.",
+      "meaning_es": "Necesito reducir gastos."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Chispa made me write down every expense for a month.",
+        "Income: good. Expenses: also good. Too good.",
+        "I spend a lot on fresh cilantro. And on my cousin's \"emergencies\".",
+        "Now I'm cutting down on small things and saving for the second truck.",
+        "Budget rule: if you don't write it down, the money disappears. Like magic. Bad magic."
+      ],
+      "glossary": {
+        "write down": "anotar",
+        "income": "ingresos",
+        "expenses": "gastos",
+        "budget": "presupuesto",
+        "disappears": "desaparece"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l04-ex02",
+      "type": "listen",
+      "say": "I spend a lot on fresh cilantro. And on my cousin's \"emergencies\".",
+      "question_es": "¿En qué gasta mucho Pastor?",
+      "answers": [
+        "Cilantro and his cousin's emergencies"
+      ],
+      "distractors": [
+        "Rent and taxes",
+        "A new truck"
+      ],
+      "why_es": "\"Spend on\" = gastar en.",
+      "item_ids": [
+        "gr-b1u6-l04"
+      ]
+    },
+    {
+      "id": "b1u6-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Estoy ahorrando para un viaje.",
+      "answers": [
+        "I'm saving for a trip",
+        "I am saving for a trip"
+      ],
+      "distractors": [
+        "to",
+        "travel",
+        "saves"
+      ],
+      "item_ids": [
+        "gr-b1u6-l04",
+        "it-b1u6-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "I spend too much money ___ coffee.",
+      "answers": [
+        "on"
+      ],
+      "distractors": [
+        "in",
+        "for"
+      ],
+      "why_es": "Spend money on something.",
+      "item_ids": [
+        "gr-b1u6-l04",
+        "it-b1u6-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l04-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Tell me the truth. Where does your money go?",
+          "options": [
+            {
+              "text": "I spend too much on eating out and apps.",
+              "ok": true,
+              "reply": "Apps! Little vampires."
+            },
+            {
+              "text": "I spend too much in eating out.",
+              "ok": false,
+              "reply": "We say: spend on."
+            }
+          ]
+        },
+        {
+          "say": "What are you saving for?",
+          "options": [
+            {
+              "text": "I'm saving for a trip to Japan next year.",
+              "ok": true,
+              "reply": "Japan! Bring me a fancy knife."
+            },
+            {
+              "text": "I'm saving to a trip to Japan.",
+              "ok": false,
+              "reply": "Save for something: saving for a trip."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l04",
+        "it-b1u6-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l04-ex06",
+      "type": "dictation",
+      "text": "I need to cut down on expenses. I'm saving for a trip.",
+      "item_ids": [
+        "it-b1u6-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l04-ex07",
+      "type": "spot_error",
+      "sentence": "I want to cut down expenses this month.",
+      "wrong": [
+        4
+      ],
+      "fixed": "I want to cut down on expenses this month.",
+      "why_es": "Es cut down on + gasto.",
+      "item_ids": [
+        "gr-b1u6-l04",
+        "it-b1u6-l04-k3"
+      ]
+    },
+    {
+      "id": "b1u6-l04-ex08",
+      "type": "write",
+      "task_es": "Describe tu presupuesto en tres frases: en qué gastas más, para qué ahorras y qué quieres reducir.",
+      "must": [
+        "spend",
+        "saving for"
+      ],
+      "answers": [
+        "I spend most of my money on rent. I'm saving for a new car. I want to cut down on delivery food.",
+        "I spend a lot on transport. I'm saving for a master's degree. I need to cut down on subscriptions."
+      ],
+      "item_ids": [
+        "gr-b1u6-l04",
+        "it-b1u6-l04-k3"
+      ]
+    }
+  ]
+}

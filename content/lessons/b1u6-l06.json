@@ -1,0 +1,192 @@
+{
+  "id": "b1u6-l06",
+  "unit_id": "b1u6",
+  "position": 6,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Riesgo: qué puede salir mal",
+  "theme_es": "Inversiones básicas",
+  "grammar_es": "might, could, may para posibilidades; what if",
+  "can_do_es": "Hablar de riesgos y planes B.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l06",
+      "kind": "grammar",
+      "text_en": "might, could, may para posibilidades; what if",
+      "meaning_es": "Hablar de riesgos y planes B."
+    },
+    {
+      "id": "it-b1u6-l06-k1",
+      "kind": "chunk",
+      "text_en": "What if it doesn't work?",
+      "meaning_es": "¿Y si no funciona?"
+    },
+    {
+      "id": "it-b1u6-l06-k2",
+      "kind": "chunk",
+      "text_en": "We might lose some money.",
+      "meaning_es": "Podríamos perder algo de dinero."
+    },
+    {
+      "id": "it-b1u6-l06-k3",
+      "kind": "chunk",
+      "text_en": "We need a plan B.",
+      "meaning_es": "Necesitamos un plan B."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Chispa made a list called \"Things that could go wrong\". It's long.",
+        "The new truck might break down. The street might close for repairs.",
+        "People on the east side may not like spicy food. Impossible, but possible.",
+        "What if it doesn't work? Then we need a plan B.",
+        "My plan B is a plan C. Sell tacos at weddings. Everyone loves tacos at weddings."
+      ],
+      "glossary": {
+        "break down": "averiarse",
+        "repairs": "obras, reparaciones",
+        "possible": "posible",
+        "weddings": "bodas"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l06-ex02",
+      "type": "listen",
+      "say": "The new truck might break down. The street might close for repairs.",
+      "question_es": "¿Qué riesgos menciona Pastor?",
+      "answers": [
+        "The truck could break down and the street could close"
+      ],
+      "distractors": [
+        "The bank could close",
+        "Chispa might leave"
+      ],
+      "why_es": "Might = podría. Son posibilidades, no certezas.",
+      "item_ids": [
+        "gr-b1u6-l06"
+      ]
+    },
+    {
+      "id": "b1u6-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Podríamos perder algo de dinero.",
+      "answers": [
+        "We might lose some money",
+        "We could lose some money"
+      ],
+      "distractors": [
+        "loose",
+        "mighty",
+        "any"
+      ],
+      "item_ids": [
+        "gr-b1u6-l06",
+        "it-b1u6-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "What ___ the bank says no?",
+      "answers": [
+        "if"
+      ],
+      "distractors": [
+        "when",
+        "unless"
+      ],
+      "why_es": "\"What if…?\" = ¿y si…?",
+      "item_ids": [
+        "gr-b1u6-l06",
+        "it-b1u6-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l06-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "What could go wrong with my second truck?",
+          "options": [
+            {
+              "text": "You might not find a good cook, and the rent could go up.",
+              "ok": true,
+              "reply": "Ay, the cook. Very important point."
+            },
+            {
+              "text": "You might not to find a good cook.",
+              "ok": false,
+              "reply": "After might, base verb: might not find."
+            }
+          ]
+        },
+        {
+          "say": "So what's my plan B?",
+          "options": [
+            {
+              "text": "If the east side doesn't work, you could move the truck to events.",
+              "ok": true,
+              "reply": "Weddings! You read my mind."
+            },
+            {
+              "text": "If east side won't work, you can to move.",
+              "ok": false,
+              "reply": "Try: If the east side doesn't work, you could move..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l06",
+        "it-b1u6-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l06-ex06",
+      "type": "dictation",
+      "text": "What if it doesn't work? We need a plan B.",
+      "item_ids": [
+        "it-b1u6-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l06-ex07",
+      "type": "spot_error",
+      "sentence": "The price might goes down next month.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "The price might go down next month.",
+      "why_es": "Después de might va el verbo base: go.",
+      "item_ids": [
+        "gr-b1u6-l06"
+      ]
+    },
+    {
+      "id": "b1u6-l06-ex08",
+      "type": "write",
+      "task_es": "Piensa en un plan tuyo (estudio, trabajo, inversión). Escribe dos riesgos con might o could y tu plan B.",
+      "must": [
+        "might",
+        "plan B"
+      ],
+      "answers": [
+        "I want to study in Canada. I might not get a visa, and it could be very expensive. My plan B is an online master's.",
+        "I'm going to invest in a fund. The market might fall this year. My plan B is to keep three months of savings in the bank."
+      ],
+      "item_ids": [
+        "gr-b1u6-l06",
+        "it-b1u6-l06-k3"
+      ]
+    }
+  ]
+}
