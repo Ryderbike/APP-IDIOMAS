@@ -1,0 +1,191 @@
+{
+  "id": "b2u3-l04",
+  "unit_id": "b2u3",
+  "position": 4,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Suggest, admit, deny, warn, refuse",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "verbos de reporte con su estructura: suggest + -ing, admit + -ing, deny + -ing, warn + to, refuse + to",
+  "can_do_es": "Reportar con precisión la intención de lo que alguien dijo.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l04",
+      "kind": "grammar",
+      "text_en": "verbos de reporte con su estructura: suggest + -ing, admit + -ing, deny + -ing, warn + to, refuse + to",
+      "meaning_es": "Reportar con precisión la intención de lo que alguien dijo."
+    },
+    {
+      "id": "it-b2u3-l04-k1",
+      "kind": "chunk",
+      "text_en": "She suggested meeting earlier.",
+      "meaning_es": "Sugirió quedar más temprano."
+    },
+    {
+      "id": "it-b2u3-l04-k2",
+      "kind": "chunk",
+      "text_en": "He admitted making a mistake.",
+      "meaning_es": "Admitió haberse equivocado."
+    },
+    {
+      "id": "it-b2u3-l04-k3",
+      "kind": "chunk",
+      "text_en": "They warned us not to go alone.",
+      "meaning_es": "Nos advirtieron que no fuéramos solos."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l04-ex01",
+      "type": "story",
+      "lines": [
+        "\"Said\" is fine, but it's beige. These verbs have color.",
+        "Suggest: Cian suggested going to Galway. Suggest plus -ing.",
+        "Admit and deny: he admitted eating my chocolate. Then he denied eating the second one. Lies.",
+        "Warn and refuse: his mum warned us not to drive at night. Cian refused to listen.",
+        "Each verb tells you what the person meant, not only what they said."
+      ],
+      "glossary": {
+        "beige": "gris, sin gracia",
+        "lies": "mentiras",
+        "meant": "quiso decir"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u3-l04-ex02",
+      "type": "listen",
+      "say": "He admitted eating my chocolate. Then he denied eating the second one.",
+      "question_es": "¿Qué hizo Cian con el segundo chocolate?",
+      "answers": [
+        "He said he didn't eat it"
+      ],
+      "distractors": [
+        "He admitted eating it",
+        "He gave it back"
+      ],
+      "why_es": "Deny = negar. Dijo que no se lo comió (mentira).",
+      "item_ids": [
+        "gr-b2u3-l04",
+        "it-b2u3-l04-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Admitió haberse equivocado.",
+      "answers": [
+        "He admitted making a mistake",
+        "He admitted that he made a mistake"
+      ],
+      "distractors": [
+        "admit",
+        "doing",
+        "to make"
+      ],
+      "item_ids": [
+        "gr-b2u3-l04",
+        "it-b2u3-l04-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "My colleague suggested ___ the meeting to Friday.",
+      "answers": [
+        "moving"
+      ],
+      "distractors": [
+        "to move",
+        "move"
+      ],
+      "why_es": "Suggest + -ing.",
+      "item_ids": [
+        "gr-b2u3-l04",
+        "it-b2u3-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l04-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Your friend said: \"Okay, okay, I broke your mug.\" Report it with a strong verb.",
+          "options": [
+            {
+              "text": "She admitted breaking my mug.",
+              "ok": true,
+              "reply": "Admitted. Precise. Poor mug."
+            },
+            {
+              "text": "She admitted to break my mug.",
+              "ok": false,
+              "reply": "Admit + -ing: admitted breaking."
+            }
+          ]
+        },
+        {
+          "say": "Your mum said: \"Don't walk alone at night.\" Report it.",
+          "options": [
+            {
+              "text": "My mum warned me not to walk alone at night.",
+              "ok": true,
+              "reply": "Classic mum. Correct grammar."
+            },
+            {
+              "text": "My mum warned me to not walking alone.",
+              "ok": false,
+              "reply": "Warn + person + not to + verb."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l04",
+        "it-b2u3-l04-k3"
+      ]
+    },
+    {
+      "id": "b2u3-l04-ex06",
+      "type": "dictation",
+      "text": "She suggested meeting earlier. He admitted making a mistake.",
+      "item_ids": [
+        "it-b2u3-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l04-ex07",
+      "type": "spot_error",
+      "sentence": "The manager refused giving us more time.",
+      "wrong": [
+        3
+      ],
+      "fixed": "The manager refused to give us more time.",
+      "why_es": "Refuse + to + verbo.",
+      "item_ids": [
+        "gr-b2u3-l04"
+      ]
+    },
+    {
+      "id": "b2u3-l04-ex08",
+      "type": "write",
+      "task_es": "Reporta una discusión (real o inventada) usando suggest, admit y refuse.",
+      "must": [
+        "suggested",
+        "admitted"
+      ],
+      "answers": [
+        "My flatmate suggested cleaning the kitchen on Sundays. I admitted leaving the dishes in the sink. But he refused to take out the trash.",
+        "My partner suggested taking a holiday in March. I admitted forgetting to ask for the days off. My boss refused to change the dates, so we went in April."
+      ],
+      "item_ids": [
+        "gr-b2u3-l04",
+        "it-b2u3-l04-k2"
+      ]
+    }
+  ]
+}

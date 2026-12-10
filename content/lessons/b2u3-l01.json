@@ -1,0 +1,192 @@
+{
+  "id": "b2u3-l01",
+  "unit_id": "b2u3",
+  "position": 1,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Lía no entendió la broma",
+  "theme_es": "Vivir fuera y parejas entre culturas",
+  "grammar_es": "estilo indirecto (primer contacto): said that, told me that",
+  "can_do_es": "Entender un malentendido cultural contado por otra persona.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l01",
+      "kind": "grammar",
+      "text_en": "estilo indirecto (primer contacto): said that, told me that",
+      "meaning_es": "Entender un malentendido cultural contado por otra persona."
+    },
+    {
+      "id": "it-b2u3-l01-k1",
+      "kind": "chunk",
+      "text_en": "He told me he was joking.",
+      "meaning_es": "Me dijo que estaba bromeando."
+    },
+    {
+      "id": "it-b2u3-l01-k2",
+      "kind": "chunk",
+      "text_en": "I took it literally.",
+      "meaning_es": "Me lo tomé al pie de la letra."
+    },
+    {
+      "id": "it-b2u3-l01-k3",
+      "kind": "chunk",
+      "text_en": "Something got lost in translation.",
+      "meaning_es": "Algo se perdió en la traducción."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l01-ex01",
+      "type": "story",
+      "lines": [
+        "My boyfriend Cian is Irish. Last week I met his family for the first time.",
+        "His uncle looked at my vegan cake and said it was \"a disaster\". I almost cried.",
+        "Later Cian told me his uncle was joking. In Ireland, teasing means they like you.",
+        "I had taken it literally. Something got lost in translation.",
+        "The uncle had three slices. So I suppose it was a very delicious disaster."
+      ],
+      "glossary": {
+        "boyfriend": "novio",
+        "teasing": "tomar el pelo",
+        "literally": "literalmente",
+        "slices": "porciones",
+        "suppose": "supongo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u3-l01-ex02",
+      "type": "listen",
+      "say": "Later Cian told me his uncle was joking. In Ireland, teasing means they like you.",
+      "question_es": "¿Qué significaba el comentario del tío?",
+      "answers": [
+        "He liked her, he was teasing"
+      ],
+      "distractors": [
+        "He really hated the cake",
+        "He was angry with Cian"
+      ],
+      "why_es": "En Irlanda, tomarte el pelo es señal de cariño.",
+      "item_ids": [
+        "gr-b2u3-l01",
+        "it-b2u3-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Me lo tomé al pie de la letra.",
+      "answers": [
+        "I took it literally"
+      ],
+      "distractors": [
+        "literal",
+        "take",
+        "at"
+      ],
+      "item_ids": [
+        "gr-b2u3-l01",
+        "it-b2u3-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "His uncle said the cake ___ a disaster.",
+      "answers": [
+        "was"
+      ],
+      "distractors": [
+        "is being",
+        "were"
+      ],
+      "why_es": "En estilo indirecto el tiempo suele retroceder: is pasa a was.",
+      "item_ids": [
+        "gr-b2u3-l01"
+      ]
+    },
+    {
+      "id": "b2u3-l01-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Have you ever taken a joke literally?",
+          "options": [
+            {
+              "text": "Yes. A colleague told me my presentation was \"brave\". It turned out that he meant risky.",
+              "ok": true,
+              "reply": "Ha! British-style compliments. Dangerous."
+            },
+            {
+              "text": "Yes. A colleague said me my presentation was brave.",
+              "ok": false,
+              "reply": "Say: told me, or said that. Never \"said me\"."
+            }
+          ]
+        },
+        {
+          "say": "What did you do when you realized?",
+          "options": [
+            {
+              "text": "I laughed, and I told him I had taken it literally.",
+              "ok": true,
+              "reply": "Laughing is the best repair tool."
+            },
+            {
+              "text": "I laughed and I said him I took it literal.",
+              "ok": false,
+              "reply": "Try: I told him I had taken it literally."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l01",
+        "it-b2u3-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l01-ex06",
+      "type": "dictation",
+      "text": "He told me he was joking. Something got lost in translation.",
+      "item_ids": [
+        "it-b2u3-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l01-ex07",
+      "type": "spot_error",
+      "sentence": "My friend said me that the party was cancelled.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "My friend told me that the party was cancelled.",
+      "why_es": "Say no lleva persona directa. Se dice told me o said that.",
+      "item_ids": [
+        "gr-b2u3-l01"
+      ]
+    },
+    {
+      "id": "b2u3-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta un malentendido que tuviste por tomarte algo al pie de la letra. Usa said, told y algún verbo en pasado.",
+      "must": [
+        "told me",
+        "said"
+      ],
+      "answers": [
+        "A Brazilian friend told me to come to her party \"at eight\". I arrived at eight and nobody was there. She later said that eight meant ten. Something got lost in translation.",
+        "My boss said my report was \"interesting\". I thought it was a compliment, but he told me later that it needed more data."
+      ],
+      "item_ids": [
+        "gr-b2u3-l01",
+        "it-b2u3-l01-k3"
+      ]
+    }
+  ]
+}

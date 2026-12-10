@@ -1,0 +1,193 @@
+{
+  "id": "b2u3-l06",
+  "unit_id": "b2u3",
+  "position": 6,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Malentendidos en pareja y cómo arreglarlos",
+  "theme_es": "Parejas entre culturas",
+  "grammar_es": "estilo indirecto para aclarar: What I meant was, I thought you said, I didn't mean to",
+  "can_do_es": "Aclarar un malentendido con tu pareja sin pelear.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l06",
+      "kind": "grammar",
+      "text_en": "estilo indirecto para aclarar: What I meant was, I thought you said, I didn't mean to",
+      "meaning_es": "Aclarar un malentendido con tu pareja sin pelear."
+    },
+    {
+      "id": "it-b2u3-l06-k1",
+      "kind": "chunk",
+      "text_en": "What I meant was...",
+      "meaning_es": "Lo que quise decir fue..."
+    },
+    {
+      "id": "it-b2u3-l06-k2",
+      "kind": "chunk",
+      "text_en": "I thought you said...",
+      "meaning_es": "Pensé que habías dicho..."
+    },
+    {
+      "id": "it-b2u3-l06-k3",
+      "kind": "chunk",
+      "text_en": "I didn't mean to upset you.",
+      "meaning_es": "No quise molestarte."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Cian and I had our first real argument. About... dinner.",
+        "I thought he said he would cook. He thought I said I would cook. Nobody cooked.",
+        "Two hungry people, one empty kitchen, a lot of drama.",
+        "Then we slowed down. I said: I thought you said you'd cook. He said: what I meant was, I'd cook on Friday.",
+        "We laughed and ordered pizza. Lesson: when in doubt, repeat what you heard."
+      ],
+      "glossary": {
+        "argument": "discusión",
+        "hungry": "hambrientos",
+        "empty": "vacía",
+        "slowed down": "bajamos el ritmo",
+        "in doubt": "en duda"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u3-l06-ex02",
+      "type": "listen",
+      "say": "I thought he said he would cook. He thought I said I would cook. Nobody cooked.",
+      "question_es": "¿Cuál fue el malentendido?",
+      "answers": [
+        "Each one thought the other would cook"
+      ],
+      "distractors": [
+        "They didn't like pizza",
+        "Cian forgot dinner on purpose"
+      ],
+      "why_es": "Cada uno creía que cocinaba el otro.",
+      "item_ids": [
+        "gr-b2u3-l06",
+        "it-b2u3-l06-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "No quise molestarte.",
+      "answers": [
+        "I didn't mean to upset you"
+      ],
+      "distractors": [
+        "meant",
+        "upsetting",
+        "did"
+      ],
+      "item_ids": [
+        "gr-b2u3-l06",
+        "it-b2u3-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u3-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ you said you'd pick me up at seven.",
+      "answers": [
+        "thought"
+      ],
+      "distractors": [
+        "think",
+        "was thinking that"
+      ],
+      "why_es": "Para aclarar algo pasado: I thought you said...",
+      "item_ids": [
+        "gr-b2u3-l06",
+        "it-b2u3-l06-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l06-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Your partner is upset: \"You said you'd call me after work!\" What do you say?",
+          "options": [
+            {
+              "text": "I'm sorry, I didn't mean to upset you. I thought you said you were busy tonight.",
+              "ok": true,
+              "reply": "Empathy first, then clarity. Beautiful."
+            },
+            {
+              "text": "Sorry, I don't mean upset you. I think you said busy.",
+              "ok": false,
+              "reply": "Try: I didn't mean to upset you. I thought you said..."
+            }
+          ]
+        },
+        {
+          "say": "\"No! What I said was that I'd be busy until eight.\"",
+          "options": [
+            {
+              "text": "Oh, I see. What I meant was that I'd call tomorrow. Let's call now?",
+              "ok": true,
+              "reply": "Repaired. Relationships are maintenance, like bridges."
+            },
+            {
+              "text": "Oh, I see. What I mean was I call tomorrow.",
+              "ok": false,
+              "reply": "Past: What I meant was that I'd call tomorrow."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l06",
+        "it-b2u3-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l06-ex06",
+      "type": "dictation",
+      "text": "What I meant was... I didn't mean to upset you.",
+      "item_ids": [
+        "it-b2u3-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l06-ex07",
+      "type": "spot_error",
+      "sentence": "I didn't mean upset you, I was just tired.",
+      "wrong": [
+        3
+      ],
+      "fixed": "I didn't mean to upset you, I was just tired.",
+      "why_es": "Mean + to + verbo.",
+      "item_ids": [
+        "gr-b2u3-l06",
+        "it-b2u3-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u3-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje para arreglar un malentendido con tu pareja: reconoce, aclara lo que pensabas y propone algo.",
+      "must": [
+        "I thought you said",
+        "didn't mean to"
+      ],
+      "answers": [
+        "Hey love, I'm sorry about today. I thought you said dinner was at nine, not eight. I didn't mean to make you wait. Can I make it up to you on Saturday?",
+        "I didn't mean to upset you this morning. What I meant was that I needed a quiet weekend, not time away from you. Let's talk tonight?"
+      ],
+      "item_ids": [
+        "gr-b2u3-l06",
+        "it-b2u3-l06-k1"
+      ]
+    }
+  ]
+}

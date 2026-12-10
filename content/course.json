@@ -195,13 +195,31 @@
       ]
     },
     {
-      "id": "u02",
+      "id": "b2u3",
       "position": 11,
+      "cefr": "B2",
+      "title_es": "Lo que me dijeron",
+      "note_es": "contar lo que otros dijeron",
+      "lessons": [
+        "b2u3-l01",
+        "b2u3-l02",
+        "b2u3-l03",
+        "b2u3-l04",
+        "u02-l02",
+        "b2u3-l06",
+        "b2u3-l07",
+        "b2u3-l08",
+        "b2u3-l09",
+        "b2u3-l10"
+      ]
+    },
+    {
+      "id": "u02",
+      "position": 12,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",
       "lessons": [
-        "u02-l02",
         "u02-l03",
         "u02-l04",
         "u02-l05"
