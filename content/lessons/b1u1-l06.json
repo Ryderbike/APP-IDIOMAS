@@ -1,0 +1,189 @@
+{
+  "id": "b1u1-l06",
+  "unit_id": "b1u1",
+  "position": 6,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Preguntas que rompen el hielo",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "preguntas con do/does y be, preguntas con palabra interrogativa",
+  "can_do_es": "Hacer preguntas naturales para conocer a alguien.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l06",
+      "kind": "grammar",
+      "text_en": "preguntas con do/does y be, preguntas con palabra interrogativa",
+      "meaning_es": "Hacer preguntas naturales para conocer a alguien."
+    },
+    {
+      "id": "it-b1u1-l06-k1",
+      "kind": "chunk",
+      "text_en": "What do you do for fun?",
+      "meaning_es": "¿Qué haces para divertirte?"
+    },
+    {
+      "id": "it-b1u1-l06-k2",
+      "kind": "chunk",
+      "text_en": "Where are you from originally?",
+      "meaning_es": "¿De dónde eres originalmente?"
+    },
+    {
+      "id": "it-b1u1-l06-k3",
+      "kind": "chunk",
+      "text_en": "How long have you been here?",
+      "meaning_es": "¿Cuánto tiempo llevas aquí?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Small talk is an experiment with two people and zero instructions.",
+        "My favorite question is: what do you do for fun?",
+        "People light up when you ask that.",
+        "Don't ask: do you like weather? Nobody likes weather.",
+        "Ask: where are you from originally? Everyone has a story."
+      ],
+      "glossary": {
+        "small talk": "charla ligera",
+        "light up": "se iluminan",
+        "originally": "originalmente",
+        "zero": "cero"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l06-ex02",
+      "type": "listen",
+      "say": "My favorite question is: what do you do for fun?",
+      "question_es": "¿Qué pregunta le gusta a Chispa?",
+      "answers": [
+        "What people do for fun"
+      ],
+      "distractors": [
+        "Where people work",
+        "If people like the weather"
+      ],
+      "why_es": "\"What do you do for fun?\" invita a hablar de lo que a la otra persona le gusta.",
+      "item_ids": [
+        "gr-b1u1-l06",
+        "it-b1u1-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿De dónde eres originalmente?",
+      "answers": [
+        "Where are you from originally"
+      ],
+      "distractors": [
+        "do",
+        "of",
+        "come"
+      ],
+      "item_ids": [
+        "gr-b1u1-l06",
+        "it-b1u1-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "___ your sister live in Madrid?",
+      "answers": [
+        "Does"
+      ],
+      "distractors": [
+        "Do",
+        "Is"
+      ],
+      "why_es": "Con he, she o it, la pregunta usa does.",
+      "item_ids": [
+        "gr-b1u1-l06"
+      ]
+    },
+    {
+      "id": "b1u1-l06-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Hi! I'm new here. I don't know anyone.",
+          "options": [
+            {
+              "text": "Nice to meet you! What brings you here?",
+              "ok": true,
+              "reply": "A cooking class. I can't cook. That's what brings me."
+            },
+            {
+              "text": "Nice to meet you! What you do here?",
+              "ok": false,
+              "reply": "Don't forget \"do\": What do you do here?"
+            }
+          ]
+        },
+        {
+          "say": "I'm from Lisbon, but I live here now.",
+          "options": [
+            {
+              "text": "Oh, cool. How long have you been here?",
+              "ok": true,
+              "reply": "Two months. Still learning the bus system."
+            },
+            {
+              "text": "Oh, cool. How long you are here?",
+              "ok": false,
+              "reply": "For this one we say: How long have you been here?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l06",
+        "it-b1u1-l06-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l06-ex06",
+      "type": "dictation",
+      "text": "What do you do for fun?",
+      "item_ids": [
+        "it-b1u1-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l06-ex07",
+      "type": "spot_error",
+      "sentence": "Where you work now?",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "Where do you work now?",
+      "why_es": "En preguntas con verbos normales hace falta do: Where do you work?",
+      "item_ids": [
+        "gr-b1u1-l06"
+      ]
+    },
+    {
+      "id": "b1u1-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe tres preguntas que harías para conocer a alguien en una fiesta.",
+      "must": [
+        "?"
+      ],
+      "answers": [
+        "What do you do for fun? Where are you from originally? How do you know the host?",
+        "Are you new in town? What kind of music do you like? Do you work near here?"
+      ],
+      "item_ids": [
+        "gr-b1u1-l06",
+        "it-b1u1-l06-k1"
+      ]
+    }
+  ]
+}

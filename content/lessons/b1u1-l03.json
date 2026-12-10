@@ -1,0 +1,190 @@
+{
+  "id": "b1u1-l03",
+  "unit_id": "b1u1",
+  "position": 3,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Verbos que no van en -ing",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "verbos de estado: know, want, believe, need, like",
+  "can_do_es": "Usar bien los verbos que describen estados, no acciones.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l03",
+      "kind": "grammar",
+      "text_en": "verbos de estado: know, want, believe, need, like",
+      "meaning_es": "Usar bien los verbos que describen estados, no acciones."
+    },
+    {
+      "id": "it-b1u1-l03-k1",
+      "kind": "chunk",
+      "text_en": "I know what you mean.",
+      "meaning_es": "Sé a qué te refieres."
+    },
+    {
+      "id": "it-b1u1-l03-k2",
+      "kind": "chunk",
+      "text_en": "I need a break.",
+      "meaning_es": "Necesito un descanso."
+    },
+    {
+      "id": "it-b1u1-l03-k3",
+      "kind": "chunk",
+      "text_en": "I don't believe it.",
+      "meaning_es": "No me lo creo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment number two. Listen carefully.",
+        "I am drinking coffee. Fine. I am wanting coffee. Weird!",
+        "Some verbs describe states, not actions: know, want, need, believe, like.",
+        "You can't watch a person \"knowing\" something. It just is.",
+        "So we say \"I know\", \"I want\", \"I need\". No -ing. Science."
+      ],
+      "glossary": {
+        "states": "estados",
+        "weird": "raro",
+        "carefully": "con atención",
+        "just is": "simplemente es así"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l03-ex02",
+      "type": "listen",
+      "say": "I am wanting coffee. Weird!",
+      "question_es": "¿Por qué Chispa dice que la frase es rara?",
+      "answers": [
+        "Because \"want\" is a state, so we don't use -ing"
+      ],
+      "distractors": [
+        "Because she doesn't like coffee",
+        "Because \"am\" is the wrong verb"
+      ],
+      "why_es": "Want, know, need, believe, like… son verbos de estado y casi nunca van con -ing.",
+      "item_ids": [
+        "gr-b1u1-l03",
+        "it-b1u1-l03-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Sé a qué te refieres.",
+      "answers": [
+        "I know what you mean"
+      ],
+      "distractors": [
+        "knowing",
+        "am",
+        "means"
+      ],
+      "item_ids": [
+        "gr-b1u1-l03",
+        "it-b1u1-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ a break. My brain is melting.",
+      "answers": [
+        "need"
+      ],
+      "distractors": [
+        "am needing",
+        "needing"
+      ],
+      "why_es": "\"Need\" es un verbo de estado: I need, no \"I am needing\".",
+      "item_ids": [
+        "gr-b1u1-l03",
+        "it-b1u1-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l03-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Quick test. Do you understand this experiment?",
+          "options": [
+            {
+              "text": "Yes, I understand it now.",
+              "ok": true,
+              "reply": "Excellent. Your brain is a fine laboratory."
+            },
+            {
+              "text": "Yes, I'm understanding it now.",
+              "ok": false,
+              "reply": "Close! \"Understand\" is a state: I understand."
+            }
+          ]
+        },
+        {
+          "say": "Do you like cold coffee?",
+          "options": [
+            {
+              "text": "No, I prefer hot coffee, but I respect yours.",
+              "ok": true,
+              "reply": "Diplomatic. I like it."
+            },
+            {
+              "text": "No, I'm preferring hot coffee.",
+              "ok": false,
+              "reply": "\"Prefer\" is a state too. Just say: I prefer."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l03"
+      ]
+    },
+    {
+      "id": "b1u1-l03-ex06",
+      "type": "dictation",
+      "text": "I don't believe it, I need a break.",
+      "item_ids": [
+        "it-b1u1-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l03-ex07",
+      "type": "spot_error",
+      "sentence": "I am knowing the answer, trust me.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "I know the answer, trust me.",
+      "why_es": "\"Know\" es un verbo de estado. Se dice I know, sin am ni -ing.",
+      "item_ids": [
+        "gr-b1u1-l03"
+      ]
+    },
+    {
+      "id": "b1u1-l03-ex08",
+      "type": "write",
+      "task_es": "Escribe dos frases sobre ti con verbos de estado (know, want, need, believe, like).",
+      "must": [
+        "need",
+        "want"
+      ],
+      "answers": [
+        "I need more sleep, and I want to read more books.",
+        "I know I'm stubborn, but I believe I can change."
+      ],
+      "item_ids": [
+        "gr-b1u1-l03",
+        "it-b1u1-l03-k2"
+      ]
+    }
+  ]
+}

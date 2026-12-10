@@ -1,0 +1,193 @@
+{
+  "id": "b1u1-l08",
+  "unit_id": "b1u1",
+  "position": 8,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Cazar el error: el perfil de un compañero",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "repaso de presente simple, continuo y verbos de estado",
+  "can_do_es": "Detectar y corregir errores típicos en un texto sobre una persona.",
+  "experiment_type": "cazar el error",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l08",
+      "kind": "grammar",
+      "text_en": "repaso de presente simple, continuo y verbos de estado",
+      "meaning_es": "Detectar y corregir errores típicos en un texto sobre una persona."
+    },
+    {
+      "id": "it-b1u1-l08-k1",
+      "kind": "chunk",
+      "text_en": "He's always willing to help.",
+      "meaning_es": "Siempre está dispuesto a ayudar."
+    },
+    {
+      "id": "it-b1u1-l08-k2",
+      "kind": "chunk",
+      "text_en": "She works remotely most days.",
+      "meaning_es": "Ella trabaja en remoto casi todos los días."
+    },
+    {
+      "id": "it-b1u1-l08-k3",
+      "kind": "chunk",
+      "text_en": "He doesn't like long meetings.",
+      "meaning_es": "No le gustan las reuniones largas."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l08-ex01",
+      "type": "story",
+      "lines": [
+        "Tuerca wrote a profile of Kiko for the lab website.",
+        "Tuerca writes fast. Too fast. There are mistakes.",
+        "Kiko don't like long meetings. He is liking hammocks.",
+        "Your mission: find the bugs before the website goes live.",
+        "Tuerca says the error rate is \"acceptable\". I disagree."
+      ],
+      "glossary": {
+        "profile": "perfil",
+        "bugs": "errores",
+        "goes live": "se publica",
+        "error rate": "tasa de errores",
+        "disagree": "no estoy de acuerdo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l08-ex02",
+      "type": "listen",
+      "say": "Kiko don't like long meetings. He is liking hammocks.",
+      "question_es": "¿Qué no le gusta a Kiko?",
+      "answers": [
+        "Long meetings"
+      ],
+      "distractors": [
+        "Hammocks",
+        "Websites"
+      ],
+      "why_es": "A Kiko no le gustan las reuniones largas. Pero la frase tiene errores: doesn't like, he likes.",
+      "item_ids": [
+        "gr-b1u1-l08",
+        "it-b1u1-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Ella trabaja en remoto casi todos los días.",
+      "answers": [
+        "She works remotely most days"
+      ],
+      "distractors": [
+        "work",
+        "remote",
+        "day"
+      ],
+      "item_ids": [
+        "gr-b1u1-l08",
+        "it-b1u1-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "Kiko ___ like long meetings.",
+      "answers": [
+        "doesn't"
+      ],
+      "distractors": [
+        "don't",
+        "isn't"
+      ],
+      "why_es": "Con he, she o it: doesn't.",
+      "item_ids": [
+        "gr-b1u1-l08",
+        "it-b1u1-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l08-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "My profile text is 97 percent correct. Do you agree?",
+          "options": [
+            {
+              "text": "Not really. There are some mistakes with he and she.",
+              "ok": true,
+              "reply": "Accepted. Correcting now. Efficiency dropping."
+            },
+            {
+              "text": "No really. There are some mistake.",
+              "ok": false,
+              "reply": "Input error. Say: Not really. There are some mistakes."
+            }
+          ]
+        },
+        {
+          "say": "Which sentence should I fix first?",
+          "options": [
+            {
+              "text": "\"Kiko don't like meetings.\" It should be \"doesn't\".",
+              "ok": true,
+              "reply": "Correct. Patch applied."
+            },
+            {
+              "text": "\"Kiko don't like meetings.\" It should be \"not like\".",
+              "ok": false,
+              "reply": "Negative. With he, we use doesn't."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l08",
+        "it-b1u1-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l08-ex06",
+      "type": "dictation",
+      "text": "He's always willing to help, and he doesn't like long meetings.",
+      "item_ids": [
+        "it-b1u1-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l08-ex07",
+      "type": "spot_error",
+      "sentence": "Kiko work from his hammock most days.",
+      "wrong": [
+        1
+      ],
+      "fixed": "Kiko works from his hammock most days.",
+      "why_es": "Con he, she o it, el presente simple lleva -s: works.",
+      "item_ids": [
+        "gr-b1u1-l08",
+        "it-b1u1-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe un perfil corto (3 frases) de un amigo o compañero: qué hace, cómo es y qué le gusta.",
+      "must": [
+        "He",
+        "She"
+      ],
+      "answers": [
+        "My friend Leo works in a bank. He's really calm and always willing to help. He doesn't like loud places.",
+        "My colleague Sara is a designer. She's quite funny, and she's learning to cook this year."
+      ],
+      "item_ids": [
+        "gr-b1u1-l08",
+        "it-b1u1-l08-k1"
+      ]
+    }
+  ]
+}

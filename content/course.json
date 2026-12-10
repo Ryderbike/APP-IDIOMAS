@@ -5,13 +5,31 @@
   "retired_ids": [],
   "units": [
     {
-      "id": "u01",
+      "id": "b1u1",
       "position": 1,
+      "cefr": "B1",
+      "title_es": "El laboratorio de Chispa",
+      "note_es": "quién eres y cómo funcionas",
+      "lessons": [
+        "b1u1-l01",
+        "u01-l01",
+        "b1u1-l03",
+        "b1u1-l04",
+        "b1u1-l05",
+        "b1u1-l06",
+        "b1u1-l07",
+        "b1u1-l08",
+        "b1u1-l09",
+        "b1u1-l10"
+      ]
+    },
+    {
+      "id": "u01",
+      "position": 2,
       "cefr": "B1",
       "title_es": "Base sólida",
       "note_es": "para moverte sin miedo",
       "lessons": [
-        "u01-l01",
         "u01-l02",
         "u01-l03",
         "u01-l04",
@@ -21,7 +39,7 @@
     },
     {
       "id": "u02",
-      "position": 2,
+      "position": 3,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",

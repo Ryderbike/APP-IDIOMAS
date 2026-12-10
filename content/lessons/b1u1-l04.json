@@ -1,0 +1,190 @@
+{
+  "id": "b1u1-l04",
+  "unit_id": "b1u1",
+  "position": 4,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Tu rutina en 5 frases",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "adverbios de frecuencia y presente simple",
+  "can_do_es": "Describir tu rutina con detalle.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l04",
+      "kind": "grammar",
+      "text_en": "adverbios de frecuencia y presente simple",
+      "meaning_es": "Describir tu rutina con detalle."
+    },
+    {
+      "id": "it-b1u1-l04-k1",
+      "kind": "chunk",
+      "text_en": "I usually wake up at seven.",
+      "meaning_es": "Normalmente me despierto a las siete."
+    },
+    {
+      "id": "it-b1u1-l04-k2",
+      "kind": "chunk",
+      "text_en": "I hardly ever skip breakfast.",
+      "meaning_es": "Casi nunca me salto el desayuno."
+    },
+    {
+      "id": "it-b1u1-l04-k3",
+      "kind": "chunk",
+      "text_en": "Once a week, I go for a long walk.",
+      "meaning_es": "Una vez a la semana salgo a dar un paseo largo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Data collection time. I need your routine.",
+        "Here's mine: I usually wake up at noon. Opossums are night people.",
+        "I always check my experiments before lunch.",
+        "I hardly ever skip a nap. Naps are science.",
+        "Once a week, I clean the lab. Okay, once a month."
+      ],
+      "glossary": {
+        "data collection": "recogida de datos",
+        "noon": "mediodía",
+        "hardly ever": "casi nunca",
+        "nap": "siesta",
+        "skip": "saltarse"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l04-ex02",
+      "type": "listen",
+      "say": "I hardly ever skip a nap. Naps are science.",
+      "question_es": "¿Con qué frecuencia se salta Chispa la siesta?",
+      "answers": [
+        "Almost never"
+      ],
+      "distractors": [
+        "Every day",
+        "Once a week"
+      ],
+      "why_es": "\"Hardly ever\" significa casi nunca.",
+      "item_ids": [
+        "gr-b1u1-l04",
+        "it-b1u1-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Casi nunca me salto el desayuno.",
+      "answers": [
+        "I hardly ever skip breakfast"
+      ],
+      "distractors": [
+        "never",
+        "skips",
+        "breakfasts"
+      ],
+      "item_ids": [
+        "gr-b1u1-l04",
+        "it-b1u1-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ check my email before nine. It ruins my mood.",
+      "answers": [
+        "never"
+      ],
+      "distractors": [
+        "am never",
+        "don't never"
+      ],
+      "why_es": "El adverbio va antes del verbo principal: I never check. No se usa doble negación en inglés.",
+      "item_ids": [
+        "gr-b1u1-l04"
+      ]
+    },
+    {
+      "id": "b1u1-l04-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Tell me about your mornings. When do you wake up?",
+          "options": [
+            {
+              "text": "I usually wake up at seven, but on Sundays I sleep in.",
+              "ok": true,
+              "reply": "Sleeping in on Sundays. A classic human ritual."
+            },
+            {
+              "text": "I wake up usually at seven.",
+              "ok": false,
+              "reply": "Put \"usually\" before the verb: I usually wake up."
+            }
+          ]
+        },
+        {
+          "say": "How often do you exercise?",
+          "options": [
+            {
+              "text": "About three times a week, if I'm lucky.",
+              "ok": true,
+              "reply": "Three times a week. Better than me, I only run from problems."
+            },
+            {
+              "text": "I exercise three time in week.",
+              "ok": false,
+              "reply": "Almost: three times a week."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l04",
+        "it-b1u1-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l04-ex06",
+      "type": "dictation",
+      "text": "Once a week, I go for a long walk.",
+      "item_ids": [
+        "it-b1u1-l04-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l04-ex07",
+      "type": "spot_error",
+      "sentence": "She always is late for meetings.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "She is always late for meetings.",
+      "why_es": "Con el verbo be, el adverbio va después: is always.",
+      "item_ids": [
+        "gr-b1u1-l04"
+      ]
+    },
+    {
+      "id": "b1u1-l04-ex08",
+      "type": "write",
+      "task_es": "Describe tu rutina en cinco frases cortas. Usa al menos dos adverbios de frecuencia.",
+      "must": [
+        "usually"
+      ],
+      "answers": [
+        "I usually wake up at seven. I always have coffee first. I sometimes go to the gym. I hardly ever cook dinner. I go to bed at midnight.",
+        "I often start work at eight, and I never answer emails before that."
+      ],
+      "item_ids": [
+        "gr-b1u1-l04",
+        "it-b1u1-l04-k1"
+      ]
+    }
+  ]
+}
