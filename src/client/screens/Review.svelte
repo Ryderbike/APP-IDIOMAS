@@ -159,9 +159,9 @@
   .empty { display: grid; justify-items: center; gap: 8px; padding: 40px 0; }
   .empty .hand { color: var(--hl); }
   .empty .mini { background: #1C1530; color: #EEE7DA; border-color: #6E5FA0; }
-  .rcard { background: #2A2145; border: 1.5px solid #4A3D6E; border-radius: 14px; padding: 14px; animation: rise 0.4s var(--spr); display: grid; gap: 8px; }
+  .rcard { background: #2A2145; border: 1.5px solid #4A3D6E; border-radius: 6px; padding: 14px; animation: rise 0.4s var(--spr); display: grid; gap: 8px; }
   .who { display: flex; align-items: center; gap: 8px; }
-  .who .hand { color: var(--hl); font-size: 20px; }
+  .who .hand { color: var(--hl); font-size: 12px; }
   .es { font: 700 19px/1.3 var(--display); margin: 0; }
   .en { font: 700 20px/1.35 var(--display); color: var(--hl); min-height: 1.4em; }
   .hint { margin: 0; font-size: 14px; color: #B3AC9F; }

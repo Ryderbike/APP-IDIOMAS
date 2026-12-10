@@ -293,17 +293,17 @@
 <style>
   .ttl { font-size: 26px; margin-bottom: 4px; }
   .cast { display: grid; gap: 12px; }
-  .cc { background: #fff; border: 1.5px solid var(--ink); border-radius: 16px 10px 18px 12px / 12px 17px 10px 16px; box-shadow: 0 3px 0 var(--ink); padding: 12px; display: grid; gap: 5px; }
-  .cc .art { height: 100px; display: grid; place-items: center; border-radius: 12px; }
+  .cc { background: #fff; border: 1.5px solid var(--ink); border-radius: 6px; box-shadow: 0 3px 0 var(--ink); padding: 12px; display: grid; gap: 5px; }
+  .cc .art { height: 100px; display: grid; place-items: center; border-radius: 6px; }
   .cc h4 { font: 700 20px var(--display); margin: 4px 0 0; }
-  .cc .role { font: 600 19px var(--hand); color: var(--pen); margin: 0; }
+  .cc .role { font: 700 12px var(--hand); text-transform: uppercase; letter-spacing: 0.08em; color: var(--pen); margin: 0; }
   .cc p { margin: 0; font-size: 14px; }
   .cc .line { font-style: italic; color: var(--mute); min-height: 1.4em; }
   .cc .mini { justify-self: start; }
   .settings { display: grid; gap: 12px; }
   .settings label { display: grid; gap: 4px; font-weight: 700; font-size: 14px; }
   .settings label.row { display: flex; gap: 8px; align-items: center; font-weight: 400; }
-  select { font: 16px var(--body); border: 1.5px solid var(--ink); border-radius: 10px; padding: 9px; background: #fff; color: var(--ink); }
+  select { font: 16px var(--body); border: 1.5px solid var(--ink); border-radius: 6px; padding: 9px; background: #fff; color: var(--ink); }
   .small { font-size: 14px; margin: 0; }
   .rv { display: grid; gap: 4px; }
   .rv p { margin: 0; font-size: 15px; }
@@ -314,7 +314,7 @@
   .dev { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
   .two { display: flex; gap: 8px; flex-wrap: wrap; }
   .file { cursor: pointer; }
-  .tech { margin: 20px 0 14px; border: 1.5px dashed var(--rule-2); border-radius: 12px; padding: 10px 12px; }
+  .tech { margin: 20px 0 14px; border: 1.5px dashed var(--rule-2); border-radius: 6px; padding: 10px 12px; }
   .tech summary { font-weight: 700; cursor: pointer; }
   .tech .list { margin: 8px 0; gap: 4px; }
   .out { margin-top: 6px; }

@@ -103,10 +103,10 @@
   .streak h2 { font-size: 22px; }
   .streak p { margin: 2px 0 0; font-size: 14px; }
   .cal-head { display: flex; align-items: center; justify-content: space-between; margin: 6px 0 8px; }
-  .cal-head .hand { font-size: 22px; }
+  .cal-head .hand { font-size: 13px; }
   .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; font-size: 13px; text-align: center; }
   .cal b { color: var(--mute); }
-  .cal span { aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid var(--rule-2); background: #fff; animation: pop 0.35s var(--spr) both; }
+  .cal span { aspect-ratio: 1; display: grid; place-items: center; border-radius: 4px; border: 1.5px solid var(--rule-2); background: #fff; animation: pop 0.35s var(--spr) both; }
   .cal span.on { background: var(--flame); border-color: #C9671A; color: #fff; font-weight: 700; }
   .cal span.some { background: #FDE6CF; border-color: #F2B77E; }
   .cal span.today { outline: 2px solid var(--pen); outline-offset: 1px; }
@@ -114,9 +114,9 @@
   .sw { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--rule-2); }
   .sw.on { background: var(--flame); border-color: #C9671A; } .sw.some { background: #FDE6CF; border-color: #F2B77E; margin-left: 8px; }
   .small { font-size: 14px; margin: -4px 0 6px; }
-  .big { font-size: 21px; margin: 0 0 8px; }
+  .big { font-size: 13px; margin: 0 0 8px; }
   .lg { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-  .lg li { display: flex; align-items: center; gap: 10px; background: #fff; border: 1.5px solid var(--ink); border-radius: 12px; padding: 8px 10px; animation: rise 0.4s var(--spr) both; }
+  .lg li { display: flex; align-items: center; gap: 10px; background: #fff; border: 1.5px solid var(--ink); border-radius: 6px; padding: 8px 10px; animation: rise 0.4s var(--spr) both; }
   .lg li.me { background: var(--pen-soft); border-color: var(--pen); }
   .lg b { width: 20px; text-align: center; font-family: var(--display); }
   .wk { flex: 1; }
@@ -124,7 +124,7 @@
   .meta :global(svg) { width: 14px; height: 14px; }
   .xp { font-weight: 700; min-width: 64px; text-align: right; }
   .nums { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .nums div { border: 1.5px solid var(--ink); border-radius: 12px; padding: 10px; background: #fff; }
+  .nums div { border: 1.5px solid var(--ink); border-radius: 6px; padding: 10px; background: #fff; }
   .nums b { display: block; font: 700 24px var(--display); }
   .nums span { font-size: 13px; color: var(--mute); }
 </style>

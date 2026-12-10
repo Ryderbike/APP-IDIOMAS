@@ -45,7 +45,7 @@
 </script>
 
 {#if app.phase === 'cargando'}
-  <div class="splash" role="status" aria-label="Cargando"><Character id="chispa" size={96} /><p class="hand">abriendo el cuaderno…</p></div>
+  <div class="splash" role="status" aria-label="Cargando"><Character id="chispa" size={96} /><p class="hand">abriendo la bitácora…</p></div>
 {:else if app.phase === 'error'}
   <div class="splash">
     <Character id="chispa" size={96} cls="sad" />
@@ -104,12 +104,12 @@
   .splash { height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; background: var(--paper); }
   .splash .msg { max-width: 34ch; font-size: 17px; margin: 0; }
   .sync { position: relative; display: inline-grid; color: var(--mute); width: 22px; height: 22px; }
-  .night .sync { color: #B3AC9F; }
+  .night .sync { color: #9AA6B6; }
   .sync :global(svg) { width: 22px; height: 22px; }
   .dot { position: absolute; right: -2px; top: -1px; width: 8px; height: 8px; border-radius: 50%; background: var(--flame); }
   .snd { min-height: 30px; padding: 3px 8px; background: transparent; }
   .banner { display: flex; gap: 10px; align-items: center; padding: 10px 14px; background: #FFF3C4; border-bottom: 1.5px solid var(--ink); font-size: 14px; line-height: 1.35; color: var(--ink); }
   .banner span { flex: 1; }
   .tabs button { position: relative; }
-  .badge { position: absolute; top: 4px; left: calc(50% + 6px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 99px; background: #FF8A6B; color: #1C1530; font-size: 11px; display: grid; place-items: center; }
+  .badge { position: absolute; top: 4px; left: calc(50% + 6px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 99px; background: #FF8A6B; color: #0E1621; font-size: 11px; display: grid; place-items: center; }
 </style>

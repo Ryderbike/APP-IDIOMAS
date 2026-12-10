@@ -55,15 +55,15 @@
   .goal { display: grid; gap: 8px; margin-bottom: 18px; }
   .goal .row { display: flex; justify-content: space-between; align-items: baseline; }
   .goal .row b { font: 700 18px var(--display); }
-  .goal .hand { font-size: 19px; margin: 0; }
+  .goal .hand { font-size: 12px; margin: 0; }
   .goal .mini { justify-self: start; }
-  .bar { height: 12px; border: 1.5px solid var(--ink); border-radius: 99px; overflow: hidden; background: #fff; }
+  .bar { height: 12px; border: 2px solid var(--ink); border-radius: 3px; overflow: hidden; background: #fff; }
   .bar i { display: block; height: 100%; background: repeating-linear-gradient(-45deg, var(--flame) 0 6px, #F6A04A 6px 12px); transition: width 0.6s var(--spr); }
-  .lvl { font-weight: 700; font-size: 15px; margin: 6px 0 10px; display: flex; align-items: baseline; gap: 8px; }
-  .lvl .hand { font-size: 20px; }
+  .lvl { font-weight: 700; font-size: 15px; margin: 6px 0 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+  .lvl .hand { font-size: 11px; }
   .unit {
     position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px; align-items: center; background: #fff;
-    border: 1.5px solid var(--ink); border-radius: 14px 9px 16px 10px / 10px 15px 9px 14px; box-shadow: 0 3px 0 var(--ink);
+    border: 1.5px solid var(--ink); border-radius: 6px; box-shadow: 0 3px 0 var(--ink);
     padding: 10px 12px; margin: 0 0 22px; text-align: left; width: calc(100% - 22px); animation: rise 0.5s var(--spr) both; transition: transform 0.15s;
   }
   .unit:nth-of-type(even) { margin-left: 22px; }

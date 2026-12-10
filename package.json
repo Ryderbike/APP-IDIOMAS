@@ -15,19 +15,25 @@
     "@cloudflare/vite-plugin": "^1.64.0",
     "@cloudflare/vitest-plugin": "^1.4.2",
     "@cloudflare/workers-types": "^5.20261015.1",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/young-serif": "^5.3.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "@tsconfig/svelte": "*",
+    "fake-indexeddb": "^6.2.9",
     "svelte": "^5.57.2",
     "svelte-check": "^4.7.6",
     "typescript": "^6.0.3",
     "vite": "^8.3.4",
     "vitest": "^4.1.0",
-    "wrangler": "^4.151.0",
-    "fake-indexeddb": "^6.2.9",
-    "@fontsource-variable/fraunces": "^5.3.1",
-    "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
-    "@fontsource/caveat": "^5.3.1",
-    "@fontsource/young-serif": "^5.3.1"
+    "wrangler": "^4.151.0"
   },
-  "engines": { "node": ">=22.12" }
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1"
+  }
 }
