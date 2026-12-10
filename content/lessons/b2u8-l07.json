@@ -1,0 +1,207 @@
+{
+  "id": "b2u8-l07",
+  "unit_id": "b2u8",
+  "position": 7,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Despedida con el elenco",
+  "theme_es": "Vivir fuera y autoconocimiento",
+  "grammar_es": "todo B2 en conversación: emociones con matiz, estilo indirecto, condicionales, hedging",
+  "can_do_es": "Despedirte con naturalidad y hablar de lo vivido.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l07",
+      "kind": "grammar",
+      "text_en": "todo B2 en conversación: emociones con matiz, estilo indirecto, condicionales, hedging",
+      "meaning_es": "Despedirte con naturalidad y hablar de lo vivido."
+    },
+    {
+      "id": "it-b2u8-l07-k1",
+      "kind": "chunk",
+      "text_en": "It's been a pleasure working with you.",
+      "meaning_es": "Ha sido un placer trabajar contigo."
+    },
+    {
+      "id": "it-b2u8-l07-k2",
+      "kind": "chunk",
+      "text_en": "I owe you one.",
+      "meaning_es": "Te debo una."
+    },
+    {
+      "id": "it-b2u8-l07-k3",
+      "kind": "chunk",
+      "text_en": "Take care, and keep in touch.",
+      "meaning_es": "Cuídate y mantengamos el contacto."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Goodbye party at the lab. Everyone is here.",
+        "Pastor made tacos shaped like bridges. Tuerca said they were \"structurally questionable\".",
+        "Kiko gave a speech. It was four words: \"Thanks. Stay chill. Bye.\"",
+        "Chispa pretended to faint from emotion. Twice.",
+        "Now it's your turn to say goodbye. Talk to each of us."
+      ],
+      "glossary": {
+        "goodbye party": "fiesta de despedida",
+        "shaped like": "con forma de",
+        "structurally": "estructuralmente",
+        "questionable": "dudoso",
+        "speech": "discurso"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l07-ex02",
+      "type": "listen",
+      "say": "Kiko gave a speech. It was four words: \"Thanks. Stay chill. Bye.\"",
+      "question_es": "¿Cómo fue el discurso de Kiko?",
+      "answers": [
+        "Very short, four words"
+      ],
+      "distractors": [
+        "Very long and emotional",
+        "About bridges"
+      ],
+      "why_es": "Cuatro palabras. Muy Kiko.",
+      "item_ids": [
+        "gr-b2u8-l07"
+      ]
+    },
+    {
+      "id": "b2u8-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Te debo una.",
+      "answers": [
+        "I owe you one"
+      ],
+      "distractors": [
+        "owe one",
+        "owing",
+        "to"
+      ],
+      "item_ids": [
+        "gr-b2u8-l07",
+        "it-b2u8-l07-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "It's been a pleasure ___ with you.",
+      "answers": [
+        "working"
+      ],
+      "distractors": [
+        "to working",
+        "work"
+      ],
+      "why_es": "It's been a pleasure + -ing.",
+      "item_ids": [
+        "gr-b2u8-l07",
+        "it-b2u8-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l07-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Pastor says: \"Amigo, I'll miss you. Who will eat my tacos now?\"",
+          "options": [
+            {
+              "text": "I'll miss you too. If I hadn't met you, I'd still be scared of negotiating. I owe you one.",
+              "ok": true,
+              "reply": "Mixed conditional, real emotion. Pastor is crying into the salsa."
+            },
+            {
+              "text": "I'll miss you. If I didn't meet you, I'm still scared.",
+              "ok": false,
+              "reply": "Mixed conditional: If I hadn't met you, I'd still be scared."
+            }
+          ]
+        },
+        {
+          "say": "Tuerca says: \"Statistically, we will meet again. Probability: eighty-three percent.\"",
+          "options": [
+            {
+              "text": "It's been a pleasure working with you. You taught me to be precise.",
+              "ok": true,
+              "reply": "Tuerca nods. Ninety-one percent touched."
+            },
+            {
+              "text": "It was pleasure to work with you.",
+              "ok": false,
+              "reply": "More natural: It's been a pleasure working with you."
+            }
+          ]
+        },
+        {
+          "say": "And me? What will you remember about me?",
+          "options": [
+            {
+              "text": "I'll always remember you telling me that moving abroad is hard at first, but home is something you build.",
+              "ok": true,
+              "reply": "Oh. Now I'm the one crying. Take care, and keep in touch."
+            },
+            {
+              "text": "I'll always remember you told me moving is hard.",
+              "ok": false,
+              "reply": "Remember + someone + -ing: remember you telling me..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l07",
+        "it-b2u8-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l07-ex06",
+      "type": "dictation",
+      "text": "It's been a pleasure working with you. Take care, and keep in touch.",
+      "item_ids": [
+        "it-b2u8-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l07-ex07",
+      "type": "spot_error",
+      "sentence": "Chispa said that she will miss us all.",
+      "wrong": [
+        4
+      ],
+      "fixed": "Chispa said that she would miss us all.",
+      "why_es": "Estilo indirecto: will pasa a would.",
+      "item_ids": [
+        "gr-b2u8-l07"
+      ]
+    },
+    {
+      "id": "b2u8-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje de despedida para uno de los personajes de Puente: qué aprendiste, un recuerdo y un deseo para su futuro.",
+      "must": [
+        "I'll always remember",
+        "pleasure"
+      ],
+      "answers": [
+        "Dear Chispa, it's been a pleasure learning with you. I'll always remember you saying that mistakes are just data. If I hadn't met you, I wouldn't have dared to speak in meetings. I hope your next experiment is a big success. Take care, and keep in touch!",
+        "Tuerca, it's been a pleasure working with you. I'll always remember you timing my standups. You taught me that numbers make arguments stronger. Good luck with the bridges in Norway!"
+      ],
+      "item_ids": [
+        "gr-b2u8-l07",
+        "it-b2u8-l07-k1",
+        "it-b2u8-l07-k3"
+      ]
+    }
+  ]
+}

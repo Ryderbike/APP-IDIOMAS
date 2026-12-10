@@ -1,0 +1,191 @@
+{
+  "id": "b1u7-l03",
+  "unit_id": "b1u7",
+  "position": 3,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Who, which, that, where",
+  "theme_es": "Tecnología",
+  "grammar_es": "relativas especificativas: who, which, that, where",
+  "can_do_es": "Unir ideas para definir personas, cosas y lugares.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l03",
+      "kind": "grammar",
+      "text_en": "relativas especificativas: who, which, that, where",
+      "meaning_es": "Unir ideas para definir personas, cosas y lugares."
+    },
+    {
+      "id": "it-b1u7-l03-k1",
+      "kind": "chunk",
+      "text_en": "She's the engineer who built it.",
+      "meaning_es": "Es la ingeniera que lo construyó."
+    },
+    {
+      "id": "it-b1u7-l03-k2",
+      "kind": "chunk",
+      "text_en": "This is the cable that charges it.",
+      "meaning_es": "Este es el cable que lo carga."
+    },
+    {
+      "id": "it-b1u7-l03-k3",
+      "kind": "chunk",
+      "text_en": "The place where we test the robots.",
+      "meaning_es": "El lugar donde probamos los robots."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment. Joining sentences. Fewer words, same data.",
+        "Person: who. Kiko is the coconut who sleeps in meetings.",
+        "Thing: which or that. This is the cable that charges the robot.",
+        "Place: where. The lab is the place where everything explodes.",
+        "Rule complete. Efficiency increased by thirty percent."
+      ],
+      "glossary": {
+        "joining": "unir",
+        "fewer": "menos",
+        "charges": "carga",
+        "explodes": "explota",
+        "increased": "aumentó"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l03-ex02",
+      "type": "listen",
+      "say": "Kiko is the coconut who sleeps in meetings.",
+      "question_es": "¿Por qué se usa \"who\"?",
+      "answers": [
+        "Because Kiko is a person, sort of"
+      ],
+      "distractors": [
+        "Because it is a place",
+        "Because it is a thing"
+      ],
+      "why_es": "Para personas (y cocos con personalidad): who.",
+      "item_ids": [
+        "gr-b1u7-l03"
+      ]
+    },
+    {
+      "id": "b1u7-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Es la ingeniera que lo construyó.",
+      "answers": [
+        "She's the engineer who built it",
+        "She is the engineer who built it",
+        "She's the engineer that built it"
+      ],
+      "distractors": [
+        "which",
+        "where",
+        "build"
+      ],
+      "item_ids": [
+        "gr-b1u7-l03",
+        "it-b1u7-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "That's the café ___ I write my reports.",
+      "answers": [
+        "where"
+      ],
+      "distractors": [
+        "which",
+        "who"
+      ],
+      "why_es": "Lugar: where.",
+      "item_ids": [
+        "gr-b1u7-l03"
+      ]
+    },
+    {
+      "id": "b1u7-l03-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Define a smartphone in one sentence.",
+          "options": [
+            {
+              "text": "It's a device that lets you call, write and use apps.",
+              "ok": true,
+              "reply": "Definition accepted. Precise."
+            },
+            {
+              "text": "It's a device who lets you call.",
+              "ok": false,
+              "reply": "For things: which or that."
+            }
+          ]
+        },
+        {
+          "say": "Who is Chispa? Use a relative clause.",
+          "options": [
+            {
+              "text": "Chispa is the scientist who runs the lab.",
+              "ok": true,
+              "reply": "Correct. And who drinks cold coffee."
+            },
+            {
+              "text": "Chispa is the scientist which runs the lab.",
+              "ok": false,
+              "reply": "For people: who."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l03"
+      ]
+    },
+    {
+      "id": "b1u7-l03-ex06",
+      "type": "dictation",
+      "text": "This is the cable that charges it.",
+      "item_ids": [
+        "it-b1u7-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l03-ex07",
+      "type": "spot_error",
+      "sentence": "The app who I use for running is free.",
+      "wrong": [
+        2
+      ],
+      "fixed": "The app that I use for running is free.",
+      "why_es": "Para cosas se usa that o which, no who.",
+      "item_ids": [
+        "gr-b1u7-l03"
+      ]
+    },
+    {
+      "id": "b1u7-l03-ex08",
+      "type": "write",
+      "task_es": "Define tres cosas con relativas: una persona importante para ti (who), un objeto (that/which) y un lugar (where).",
+      "must": [
+        "who",
+        "where"
+      ],
+      "answers": [
+        "My girlfriend is the person who makes me laugh the most. My laptop is the tool that I use every day. My hometown is the place where I feel calm.",
+        "My boss is a woman who always listens. Spotify is an app which plays music. The gym is the place where I clear my mind."
+      ],
+      "item_ids": [
+        "gr-b1u7-l03",
+        "it-b1u7-l03-k3"
+      ]
+    }
+  ]
+}

@@ -492,7 +492,7 @@
             <p class="must">Usa: {#each ex.must as m (m)}<span class:have={!writeHasMust(ex).includes(m)}>{m}</span>{/each}</p>
           {/if}
           <label class="sr" for="wr">Tu respuesta</label>
-          <textarea id="wr" bind:value={typed} disabled={checking} oninput={() => (canCheck = typed.trim().split(/\s+/).length >= 3)} placeholder="Escribe en inglés…" autocomplete="off" autocapitalize="sentences" spellcheck="false" maxlength="800"></textarea>
+          <textarea id="wr" bind:value={typed} disabled={checking} oninput={() => (canCheck = typed.trim().split(/\s+/).length >= 3)} placeholder="Escribe en inglés…" autocomplete="off" autocapitalize="sentences" spellcheck="false" maxlength="2000"></textarea>
           <p class="muted small">Chispa te corrige con IA. Si no hay conexión, guardo tu frase y la reviso después.</p>
         {/if}
       {/key}

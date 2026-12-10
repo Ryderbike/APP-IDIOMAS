@@ -1,0 +1,189 @@
+{
+  "id": "b2u5-l03",
+  "unit_id": "b2u5",
+  "position": 3,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Condicionales mixtos",
+  "theme_es": "Ingeniería",
+  "grammar_es": "condicionales mixtos: pasado → presente (if I had…, I would be…) y presente → pasado (if I were…, I would have…)",
+  "can_do_es": "Conectar decisiones del pasado con tu presente.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l03",
+      "kind": "grammar",
+      "text_en": "condicionales mixtos: pasado → presente (if I had…, I would be…) y presente → pasado (if I were…, I would have…)",
+      "meaning_es": "Conectar decisiones del pasado con tu presente."
+    },
+    {
+      "id": "it-b2u5-l03-k1",
+      "kind": "chunk",
+      "text_en": "If I had studied more, I'd have a better job now.",
+      "meaning_es": "Si hubiera estudiado más, ahora tendría un mejor trabajo."
+    },
+    {
+      "id": "it-b2u5-l03-k2",
+      "kind": "chunk",
+      "text_en": "If I weren't so stubborn, I would have listened.",
+      "meaning_es": "Si no fuera tan terca, habría escuchado."
+    },
+    {
+      "id": "it-b2u5-l03-k3",
+      "kind": "chunk",
+      "text_en": "We wouldn't be here if we hadn't failed.",
+      "meaning_es": "No estaríamos aquí si no hubiéramos fallado."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Advanced experiment. Mixing times. Handle with care.",
+        "Past cause, present result: if we had done a load test, the site would be working now.",
+        "Present cause, past result: if I weren't so stubborn, I would have listened to Chispa last week.",
+        "Mixed conditionals connect two times in one sentence.",
+        "Emotional note: we wouldn't be this strong if we hadn't failed. Chispa made me add that."
+      ],
+      "glossary": {
+        "handle with care": "manejar con cuidado",
+        "cause": "causa",
+        "result": "resultado",
+        "stubborn": "terca"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l03-ex02",
+      "type": "listen",
+      "say": "If I weren't so stubborn, I would have listened to Chispa last week.",
+      "question_es": "¿Cuál es la causa en esta frase?",
+      "answers": [
+        "Tuerca is stubborn, in general"
+      ],
+      "distractors": [
+        "Tuerca was stubborn only once",
+        "Chispa didn't speak"
+      ],
+      "why_es": "Causa en el presente (es terca), resultado en el pasado (no escuchó).",
+      "item_ids": [
+        "gr-b2u5-l03",
+        "it-b2u5-l03-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "No estaríamos aquí si no hubiéramos fallado.",
+      "answers": [
+        "We wouldn't be here if we hadn't failed",
+        "We would not be here if we had not failed"
+      ],
+      "distractors": [
+        "weren't",
+        "fail",
+        "have"
+      ],
+      "item_ids": [
+        "gr-b2u5-l03",
+        "it-b2u5-l03-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "If I had taken that job in Berlin, I ___ in Germany now.",
+      "answers": [
+        "would be living"
+      ],
+      "distractors": [
+        "would have lived",
+        "will live"
+      ],
+      "why_es": "Pasado → presente: would be (now).",
+      "item_ids": [
+        "gr-b2u5-l03"
+      ]
+    },
+    {
+      "id": "b2u5-l03-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Connect your past to your present. One decision that changed your life.",
+          "options": [
+            {
+              "text": "If I hadn't learned English, I wouldn't have this job now.",
+              "ok": true,
+              "reply": "Mixed conditional executed perfectly."
+            },
+            {
+              "text": "If I didn't learn English, I wouldn't have had this job now.",
+              "ok": false,
+              "reply": "Past cause, present result: If I hadn't learned..., I wouldn't have... now."
+            }
+          ]
+        },
+        {
+          "say": "And a personality trait that changed your past?",
+          "options": [
+            {
+              "text": "If I were more patient, I wouldn't have quit my first job so quickly.",
+              "ok": true,
+              "reply": "Self-awareness detected. Rare. Valuable."
+            },
+            {
+              "text": "If I was more patient, I wouldn't quit my first job.",
+              "ok": false,
+              "reply": "Present trait, past result: If I were..., I wouldn't have quit."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l03",
+        "it-b2u5-l03-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l03-ex06",
+      "type": "dictation",
+      "text": "If I had studied more, I'd have a better job now.",
+      "item_ids": [
+        "it-b2u5-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l03-ex07",
+      "type": "spot_error",
+      "sentence": "If I would have saved money, I'd be travelling now.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "If I had saved money, I'd be travelling now.",
+      "why_es": "Causa en el pasado: if + had + participio.",
+      "item_ids": [
+        "gr-b2u5-l03"
+      ]
+    },
+    {
+      "id": "b2u5-l03-ex08",
+      "type": "write",
+      "task_es": "Escribe dos condicionales mixtos sobre tu vida: uno de pasado a presente y otro de presente a pasado.",
+      "must": [],
+      "answers": [
+        "If I had moved to Santiago, I would have a different group of friends now. If I were more organized, I wouldn't have missed so many deadlines last year.",
+        "If I hadn't met my girlfriend, I wouldn't be so happy now. If I weren't so shy, I would have spoken at the conference."
+      ],
+      "item_ids": [
+        "gr-b2u5-l03",
+        "it-b2u5-l03-k2"
+      ]
+    }
+  ]
+}

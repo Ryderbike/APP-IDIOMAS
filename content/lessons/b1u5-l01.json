@@ -1,0 +1,194 @@
+{
+  "id": "b1u5-l01",
+  "unit_id": "b1u5",
+  "position": 1,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Kiko no tiene prisa",
+  "theme_es": "Planes y tiempo libre",
+  "grammar_es": "will, going to y presente continuo para el futuro (primer contacto)",
+  "can_do_es": "Entender a alguien que cuenta sus planes.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l01",
+      "kind": "grammar",
+      "text_en": "will, going to y presente continuo para el futuro (primer contacto)",
+      "meaning_es": "Entender a alguien que cuenta sus planes."
+    },
+    {
+      "id": "it-b1u5-l01-k1",
+      "kind": "chunk",
+      "text_en": "I'm meeting some friends on Saturday.",
+      "meaning_es": "El sábado quedé con unos amigos."
+    },
+    {
+      "id": "it-b1u5-l01-k2",
+      "kind": "chunk",
+      "text_en": "I'm going to take it easy.",
+      "meaning_es": "Voy a tomármelo con calma."
+    },
+    {
+      "id": "it-b1u5-l01-k3",
+      "kind": "chunk",
+      "text_en": "Maybe I'll call you later.",
+      "meaning_es": "Quizás te llame más tarde."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Yo. Welcome to the hammock. It's the official office of slow living.",
+        "This weekend I'm meeting some friends at the beach. That's already planned.",
+        "On Sunday I'm going to take it easy. That's my intention.",
+        "Will I clean the house? Maybe I'll do it later. Probably not.",
+        "People ask: Kiko, don't you have goals? Sure. My goal is a nap."
+      ],
+      "glossary": {
+        "slow living": "vida sin prisa",
+        "planned": "planeado",
+        "intention": "intención",
+        "goals": "metas",
+        "nap": "siesta"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l01-ex02",
+      "type": "listen",
+      "say": "This weekend I'm meeting some friends at the beach. That's already planned.",
+      "question_es": "¿Qué hará Kiko este fin de semana?",
+      "answers": [
+        "Meet friends at the beach"
+      ],
+      "distractors": [
+        "Clean the house",
+        "Work in the office"
+      ],
+      "why_es": "\"I'm meeting\" = un plan ya acordado.",
+      "item_ids": [
+        "gr-b1u5-l01",
+        "it-b1u5-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Voy a tomármelo con calma.",
+      "answers": [
+        "I'm going to take it easy",
+        "I am going to take it easy"
+      ],
+      "distractors": [
+        "easily",
+        "taking",
+        "will"
+      ],
+      "item_ids": [
+        "gr-b1u5-l01",
+        "it-b1u5-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "Maybe I ___ call you later, if I wake up.",
+      "answers": [
+        "'ll"
+      ],
+      "distractors": [
+        "'m going",
+        "'m calling"
+      ],
+      "why_es": "Decisión o posibilidad del momento: maybe I'll.",
+      "item_ids": [
+        "gr-b1u5-l01",
+        "it-b1u5-l01-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l01-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Hey. What are you doing this weekend?",
+          "options": [
+            {
+              "text": "I'm meeting my girlfriend's parents on Sunday.",
+              "ok": true,
+              "reply": "Whoa. Big one. Breathe, my friend."
+            },
+            {
+              "text": "I meet my girlfriend's parents Sunday.",
+              "ok": false,
+              "reply": "For an arranged plan: I'm meeting..."
+            }
+          ]
+        },
+        {
+          "say": "Nervous?",
+          "options": [
+            {
+              "text": "A bit. I'm going to bring flowers and smile a lot.",
+              "ok": true,
+              "reply": "Solid strategy. Flowers never fail."
+            },
+            {
+              "text": "A bit. I will bring flowers, I decided it last week.",
+              "ok": false,
+              "reply": "When you already decided: I'm going to bring flowers."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l01",
+        "it-b1u5-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l01-ex06",
+      "type": "dictation",
+      "text": "I'm meeting some friends on Saturday. Maybe I'll call you later.",
+      "item_ids": [
+        "it-b1u5-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l01-ex07",
+      "type": "spot_error",
+      "sentence": "Tomorrow I go to the dentist at nine. It's booked.",
+      "wrong": [
+        2
+      ],
+      "fixed": "Tomorrow I'm going to the dentist at nine. It's booked.",
+      "why_es": "Una cita ya acordada: presente continuo.",
+      "item_ids": [
+        "gr-b1u5-l01",
+        "it-b1u5-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta tus planes para este fin de semana: uno ya acordado, una intención y algo que quizás hagas.",
+      "must": [
+        "I'm",
+        "going to"
+      ],
+      "answers": [
+        "On Saturday I'm having lunch with my family. On Sunday I'm going to clean my room. Maybe I'll go to the cinema.",
+        "I'm meeting my girlfriend on Friday night. I'm going to rest on Saturday. Maybe I'll call my brother."
+      ],
+      "item_ids": [
+        "gr-b1u5-l01",
+        "it-b1u5-l01-k3"
+      ]
+    }
+  ]
+}

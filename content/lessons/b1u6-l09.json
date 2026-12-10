@@ -1,0 +1,187 @@
+{
+  "id": "b1u6-l09",
+  "unit_id": "b1u6",
+  "position": 9,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Constelación 6",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades 1 a 6",
+  "can_do_es": "Recordar lo de las unidades 1 a 6 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades 1 a 6",
+      "meaning_es": "Recordar lo de las unidades 1 a 6 sin mirar."
+    },
+    {
+      "id": "it-b1u6-l09-k1",
+      "kind": "chunk",
+      "text_en": "It's not worth the risk.",
+      "meaning_es": "No vale la pena el riesgo."
+    },
+    {
+      "id": "it-b1u6-l09-k2",
+      "kind": "chunk",
+      "text_en": "I'm on a tight budget.",
+      "meaning_es": "Estoy con el presupuesto justo."
+    },
+    {
+      "id": "it-b1u6-l09-k3",
+      "kind": "chunk",
+      "text_en": "It pays off in the long run.",
+      "meaning_es": "A la larga vale la pena."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l09-ex01",
+      "type": "listen",
+      "say": "Saving is boring now, but it pays off in the long run.",
+      "question_es": "¿Qué dice Pastor del ahorro?",
+      "answers": [
+        "It's worth it in the long term"
+      ],
+      "distractors": [
+        "It's never worth it",
+        "It's exciting right now"
+      ],
+      "why_es": "\"Pays off in the long run\" = da resultado a la larga.",
+      "item_ids": [
+        "gr-b1u6-l09",
+        "it-b1u6-l09-k3"
+      ]
+    },
+    {
+      "id": "b1u6-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Estoy con el presupuesto justo.",
+      "answers": [
+        "I'm on a tight budget",
+        "I am on a tight budget"
+      ],
+      "distractors": [
+        "in",
+        "tighten",
+        "budgets"
+      ],
+      "item_ids": [
+        "gr-b1u6-l09",
+        "it-b1u6-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "I won't lend him money ___ he pays me back first.",
+      "answers": [
+        "unless"
+      ],
+      "distractors": [
+        "when",
+        "as long"
+      ],
+      "why_es": "Unless = a menos que.",
+      "item_ids": [
+        "gr-b1u6-l09"
+      ]
+    },
+    {
+      "id": "b1u6-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "Last year I ___ more than I earned. A disaster.",
+      "answers": [
+        "spent"
+      ],
+      "distractors": [
+        "have spent",
+        "spend"
+      ],
+      "why_es": "Last year: pasado simple.",
+      "item_ids": [
+        "gr-b1u6-l09"
+      ]
+    },
+    {
+      "id": "b1u6-l09-ex05",
+      "type": "spot_error",
+      "sentence": "If the price will go down, I'll buy two.",
+      "wrong": [
+        3
+      ],
+      "fixed": "If the price goes down, I'll buy two.",
+      "why_es": "Después de if: presente, goes.",
+      "item_ids": [
+        "gr-b1u6-l09"
+      ]
+    },
+    {
+      "id": "b1u6-l09-ex06",
+      "type": "dictation",
+      "text": "It's not worth the risk. It pays off in the long run.",
+      "item_ids": [
+        "it-b1u6-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l09-ex07",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "My cousin wants me to invest in his \"magic\" coffee machine.",
+          "options": [
+            {
+              "text": "It's not worth the risk unless you see real numbers.",
+              "ok": true,
+              "reply": "You're right. Magic is not a business plan."
+            },
+            {
+              "text": "Is not worth the risk unless you will see numbers.",
+              "ok": false,
+              "reply": "Try: It's not worth the risk unless you see real numbers."
+            }
+          ]
+        },
+        {
+          "say": "You want to go out for dinner tonight?",
+          "options": [
+            {
+              "text": "I'd love to, but I'm on a tight budget this month. How about tacos at your truck?",
+              "ok": true,
+              "reply": "Tacos for you, always on the house."
+            },
+            {
+              "text": "I'd love but I'm in a tight budget.",
+              "ok": false,
+              "reply": "Say: I'd love to, but I'm on a tight budget."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l09",
+        "it-b1u6-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe sobre una decisión de dinero que tomaste y si valió la pena.",
+      "must": [
+        "worth"
+      ],
+      "answers": [
+        "Last year I took an online course. It was expensive, but it was worth it because I got a better job.",
+        "I bought a cheap phone, and it broke in six months. It wasn't worth it. Now I'm saving for a good one."
+      ],
+      "item_ids": [
+        "gr-b1u6-l09"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "b2u3-l03",
+  "unit_id": "b2u3",
+  "position": 3,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Preguntas y órdenes en estilo indirecto",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "reported questions (asked if/whether, asked where…) y órdenes (told me to, asked me not to)",
+  "can_do_es": "Reportar preguntas, pedidos y órdenes.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l03",
+      "kind": "grammar",
+      "text_en": "reported questions (asked if/whether, asked where…) y órdenes (told me to, asked me not to)",
+      "meaning_es": "Reportar preguntas, pedidos y órdenes."
+    },
+    {
+      "id": "it-b2u3-l03-k1",
+      "kind": "chunk",
+      "text_en": "She asked me where I was from.",
+      "meaning_es": "Me preguntó de dónde era."
+    },
+    {
+      "id": "it-b2u3-l03-k2",
+      "kind": "chunk",
+      "text_en": "He asked if I needed help.",
+      "meaning_es": "Preguntó si necesitaba ayuda."
+    },
+    {
+      "id": "it-b2u3-l03-k3",
+      "kind": "chunk",
+      "text_en": "They told me not to worry.",
+      "meaning_es": "Me dijeron que no me preocupara."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l03-ex01",
+      "type": "story",
+      "lines": [
+        "At my first job interview in Dublin, the manager asked me a hundred questions.",
+        "She asked me where I was from. She asked if I had worked in a café before.",
+        "Notice: no question order. Not \"where was I from\". Just: where I was from.",
+        "Then she told me to come back on Monday. And she asked me not to bring the wind.",
+        "Questions with yes or no: if or whether. Orders: told me to, asked me not to."
+      ],
+      "glossary": {
+        "notice": "fíjate",
+        "question order": "orden de pregunta",
+        "whether": "si (formal)",
+        "orders": "órdenes"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u3-l03-ex02",
+      "type": "listen",
+      "say": "She asked me where I was from. She asked if I had worked in a café before.",
+      "question_es": "¿Qué palabra se usa para reportar una pregunta de sí o no?",
+      "answers": [
+        "If or whether"
+      ],
+      "distractors": [
+        "That",
+        "What"
+      ],
+      "why_es": "Preguntas de sí/no: asked if / asked whether.",
+      "item_ids": [
+        "gr-b2u3-l03",
+        "it-b2u3-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Preguntó si necesitaba ayuda.",
+      "answers": [
+        "He asked if I needed help",
+        "He asked whether I needed help"
+      ],
+      "distractors": [
+        "that",
+        "need",
+        "do"
+      ],
+      "item_ids": [
+        "gr-b2u3-l03",
+        "it-b2u3-l03-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "The doctor told me ___ drink more water.",
+      "answers": [
+        "to"
+      ],
+      "distractors": [
+        "that",
+        "for"
+      ],
+      "why_es": "Órdenes: told + persona + to + verbo.",
+      "item_ids": [
+        "gr-b2u3-l03"
+      ]
+    },
+    {
+      "id": "b2u3-l03-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "The landlord asked: \"Do you have pets?\" How do you report it?",
+          "options": [
+            {
+              "text": "He asked if I had any pets.",
+              "ok": true,
+              "reply": "Correct. No \"do\", no question order."
+            },
+            {
+              "text": "He asked do I have pets.",
+              "ok": false,
+              "reply": "Reported questions: He asked if I had pets."
+            }
+          ]
+        },
+        {
+          "say": "Your boss said: \"Don't be late tomorrow.\" Report it.",
+          "options": [
+            {
+              "text": "She told me not to be late the next day.",
+              "ok": true,
+              "reply": "Perfect. And please don't be late."
+            },
+            {
+              "text": "She told me to not be late tomorrow.",
+              "ok": false,
+              "reply": "Better: told me not to be late, and \"the next day\"."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l03",
+        "it-b2u3-l03-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l03-ex06",
+      "type": "dictation",
+      "text": "She asked me where I was from. They told me not to worry.",
+      "item_ids": [
+        "it-b2u3-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l03-ex07",
+      "type": "spot_error",
+      "sentence": "The officer asked me where was I going.",
+      "wrong": [
+        5,
+        6
+      ],
+      "fixed": "The officer asked me where I was going.",
+      "why_es": "En preguntas reportadas no se invierte el orden: where I was going.",
+      "item_ids": [
+        "gr-b2u3-l03",
+        "it-b2u3-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l03-ex08",
+      "type": "write",
+      "task_es": "Reporta una conversación con un médico, jefe o casero: dos preguntas que te hizo y una indicación.",
+      "must": [
+        "asked"
+      ],
+      "answers": [
+        "The doctor asked me how long I had had the pain. She asked if I was taking any medicine. Then she told me to rest for three days.",
+        "My landlord asked me when I was planning to move. He asked whether I could leave the keys with the neighbor, and he told me not to forget the gas bill."
+      ],
+      "item_ids": [
+        "gr-b2u3-l03",
+        "it-b2u3-l03-k2",
+        "it-b2u3-l03-k3"
+      ]
+    }
+  ]
+}

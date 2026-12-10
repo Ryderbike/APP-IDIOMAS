@@ -1,0 +1,191 @@
+{
+  "id": "b2u8-l04",
+  "unit_id": "b2u8",
+  "position": 4,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Remember doing o remember to do",
+  "theme_es": "Registro y vida",
+  "grammar_es": "verbos con cambio de significado: remember, forget, stop, try, regret + -ing o + to",
+  "can_do_es": "Elegir -ing o to cuando cambia el sentido.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l04",
+      "kind": "grammar",
+      "text_en": "verbos con cambio de significado: remember, forget, stop, try, regret + -ing o + to",
+      "meaning_es": "Elegir -ing o to cuando cambia el sentido."
+    },
+    {
+      "id": "it-b2u8-l04-k1",
+      "kind": "chunk",
+      "text_en": "Remember to send the report.",
+      "meaning_es": "Acuérdate de enviar el informe."
+    },
+    {
+      "id": "it-b2u8-l04-k2",
+      "kind": "chunk",
+      "text_en": "I remember meeting her in Dublin.",
+      "meaning_es": "Recuerdo haberla conocido en Dublín."
+    },
+    {
+      "id": "it-b2u8-l04-k3",
+      "kind": "chunk",
+      "text_en": "I stopped to buy coffee.",
+      "meaning_es": "Paré para comprar café."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Final experiment: verbs that change meaning. Dangerous. Precise. My favorite.",
+        "Remember to do: a task, before. Remember to lock the door.",
+        "Remember doing: a memory, after. I remember locking the door. I think.",
+        "Stop doing: quit. I stopped drinking coffee. Lie. Stop to do: pause in order to do. I stopped to drink coffee. Truth.",
+        "Try doing: experiment. Try restarting it. Try to do: make an effort. I tried to fix it. It exploded."
+      ],
+      "glossary": {
+        "lock": "cerrar con llave",
+        "quit": "dejar",
+        "pause": "pausa",
+        "in order to": "para",
+        "effort": "esfuerzo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l04-ex02",
+      "type": "listen",
+      "say": "Stop doing: quit. Stop to do: pause in order to do.",
+      "question_es": "¿Qué significa \"I stopped to drink coffee\"?",
+      "answers": [
+        "I paused to drink coffee"
+      ],
+      "distractors": [
+        "I quit drinking coffee",
+        "I never drink coffee"
+      ],
+      "why_es": "Stop to do = parar para hacer algo.",
+      "item_ids": [
+        "gr-b2u8-l04"
+      ]
+    },
+    {
+      "id": "b2u8-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Acuérdate de enviar el informe.",
+      "answers": [
+        "Remember to send the report"
+      ],
+      "distractors": [
+        "sending",
+        "remind",
+        "reports"
+      ],
+      "item_ids": [
+        "gr-b2u8-l04",
+        "it-b2u8-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "I'll never forget ___ the northern lights for the first time.",
+      "answers": [
+        "seeing"
+      ],
+      "distractors": [
+        "to see",
+        "see"
+      ],
+      "why_es": "Recuerdo de algo vivido: forget + -ing.",
+      "item_ids": [
+        "gr-b2u8-l04"
+      ]
+    },
+    {
+      "id": "b2u8-l04-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "The app is frozen. What do you suggest?",
+          "options": [
+            {
+              "text": "Try restarting it. If that doesn't work, try clearing the cache.",
+              "ok": true,
+              "reply": "Experiments suggested. Correct form."
+            },
+            {
+              "text": "Try to restart it, maybe works.",
+              "ok": false,
+              "reply": "For an experiment: try restarting. And: maybe it works."
+            }
+          ]
+        },
+        {
+          "say": "What do you remember about your first job?",
+          "options": [
+            {
+              "text": "I remember feeling nervous and asking too many questions.",
+              "ok": true,
+              "reply": "Normal. Questions are data."
+            },
+            {
+              "text": "I remember to feel nervous.",
+              "ok": false,
+              "reply": "Memories: remember feeling."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l04"
+      ]
+    },
+    {
+      "id": "b2u8-l04-ex06",
+      "type": "dictation",
+      "text": "I remember meeting her in Dublin. Remember to send the report.",
+      "item_ids": [
+        "it-b2u8-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l04-ex07",
+      "type": "spot_error",
+      "sentence": "I regret to tell her my secret. Now everyone knows.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "I regret telling her my secret. Now everyone knows.",
+      "why_es": "Arrepentirse de algo pasado: regret + -ing.",
+      "item_ids": [
+        "gr-b2u8-l04"
+      ]
+    },
+    {
+      "id": "b2u8-l04-ex08",
+      "type": "write",
+      "task_es": "Escribe 4 frases sobre ti con remember, forget, stop y try, con el significado correcto.",
+      "must": [
+        "remember",
+        "stopped"
+      ],
+      "answers": [
+        "I remember living with my grandparents as a kid. I never forget to call my mum on Sundays. I stopped eating sugar last year. I tried meditating, and it helped.",
+        "I'll always remember arriving in Madrid. I forgot to pay the electricity bill. I stopped to help a tourist. I'm trying to wake up earlier."
+      ],
+      "item_ids": [
+        "gr-b2u8-l04",
+        "it-b2u8-l04-k2",
+        "it-b2u8-l04-k3"
+      ]
+    }
+  ]
+}

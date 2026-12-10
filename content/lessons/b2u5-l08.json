@@ -1,0 +1,192 @@
+{
+  "id": "b2u5-l08",
+  "unit_id": "b2u5",
+  "position": 8,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Escribir: el postmortem",
+  "theme_es": "Ingeniería",
+  "grammar_es": "informe escrito: summary, timeline, root cause, impact, action items; pasiva y modales en pasado",
+  "can_do_es": "Escribir un postmortem breve y profesional.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l08",
+      "kind": "grammar",
+      "text_en": "informe escrito: summary, timeline, root cause, impact, action items; pasiva y modales en pasado",
+      "meaning_es": "Escribir un postmortem breve y profesional."
+    },
+    {
+      "id": "it-b2u5-l08-k1",
+      "kind": "chunk",
+      "text_en": "Summary of the incident:",
+      "meaning_es": "Resumen del incidente:"
+    },
+    {
+      "id": "it-b2u5-l08-k2",
+      "kind": "chunk",
+      "text_en": "The impact was limited to...",
+      "meaning_es": "El impacto se limitó a..."
+    },
+    {
+      "id": "it-b2u5-l08-k3",
+      "kind": "chunk",
+      "text_en": "To prevent this from happening again,",
+      "meaning_es": "Para evitar que vuelva a ocurrir,"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l08-ex01",
+      "type": "story",
+      "lines": [
+        "A postmortem document. Five sections. No drama.",
+        "Summary: what happened, in two sentences.",
+        "Timeline: times and events. Ten twenty-one, database overloaded.",
+        "Root cause and impact: why it happened, and who was affected. Use the passive when the person doesn't matter.",
+        "Action items: to prevent this from happening again, we will... Done. File it. Learn from it."
+      ],
+      "glossary": {
+        "document": "documento",
+        "timeline": "cronología",
+        "affected": "afectado",
+        "prevent": "evitar",
+        "file it": "archívalo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l08-ex02",
+      "type": "listen",
+      "say": "Use the passive when the person doesn't matter.",
+      "question_es": "¿Cuándo se usa la pasiva en un postmortem?",
+      "answers": [
+        "When who did it is not important"
+      ],
+      "distractors": [
+        "Always, in every sentence",
+        "Never"
+      ],
+      "why_es": "La pasiva centra el texto en el hecho, no en la persona.",
+      "item_ids": [
+        "gr-b2u5-l08"
+      ]
+    },
+    {
+      "id": "b2u5-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Para evitar que vuelva a ocurrir, añadiremos pruebas.",
+      "answers": [
+        "To prevent this from happening again we will add tests",
+        "To prevent this from happening again we'll add tests"
+      ],
+      "distractors": [
+        "happen",
+        "avoid",
+        "test"
+      ],
+      "item_ids": [
+        "gr-b2u5-l08",
+        "it-b2u5-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "The impact ___ limited to users in Europe.",
+      "answers": [
+        "was"
+      ],
+      "distractors": [
+        "were",
+        "has"
+      ],
+      "why_es": "Impact es singular: was.",
+      "item_ids": [
+        "gr-b2u5-l08",
+        "it-b2u5-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l08-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Write the summary in two sentences.",
+          "options": [
+            {
+              "text": "On March 3, the site was down for three hours due to database overload. About twenty thousand users were affected.",
+              "ok": true,
+              "reply": "Clear. Factual. Passive used correctly."
+            },
+            {
+              "text": "On March 3, the site was down because database overload.",
+              "ok": false,
+              "reply": "Due to + noun: due to database overload."
+            }
+          ]
+        },
+        {
+          "say": "One action item.",
+          "options": [
+            {
+              "text": "To prevent this from happening again, load tests will be run before every launch.",
+              "ok": true,
+              "reply": "Specific and preventive. Approved."
+            },
+            {
+              "text": "To prevent this happens again, we run load tests.",
+              "ok": false,
+              "reply": "Try: To prevent this from happening again, load tests will be run..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l08",
+        "it-b2u5-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l08-ex06",
+      "type": "dictation",
+      "text": "Summary of the incident. To prevent this from happening again, we will add a review.",
+      "item_ids": [
+        "it-b2u5-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l08-ex07",
+      "type": "spot_error",
+      "sentence": "Twenty thousand users was affect by the outage.",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "Twenty thousand users were affected by the outage.",
+      "why_es": "Pasiva en plural: were affected.",
+      "item_ids": [
+        "gr-b2u5-l08"
+      ]
+    },
+    {
+      "id": "b2u5-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe un postmortem corto (100 a 150 palabras) de un incidente real o inventado con las cinco secciones.",
+      "must": [
+        "Summary",
+        "root cause"
+      ],
+      "answers": [
+        "Summary: On Monday, our online store showed wrong prices for two hours. About three hundred orders were affected. Timeline: at 9:00 a price file was uploaded. At 9:30 customers started complaining. At 11:00 the file was replaced. Root cause: the file was not reviewed before upload, and the system didn't check for unusual prices. Impact: three hundred orders had to be cancelled, and customers were offered a discount. Action items: to prevent this from happening again, every price file will be reviewed by a second person, and an automatic check will be added. We should have had this check from the start."
+      ],
+      "item_ids": [
+        "gr-b2u5-l08",
+        "it-b2u5-l08-k3"
+      ]
+    }
+  ]
+}

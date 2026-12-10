@@ -1,0 +1,190 @@
+{
+  "id": "b2u3-l08",
+  "unit_id": "b2u3",
+  "position": 8,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Escribir: el resumen de una reunión",
+  "theme_es": "Trabajo",
+  "grammar_es": "resumen escrito: verbos de reporte, connectors, action items",
+  "can_do_es": "Escribir un resumen de reunión claro y neutro.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l08",
+      "kind": "grammar",
+      "text_en": "resumen escrito: verbos de reporte, connectors, action items",
+      "meaning_es": "Escribir un resumen de reunión claro y neutro."
+    },
+    {
+      "id": "it-b2u3-l08-k1",
+      "kind": "chunk",
+      "text_en": "Here's a quick summary of today's meeting.",
+      "meaning_es": "Aquí va un resumen rápido de la reunión de hoy."
+    },
+    {
+      "id": "it-b2u3-l08-k2",
+      "kind": "chunk",
+      "text_en": "Action items:",
+      "meaning_es": "Tareas pendientes:"
+    },
+    {
+      "id": "it-b2u3-l08-k3",
+      "kind": "chunk",
+      "text_en": "Let me know if I missed anything.",
+      "meaning_es": "Avisen si se me pasó algo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l08-ex01",
+      "type": "story",
+      "lines": [
+        "A meeting summary has four parts.",
+        "One: opening. Here's a quick summary of today's meeting.",
+        "Two: key points, with reporting verbs. Tuerca explained that... Pastor suggested...",
+        "Three: action items. Who does what, and by when.",
+        "Four: closing. Let me know if I missed anything. Neutral, clear, no gossip."
+      ],
+      "glossary": {
+        "opening": "apertura",
+        "key points": "puntos clave",
+        "by when": "para cuándo",
+        "gossip": "chisme"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u3-l08-ex02",
+      "type": "listen",
+      "say": "Three: action items. Who does what, and by when.",
+      "question_es": "¿Qué son los \"action items\"?",
+      "answers": [
+        "Tasks: who does what and by when"
+      ],
+      "distractors": [
+        "The opinions of each person",
+        "The meeting time"
+      ],
+      "why_es": "Tareas concretas con responsable y fecha.",
+      "item_ids": [
+        "gr-b2u3-l08",
+        "it-b2u3-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Avisen si se me pasó algo.",
+      "answers": [
+        "Let me know if I missed anything"
+      ],
+      "distractors": [
+        "miss",
+        "something",
+        "knowing"
+      ],
+      "item_ids": [
+        "gr-b2u3-l08",
+        "it-b2u3-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u3-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "Tuerca ___ that the server needed an upgrade.",
+      "answers": [
+        "explained"
+      ],
+      "distractors": [
+        "explained us",
+        "told"
+      ],
+      "why_es": "Explain + that (sin persona directa).",
+      "item_ids": [
+        "gr-b2u3-l08"
+      ]
+    },
+    {
+      "id": "b2u3-l08-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "How do you start the summary email?",
+          "options": [
+            {
+              "text": "Hi all, here's a quick summary of today's meeting.",
+              "ok": true,
+              "reply": "Clean opening. Perfect."
+            },
+            {
+              "text": "Hi all, here is a quick resume of the meeting.",
+              "ok": false,
+              "reply": "Careful: \"resume\" is a CV. Use summary."
+            }
+          ]
+        },
+        {
+          "say": "How do you write an action item?",
+          "options": [
+            {
+              "text": "Action items: Pastor will contact two investors by Friday.",
+              "ok": true,
+              "reply": "Who, what, when. Ideal."
+            },
+            {
+              "text": "Action items: Pastor contact investors maybe soon.",
+              "ok": false,
+              "reply": "Be specific: Pastor will contact two investors by Friday."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l08",
+        "it-b2u3-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l08-ex06",
+      "type": "dictation",
+      "text": "Here's a quick summary of today's meeting. Let me know if I missed anything.",
+      "item_ids": [
+        "it-b2u3-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l08-ex07",
+      "type": "spot_error",
+      "sentence": "Chispa explained us that the budget was limited.",
+      "wrong": [
+        2
+      ],
+      "fixed": "Chispa explained that the budget was limited.",
+      "why_es": "Explain no lleva persona directa. Si quieres, explained to us.",
+      "item_ids": [
+        "gr-b2u3-l08"
+      ]
+    },
+    {
+      "id": "b2u3-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe el resumen por correo de una reunión (real o inventada): apertura, 2 puntos clave, 2 tareas y cierre.",
+      "must": [
+        "summary",
+        "Action items"
+      ],
+      "answers": [
+        "Hi all, here's a quick summary of today's meeting. Marta explained that sales had dropped in May. Luis suggested launching a discount campaign. Action items: Marta will prepare the numbers by Wednesday. Luis will draft the campaign by Friday. Let me know if I missed anything.",
+        "Hi team, quick summary of the meeting. The manager said the new office would open in July. Pedro pointed out that we needed more chairs. Action items: Pedro will order furniture this week. I'll update the calendar. Let me know if I missed anything."
+      ],
+      "item_ids": [
+        "gr-b2u3-l08",
+        "it-b2u3-l08-k1"
+      ]
+    }
+  ]
+}

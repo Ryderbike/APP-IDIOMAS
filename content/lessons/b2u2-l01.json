@@ -1,0 +1,192 @@
+{
+  "id": "b2u2-l01",
+  "unit_id": "b2u2",
+  "position": 1,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Tuerca busca ingeniero",
+  "theme_es": "Carrera e ingeniería",
+  "grammar_es": "present perfect simple y continuous (primer contacto); vocabulario de ofertas de trabajo",
+  "can_do_es": "Entender una oferta de trabajo y lo que pide.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l01",
+      "kind": "grammar",
+      "text_en": "present perfect simple y continuous (primer contacto); vocabulario de ofertas de trabajo",
+      "meaning_es": "Entender una oferta de trabajo y lo que pide."
+    },
+    {
+      "id": "it-b2u2-l01-k1",
+      "kind": "chunk",
+      "text_en": "We're looking for someone who can...",
+      "meaning_es": "Buscamos a alguien que pueda..."
+    },
+    {
+      "id": "it-b2u2-l01-k2",
+      "kind": "chunk",
+      "text_en": "Hands-on experience is a must.",
+      "meaning_es": "La experiencia práctica es imprescindible."
+    },
+    {
+      "id": "it-b2u2-l01-k3",
+      "kind": "chunk",
+      "text_en": "Remote work is negotiable.",
+      "meaning_es": "El trabajo en remoto es negociable."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Announcement. Project Puente needs an engineer. I have been writing the job ad for three days.",
+        "Draft one was two words: \"Competent engineer.\" Chispa rejected it.",
+        "Draft fourteen: We're looking for someone who can build reliable systems and explain them to humans.",
+        "Hands-on experience is a must. A sense of humor is a plus. Chispa added that.",
+        "Remote work is negotiable. Kiko applied in eleven minutes. From his hammock."
+      ],
+      "glossary": {
+        "announcement": "anuncio",
+        "job ad": "aviso de empleo",
+        "draft": "borrador",
+        "rejected": "rechazó",
+        "reliable": "confiables",
+        "a plus": "un punto a favor"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l01-ex02",
+      "type": "listen",
+      "say": "Hands-on experience is a must. A sense of humor is a plus.",
+      "question_es": "¿Qué es imprescindible para el puesto?",
+      "answers": [
+        "Hands-on experience"
+      ],
+      "distractors": [
+        "A sense of humor",
+        "Living near the lab"
+      ],
+      "why_es": "\"A must\" = imprescindible. \"A plus\" = suma, pero no es obligatorio.",
+      "item_ids": [
+        "gr-b2u2-l01",
+        "it-b2u2-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "La experiencia práctica es imprescindible.",
+      "answers": [
+        "Hands-on experience is a must"
+      ],
+      "distractors": [
+        "hand",
+        "should",
+        "musts"
+      ],
+      "item_ids": [
+        "gr-b2u2-l01",
+        "it-b2u2-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ writing this job ad for three days. It's still not perfect.",
+      "answers": [
+        "have been"
+      ],
+      "distractors": [
+        "am",
+        "had been"
+      ],
+      "why_es": "Acción que empezó antes y sigue: have been writing.",
+      "item_ids": [
+        "gr-b2u2-l01"
+      ]
+    },
+    {
+      "id": "b2u2-l01-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "You read the ad. Why are you interested?",
+          "options": [
+            {
+              "text": "I've been working with data systems for five years, and I'd love to build something new.",
+              "ok": true,
+              "reply": "Five years. Relevant. Continue."
+            },
+            {
+              "text": "I'm working with data systems since five years.",
+              "ok": false,
+              "reply": "For duration up to now: I've been working... for five years."
+            }
+          ]
+        },
+        {
+          "say": "What do you know about Project Puente?",
+          "options": [
+            {
+              "text": "I know you're building an app that helps people learn languages. I've been following it.",
+              "ok": true,
+              "reply": "You've done research. Points added."
+            },
+            {
+              "text": "I know you build an app. I followed it since months.",
+              "ok": false,
+              "reply": "Try: I've been following it for months."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l01"
+      ]
+    },
+    {
+      "id": "b2u2-l01-ex06",
+      "type": "dictation",
+      "text": "We're looking for someone who can explain things clearly. Hands-on experience is a must.",
+      "item_ids": [
+        "it-b2u2-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l01-ex07",
+      "type": "spot_error",
+      "sentence": "I work as a nurse since 2019, and I love it.",
+      "wrong": [
+        1
+      ],
+      "fixed": "I've been working as a nurse since 2019, and I love it.",
+      "why_es": "Desde un punto del pasado hasta hoy: I've been working.",
+      "item_ids": [
+        "gr-b2u2-l01"
+      ]
+    },
+    {
+      "id": "b2u2-l01-ex08",
+      "type": "write",
+      "task_es": "Escribe un aviso de empleo corto para un puesto que conoces: qué buscan, qué es imprescindible y qué es negociable.",
+      "must": [
+        "We're looking for",
+        "a must"
+      ],
+      "answers": [
+        "We're looking for a junior accountant who can work with spreadsheets and talk to clients. Excel experience is a must. The schedule is negotiable.",
+        "We're looking for a barista who loves coffee and people. Morning availability is a must. Salary is negotiable."
+      ],
+      "item_ids": [
+        "gr-b2u2-l01",
+        "it-b2u2-l01-k1",
+        "it-b2u2-l01-k3"
+      ]
+    }
+  ]
+}

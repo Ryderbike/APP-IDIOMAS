@@ -6,7 +6,7 @@ Uso personal, sin fines comerciales. Personajes, dibujos, sonidos y frases son o
 
 ## Qué trae la versión 1
 - **Entrar con un código de seguridad** que eliges tú la primera vez. Se guarda solo como hash (PBKDF2). Cada aparato queda recordado un año; desde Perfil ves tus aparatos y puedes cerrar la sesión de uno perdido o cambiar el código.
-- **12 lecciones** (6 de B1 y 6 de B2) con historia, escuchar y responder, armar la frase, completar, conversación con ramas, dictado, cazar el error y **escribir tú**, corregido con la IA gratis de Gemini. Los fallos vuelven al final de la lección.
+- **160 lecciones** en 16 unidades (8 de B1, temporada "Primer año fuera", y 8 de B2, "El proyecto Puente") con historia, escuchar y responder, armar la frase, completar, conversación con ramas, dictado, cazar el error y **escribir tú**, corregido con la IA gratis de Gemini. Los fallos vuelven al final de la lección.
 - **Voces** del navegador, una por personaje, con el texto apareciendo palabra por palabra. **Sonidos** de agua y campanitas sintetizados (sin archivos).
 - **Repaso espaciado** (cielo de frases, modo noche): intervalos de 1, 3, 7, 16, 35 y 90 días.
 - **Racha** con calendario, **meta diaria** de XP y **tabla semanal** sin rivales (te comparas con tus propias semanas).
@@ -43,7 +43,7 @@ Para probar la IA en local crea `.dev.vars` con `GEMINI_API_KEY=tu-clave`.
 Si Google cambia el nombre de un modelo, se edita `MODELS_SHORT` o `MODELS_DEEP` en `wrangler.jsonc`.
 
 ## Pendiente para próximas versiones
-- Las 160 lecciones del temario completo y los controles tipo examen.
+- Los cuatro controles tipo examen y el simulacro final.
 - Voces generadas en tu PC y guardadas en R2 (hoy se usa la voz del navegador).
 - Práctica de reglas gramaticales en el repaso (hoy el cielo repasa frases).
 - Conversación hablada con Gemini Live.

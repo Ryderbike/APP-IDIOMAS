@@ -1,0 +1,191 @@
+{
+  "id": "b2u6-l02",
+  "unit_id": "b2u6",
+  "position": 2,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Although, despite, whereas, therefore",
+  "theme_es": "Dinero y negociación",
+  "grammar_es": "conectores: although/though, despite/in spite of + -ing o sustantivo, whereas, therefore, however",
+  "can_do_es": "Unir ideas con conectores de contraste y consecuencia.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l02",
+      "kind": "grammar",
+      "text_en": "conectores: although/though, despite/in spite of + -ing o sustantivo, whereas, therefore, however",
+      "meaning_es": "Unir ideas con conectores de contraste y consecuencia."
+    },
+    {
+      "id": "it-b2u6-l02-k1",
+      "kind": "chunk",
+      "text_en": "Despite the risk, we went ahead.",
+      "meaning_es": "A pesar del riesgo, seguimos adelante."
+    },
+    {
+      "id": "it-b2u6-l02-k2",
+      "kind": "chunk",
+      "text_en": "I prefer stability, whereas she loves risk.",
+      "meaning_es": "Yo prefiero la estabilidad, mientras que a ella le encanta el riesgo."
+    },
+    {
+      "id": "it-b2u6-l02-k3",
+      "kind": "chunk",
+      "text_en": "The costs went up; therefore, we raised prices.",
+      "meaning_es": "Los costos subieron; por lo tanto, subimos los precios."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Connector lab. Four tools, four jobs.",
+        "Although plus a full sentence: although it was raining, we went out.",
+        "Despite plus a noun or -ing: despite the rain, despite being tired. Never despite plus a sentence. Never.",
+        "Whereas compares two people or things: Pastor loves risk, whereas Tuerca loves spreadsheets.",
+        "Therefore shows a result, a bit formal: costs went up; therefore, we raised prices."
+      ],
+      "glossary": {
+        "tools": "herramientas",
+        "full sentence": "frase completa",
+        "noun": "sustantivo",
+        "formal": "formal"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u6-l02-ex02",
+      "type": "listen",
+      "say": "Despite plus a noun or -ing: despite the rain, despite being tired.",
+      "question_es": "¿Qué puede ir después de \"despite\"?",
+      "answers": [
+        "A noun or an -ing form"
+      ],
+      "distractors": [
+        "A full sentence with a subject",
+        "Only numbers"
+      ],
+      "why_es": "Despite + sustantivo o -ing. Nunca una frase completa.",
+      "item_ids": [
+        "gr-b2u6-l02"
+      ]
+    },
+    {
+      "id": "b2u6-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "A pesar del riesgo, seguimos adelante.",
+      "answers": [
+        "Despite the risk we went ahead",
+        "In spite of the risk we went ahead"
+      ],
+      "distractors": [
+        "although",
+        "going",
+        "ahead of"
+      ],
+      "item_ids": [
+        "gr-b2u6-l02",
+        "it-b2u6-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "I'm a morning person, ___ my partner works best at night.",
+      "answers": [
+        "whereas"
+      ],
+      "distractors": [
+        "therefore",
+        "despite"
+      ],
+      "why_es": "Contraste entre dos personas: whereas.",
+      "item_ids": [
+        "gr-b2u6-l02"
+      ]
+    },
+    {
+      "id": "b2u6-l02-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Compare yourself with someone you know.",
+          "options": [
+            {
+              "text": "I plan everything, whereas my brother improvises all the time.",
+              "ok": true,
+              "reply": "Classic family experiment."
+            },
+            {
+              "text": "I plan everything, despite my brother improvises.",
+              "ok": false,
+              "reply": "To compare two people: whereas."
+            }
+          ]
+        },
+        {
+          "say": "Tell me about a hard decision using despite.",
+          "options": [
+            {
+              "text": "Despite being nervous, I accepted the new position.",
+              "ok": true,
+              "reply": "Brave and grammatical."
+            },
+            {
+              "text": "Despite I was nervous, I accepted the position.",
+              "ok": false,
+              "reply": "Despite + -ing: Despite being nervous."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l02"
+      ]
+    },
+    {
+      "id": "b2u6-l02-ex06",
+      "type": "dictation",
+      "text": "Despite the risk, we went ahead. The costs went up; therefore, we raised prices.",
+      "item_ids": [
+        "it-b2u6-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l02-ex07",
+      "type": "spot_error",
+      "sentence": "Although the high price, the course was worth it.",
+      "wrong": [
+        0
+      ],
+      "fixed": "Despite the high price, the course was worth it.",
+      "why_es": "Con sustantivo (the high price): despite.",
+      "item_ids": [
+        "gr-b2u6-l02"
+      ]
+    },
+    {
+      "id": "b2u6-l02-ex08",
+      "type": "write",
+      "task_es": "Escribe 4 frases sobre una decisión de trabajo o dinero usando although, despite, whereas y therefore.",
+      "must": [
+        "despite",
+        "therefore"
+      ],
+      "answers": [
+        "Although the salary was lower, I took the job. Despite the long commute, I enjoy it. My old job was stable, whereas this one is more creative. I learn more; therefore, I'm happier.",
+        "Despite the risk, I invested in a small business. Although it was scary, it worked. My friend saves everything, whereas I prefer to invest. The business grew; therefore, I reinvested the profits."
+      ],
+      "item_ids": [
+        "gr-b2u6-l02",
+        "it-b2u6-l02-k1",
+        "it-b2u6-l02-k2",
+        "it-b2u6-l02-k3"
+      ]
+    }
+  ]
+}

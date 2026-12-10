@@ -1,0 +1,189 @@
+{
+  "id": "b2u4-l06",
+  "unit_id": "b2u4",
+  "position": 6,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Leer una noticia financiera",
+  "theme_es": "Inversiones",
+  "grammar_es": "leer titulares y noticias: pasiva periodística, verbos como surge, plunge, rally, ease",
+  "can_do_es": "Entender una noticia financiera corta.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l06",
+      "kind": "grammar",
+      "text_en": "leer titulares y noticias: pasiva periodística, verbos como surge, plunge, rally, ease",
+      "meaning_es": "Entender una noticia financiera corta."
+    },
+    {
+      "id": "it-b2u4-l06-k1",
+      "kind": "chunk",
+      "text_en": "Shares surged after the announcement.",
+      "meaning_es": "Las acciones se dispararon tras el anuncio."
+    },
+    {
+      "id": "it-b2u4-l06-k2",
+      "kind": "chunk",
+      "text_en": "Markets plunged on fears of a recession.",
+      "meaning_es": "Los mercados se desplomaron por temor a una recesión."
+    },
+    {
+      "id": "it-b2u4-l06-k3",
+      "kind": "chunk",
+      "text_en": "Inflation is expected to ease.",
+      "meaning_es": "Se espera que la inflación baje."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l06-ex01",
+      "type": "story",
+      "lines": [
+        "I read the business news every morning now. With coffee. And a dictionary.",
+        "Headline: \"Tech shares surge after strong earnings.\" Surge means go up fast.",
+        "Headline: \"Markets plunge on recession fears.\" Plunge means fall fast. Scary word.",
+        "Headline: \"Inflation expected to ease next year.\" Ease means go down a little. Calm word.",
+        "Chispa says: read the news, but don't trade on the news. Emotions are expensive."
+      ],
+      "glossary": {
+        "headline": "titular",
+        "earnings": "ganancias de empresas",
+        "fears": "temores",
+        "recession": "recesión",
+        "trade": "comprar y vender"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l06-ex02",
+      "type": "listen",
+      "say": "Plunge means fall fast. Scary word.",
+      "question_es": "¿Qué significa \"plunge\"?",
+      "answers": [
+        "Fall fast"
+      ],
+      "distractors": [
+        "Go up fast",
+        "Go down a little"
+      ],
+      "why_es": "Plunge = desplomarse.",
+      "item_ids": [
+        "gr-b2u4-l06"
+      ]
+    },
+    {
+      "id": "b2u4-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Se espera que la inflación baje.",
+      "answers": [
+        "Inflation is expected to ease"
+      ],
+      "distractors": [
+        "expects",
+        "easy",
+        "down"
+      ],
+      "item_ids": [
+        "gr-b2u4-l06",
+        "it-b2u4-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "Shares ___ after the company announced record profits.",
+      "answers": [
+        "surged"
+      ],
+      "distractors": [
+        "plunged",
+        "eased"
+      ],
+      "why_es": "Con ganancias récord, las acciones suben fuerte: surged.",
+      "item_ids": [
+        "gr-b2u4-l06",
+        "it-b2u4-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l06-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Headline: \"Oil prices plunge as demand weakens.\" What happened?",
+          "options": [
+            {
+              "text": "Oil prices fell sharply because people are buying less.",
+              "ok": true,
+              "reply": "Correct. Good news for my trucks."
+            },
+            {
+              "text": "Oil prices went up because demand weakens.",
+              "ok": false,
+              "reply": "Plunge means fall. And weak demand pushes prices down."
+            }
+          ]
+        },
+        {
+          "say": "Should I sell everything after a bad headline?",
+          "options": [
+            {
+              "text": "No. Markets plunge and recover. It's better not to trade on emotions.",
+              "ok": true,
+              "reply": "Chispa will be proud. I'll be calm. Trying."
+            },
+            {
+              "text": "No. It's better not trading on emotions.",
+              "ok": false,
+              "reply": "Use: It's better not to trade on emotions."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l06"
+      ]
+    },
+    {
+      "id": "b2u4-l06-ex06",
+      "type": "dictation",
+      "text": "Shares surged after the announcement. Inflation is expected to ease.",
+      "item_ids": [
+        "it-b2u4-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l06-ex07",
+      "type": "spot_error",
+      "sentence": "Experts expect that inflation is expected to ease next year.",
+      "wrong": [
+        1
+      ],
+      "fixed": "Experts expect inflation to ease next year.",
+      "why_es": "Sobra la repetición. Expect + objeto + to: expect inflation to ease.",
+      "item_ids": [
+        "gr-b2u4-l06",
+        "it-b2u4-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe un titular inventado y explica la noticia en 2 frases con vocabulario de la lección.",
+      "must": [],
+      "answers": [
+        "Headline: \"Copper prices surge as demand from China grows.\" Copper prices went up fast this week. Analysts expect them to ease next year.",
+        "Headline: \"Bank shares plunge on interest rate fears.\" Investors are worried that rates will stay high. Inflation is expected to ease in the summer."
+      ],
+      "item_ids": [
+        "gr-b2u4-l06",
+        "it-b2u4-l06-k3",
+        "it-b2u4-l06-k2"
+      ]
+    }
+  ]
+}

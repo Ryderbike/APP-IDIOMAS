@@ -1,0 +1,189 @@
+{
+  "id": "b1u4-l09",
+  "unit_id": "b1u4",
+  "position": 9,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Constelación 4",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades 1 a 4",
+  "can_do_es": "Recordar lo de las unidades 1 a 4 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades 1 a 4",
+      "meaning_es": "Recordar lo de las unidades 1 a 4 sin mirar."
+    },
+    {
+      "id": "it-b1u4-l09-k1",
+      "kind": "chunk",
+      "text_en": "I've never done this before.",
+      "meaning_es": "Nunca había hecho esto antes."
+    },
+    {
+      "id": "it-b1u4-l09-k2",
+      "kind": "chunk",
+      "text_en": "It took longer than expected.",
+      "meaning_es": "Tomó más tiempo del esperado."
+    },
+    {
+      "id": "it-b1u4-l09-k3",
+      "kind": "chunk",
+      "text_en": "Let me double-check.",
+      "meaning_es": "Déjame verificarlo otra vez."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l09-ex01",
+      "type": "listen",
+      "say": "It took longer than expected, but the robot works now.",
+      "question_es": "¿Cómo fue el trabajo con el robot?",
+      "answers": [
+        "Slower than planned, but it works"
+      ],
+      "distractors": [
+        "Faster than planned",
+        "It still doesn't work"
+      ],
+      "why_es": "\"Longer than expected\" = más de lo esperado.",
+      "item_ids": [
+        "gr-b1u4-l09",
+        "it-b1u4-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Déjame verificarlo otra vez.",
+      "answers": [
+        "Let me double-check",
+        "Let me double check"
+      ],
+      "distractors": [
+        "doubled",
+        "letting",
+        "twice"
+      ],
+      "item_ids": [
+        "gr-b1u4-l09",
+        "it-b1u4-l09-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "I ___ the server three times today. It keeps crashing.",
+      "answers": [
+        "have restarted"
+      ],
+      "distractors": [
+        "restarted yesterday",
+        "am restarting"
+      ],
+      "why_es": "Hoy no ha terminado y el resultado importa: have restarted.",
+      "item_ids": [
+        "gr-b1u4-l09"
+      ]
+    },
+    {
+      "id": "b1u4-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "Is this part made ___ plastic or metal?",
+      "answers": [
+        "of"
+      ],
+      "distractors": [
+        "by",
+        "for"
+      ],
+      "why_es": "\"Made of\" = hecho de.",
+      "item_ids": [
+        "gr-b1u4-l09"
+      ]
+    },
+    {
+      "id": "b1u4-l09-ex05",
+      "type": "spot_error",
+      "sentence": "I have finish the report, so I can go home.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I have finished the report, so I can go home.",
+      "why_es": "Present perfect: have + participio, finished.",
+      "item_ids": [
+        "gr-b1u4-l09"
+      ]
+    },
+    {
+      "id": "b1u4-l09-ex06",
+      "type": "dictation",
+      "text": "I've never done this before. Let me double-check.",
+      "item_ids": [
+        "it-b1u4-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l09-ex07",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Have you ever used a 3D printer?",
+          "options": [
+            {
+              "text": "No, I've never used one, but I'd like to.",
+              "ok": true,
+              "reply": "Noted. I will schedule a demonstration."
+            },
+            {
+              "text": "No, I never have used one.",
+              "ok": false,
+              "reply": "Order: I've never used one."
+            }
+          ]
+        },
+        {
+          "say": "The last task took you two days. Why?",
+          "options": [
+            {
+              "text": "It took longer than expected because the instructions were wrong.",
+              "ok": true,
+              "reply": "Instructions wrong. Engineer's nightmare."
+            },
+            {
+              "text": "It took more long than expect.",
+              "ok": false,
+              "reply": "Try: It took longer than expected."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l09",
+        "it-b1u4-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe sobre algo que hiciste por primera vez hace poco y cómo te fue.",
+      "must": [
+        "I've",
+        "It took"
+      ],
+      "answers": [
+        "I've never painted a room before, but last week I painted my bedroom. It took longer than expected.",
+        "I recently built a website for the first time. I've learned a lot, and it took me three weekends."
+      ],
+      "item_ids": [
+        "gr-b1u4-l09",
+        "it-b1u4-l09-k2"
+      ]
+    }
+  ]
+}

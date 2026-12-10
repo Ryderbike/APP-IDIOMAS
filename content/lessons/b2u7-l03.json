@@ -1,0 +1,189 @@
+{
+  "id": "b2u7-l03",
+  "unit_id": "b2u7",
+  "position": 3,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Participle clauses: Having finished…",
+  "theme_es": "Tecnología",
+  "grammar_es": "participle clauses: -ing (al mismo tiempo / causa), having + participio (antes), participio pasado (pasiva)",
+  "can_do_es": "Escribir frases más compactas y profesionales.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l03",
+      "kind": "grammar",
+      "text_en": "participle clauses: -ing (al mismo tiempo / causa), having + participio (antes), participio pasado (pasiva)",
+      "meaning_es": "Escribir frases más compactas y profesionales."
+    },
+    {
+      "id": "it-b2u7-l03-k1",
+      "kind": "chunk",
+      "text_en": "Having finished the tests, we deployed the update.",
+      "meaning_es": "Tras terminar las pruebas, desplegamos la actualización."
+    },
+    {
+      "id": "it-b2u7-l03-k2",
+      "kind": "chunk",
+      "text_en": "Not knowing the answer, she asked the team.",
+      "meaning_es": "Como no sabía la respuesta, le preguntó al equipo."
+    },
+    {
+      "id": "it-b2u7-l03-k3",
+      "kind": "chunk",
+      "text_en": "Built in 2020, the system is now outdated.",
+      "meaning_es": "Construido en 2020, el sistema ya está obsoleto."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Compression experiment. Fewer words, same meaning.",
+        "Long: after we had finished the tests, we deployed the update. Short: having finished the tests, we deployed the update.",
+        "Long: because she didn't know the answer, she asked. Short: not knowing the answer, she asked.",
+        "Passive: the system, which was built in 2020, is old. Short: built in 2020, the system is now outdated.",
+        "Warning: the subject must be the same in both parts. Otherwise, chaos."
+      ],
+      "glossary": {
+        "compression": "compresión",
+        "deployed": "desplegamos",
+        "outdated": "obsoleto",
+        "otherwise": "si no",
+        "chaos": "caos"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l03-ex02",
+      "type": "listen",
+      "say": "Warning: the subject must be the same in both parts.",
+      "question_es": "¿Qué regla advierte Tuerca?",
+      "answers": [
+        "Both parts must have the same subject"
+      ],
+      "distractors": [
+        "Always use the passive",
+        "Never use -ing"
+      ],
+      "why_es": "El sujeto implícito debe ser el mismo en las dos partes.",
+      "item_ids": [
+        "gr-b2u7-l03"
+      ]
+    },
+    {
+      "id": "b2u7-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Tras terminar las pruebas, desplegamos la actualización.",
+      "answers": [
+        "Having finished the tests we deployed the update"
+      ],
+      "distractors": [
+        "finishing",
+        "had",
+        "deploy"
+      ],
+      "item_ids": [
+        "gr-b2u7-l03",
+        "it-b2u7-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "___ by a small team, the app became very popular.",
+      "answers": [
+        "Developed"
+      ],
+      "distractors": [
+        "Developing",
+        "Having developing"
+      ],
+      "why_es": "Sentido pasivo (la app fue desarrollada): participio pasado.",
+      "item_ids": [
+        "gr-b2u7-l03"
+      ]
+    },
+    {
+      "id": "b2u7-l03-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Compress: \"After she had read the report, she called the client.\"",
+          "options": [
+            {
+              "text": "Having read the report, she called the client.",
+              "ok": true,
+              "reply": "Compression successful. Twelve percent shorter."
+            },
+            {
+              "text": "Having reading the report, she called the client.",
+              "ok": false,
+              "reply": "Having + participle: having read."
+            }
+          ]
+        },
+        {
+          "say": "Compress: \"Because I didn't have time, I skipped lunch.\"",
+          "options": [
+            {
+              "text": "Not having time, I skipped lunch.",
+              "ok": true,
+              "reply": "Efficient. Also, eat lunch."
+            },
+            {
+              "text": "Don't having time, I skipped lunch.",
+              "ok": false,
+              "reply": "Negative: Not having time..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l03"
+      ]
+    },
+    {
+      "id": "b2u7-l03-ex06",
+      "type": "dictation",
+      "text": "Having finished the tests, we deployed the update.",
+      "item_ids": [
+        "it-b2u7-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l03-ex07",
+      "type": "spot_error",
+      "sentence": "Walking into the office, the coffee machine exploded.",
+      "wrong": [
+        0
+      ],
+      "fixed": "Walking into the office, I saw that the coffee machine had exploded.",
+      "why_es": "Error de sujeto: la máquina no entraba en la oficina. El sujeto debe ser quien camina.",
+      "item_ids": [
+        "gr-b2u7-l03"
+      ]
+    },
+    {
+      "id": "b2u7-l03-ex08",
+      "type": "write",
+      "task_es": "Reescribe 3 frases largas de tu día a día usando participle clauses (-ing, having + participio, participio pasado).",
+      "must": [
+        "Having"
+      ],
+      "answers": [
+        "Having finished my work, I went to the gym. Feeling tired, I took a taxi home. Made with fresh fruit, my breakfast was delicious.",
+        "Having studied for two hours, I took a break. Not knowing the way, I used my phone. Written in a hurry, my email had some mistakes."
+      ],
+      "item_ids": [
+        "gr-b2u7-l03",
+        "it-b2u7-l03-k2",
+        "it-b2u7-l03-k3"
+      ]
+    }
+  ]
+}

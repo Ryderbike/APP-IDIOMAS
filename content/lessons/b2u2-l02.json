@@ -1,0 +1,192 @@
+{
+  "id": "b2u2-l02",
+  "unit_id": "b2u2",
+  "position": 2,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "I've worked o I've been working",
+  "theme_es": "Carrera e ingeniería",
+  "grammar_es": "present perfect simple (resultado, cantidad) vs continuous (duración, proceso)",
+  "can_do_es": "Elegir entre simple y continuo para hablar de experiencia.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l02",
+      "kind": "grammar",
+      "text_en": "present perfect simple (resultado, cantidad) vs continuous (duración, proceso)",
+      "meaning_es": "Elegir entre simple y continuo para hablar de experiencia."
+    },
+    {
+      "id": "it-b2u2-l02-k1",
+      "kind": "chunk",
+      "text_en": "I've been working on this since March.",
+      "meaning_es": "Llevo trabajando en esto desde marzo."
+    },
+    {
+      "id": "it-b2u2-l02-k2",
+      "kind": "chunk",
+      "text_en": "I've written three reports this week.",
+      "meaning_es": "He escrito tres informes esta semana."
+    },
+    {
+      "id": "it-b2u2-l02-k3",
+      "kind": "chunk",
+      "text_en": "How long have you been learning English?",
+      "meaning_es": "¿Cuánto tiempo llevas aprendiendo inglés?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment. Two sentences, same verb.",
+        "One: I have written three reports. Result. A number. Finished things.",
+        "Two: I have been writing reports all morning. Process. Duration. Maybe not finished.",
+        "Rule: how many, simple. How long, continuous.",
+        "Exception: state verbs. I have known Chispa for years. Never \"have been knowing\". Never."
+      ],
+      "glossary": {
+        "result": "resultado",
+        "process": "proceso",
+        "duration": "duración",
+        "exception": "excepción"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l02-ex02",
+      "type": "listen",
+      "say": "Rule: how many, simple. How long, continuous.",
+      "question_es": "¿Cuándo se usa el continuo?",
+      "answers": [
+        "To talk about duration, how long"
+      ],
+      "distractors": [
+        "To talk about how many",
+        "With state verbs"
+      ],
+      "why_es": "\"How long\" se suele responder con el continuo: I've been working for...",
+      "item_ids": [
+        "gr-b2u2-l02"
+      ]
+    },
+    {
+      "id": "b2u2-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Cuánto tiempo llevas aprendiendo inglés?",
+      "answers": [
+        "How long have you been learning English"
+      ],
+      "distractors": [
+        "learned",
+        "much",
+        "are"
+      ],
+      "item_ids": [
+        "gr-b2u2-l02",
+        "it-b2u2-l02-k3"
+      ]
+    },
+    {
+      "id": "b2u2-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ three interviews this month, and I have another one tomorrow.",
+      "answers": [
+        "'ve had"
+      ],
+      "distractors": [
+        "'ve been having",
+        "had been"
+      ],
+      "why_es": "Cantidad de cosas terminadas: present perfect simple.",
+      "item_ids": [
+        "gr-b2u2-l02"
+      ]
+    },
+    {
+      "id": "b2u2-l02-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "How long have you been working in your field?",
+          "options": [
+            {
+              "text": "I've been working in logistics for six years.",
+              "ok": true,
+              "reply": "Six years. Experience confirmed."
+            },
+            {
+              "text": "I've worked in logistics since six years.",
+              "ok": false,
+              "reply": "For a duration: for six years. And the continuous fits best."
+            }
+          ]
+        },
+        {
+          "say": "How many projects have you led?",
+          "options": [
+            {
+              "text": "I've led four projects, and I've been leading a new one since January.",
+              "ok": true,
+              "reply": "Four plus one ongoing. Precise answer."
+            },
+            {
+              "text": "I've been leading four projects.",
+              "ok": false,
+              "reply": "A number of completed things: I've led four projects."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l02",
+        "it-b2u2-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l02-ex06",
+      "type": "dictation",
+      "text": "I've been working on this since March. I've written three reports this week.",
+      "item_ids": [
+        "it-b2u2-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l02-ex07",
+      "type": "spot_error",
+      "sentence": "I have been knowing my manager for five years.",
+      "wrong": [
+        1,
+        2,
+        3
+      ],
+      "fixed": "I have known my manager for five years.",
+      "why_es": "Know es verbo de estado: no va en continuo.",
+      "item_ids": [
+        "gr-b2u2-l02"
+      ]
+    },
+    {
+      "id": "b2u2-l02-ex08",
+      "type": "write",
+      "task_es": "Escribe sobre tu experiencia profesional: una frase con cuánto tiempo llevas (continuo) y una con cuántas cosas has hecho (simple).",
+      "must": [
+        "I've been",
+        "I've"
+      ],
+      "answers": [
+        "I've been working as a civil engineer for seven years. I've designed more than twenty buildings.",
+        "I've been teaching math since 2018, and I've taught over five hundred students."
+      ],
+      "item_ids": [
+        "gr-b2u2-l02",
+        "it-b2u2-l02-k1",
+        "it-b2u2-l02-k2"
+      ]
+    }
+  ]
+}

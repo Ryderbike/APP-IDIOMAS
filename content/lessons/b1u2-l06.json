@@ -1,0 +1,192 @@
+{
+  "id": "b1u2-l06",
+  "unit_id": "b1u2",
+  "position": 6,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Papeles: banco, identificación y médico",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "could I, I need to, I'd like to + trámites",
+  "can_do_es": "Hacer trámites básicos con frases educadas.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l06",
+      "kind": "grammar",
+      "text_en": "could I, I need to, I'd like to + trámites",
+      "meaning_es": "Hacer trámites básicos con frases educadas."
+    },
+    {
+      "id": "it-b1u2-l06-k1",
+      "kind": "chunk",
+      "text_en": "I'd like to open a bank account.",
+      "meaning_es": "Quisiera abrir una cuenta bancaria."
+    },
+    {
+      "id": "it-b1u2-l06-k2",
+      "kind": "chunk",
+      "text_en": "I need to register with a doctor.",
+      "meaning_es": "Necesito inscribirme con un médico."
+    },
+    {
+      "id": "it-b1u2-l06-k3",
+      "kind": "chunk",
+      "text_en": "What documents do I need?",
+      "meaning_es": "¿Qué documentos necesito?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Paperwork. The real final boss of moving abroad.",
+        "To open a bank account, I needed an address.",
+        "To get an address, I needed a bank account. A perfect circle.",
+        "A kind woman at the bank broke the circle with a letter from my job.",
+        "Then I registered with a doctor, and nobody asked for a single tree certificate."
+      ],
+      "glossary": {
+        "paperwork": "papeleo",
+        "final boss": "jefe final",
+        "address": "dirección",
+        "broke the circle": "rompió el círculo",
+        "registered": "me inscribí"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l06-ex02",
+      "type": "listen",
+      "say": "To open a bank account, I needed an address. To get an address, I needed a bank account.",
+      "question_es": "¿Cuál era el problema de Lía?",
+      "answers": [
+        "Each document needed the other one"
+      ],
+      "distractors": [
+        "The bank was closed",
+        "She lost her passport"
+      ],
+      "why_es": "Un círculo: el banco pedía dirección y para la dirección pedían cuenta.",
+      "item_ids": [
+        "gr-b1u2-l06",
+        "it-b1u2-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Quisiera abrir una cuenta bancaria.",
+      "answers": [
+        "I'd like to open a bank account",
+        "I would like to open a bank account"
+      ],
+      "distractors": [
+        "opening",
+        "want",
+        "banking"
+      ],
+      "item_ids": [
+        "gr-b1u2-l06",
+        "it-b1u2-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "What documents ___ I need?",
+      "answers": [
+        "do"
+      ],
+      "distractors": [
+        "am",
+        "does"
+      ],
+      "why_es": "Pregunta con need: What documents do I need?",
+      "item_ids": [
+        "gr-b1u2-l06",
+        "it-b1u2-l06-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l06-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Good morning. How can I help you?",
+          "options": [
+            {
+              "text": "Good morning. I'd like to open a bank account.",
+              "ok": true,
+              "reply": "Of course. Do you have proof of address?"
+            },
+            {
+              "text": "Good morning. I want open a bank account.",
+              "ok": false,
+              "reply": "Softer and correct: I'd like to open a bank account."
+            }
+          ]
+        },
+        {
+          "say": "We need proof of address, like a bill or a letter.",
+          "options": [
+            {
+              "text": "I just moved. Could I use a letter from my employer?",
+              "ok": true,
+              "reply": "Yes, that works. Welcome to Ireland!"
+            },
+            {
+              "text": "I just move. Can I use letter of my work?",
+              "ok": false,
+              "reply": "Try: I just moved. Could I use a letter from my employer?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l06",
+        "it-b1u2-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l06-ex06",
+      "type": "dictation",
+      "text": "What documents do I need? I'd like to open a bank account.",
+      "item_ids": [
+        "it-b1u2-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l06-ex07",
+      "type": "spot_error",
+      "sentence": "I need register with a doctor this week.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I need to register with a doctor this week.",
+      "why_es": "Después de need va to + verbo: need to register.",
+      "item_ids": [
+        "gr-b1u2-l06",
+        "it-b1u2-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe un correo corto a una oficina pidiendo una cita para un trámite y preguntando qué documentos necesitas.",
+      "must": [
+        "documents"
+      ],
+      "answers": [
+        "Hello, I'd like to book an appointment to get my ID number. What documents do I need to bring? Thank you.",
+        "Hi, I need to register with a doctor in my area. Could you tell me what documents I need?"
+      ],
+      "item_ids": [
+        "gr-b1u2-l06",
+        "it-b1u2-l06-k2"
+      ]
+    }
+  ]
+}

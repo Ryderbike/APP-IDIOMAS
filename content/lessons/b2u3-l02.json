@@ -1,0 +1,192 @@
+{
+  "id": "b2u3-l02",
+  "unit_id": "b2u3",
+  "position": 2,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "She said that…: cambio de tiempos",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "estilo indirecto en afirmaciones: cambio de tiempos y referencias (today → that day, here → there)",
+  "can_do_es": "Contar lo que alguien dijo con los tiempos correctos.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l02",
+      "kind": "grammar",
+      "text_en": "estilo indirecto en afirmaciones: cambio de tiempos y referencias (today → that day, here → there)",
+      "meaning_es": "Contar lo que alguien dijo con los tiempos correctos."
+    },
+    {
+      "id": "it-b2u3-l02-k1",
+      "kind": "chunk",
+      "text_en": "She said she was tired.",
+      "meaning_es": "Dijo que estaba cansada."
+    },
+    {
+      "id": "it-b2u3-l02-k2",
+      "kind": "chunk",
+      "text_en": "He said he would call the next day.",
+      "meaning_es": "Dijo que llamaría al día siguiente."
+    },
+    {
+      "id": "it-b2u3-l02-k3",
+      "kind": "chunk",
+      "text_en": "They told us they had already left.",
+      "meaning_es": "Nos dijeron que ya se habían ido."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment from Chispa: the time machine of reported speech.",
+        "Aoife said: \"I am tired.\" Reported: Aoife said she was tired. One step back in time.",
+        "\"I will call tomorrow.\" Reported: he said he would call the next day.",
+        "\"We have left.\" Reported: they said they had left. Present perfect goes back to past perfect.",
+        "Tomorrow becomes the next day. Here becomes there. The words travel with the time."
+      ],
+      "glossary": {
+        "reported speech": "estilo indirecto",
+        "step back": "paso atrás",
+        "the next day": "al día siguiente",
+        "travel": "viajan"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u3-l02-ex02",
+      "type": "listen",
+      "say": "\"I will call tomorrow.\" Reported: he said he would call the next day.",
+      "question_es": "¿En qué se convierte \"tomorrow\"?",
+      "answers": [
+        "The next day"
+      ],
+      "distractors": [
+        "Yesterday",
+        "Tomorrow, the same"
+      ],
+      "why_es": "En estilo indirecto, tomorrow suele pasar a the next day.",
+      "item_ids": [
+        "gr-b2u3-l02",
+        "it-b2u3-l02-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Dijo que estaba cansada.",
+      "answers": [
+        "She said she was tired",
+        "She said that she was tired"
+      ],
+      "distractors": [
+        "is",
+        "told",
+        "tiring"
+      ],
+      "item_ids": [
+        "gr-b2u3-l02",
+        "it-b2u3-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "\"I have finished.\" He said he ___ finished.",
+      "answers": [
+        "had"
+      ],
+      "distractors": [
+        "has",
+        "was"
+      ],
+      "why_es": "Present perfect retrocede a past perfect.",
+      "item_ids": [
+        "gr-b2u3-l02"
+      ]
+    },
+    {
+      "id": "b2u3-l02-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Your colleague Ben said: \"I'll send the file today.\" Report it.",
+          "options": [
+            {
+              "text": "Ben said he would send the file that day.",
+              "ok": true,
+              "reply": "Perfect. Time machine working."
+            },
+            {
+              "text": "Ben said he will send the file today.",
+              "ok": false,
+              "reply": "Move one step back: he would send it that day."
+            }
+          ]
+        },
+        {
+          "say": "Your mum said: \"I'm proud of you.\" Report it.",
+          "options": [
+            {
+              "text": "My mum said she was proud of me.",
+              "ok": true,
+              "reply": "That's lovely. And correct."
+            },
+            {
+              "text": "My mum told she is proud of me.",
+              "ok": false,
+              "reply": "\"Told\" needs a person: told me. Or: said she was proud of me."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l02",
+        "it-b2u3-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l02-ex06",
+      "type": "dictation",
+      "text": "She said she was tired. He said he would call the next day.",
+      "item_ids": [
+        "it-b2u3-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l02-ex07",
+      "type": "spot_error",
+      "sentence": "He said that he will help me with the move.",
+      "wrong": [
+        4
+      ],
+      "fixed": "He said that he would help me with the move.",
+      "why_es": "En estilo indirecto, will pasa a would.",
+      "item_ids": [
+        "gr-b2u3-l02"
+      ]
+    },
+    {
+      "id": "b2u3-l02-ex08",
+      "type": "write",
+      "task_es": "Reporta tres cosas que alguien te dijo esta semana (un amigo, tu pareja, tu jefe).",
+      "must": [
+        "said",
+        "told me"
+      ],
+      "answers": [
+        "My boss said that he was happy with my work. My girlfriend told me she had booked a table for Friday. My brother said he would visit us the next weekend.",
+        "My friend said she was moving to Lima. My colleague told me the meeting had been cancelled."
+      ],
+      "item_ids": [
+        "gr-b2u3-l02",
+        "it-b2u3-l02-k1",
+        "it-b2u3-l02-k3"
+      ]
+    }
+  ]
+}

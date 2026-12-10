@@ -1,0 +1,192 @@
+{
+  "id": "b1u8-l03",
+  "unit_id": "b1u8",
+  "position": 3,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Should, had better, must, have to",
+  "theme_es": "Autoconocimiento y trabajo",
+  "grammar_es": "consejo, obligación y prohibición: should, had better, must, have to, don't have to, mustn't",
+  "can_do_es": "Dar consejos y hablar de obligaciones con el modal correcto.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l03",
+      "kind": "grammar",
+      "text_en": "consejo, obligación y prohibición: should, had better, must, have to, don't have to, mustn't",
+      "meaning_es": "Dar consejos y hablar de obligaciones con el modal correcto."
+    },
+    {
+      "id": "it-b1u8-l03-k1",
+      "kind": "chunk",
+      "text_en": "You should talk to your boss.",
+      "meaning_es": "Deberías hablar con tu jefe."
+    },
+    {
+      "id": "it-b1u8-l03-k2",
+      "kind": "chunk",
+      "text_en": "You'd better not be late.",
+      "meaning_es": "Más te vale no llegar tarde."
+    },
+    {
+      "id": "it-b1u8-l03-k3",
+      "kind": "chunk",
+      "text_en": "You don't have to decide today.",
+      "meaning_es": "No tienes que decidir hoy."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Modal verbs. Calibrated by force, from soft to strong.",
+        "Should: advice. You should sleep more. Gentle.",
+        "Had better: advice with a warning. You'd better save that file, or you will cry.",
+        "Have to and must: obligation. You have to sign the contract.",
+        "Don't have to: not necessary. Mustn't: forbidden. Different. Very different. Remember this."
+      ],
+      "glossary": {
+        "calibrated": "calibrados",
+        "gentle": "suave",
+        "warning": "advertencia",
+        "sign": "firmar",
+        "forbidden": "prohibido"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l03-ex02",
+      "type": "listen",
+      "say": "Don't have to: not necessary. Mustn't: forbidden.",
+      "question_es": "¿Qué significa \"don't have to\"?",
+      "answers": [
+        "It's not necessary"
+      ],
+      "distractors": [
+        "It's forbidden",
+        "It's a strong advice"
+      ],
+      "why_es": "Don't have to = no es necesario. Mustn't = está prohibido.",
+      "item_ids": [
+        "gr-b1u8-l03"
+      ]
+    },
+    {
+      "id": "b1u8-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "No tienes que decidir hoy.",
+      "answers": [
+        "You don't have to decide today",
+        "You do not have to decide today"
+      ],
+      "distractors": [
+        "mustn't",
+        "must",
+        "deciding"
+      ],
+      "item_ids": [
+        "gr-b1u8-l03",
+        "it-b1u8-l03-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "You ___ touch that cable. It's live!",
+      "answers": [
+        "mustn't"
+      ],
+      "distractors": [
+        "don't have to",
+        "shouldn't to"
+      ],
+      "why_es": "Prohibido y peligroso: mustn't.",
+      "item_ids": [
+        "gr-b1u8-l03"
+      ]
+    },
+    {
+      "id": "b1u8-l03-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "I am thinking of working on Saturday. Opinion?",
+          "options": [
+            {
+              "text": "You don't have to. The deadline is next week.",
+              "ok": true,
+              "reply": "Logical. I will rest. For two hours."
+            },
+            {
+              "text": "You mustn't. The deadline is next week.",
+              "ok": false,
+              "reply": "Mustn't means forbidden. Here: You don't have to."
+            }
+          ]
+        },
+        {
+          "say": "The server update is at nine. Any advice?",
+          "options": [
+            {
+              "text": "You'd better make a backup first.",
+              "ok": true,
+              "reply": "Correct. Backups prevent tears."
+            },
+            {
+              "text": "You'd better to make a backup.",
+              "ok": false,
+              "reply": "No \"to\": You'd better make a backup."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l03",
+        "it-b1u8-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l03-ex06",
+      "type": "dictation",
+      "text": "You should talk to your boss. You don't have to decide today.",
+      "item_ids": [
+        "it-b1u8-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l03-ex07",
+      "type": "spot_error",
+      "sentence": "You should to ask for a raise. You work very hard.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "You should ask for a raise. You work very hard.",
+      "why_es": "Después de should no va to.",
+      "item_ids": [
+        "gr-b1u8-l03"
+      ]
+    },
+    {
+      "id": "b1u8-l03-ex08",
+      "type": "write",
+      "task_es": "Un amigo empieza en un trabajo nuevo. Escríbele 4 consejos usando should, had better, have to y don't have to.",
+      "must": [
+        "should",
+        "don't have to"
+      ],
+      "answers": [
+        "You should arrive a bit early. You'd better learn everyone's names. You have to sign the contract first. You don't have to know everything on day one.",
+        "You should ask many questions. You'd better not use your phone in meetings. You have to send a report every Friday. You don't have to stay late."
+      ],
+      "item_ids": [
+        "gr-b1u8-l03",
+        "it-b1u8-l03-k2"
+      ]
+    }
+  ]
+}

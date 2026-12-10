@@ -1,0 +1,188 @@
+{
+  "id": "b1u7-l09",
+  "unit_id": "b1u7",
+  "position": 9,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Constelación 7",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades 1 a 7",
+  "can_do_es": "Recordar lo de las unidades 1 a 7 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades 1 a 7",
+      "meaning_es": "Recordar lo de las unidades 1 a 7 sin mirar."
+    },
+    {
+      "id": "it-b1u7-l09-k1",
+      "kind": "chunk",
+      "text_en": "It's easier than it looks.",
+      "meaning_es": "Es más fácil de lo que parece."
+    },
+    {
+      "id": "it-b1u7-l09-k2",
+      "kind": "chunk",
+      "text_en": "Have you tried turning it off and on?",
+      "meaning_es": "¿Has probado apagarlo y encenderlo?"
+    },
+    {
+      "id": "it-b1u7-l09-k3",
+      "kind": "chunk",
+      "text_en": "It's been fixed.",
+      "meaning_es": "Ya está arreglado."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l09-ex01",
+      "type": "listen",
+      "say": "Have you tried turning it off and on? Ninety percent of problems end there.",
+      "question_es": "¿Qué recomienda Tuerca primero?",
+      "answers": [
+        "Restart it"
+      ],
+      "distractors": [
+        "Buy a new one",
+        "Call support"
+      ],
+      "why_es": "El clásico: apagar y encender.",
+      "item_ids": [
+        "gr-b1u7-l09",
+        "it-b1u7-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Ya está arreglado.",
+      "answers": [
+        "It's been fixed",
+        "It has been fixed"
+      ],
+      "distractors": [
+        "fix",
+        "was",
+        "fixing"
+      ],
+      "item_ids": [
+        "gr-b1u7-l09",
+        "it-b1u7-l09-k3"
+      ]
+    },
+    {
+      "id": "b1u7-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "The guy ___ fixed my laptop was really kind.",
+      "answers": [
+        "who"
+      ],
+      "distractors": [
+        "which",
+        "where"
+      ],
+      "why_es": "Persona: who.",
+      "item_ids": [
+        "gr-b1u7-l09"
+      ]
+    },
+    {
+      "id": "b1u7-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "If you ___ the update now, it'll be faster tomorrow.",
+      "answers": [
+        "install"
+      ],
+      "distractors": [
+        "will install",
+        "installed"
+      ],
+      "why_es": "Condicional 1: if + presente.",
+      "item_ids": [
+        "gr-b1u7-l09"
+      ]
+    },
+    {
+      "id": "b1u7-l09-ex05",
+      "type": "spot_error",
+      "sentence": "This bridge was build in 1890 and it still works.",
+      "wrong": [
+        3
+      ],
+      "fixed": "This bridge was built in 1890 and it still works.",
+      "why_es": "Build es irregular: built.",
+      "item_ids": [
+        "gr-b1u7-l09"
+      ]
+    },
+    {
+      "id": "b1u7-l09-ex06",
+      "type": "dictation",
+      "text": "It's easier than it looks. It's been fixed.",
+      "item_ids": [
+        "it-b1u7-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l09-ex07",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "My printer says \"Error 47\". Suggestions?",
+          "options": [
+            {
+              "text": "Have you tried turning it off and on?",
+              "ok": true,
+              "reply": "I have. Twice. Printer remains hostile."
+            },
+            {
+              "text": "Did you try to turn off and on it?",
+              "ok": false,
+              "reply": "Natural version: Have you tried turning it off and on?"
+            }
+          ]
+        },
+        {
+          "say": "Okay, now it works. How did you know?",
+          "options": [
+            {
+              "text": "It's easier than it looks. Most problems are fixed by restarting.",
+              "ok": true,
+              "reply": "True. Statistically annoying, but true."
+            },
+            {
+              "text": "It's more easy than it looks.",
+              "ok": false,
+              "reply": "Short adjective: easier."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l09",
+        "it-b1u7-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l09-ex08",
+      "type": "write",
+      "task_es": "Describe un problema técnico que tuviste y cómo se resolvió. Usa al menos una pasiva.",
+      "must": [
+        "was"
+      ],
+      "answers": [
+        "My laptop wasn't charging. I tried a different cable, and it worked. The old cable was broken.",
+        "My internet stopped working last week. A technician came, and the router was replaced. Now it's faster than before."
+      ],
+      "item_ids": [
+        "gr-b1u7-l09",
+        "it-b1u7-l09-k1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "b2u1-l05",
+  "unit_id": "b2u1",
+  "position": 5,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Cómo se arma una buena historia",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "conectores narrativos: at first, eventually, all of a sudden, it turned out that, looking back",
+  "can_do_es": "Ordenar una historia para que enganche.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l05",
+      "kind": "grammar",
+      "text_en": "conectores narrativos: at first, eventually, all of a sudden, it turned out that, looking back",
+      "meaning_es": "Ordenar una historia para que enganche."
+    },
+    {
+      "id": "it-b2u1-l05-k1",
+      "kind": "chunk",
+      "text_en": "All of a sudden, the lights went out.",
+      "meaning_es": "De repente, se fue la luz."
+    },
+    {
+      "id": "it-b2u1-l05-k2",
+      "kind": "chunk",
+      "text_en": "It turned out that she was right.",
+      "meaning_es": "Resultó que ella tenía razón."
+    },
+    {
+      "id": "it-b2u1-l05-k3",
+      "kind": "chunk",
+      "text_en": "Looking back, it was the best decision.",
+      "meaning_es": "Mirándolo ahora, fue la mejor decisión."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l05-ex01",
+      "type": "story",
+      "lines": [
+        "A good story is like a good trip: you need a map.",
+        "Start with the situation: at first, I hated living alone.",
+        "Add the problem: then, all of a sudden, I lost my job.",
+        "Add the twist: it turned out that losing it was a gift.",
+        "End with the lesson: looking back, it was the best thing that could have happened."
+      ],
+      "glossary": {
+        "map": "mapa",
+        "twist": "giro",
+        "gift": "regalo",
+        "lesson": "lección, aprendizaje"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l05-ex02",
+      "type": "listen",
+      "say": "Add the twist: it turned out that losing it was a gift.",
+      "question_es": "¿Para qué sirve \"it turned out that\"?",
+      "answers": [
+        "To reveal a surprise"
+      ],
+      "distractors": [
+        "To start the story",
+        "To end with a lesson"
+      ],
+      "why_es": "\"It turned out that\" introduce la sorpresa: resultó que...",
+      "item_ids": [
+        "gr-b2u1-l05",
+        "it-b2u1-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Resultó que ella tenía razón.",
+      "answers": [
+        "It turned out that she was right",
+        "It turned out she was right"
+      ],
+      "distractors": [
+        "turns",
+        "right was",
+        "out of"
+      ],
+      "item_ids": [
+        "gr-b2u1-l05",
+        "it-b2u1-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "___ back, I'm glad I moved. It changed my life.",
+      "answers": [
+        "Looking"
+      ],
+      "distractors": [
+        "Look",
+        "Looked"
+      ],
+      "why_es": "Para la reflexión final: Looking back...",
+      "item_ids": [
+        "gr-b2u1-l05",
+        "it-b2u1-l05-k3"
+      ]
+    },
+    {
+      "id": "b2u1-l05-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Tell me a story in three sentences. Start!",
+          "options": [
+            {
+              "text": "At first, I didn't want to go to the party.",
+              "ok": true,
+              "reply": "Classic opening. Go on."
+            },
+            {
+              "text": "In first, I didn't want to go.",
+              "ok": false,
+              "reply": "The phrase is \"at first\"."
+            }
+          ]
+        },
+        {
+          "say": "And then?",
+          "options": [
+            {
+              "text": "It turned out that I met my best friend there.",
+              "ok": true,
+              "reply": "A twist! And the ending?"
+            },
+            {
+              "text": "It turned that I met my best friend.",
+              "ok": false,
+              "reply": "Don't forget \"out\": it turned out that..."
+            }
+          ]
+        },
+        {
+          "say": "And the lesson?",
+          "options": [
+            {
+              "text": "Looking back, I'm glad I didn't stay home.",
+              "ok": true,
+              "reply": "Perfect story. Beginning, twist, lesson."
+            },
+            {
+              "text": "Looking at back, I'm glad.",
+              "ok": false,
+              "reply": "Just: Looking back, ..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l05",
+        "it-b2u1-l05-k3"
+      ]
+    },
+    {
+      "id": "b2u1-l05-ex06",
+      "type": "dictation",
+      "text": "All of a sudden, the lights went out. It turned out that she was right.",
+      "item_ids": [
+        "it-b2u1-l05-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l05-ex07",
+      "type": "spot_error",
+      "sentence": "Eventually I hated my job, but later I started to love it.",
+      "wrong": [
+        0
+      ],
+      "fixed": "At first I hated my job, but later I started to love it.",
+      "why_es": "\"Eventually\" es \"al final\". Para el inicio: at first.",
+      "item_ids": [
+        "gr-b2u1-l05"
+      ]
+    },
+    {
+      "id": "b2u1-l05-ex08",
+      "type": "write",
+      "task_es": "Escribe una mini historia (4 frases) usando at first, all of a sudden, it turned out that y looking back.",
+      "must": [
+        "At first",
+        "turned out"
+      ],
+      "answers": [
+        "At first, I was nervous about my trip to Mexico. All of a sudden, my flight was cancelled. It turned out that the next flight had a free upgrade. Looking back, it was the best part of the trip.",
+        "At first, I didn't like my new boss. All of a sudden, she asked me to lead a project. It turned out that she believed in me. Looking back, she taught me a lot."
+      ],
+      "item_ids": [
+        "gr-b2u1-l05",
+        "it-b2u1-l05-k2"
+      ]
+    }
+  ]
+}

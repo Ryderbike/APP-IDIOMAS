@@ -1,37 +1,311 @@
 {
-  "version": "1.0.0",
-  "published_at": "2026-12-09T00:00:00Z",
-  "notes": "Primera versión: 12 lecciones de la maqueta (6 B1 y 6 B2).",
+  "version": "1.1.0",
+  "published_at": "2026-12-10T00:00:00Z",
+  "notes": "Temario completo B1-B2: 16 unidades y 160 lecciones. Las 12 lecciones de la primera versión conservan su id.",
   "retired_ids": [],
   "units": [
     {
-      "id": "u01",
+      "id": "b1u1",
       "position": 1,
       "cefr": "B1",
-      "title_es": "Base sólida",
-      "note_es": "para moverte sin miedo",
+      "title_es": "El laboratorio de Chispa",
+      "note_es": "quién eres y cómo funcionas",
       "lessons": [
+        "b1u1-l01",
         "u01-l01",
-        "u01-l02",
-        "u01-l03",
-        "u01-l04",
-        "u01-l05",
-        "u01-l06"
+        "b1u1-l03",
+        "b1u1-l04",
+        "b1u1-l05",
+        "b1u1-l06",
+        "b1u1-l07",
+        "b1u1-l08",
+        "b1u1-l09",
+        "b1u1-l10"
       ]
     },
     {
-      "id": "u02",
+      "id": "b1u2",
       "position": 2,
-      "cefr": "B2",
-      "title_es": "Soltura",
-      "note_es": "para matizar y convencer",
+      "cefr": "B1",
+      "title_es": "Aterrizaje en Dublín",
+      "note_es": "tu primera semana en otro país",
       "lessons": [
+        "b1u2-l01",
+        "b1u2-l02",
+        "b1u2-l03",
+        "b1u2-l04",
+        "b1u2-l05",
+        "b1u2-l06",
+        "b1u2-l07",
+        "b1u2-l08",
+        "b1u2-l09",
+        "b1u2-l10"
+      ]
+    },
+    {
+      "id": "b1u3",
+      "position": 3,
+      "cefr": "B1",
+      "title_es": "El food truck de Pastor",
+      "note_es": "pedir, reclamar y regatear",
+      "lessons": [
+        "b1u3-l01",
+        "b1u3-l02",
+        "b1u3-l03",
+        "b1u3-l04",
+        "u01-l03",
+        "b1u3-l06",
+        "b1u3-l07",
+        "b1u3-l08",
+        "b1u3-l09",
+        "b1u3-l10"
+      ]
+    },
+    {
+      "id": "b1u4",
+      "position": 4,
+      "cefr": "B1",
+      "title_es": "El taller de Tuerca",
+      "note_es": "contar avances en el trabajo",
+      "lessons": [
+        "b1u4-l01",
+        "b1u4-l02",
+        "u01-l02",
+        "b1u4-l04",
+        "b1u4-l05",
+        "b1u4-l06",
+        "b1u4-l07",
+        "b1u4-l08",
+        "b1u4-l09",
+        "b1u4-l10"
+      ]
+    },
+    {
+      "id": "b1u5",
+      "position": 5,
+      "cefr": "B1",
+      "title_es": "La hamaca de Kiko",
+      "note_es": "planes, citas y slang amable",
+      "lessons": [
+        "b1u5-l01",
+        "b1u5-l02",
+        "b1u5-l03",
+        "b1u5-l04",
+        "u01-l04",
+        "b1u5-l06",
+        "b1u5-l07",
+        "b1u5-l08",
+        "b1u5-l09",
+        "b1u5-l10"
+      ]
+    },
+    {
+      "id": "b1u6",
+      "position": 6,
+      "cefr": "B1",
+      "title_es": "Dinero con cabeza",
+      "note_es": "presupuesto, ahorro y riesgo",
+      "lessons": [
+        "b1u6-l01",
+        "u01-l06",
+        "b1u6-l03",
+        "b1u6-l04",
+        "b1u6-l05",
+        "b1u6-l06",
+        "b1u6-l07",
+        "b1u6-l08",
+        "b1u6-l09",
+        "b1u6-l10"
+      ]
+    },
+    {
+      "id": "b1u7",
+      "position": 7,
+      "cefr": "B1",
+      "title_es": "Cómo funciona",
+      "note_es": "explicar aparatos y apps",
+      "lessons": [
+        "b1u7-l01",
+        "u01-l05",
+        "b1u7-l03",
+        "b1u7-l04",
+        "b1u7-l05",
+        "b1u7-l06",
+        "b1u7-l07",
+        "b1u7-l08",
+        "b1u7-l09",
+        "b1u7-l10"
+      ]
+    },
+    {
+      "id": "b1u8",
+      "position": 8,
+      "cefr": "B1",
+      "title_es": "Decisiones",
+      "note_es": "consejos para cambios de vida",
+      "lessons": [
+        "b1u8-l01",
+        "b1u8-l02",
+        "b1u8-l03",
+        "b1u8-l04",
+        "b1u8-l05",
+        "b1u8-l06",
+        "b1u8-l07",
+        "b1u8-l08",
+        "b1u8-l09",
+        "b1u8-l10"
+      ]
+    },
+    {
+      "id": "b2u1",
+      "position": 9,
+      "cefr": "B2",
+      "title_es": "Historias que te cambiaron",
+      "note_es": "contar tu historia con un giro",
+      "lessons": [
+        "b2u1-l01",
         "u02-l01",
+        "b2u1-l03",
+        "b2u1-l04",
+        "b2u1-l05",
+        "b2u1-l06",
+        "b2u1-l07",
+        "b2u1-l08",
+        "b2u1-l09",
+        "b2u1-l10"
+      ]
+    },
+    {
+      "id": "b2u2",
+      "position": 10,
+      "cefr": "B2",
+      "title_es": "La entrevista",
+      "note_es": "vender tu experiencia con datos",
+      "lessons": [
+        "b2u2-l01",
+        "b2u2-l02",
+        "u02-l06",
+        "b2u2-l04",
+        "b2u2-l05",
+        "b2u2-l06",
+        "b2u2-l07",
+        "b2u2-l08",
+        "b2u2-l09",
+        "b2u2-l10"
+      ]
+    },
+    {
+      "id": "b2u3",
+      "position": 11,
+      "cefr": "B2",
+      "title_es": "Lo que me dijeron",
+      "note_es": "contar lo que otros dijeron",
+      "lessons": [
+        "b2u3-l01",
+        "b2u3-l02",
+        "b2u3-l03",
+        "b2u3-l04",
         "u02-l02",
+        "b2u3-l06",
+        "b2u3-l07",
+        "b2u3-l08",
+        "b2u3-l09",
+        "b2u3-l10"
+      ]
+    },
+    {
+      "id": "b2u4",
+      "position": 12,
+      "cefr": "B2",
+      "title_es": "Mercados y riesgo",
+      "note_es": "invertir con la cabeza fría",
+      "lessons": [
+        "b2u4-l01",
+        "b2u4-l02",
+        "b2u4-l03",
+        "b2u4-l04",
+        "b2u4-l05",
+        "b2u4-l06",
+        "b2u4-l07",
+        "b2u4-l08",
+        "b2u4-l09",
+        "b2u4-l10"
+      ]
+    },
+    {
+      "id": "b2u5",
+      "position": 13,
+      "cefr": "B2",
+      "title_es": "El postmortem",
+      "note_es": "aprender de un fallo sin buscar culpables",
+      "lessons": [
+        "b2u5-l01",
+        "b2u5-l02",
+        "b2u5-l03",
+        "b2u5-l04",
         "u02-l03",
-        "u02-l04",
+        "b2u5-l06",
+        "b2u5-l07",
+        "b2u5-l08",
+        "b2u5-l09",
+        "b2u5-l10"
+      ]
+    },
+    {
+      "id": "b2u6",
+      "position": 14,
+      "cefr": "B2",
+      "title_es": "Negociar",
+      "note_es": "conseguir un buen trato sin romper la relación",
+      "lessons": [
+        "b2u6-l01",
+        "b2u6-l02",
+        "b2u6-l03",
+        "b2u6-l04",
         "u02-l05",
-        "u02-l06"
+        "b2u6-l06",
+        "b2u6-l07",
+        "b2u6-l08",
+        "b2u6-l09",
+        "b2u6-l10"
+      ]
+    },
+    {
+      "id": "b2u7",
+      "position": 15,
+      "cefr": "B2",
+      "title_es": "El futuro de la tecnología",
+      "note_es": "opinar con matices sobre la IA",
+      "lessons": [
+        "b2u7-l01",
+        "b2u7-l02",
+        "b2u7-l03",
+        "u02-l04",
+        "b2u7-l05",
+        "b2u7-l06",
+        "b2u7-l07",
+        "b2u7-l08",
+        "b2u7-l09",
+        "b2u7-l10"
+      ]
+    },
+    {
+      "id": "b2u8",
+      "position": 16,
+      "cefr": "B2",
+      "title_es": "Tu próximo capítulo",
+      "note_es": "metas, registro y tu charla final",
+      "lessons": [
+        "b2u8-l01",
+        "b2u8-l02",
+        "b2u8-l03",
+        "b2u8-l04",
+        "b2u8-l05",
+        "b2u8-l06",
+        "b2u8-l07",
+        "b2u8-l08",
+        "b2u8-l09",
+        "b2u8-l10"
       ]
     }
   ]

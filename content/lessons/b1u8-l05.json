@@ -1,0 +1,193 @@
+{
+  "id": "b1u8-l05",
+  "unit_id": "b1u8",
+  "position": 5,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Hablar de pros y contras",
+  "theme_es": "Decisiones",
+  "grammar_es": "on the one hand, on the other hand, the main advantage, the downside is",
+  "can_do_es": "Comparar ventajas y desventajas de una decisión.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l05",
+      "kind": "grammar",
+      "text_en": "on the one hand, on the other hand, the main advantage, the downside is",
+      "meaning_es": "Comparar ventajas y desventajas de una decisión."
+    },
+    {
+      "id": "it-b1u8-l05-k1",
+      "kind": "chunk",
+      "text_en": "The main advantage is the salary.",
+      "meaning_es": "La principal ventaja es el sueldo."
+    },
+    {
+      "id": "it-b1u8-l05-k2",
+      "kind": "chunk",
+      "text_en": "The downside is that it's far.",
+      "meaning_es": "Lo malo es que está lejos."
+    },
+    {
+      "id": "it-b1u8-l05-k3",
+      "kind": "chunk",
+      "text_en": "On the other hand,",
+      "meaning_es": "Por otro lado,"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Decision analysis. Option A: stay in my current workshop. Option B: a new factory in Germany.",
+        "On the one hand, the factory has better machines. The main advantage is technology.",
+        "On the other hand, I don't speak German. The downside is communication.",
+        "Weighing the factors: technology, eight points. Language, minus six.",
+        "Result: undecided. My spreadsheet has betrayed me."
+      ],
+      "glossary": {
+        "analysis": "análisis",
+        "current": "actual",
+        "weighing": "sopesando",
+        "factors": "factores",
+        "betrayed": "traicionado"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l05-ex02",
+      "type": "listen",
+      "say": "On the other hand, I don't speak German. The downside is communication.",
+      "question_es": "¿Cuál es el contra de la fábrica en Alemania?",
+      "answers": [
+        "Tuerca doesn't speak German"
+      ],
+      "distractors": [
+        "The machines are old",
+        "The salary is low"
+      ],
+      "why_es": "\"The downside is communication\": no habla alemán.",
+      "item_ids": [
+        "gr-b1u8-l05",
+        "it-b1u8-l05-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Lo malo es que está lejos.",
+      "answers": [
+        "The downside is that it's far",
+        "The downside is it's far"
+      ],
+      "distractors": [
+        "down",
+        "side",
+        "distance"
+      ],
+      "item_ids": [
+        "gr-b1u8-l05",
+        "it-b1u8-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "On the one hand, it's cheap. On the ___ hand, it's very small.",
+      "answers": [
+        "other"
+      ],
+      "distractors": [
+        "another",
+        "second"
+      ],
+      "why_es": "La pareja fija: on the one hand… on the other hand.",
+      "item_ids": [
+        "gr-b1u8-l05",
+        "it-b1u8-l05-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l05-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Working from home or at the office? Analyze.",
+          "options": [
+            {
+              "text": "On the one hand, home is comfortable. On the other hand, I feel isolated.",
+              "ok": true,
+              "reply": "Balanced analysis. Approved."
+            },
+            {
+              "text": "In one hand home is comfortable, in other hand isolated.",
+              "ok": false,
+              "reply": "Use: On the one hand..., on the other hand..."
+            }
+          ]
+        },
+        {
+          "say": "Main advantage of the office?",
+          "options": [
+            {
+              "text": "The main advantage is that I learn faster from my colleagues.",
+              "ok": true,
+              "reply": "Learning speed. Valid metric."
+            },
+            {
+              "text": "The main advantage are my colleagues.",
+              "ok": false,
+              "reply": "Subject is \"advantage\": is."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l05",
+        "it-b1u8-l05-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l05-ex06",
+      "type": "dictation",
+      "text": "The main advantage is the salary. The downside is that it's far.",
+      "item_ids": [
+        "it-b1u8-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l05-ex07",
+      "type": "spot_error",
+      "sentence": "The main disadvantage are the long hours.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "The main disadvantage is the long hours.",
+      "why_es": "El sujeto es \"disadvantage\" (singular): is.",
+      "item_ids": [
+        "gr-b1u8-l05"
+      ]
+    },
+    {
+      "id": "b1u8-l05-ex08",
+      "type": "write",
+      "task_es": "Piensa en una decisión que tienes pendiente. Escribe sus pros y contras con las expresiones de la lección.",
+      "must": [
+        "downside"
+      ],
+      "answers": [
+        "I'm thinking of buying a car. On the one hand, I'd save time. On the other hand, it's expensive. The main advantage is freedom. The downside is parking.",
+        "I could study a master's abroad. The main advantage is my career. The downside is that I'd be far from my girlfriend."
+      ],
+      "item_ids": [
+        "gr-b1u8-l05",
+        "it-b1u8-l05-k2"
+      ]
+    }
+  ]
+}

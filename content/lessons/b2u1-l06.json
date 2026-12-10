@@ -1,0 +1,193 @@
+{
+  "id": "b2u1-l06",
+  "unit_id": "b2u1",
+  "position": 6,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Lecturas: personas que cambiaron de rumbo",
+  "theme_es": "Vivir fuera y autoconocimiento",
+  "grammar_es": "leer relatos reales: past perfect, used to, conectores narrativos",
+  "can_do_es": "Entender relatos de personas que cambiaron de vida.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l06",
+      "kind": "grammar",
+      "text_en": "leer relatos reales: past perfect, used to, conectores narrativos",
+      "meaning_es": "Entender relatos de personas que cambiaron de vida."
+    },
+    {
+      "id": "it-b2u1-l06-k1",
+      "kind": "chunk",
+      "text_en": "She gave up a stable career.",
+      "meaning_es": "Dejó una carrera estable."
+    },
+    {
+      "id": "it-b2u1-l06-k2",
+      "kind": "chunk",
+      "text_en": "He took a leap of faith.",
+      "meaning_es": "Se lanzó al vacío con fe."
+    },
+    {
+      "id": "it-b2u1-l06-k3",
+      "kind": "chunk",
+      "text_en": "It paid off in the end.",
+      "meaning_es": "Al final valió la pena."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Three short stories from people I met in Dublin.",
+        "Marta had been a lawyer in Madrid for ten years. She gave up a stable career to become a baker. Now her bakery has a waiting list.",
+        "Kofi had never left Ghana before. He took a leap of faith, studied engineering in Cork, and now designs wind turbines.",
+        "Yuki used to hate public speaking. She joined a theater group to get used to it. It paid off: she now teaches presentations.",
+        "Different people, same pattern: fear first, courage later."
+      ],
+      "glossary": {
+        "lawyer": "abogada",
+        "baker": "panadera",
+        "waiting list": "lista de espera",
+        "wind turbines": "turbinas eólicas",
+        "pattern": "patrón",
+        "courage": "valentía"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l06-ex02",
+      "type": "listen",
+      "say": "Kofi had never left Ghana before. He took a leap of faith.",
+      "question_es": "¿Qué hizo Kofi?",
+      "answers": [
+        "He moved abroad without having left his country before"
+      ],
+      "distractors": [
+        "He became a baker",
+        "He joined a theater group"
+      ],
+      "why_es": "\"Had never left Ghana\" + \"took a leap of faith\": se arriesgó a algo nuevo.",
+      "item_ids": [
+        "gr-b2u1-l06",
+        "it-b2u1-l06-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Al final valió la pena.",
+      "answers": [
+        "It paid off in the end",
+        "It paid off eventually"
+      ],
+      "distractors": [
+        "paid of",
+        "worth",
+        "ending"
+      ],
+      "item_ids": [
+        "gr-b2u1-l06",
+        "it-b2u1-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u1-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "Marta ___ been a lawyer for ten years before she changed careers.",
+      "answers": [
+        "had"
+      ],
+      "distractors": [
+        "has",
+        "was"
+      ],
+      "why_es": "Antes de otro hecho pasado: past perfect.",
+      "item_ids": [
+        "gr-b2u1-l06"
+      ]
+    },
+    {
+      "id": "b2u1-l06-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Which story did you like the most?",
+          "options": [
+            {
+              "text": "Kofi's. He had never left his country, but he took a leap of faith.",
+              "ok": true,
+              "reply": "Me too. Brave and quiet."
+            },
+            {
+              "text": "Kofi's. He never had left his country.",
+              "ok": false,
+              "reply": "Word order: He had never left."
+            }
+          ]
+        },
+        {
+          "say": "Would you ever give up a stable career?",
+          "options": [
+            {
+              "text": "Maybe, if I had a clear plan and some savings first.",
+              "ok": true,
+              "reply": "Smart. Courage plus a spreadsheet."
+            },
+            {
+              "text": "Maybe, if I will have a clear plan.",
+              "ok": false,
+              "reply": "Second conditional: if I had a clear plan."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l06",
+        "it-b2u1-l06-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l06-ex06",
+      "type": "dictation",
+      "text": "She gave up a stable career. It paid off in the end.",
+      "item_ids": [
+        "it-b2u1-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l06-ex07",
+      "type": "spot_error",
+      "sentence": "Yuki had hated public speaking, but she joined a theater group to get used to it.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "Yuki used to hate public speaking, but she joined a theater group to get used to it.",
+      "why_es": "Para un hábito o estado que ya no es así: used to hate.",
+      "item_ids": [
+        "gr-b2u1-l06"
+      ]
+    },
+    {
+      "id": "b2u1-l06-ex08",
+      "type": "write",
+      "task_es": "Cuenta la historia de alguien que conoces que cambió de rumbo: qué hacía antes, qué cambió y cómo le fue.",
+      "must": [
+        "had"
+      ],
+      "answers": [
+        "My uncle used to work in a bank. He had always loved wood, so at forty-five he gave up his job and opened a furniture workshop. It was hard at first, but it paid off in the end.",
+        "A friend of mine had been an accountant for years. She took a leap of faith and moved to Australia to work in tourism. Now she's happier than ever."
+      ],
+      "item_ids": [
+        "gr-b2u1-l06",
+        "it-b2u1-l06-k2"
+      ]
+    }
+  ]
+}

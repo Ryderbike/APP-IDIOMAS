@@ -1,0 +1,192 @@
+{
+  "id": "b1u7-l05",
+  "unit_id": "b1u7",
+  "position": 5,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Apps, cuentas y contraseñas",
+  "theme_es": "Tecnología",
+  "grammar_es": "vocabulario digital: sign up, log in, log out, reset, update; pasiva con have been",
+  "can_do_es": "Entender y explicar problemas comunes con cuentas.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l05",
+      "kind": "grammar",
+      "text_en": "vocabulario digital: sign up, log in, log out, reset, update; pasiva con have been",
+      "meaning_es": "Entender y explicar problemas comunes con cuentas."
+    },
+    {
+      "id": "it-b1u7-l05-k1",
+      "kind": "chunk",
+      "text_en": "I can't log in to my account.",
+      "meaning_es": "No puedo entrar en mi cuenta."
+    },
+    {
+      "id": "it-b1u7-l05-k2",
+      "kind": "chunk",
+      "text_en": "I forgot my password.",
+      "meaning_es": "Olvidé mi contraseña."
+    },
+    {
+      "id": "it-b1u7-l05-k3",
+      "kind": "chunk",
+      "text_en": "Your account has been locked.",
+      "meaning_es": "Tu cuenta ha sido bloqueada."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Bro, technology hates me. I tried to log in to my music app.",
+        "I forgot my password. I tried \"hammock\". Then \"hammock1\". Then \"hammock!\".",
+        "Now the app says: your account has been locked.",
+        "Tuerca says: reset your password, use a password manager, turn on two-step verification.",
+        "I said: what if I just sing the songs myself?"
+      ],
+      "glossary": {
+        "log in": "iniciar sesión",
+        "locked": "bloqueada",
+        "reset": "restablecer",
+        "password manager": "gestor de contraseñas",
+        "two-step verification": "verificación en dos pasos"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l05-ex02",
+      "type": "listen",
+      "say": "Now the app says: your account has been locked.",
+      "question_es": "¿Qué pasó con la cuenta de Kiko?",
+      "answers": [
+        "It was locked"
+      ],
+      "distractors": [
+        "It was deleted",
+        "It was updated"
+      ],
+      "why_es": "\"Has been locked\" = ha sido bloqueada.",
+      "item_ids": [
+        "gr-b1u7-l05",
+        "it-b1u7-l05-k3"
+      ]
+    },
+    {
+      "id": "b1u7-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Olvidé mi contraseña.",
+      "answers": [
+        "I forgot my password",
+        "I've forgotten my password"
+      ],
+      "distractors": [
+        "forget",
+        "passwords",
+        "pass"
+      ],
+      "item_ids": [
+        "gr-b1u7-l05",
+        "it-b1u7-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "I can't log ___ to my email. The password is wrong.",
+      "answers": [
+        "in"
+      ],
+      "distractors": [
+        "on",
+        "at"
+      ],
+      "why_es": "Log in = iniciar sesión.",
+      "item_ids": [
+        "gr-b1u7-l05",
+        "it-b1u7-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l05-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Help. I can't log in to my account.",
+          "options": [
+            {
+              "text": "Did you forget your password? Click \"Forgot password\" to reset it.",
+              "ok": true,
+              "reply": "Clicked. Got an email. Magic."
+            },
+            {
+              "text": "You forgot password? Click \"forgot\" to reset.",
+              "ok": false,
+              "reply": "Full question: Did you forget your password?"
+            }
+          ]
+        },
+        {
+          "say": "Okay, it's working. Now what?",
+          "options": [
+            {
+              "text": "Now turn on two-step verification, so your account is safer.",
+              "ok": true,
+              "reply": "Done. I feel like a hacker. A good one."
+            },
+            {
+              "text": "Now turn up two-step verification.",
+              "ok": false,
+              "reply": "For settings: turn on / turn off."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l05",
+        "it-b1u7-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l05-ex06",
+      "type": "dictation",
+      "text": "I can't log in to my account. I forgot my password.",
+      "item_ids": [
+        "it-b1u7-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l05-ex07",
+      "type": "spot_error",
+      "sentence": "You need to sign on before you can use the app.",
+      "wrong": [
+        4
+      ],
+      "fixed": "You need to sign up before you can use the app.",
+      "why_es": "Para crear una cuenta: sign up.",
+      "item_ids": [
+        "gr-b1u7-l05"
+      ]
+    },
+    {
+      "id": "b1u7-l05-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje a soporte técnico explicando que no puedes entrar en tu cuenta y qué ya intentaste.",
+      "must": [
+        "password"
+      ],
+      "answers": [
+        "Hi, I can't log in to my account. I've tried to reset my password, but I haven't received the email. Can you help me?",
+        "Hello, my account has been locked after too many attempts. I forgot my password. What should I do?"
+      ],
+      "item_ids": [
+        "gr-b1u7-l05",
+        "it-b1u7-l05-k1"
+      ]
+    }
+  ]
+}

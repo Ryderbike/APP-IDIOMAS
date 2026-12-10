@@ -1,0 +1,207 @@
+{
+  "id": "b2u7-l07",
+  "unit_id": "b2u7",
+  "position": 7,
+  "cefr": "B2",
+  "character": "kiko",
+  "title_es": "Debate: Kiko contra Tuerca",
+  "theme_es": "Tecnología",
+  "grammar_es": "debatir: I'd argue that, That's true to some extent, I take your point, but",
+  "can_do_es": "Defender una opinión y responder a contraargumentos.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l07",
+      "kind": "grammar",
+      "text_en": "debatir: I'd argue that, That's true to some extent, I take your point, but",
+      "meaning_es": "Defender una opinión y responder a contraargumentos."
+    },
+    {
+      "id": "it-b2u7-l07-k1",
+      "kind": "chunk",
+      "text_en": "I'd argue that...",
+      "meaning_es": "Yo diría que..."
+    },
+    {
+      "id": "it-b2u7-l07-k2",
+      "kind": "chunk",
+      "text_en": "That's true to some extent.",
+      "meaning_es": "Eso es cierto hasta cierto punto."
+    },
+    {
+      "id": "it-b2u7-l07-k3",
+      "kind": "chunk",
+      "text_en": "I take your point, but...",
+      "meaning_es": "Acepto tu argumento, pero..."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Live debate at the lab. Topic: will AI make us lazy?",
+        "Kiko says: yes, and that's great. More time for hammocks.",
+        "Tuerca says: no. It will make us more productive. Productivity is happiness.",
+        "Chispa is the moderator. She brought a bell.",
+        "You will join. Pick a side, but listen to the other one. That's the B2 skill."
+      ],
+      "glossary": {
+        "debate": "debate",
+        "lazy": "flojos",
+        "productive": "productivos",
+        "moderator": "moderadora",
+        "bell": "campana"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l07-ex02",
+      "type": "listen",
+      "say": "Pick a side, but listen to the other one. That's the B2 skill.",
+      "question_es": "¿Qué habilidad B2 menciona Kiko?",
+      "answers": [
+        "Defending your side while listening to the other"
+      ],
+      "distractors": [
+        "Speaking faster than others",
+        "Never changing your opinion"
+      ],
+      "why_es": "Opinar escuchando al otro.",
+      "item_ids": [
+        "gr-b2u7-l07"
+      ]
+    },
+    {
+      "id": "b2u7-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Acepto tu argumento, pero no estoy de acuerdo.",
+      "answers": [
+        "I take your point but I don't agree",
+        "I take your point but I disagree"
+      ],
+      "distractors": [
+        "took",
+        "points",
+        "agreeing"
+      ],
+      "item_ids": [
+        "gr-b2u7-l07",
+        "it-b2u7-l07-k3"
+      ]
+    },
+    {
+      "id": "b2u7-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "That's true to some ___, but it's not the whole story.",
+      "answers": [
+        "extent"
+      ],
+      "distractors": [
+        "point",
+        "part"
+      ],
+      "why_es": "\"To some extent\" = hasta cierto punto.",
+      "item_ids": [
+        "gr-b2u7-l07",
+        "it-b2u7-l07-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l07-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "AI will make us lazy, and I'm happy about it. Agree?",
+          "options": [
+            {
+              "text": "That's true to some extent, but I'd argue that it depends on how we use it.",
+              "ok": true,
+              "reply": "Ugh, nuance. Tuerca is smiling."
+            },
+            {
+              "text": "That's true at some extent, but I'd argue depends how we use.",
+              "ok": false,
+              "reply": "Try: That's true to some extent... it depends on how we use it."
+            }
+          ]
+        },
+        {
+          "say": "But if AI writes my emails, I can nap more. Win!",
+          "options": [
+            {
+              "text": "I take your point, but if we stop practicing, we might lose important skills.",
+              "ok": true,
+              "reply": "Hmm. My napping skill is safe though."
+            },
+            {
+              "text": "I take your point but if we stop practice we might lose skills.",
+              "ok": false,
+              "reply": "Stop + -ing: stop practicing."
+            }
+          ]
+        },
+        {
+          "say": "Okay, final position?",
+          "options": [
+            {
+              "text": "On balance, AI is a game changer, as long as we stay curious and keep thinking for ourselves.",
+              "ok": true,
+              "reply": "Chispa rings the bell. Point to you."
+            },
+            {
+              "text": "On balance AI is game changer as long we stay curious.",
+              "ok": false,
+              "reply": "Add the small words: a game changer, as long as."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l07",
+        "it-b2u7-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l07-ex06",
+      "type": "dictation",
+      "text": "I'd argue that it depends. That's true to some extent.",
+      "item_ids": [
+        "it-b2u7-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l07-ex07",
+      "type": "spot_error",
+      "sentence": "I'd argued that technology makes us more connected.",
+      "wrong": [
+        1
+      ],
+      "fixed": "I'd argue that technology makes us more connected.",
+      "why_es": "I'd = I would + verbo base: argue.",
+      "item_ids": [
+        "gr-b2u7-l07",
+        "it-b2u7-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe tu postura sobre \"¿La IA nos hará más flojos?\" con un argumento, una concesión y una conclusión.",
+      "must": [
+        "I'd argue"
+      ],
+      "answers": [
+        "I'd argue that AI won't make us lazy if we use it as a tool. It's true to some extent that people might stop writing on their own. On balance, it depends on education.",
+        "I take the point that AI saves time. However, I'd argue that it can make us less creative. On balance, I'm on the fence."
+      ],
+      "item_ids": [
+        "gr-b2u7-l07",
+        "it-b2u7-l07-k1"
+      ]
+    }
+  ]
+}

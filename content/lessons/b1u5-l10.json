@@ -1,0 +1,221 @@
+{
+  "id": "b1u5-l10",
+  "unit_id": "b1u5",
+  "position": 10,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Misión: organiza el fin de semana",
+  "theme_es": "Planes y pareja",
+  "grammar_es": "planes por chat: futuros, phrasal verbs, proponer y cambiar",
+  "can_do_es": "Organizar un fin de semana por chat con varias personas.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l10",
+      "kind": "grammar",
+      "text_en": "planes por chat: futuros, phrasal verbs, proponer y cambiar",
+      "meaning_es": "Organizar un fin de semana por chat con varias personas."
+    },
+    {
+      "id": "it-b1u5-l10-k1",
+      "kind": "chunk",
+      "text_en": "I've got an idea.",
+      "meaning_es": "Tengo una idea."
+    },
+    {
+      "id": "it-b1u5-l10-k2",
+      "kind": "chunk",
+      "text_en": "Are you free on Saturday?",
+      "meaning_es": "¿Estás libre el sábado?"
+    },
+    {
+      "id": "it-b1u5-l10-k3",
+      "kind": "chunk",
+      "text_en": "It's a plan!",
+      "meaning_es": "¡Hecho, es un plan!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Mission: organize a weekend by chat. Three people, one plan, zero drama.",
+        "You, your girlfriend, and me. Yes, I'm coming. Obviously.",
+        "Rules: propose, accept, change once, and confirm.",
+        "Use your futures and your phrasal verbs.",
+        "If it rains, we stay in. If not, we hang out at the lake."
+      ],
+      "glossary": {
+        "drama": "drama",
+        "obviously": "obviamente",
+        "confirm": "confirmar",
+        "stay in": "quedarse en casa",
+        "lake": "lago"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l10-ex02",
+      "type": "listen",
+      "say": "If it rains, we stay in. If not, we hang out at the lake.",
+      "question_es": "¿Qué harán si no llueve?",
+      "answers": [
+        "Hang out at the lake"
+      ],
+      "distractors": [
+        "Stay at home",
+        "Go to the cinema"
+      ],
+      "why_es": "\"If not, we hang out at the lake.\"",
+      "item_ids": [
+        "gr-b1u5-l10"
+      ]
+    },
+    {
+      "id": "b1u5-l10-ex03",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Group chat open. What's the plan, boss?",
+          "options": [
+            {
+              "text": "I've got an idea. Are you free on Saturday? Let's go to the lake.",
+              "ok": true,
+              "reply": "Lake! My hammock fits in the car."
+            },
+            {
+              "text": "I have idea. You are free Saturday?",
+              "ok": false,
+              "reply": "Try: I've got an idea. Are you free on Saturday?"
+            }
+          ]
+        },
+        {
+          "say": "Your girlfriend says: \"I can't in the morning, I have yoga.\"",
+          "options": [
+            {
+              "text": "No problem. Let's push it back to the afternoon.",
+              "ok": true,
+              "reply": "Afternoon lake. Even better light."
+            },
+            {
+              "text": "No problem. Let's put it to afternoon.",
+              "ok": false,
+              "reply": "Use: Let's push it back to the afternoon."
+            }
+          ]
+        },
+        {
+          "say": "Weather app says it's going to rain on Saturday. Now what?",
+          "options": [
+            {
+              "text": "Okay, let's go on Sunday instead. Does that work for everyone?",
+              "ok": true,
+              "reply": "Sunday works. Kiko approves."
+            },
+            {
+              "text": "Okay, we will go Sunday instead, works for everyone?",
+              "ok": false,
+              "reply": "Try: let's go on Sunday instead. Does that work for everyone?"
+            }
+          ]
+        },
+        {
+          "say": "Sunday, two o'clock, at the lake. Confirm?",
+          "options": [
+            {
+              "text": "It's a plan! I'll bring the snacks.",
+              "ok": true,
+              "reply": "Legend. See you there."
+            },
+            {
+              "text": "Is a plan! I bring the snacks.",
+              "ok": false,
+              "reply": "Say: It's a plan! I'll bring the snacks."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l10",
+        "it-b1u5-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "¿Estás libre el sábado?",
+      "answers": [
+        "Are you free on Saturday"
+      ],
+      "distractors": [
+        "in",
+        "freedom",
+        "you're"
+      ],
+      "item_ids": [
+        "gr-b1u5-l10",
+        "it-b1u5-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "If it rains, we'll ___ in and watch movies.",
+      "answers": [
+        "stay"
+      ],
+      "distractors": [
+        "staying",
+        "to stay"
+      ],
+      "why_es": "Stay in = quedarse en casa.",
+      "item_ids": [
+        "gr-b1u5-l10"
+      ]
+    },
+    {
+      "id": "b1u5-l10-ex06",
+      "type": "dictation",
+      "text": "I've got an idea. Are you free on Saturday?",
+      "item_ids": [
+        "it-b1u5-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l10-ex07",
+      "type": "spot_error",
+      "sentence": "The forecast says it will raining tomorrow.",
+      "wrong": [
+        4,
+        5
+      ],
+      "fixed": "The forecast says it's going to rain tomorrow.",
+      "why_es": "Predicción con evidencia (el pronóstico): it's going to rain.",
+      "item_ids": [
+        "gr-b1u5-l10",
+        "it-b1u5-l10-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe el chat completo (5 o 6 mensajes) para organizar un fin de semana con tu pareja y un amigo. Incluye un cambio de plan.",
+      "must": [
+        "I'll"
+      ],
+      "answers": [
+        "Me: Are you free on Saturday? Let's go to the lake. Ana: I'd love to, but I have yoga in the morning. Me: No problem, let's push it back to the afternoon. Kiko: It's going to rain on Saturday. Me: Okay, let's go on Sunday instead. I'll bring snacks. Ana: It's a plan!",
+        "Me: I've got an idea, picnic on Saturday? Sofi: Count me in! Leo: I can't on Saturday, can we put it off until Sunday? Me: Sure, Sunday at noon. I'll sort out the food. Sofi: It's a plan!"
+      ],
+      "item_ids": [
+        "gr-b1u5-l10",
+        "it-b1u5-l10-k1"
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@ export function aiRoutes(r: Router) {
     const body = await readJson(c.req);
     const req = {
       task_es: str(body.task_es, 'la consigna', { max: 400 }),
-      text: str(body.text, 'tu frase', { max: 800 }),
+      text: str(body.text, 'tu frase', { max: 2000 }),
       expected: strList(body.expected, 5),
       must: strList(body.must, 5),
       depth: oneOf(body.depth ?? 'short', 'el tipo de revisión', ['short', 'deep'] as const),

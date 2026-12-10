@@ -1,0 +1,193 @@
+{
+  "id": "b1u5-l06",
+  "unit_id": "b1u5",
+  "position": 6,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Mensajes cortos: abreviaturas y tono",
+  "theme_es": "Planes y slang",
+  "grammar_es": "abreviaturas de chat (btw, lmk, omw, tbh) y cómo suena el tono",
+  "can_do_es": "Entender y escribir mensajes cortos sin sonar seco.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l06",
+      "kind": "grammar",
+      "text_en": "abreviaturas de chat (btw, lmk, omw, tbh) y cómo suena el tono",
+      "meaning_es": "Entender y escribir mensajes cortos sin sonar seco."
+    },
+    {
+      "id": "it-b1u5-l06-k1",
+      "kind": "chunk",
+      "text_en": "I'm on my way.",
+      "meaning_es": "Voy en camino."
+    },
+    {
+      "id": "it-b1u5-l06-k2",
+      "kind": "chunk",
+      "text_en": "Let me know if you can make it.",
+      "meaning_es": "Avísame si puedes venir."
+    },
+    {
+      "id": "it-b1u5-l06-k3",
+      "kind": "chunk",
+      "text_en": "To be honest, I'd rather stay in.",
+      "meaning_es": "Para ser honesto, prefiero quedarme en casa."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Texting is a language inside the language.",
+        "OMW means on my way. I write it from the hammock. Liar.",
+        "LMK means let me know. BTW means by the way. TBH means to be honest.",
+        "And tone matters. \"Ok.\" with a period sounds angry. \"Ok!\" sounds happy.",
+        "One dot can end a friendship. Be careful out there."
+      ],
+      "glossary": {
+        "texting": "mandar mensajes",
+        "liar": "mentiroso",
+        "tone": "tono",
+        "period": "punto",
+        "dot": "punto"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l06-ex02",
+      "type": "listen",
+      "say": "One dot can end a friendship.",
+      "question_es": "¿Por qué cuidado con \"Ok.\" con punto?",
+      "answers": [
+        "It can sound angry or cold"
+      ],
+      "distractors": [
+        "It means \"on my way\"",
+        "It's a spelling mistake"
+      ],
+      "why_es": "En chat, un \"Ok.\" seco puede sonar a enojo.",
+      "item_ids": [
+        "gr-b1u5-l06"
+      ]
+    },
+    {
+      "id": "b1u5-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Avísame si puedes venir.",
+      "answers": [
+        "Let me know if you can make it",
+        "Let me know if you can come"
+      ],
+      "distractors": [
+        "made",
+        "knowing",
+        "when"
+      ],
+      "item_ids": [
+        "gr-b1u5-l06",
+        "it-b1u5-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "BTW means \"by the ___\".",
+      "answers": [
+        "way"
+      ],
+      "distractors": [
+        "we",
+        "word"
+      ],
+      "why_es": "BTW = by the way, \"por cierto\".",
+      "item_ids": [
+        "gr-b1u5-l06",
+        "it-b1u5-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l06-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Where are you?? The movie starts in ten minutes!",
+          "options": [
+            {
+              "text": "Omw! Five minutes, I promise.",
+              "ok": true,
+              "reply": "Running? I hope you're running."
+            },
+            {
+              "text": "I am in my way.",
+              "ok": false,
+              "reply": "The phrase is \"on my way\", or just \"omw\"."
+            }
+          ]
+        },
+        {
+          "say": "Are you coming to the party on Saturday?",
+          "options": [
+            {
+              "text": "Tbh I'd rather stay in this weekend. Next time for sure!",
+              "ok": true,
+              "reply": "Honest and friendly. Respect."
+            },
+            {
+              "text": "Tbh I rather stay in.",
+              "ok": false,
+              "reply": "Don't forget \"would\": I'd rather stay in."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l06",
+        "it-b1u5-l06-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l06-ex06",
+      "type": "dictation",
+      "text": "I'm on my way. Let me know if you can make it.",
+      "item_ids": [
+        "it-b1u5-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l06-ex07",
+      "type": "spot_error",
+      "sentence": "I'd rather to stay home tonight, I'm tired.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I'd rather stay home tonight, I'm tired.",
+      "why_es": "Después de I'd rather va el verbo sin to.",
+      "item_ids": [
+        "gr-b1u5-l06",
+        "it-b1u5-l06-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe tres mensajes cortos de chat a amigos: uno con omw, uno con lmk y uno con tbh.",
+      "must": [
+        "lmk",
+        "omw"
+      ],
+      "answers": [
+        "Omw, there in ten! Lmk if you need anything from the shop. Tbh I'm a bit tired, but I'm coming.",
+        "Party at Ana's on Friday, lmk if you're in. Omw to the station now. Tbh the last movie was boring."
+      ],
+      "item_ids": [
+        "gr-b1u5-l06",
+        "it-b1u5-l06-k1"
+      ]
+    }
+  ]
+}

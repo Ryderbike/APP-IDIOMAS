@@ -1,0 +1,191 @@
+{
+  "id": "b1u4-l06",
+  "unit_id": "b1u4",
+  "position": 6,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Lo que he hecho esta semana",
+  "theme_es": "Ingeniería",
+  "grammar_es": "present perfect con for y since; this week, so far",
+  "can_do_es": "Hablar de lo que llevas hecho y desde cuándo.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l06",
+      "kind": "grammar",
+      "text_en": "present perfect con for y since; this week, so far",
+      "meaning_es": "Hablar de lo que llevas hecho y desde cuándo."
+    },
+    {
+      "id": "it-b1u4-l06-k1",
+      "kind": "chunk",
+      "text_en": "I've been here since Monday.",
+      "meaning_es": "Estoy aquí desde el lunes."
+    },
+    {
+      "id": "it-b1u4-l06-k2",
+      "kind": "chunk",
+      "text_en": "I've known her for ten years.",
+      "meaning_es": "La conozco desde hace diez años."
+    },
+    {
+      "id": "it-b1u4-l06-k3",
+      "kind": "chunk",
+      "text_en": "So far, so good.",
+      "meaning_es": "Hasta ahora, todo bien."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Weekly summary. I have been in the workshop since Monday at six.",
+        "I have known this prototype for three months. We are not friends.",
+        "This week I have fixed four bugs and created two new ones. Normal ratio.",
+        "Chispa has visited twice. She has brought cake once.",
+        "So far, so good."
+      ],
+      "glossary": {
+        "weekly": "semanal",
+        "since": "desde",
+        "for": "durante, desde hace",
+        "ratio": "proporción",
+        "so far": "hasta ahora"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l06-ex02",
+      "type": "listen",
+      "say": "I have known this prototype for three months. We are not friends.",
+      "question_es": "¿Desde hace cuánto conoce Tuerca el prototipo?",
+      "answers": [
+        "Three months"
+      ],
+      "distractors": [
+        "Since Monday",
+        "Two weeks"
+      ],
+      "why_es": "\"For three months\" = desde hace tres meses.",
+      "item_ids": [
+        "gr-b1u4-l06"
+      ]
+    },
+    {
+      "id": "b1u4-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "La conozco desde hace diez años.",
+      "answers": [
+        "I've known her for ten years",
+        "I have known her for ten years"
+      ],
+      "distractors": [
+        "since",
+        "know",
+        "during"
+      ],
+      "item_ids": [
+        "gr-b1u4-l06",
+        "it-b1u4-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "I've lived in this city ___ 2019.",
+      "answers": [
+        "since"
+      ],
+      "distractors": [
+        "for",
+        "from"
+      ],
+      "why_es": "Con un punto en el tiempo (2019) va since.",
+      "item_ids": [
+        "gr-b1u4-l06"
+      ]
+    },
+    {
+      "id": "b1u4-l06-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "How long have you worked at your current job?",
+          "options": [
+            {
+              "text": "I've worked there for two years.",
+              "ok": true,
+              "reply": "Stable. I like stability."
+            },
+            {
+              "text": "I work there since two years.",
+              "ok": false,
+              "reply": "Correction: I've worked there for two years."
+            }
+          ]
+        },
+        {
+          "say": "What have you done this week?",
+          "options": [
+            {
+              "text": "I've finished a report and I've had three meetings. So far, so good.",
+              "ok": true,
+              "reply": "Three meetings. My condolences."
+            },
+            {
+              "text": "I finished a report this week and I had three meetings.",
+              "ok": false,
+              "reply": "The week isn't over: I've finished, I've had."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l06",
+        "it-b1u4-l06-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l06-ex06",
+      "type": "dictation",
+      "text": "I've been here since Monday. So far, so good.",
+      "item_ids": [
+        "it-b1u4-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l06-ex07",
+      "type": "spot_error",
+      "sentence": "I know my best friend since we were six.",
+      "wrong": [
+        1
+      ],
+      "fixed": "I've known my best friend since we were six.",
+      "why_es": "Desde un momento hasta hoy: present perfect, I've known.",
+      "item_ids": [
+        "gr-b1u4-l06"
+      ]
+    },
+    {
+      "id": "b1u4-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe tres frases sobre ti con for y since (trabajo, ciudad, una amistad o un hábito).",
+      "must": [
+        "for",
+        "since"
+      ],
+      "answers": [
+        "I've lived in Valparaíso since 2018. I've worked as a developer for five years. I've known my girlfriend for two years.",
+        "I've studied English since January, and I've played guitar for ten years."
+      ],
+      "item_ids": [
+        "gr-b1u4-l06",
+        "it-b1u4-l06-k2"
+      ]
+    }
+  ]
+}

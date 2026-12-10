@@ -1,0 +1,220 @@
+{
+  "id": "b1u4-l10",
+  "unit_id": "b1u4",
+  "position": 10,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Misión: tu primer standup",
+  "theme_es": "Ingeniería",
+  "grammar_es": "standup: yesterday, today, blockers",
+  "can_do_es": "Dar tu estado en una reunión diaria de equipo.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l10",
+      "kind": "grammar",
+      "text_en": "standup: yesterday, today, blockers",
+      "meaning_es": "Dar tu estado en una reunión diaria de equipo."
+    },
+    {
+      "id": "it-b1u4-l10-k1",
+      "kind": "chunk",
+      "text_en": "Yesterday I worked on the API.",
+      "meaning_es": "Ayer trabajé en la API."
+    },
+    {
+      "id": "it-b1u4-l10-k2",
+      "kind": "chunk",
+      "text_en": "Today I'm going to finish the tests.",
+      "meaning_es": "Hoy voy a terminar las pruebas."
+    },
+    {
+      "id": "it-b1u4-l10-k3",
+      "kind": "chunk",
+      "text_en": "No blockers on my side.",
+      "meaning_es": "Por mi parte, sin bloqueos."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Mission: the daily standup. Fifteen minutes. Everyone stands.",
+        "Each person answers three questions.",
+        "What did you do yesterday? What are you doing today? Is anything blocking you?",
+        "Kiko does his standup lying down. I have filed a complaint.",
+        "You are next. Keep it under one minute."
+      ],
+      "glossary": {
+        "standup": "reunión diaria de pie",
+        "stands": "está de pie",
+        "lying down": "acostado",
+        "filed a complaint": "presenté una queja"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l10-ex02",
+      "type": "listen",
+      "say": "Kiko does his standup lying down. I have filed a complaint.",
+      "question_es": "¿Qué hace Kiko en el standup?",
+      "answers": [
+        "He lies down"
+      ],
+      "distractors": [
+        "He stands up",
+        "He doesn't come"
+      ],
+      "why_es": "\"Lying down\" = acostado. Tuerca no lo aprueba.",
+      "item_ids": [
+        "gr-b1u4-l10"
+      ]
+    },
+    {
+      "id": "b1u4-l10-ex03",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Good morning. Your turn. What did you do yesterday?",
+          "options": [
+            {
+              "text": "Yesterday I worked on the login page and fixed two bugs.",
+              "ok": true,
+              "reply": "Two bugs. Satisfactory."
+            },
+            {
+              "text": "Yesterday I have worked on the login page.",
+              "ok": false,
+              "reply": "Yesterday is finished time: I worked."
+            }
+          ]
+        },
+        {
+          "say": "What are you doing today?",
+          "options": [
+            {
+              "text": "Today I'm going to finish the tests and update the docs.",
+              "ok": true,
+              "reply": "Clear plan. Approved."
+            },
+            {
+              "text": "Today I finish tests and I update docs.",
+              "ok": false,
+              "reply": "For plans: Today I'm going to finish..."
+            }
+          ]
+        },
+        {
+          "say": "Any blockers?",
+          "options": [
+            {
+              "text": "No blockers on my side, but I need the new designs by Thursday.",
+              "ok": true,
+              "reply": "Noted. Designs by Thursday."
+            },
+            {
+              "text": "No blocks from my side.",
+              "ok": false,
+              "reply": "The usual phrase: No blockers on my side."
+            }
+          ]
+        },
+        {
+          "say": "Anything else for the team?",
+          "options": [
+            {
+              "text": "Yes. I've just pushed a fix for the search bar.",
+              "ok": true,
+              "reply": "Excellent timing. Meeting closed. Kiko, wake up."
+            },
+            {
+              "text": "Yes. I just have pushed a fix.",
+              "ok": false,
+              "reply": "Word order: I've just pushed a fix."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l10",
+        "it-b1u4-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Por mi parte, sin bloqueos.",
+      "answers": [
+        "No blockers on my side"
+      ],
+      "distractors": [
+        "block",
+        "for",
+        "from"
+      ],
+      "item_ids": [
+        "gr-b1u4-l10",
+        "it-b1u4-l10-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "Since Monday, we ___ three new features.",
+      "answers": [
+        "have released"
+      ],
+      "distractors": [
+        "released last month",
+        "are releasing"
+      ],
+      "why_es": "Desde el lunes hasta hoy: present perfect.",
+      "item_ids": [
+        "gr-b1u4-l10"
+      ]
+    },
+    {
+      "id": "b1u4-l10-ex06",
+      "type": "dictation",
+      "text": "Yesterday I worked on the API. Today I'm going to finish the tests.",
+      "item_ids": [
+        "it-b1u4-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l10-ex07",
+      "type": "spot_error",
+      "sentence": "Today I finish the report and then I'm going to call the client.",
+      "wrong": [
+        2
+      ],
+      "fixed": "Today I'm going to finish the report and then I'm going to call the client.",
+      "why_es": "Para planes de hoy: I'm going to finish.",
+      "item_ids": [
+        "gr-b1u4-l10",
+        "it-b1u4-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe tu standup completo: qué hiciste ayer, qué harás hoy y si tienes algún bloqueo.",
+      "must": [
+        "Yesterday",
+        "Today"
+      ],
+      "answers": [
+        "Yesterday I reviewed the budget and had a call with the bank. Today I'm going to prepare the monthly report. No blockers on my side.",
+        "Yesterday I fixed the payment bug. Today I'm going to write tests for it. I'm blocked by the server access, I've asked IT for help."
+      ],
+      "item_ids": [
+        "gr-b1u4-l10",
+        "it-b1u4-l10-k3"
+      ]
+    }
+  ]
+}

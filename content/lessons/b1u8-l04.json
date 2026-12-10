@@ -1,0 +1,192 @@
+{
+  "id": "b1u8-l04",
+  "unit_id": "b1u8",
+  "position": 4,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Enjoy doing o decide to do",
+  "theme_es": "Planes y vida",
+  "grammar_es": "gerundio vs infinitivo: enjoy, avoid, mind, keep + -ing; decide, plan, want, hope + to",
+  "can_do_es": "Elegir -ing o to después de cada verbo.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l04",
+      "kind": "grammar",
+      "text_en": "gerundio vs infinitivo: enjoy, avoid, mind, keep + -ing; decide, plan, want, hope + to",
+      "meaning_es": "Elegir -ing o to después de cada verbo."
+    },
+    {
+      "id": "it-b1u8-l04-k1",
+      "kind": "chunk",
+      "text_en": "I enjoy working from home.",
+      "meaning_es": "Disfruto trabajar desde casa."
+    },
+    {
+      "id": "it-b1u8-l04-k2",
+      "kind": "chunk",
+      "text_en": "I've decided to move.",
+      "meaning_es": "He decidido mudarme."
+    },
+    {
+      "id": "it-b1u8-l04-k3",
+      "kind": "chunk",
+      "text_en": "I can't avoid thinking about it.",
+      "meaning_es": "No puedo evitar pensar en ello."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Some verbs like -ing. Some verbs like to. They're picky.",
+        "Enjoy, avoid, mind, keep, finish: they like -ing. I enjoy relaxing. I avoid running.",
+        "Decide, plan, want, hope, need: they like to. I've decided to relax more.",
+        "Tip: -ing verbs often talk about the experience. To verbs look at the future.",
+        "Don't stress. Just keep practicing. See? Keep plus -ing."
+      ],
+      "glossary": {
+        "picky": "quisquillosos",
+        "avoid": "evitar",
+        "mind": "importar",
+        "experience": "experiencia",
+        "keep": "seguir"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l04-ex02",
+      "type": "listen",
+      "say": "Enjoy, avoid, mind, keep, finish: they like -ing.",
+      "question_es": "¿Qué forma va después de \"enjoy\"?",
+      "answers": [
+        "-ing"
+      ],
+      "distractors": [
+        "to + verb",
+        "the base verb"
+      ],
+      "why_es": "Enjoy + -ing: I enjoy relaxing.",
+      "item_ids": [
+        "gr-b1u8-l04"
+      ]
+    },
+    {
+      "id": "b1u8-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "He decidido mudarme.",
+      "answers": [
+        "I've decided to move",
+        "I have decided to move"
+      ],
+      "distractors": [
+        "moving",
+        "decide",
+        "for"
+      ],
+      "item_ids": [
+        "gr-b1u8-l04",
+        "it-b1u8-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "Do you mind ___ the window? It's hot.",
+      "answers": [
+        "opening"
+      ],
+      "distractors": [
+        "to open",
+        "open"
+      ],
+      "why_es": "Mind + -ing.",
+      "item_ids": [
+        "gr-b1u8-l04"
+      ]
+    },
+    {
+      "id": "b1u8-l04-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "What do you enjoy doing on Sundays?",
+          "options": [
+            {
+              "text": "I enjoy cooking and watching old movies.",
+              "ok": true,
+              "reply": "Cooking and movies. Perfect Sunday combo."
+            },
+            {
+              "text": "I enjoy to cook and to watch movies.",
+              "ok": false,
+              "reply": "Enjoy takes -ing: I enjoy cooking."
+            }
+          ]
+        },
+        {
+          "say": "Any big decision this year?",
+          "options": [
+            {
+              "text": "I've decided to study for an English certificate.",
+              "ok": true,
+              "reply": "Respect. I've decided to nap. Smaller goal."
+            },
+            {
+              "text": "I've decided studying for a certificate.",
+              "ok": false,
+              "reply": "Decide takes to: I've decided to study."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l04",
+        "it-b1u8-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l04-ex06",
+      "type": "dictation",
+      "text": "I enjoy working from home. I've decided to move.",
+      "item_ids": [
+        "it-b1u8-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l04-ex07",
+      "type": "spot_error",
+      "sentence": "I'm hoping visiting you next summer.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I'm hoping to visit you next summer.",
+      "why_es": "Hope va con to: hoping to visit.",
+      "item_ids": [
+        "gr-b1u8-l04"
+      ]
+    },
+    {
+      "id": "b1u8-l04-ex08",
+      "type": "write",
+      "task_es": "Escribe 4 frases sobre ti: algo que disfrutas, algo que evitas, algo que decidiste y algo que esperas hacer.",
+      "must": [
+        "enjoy",
+        "decided to"
+      ],
+      "answers": [
+        "I enjoy hiking in the mountains. I avoid eating late. I've decided to change jobs this year. I hope to live by the sea one day.",
+        "I enjoy reading on the bus. I avoid checking emails at night. I decided to learn English seriously. I hope to work abroad."
+      ],
+      "item_ids": [
+        "gr-b1u8-l04",
+        "it-b1u8-l04-k2",
+        "it-b1u8-l04-k3"
+      ]
+    }
+  ]
+}

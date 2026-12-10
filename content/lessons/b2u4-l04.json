@@ -1,0 +1,188 @@
+{
+  "id": "b2u4-l04",
+  "unit_id": "b2u4",
+  "position": 4,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Acciones, bonos y fondos indexados",
+  "theme_es": "Inversiones",
+  "grammar_es": "vocabulario: stocks, bonds, index funds, shares, returns, fees; it's worth + -ing",
+  "can_do_es": "Explicar las inversiones básicas con tus palabras.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l04",
+      "kind": "grammar",
+      "text_en": "vocabulario: stocks, bonds, index funds, shares, returns, fees; it's worth + -ing",
+      "meaning_es": "Explicar las inversiones básicas con tus palabras."
+    },
+    {
+      "id": "it-b2u4-l04-k1",
+      "kind": "chunk",
+      "text_en": "An index fund tracks the whole market.",
+      "meaning_es": "Un fondo indexado sigue a todo el mercado."
+    },
+    {
+      "id": "it-b2u4-l04-k2",
+      "kind": "chunk",
+      "text_en": "Bonds are generally safer than stocks.",
+      "meaning_es": "Los bonos suelen ser más seguros que las acciones."
+    },
+    {
+      "id": "it-b2u4-l04-k3",
+      "kind": "chunk",
+      "text_en": "Watch out for high fees.",
+      "meaning_es": "Ojo con las comisiones altas."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Chispa gave me a class. Now I give it to you. With taco examples.",
+        "A stock, or share, is a small piece of a company. Like one taco from the whole truck.",
+        "A bond is a loan you give to a company or government. They pay you interest. Safer, but smaller returns.",
+        "An index fund tracks the whole market. You buy a little of everything. The full menu.",
+        "And watch out for high fees. Fees are like a cousin who eats your tacos every day."
+      ],
+      "glossary": {
+        "piece": "pedazo",
+        "returns": "rendimientos",
+        "tracks": "sigue",
+        "full menu": "menú completo",
+        "fees": "comisiones"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l04-ex02",
+      "type": "listen",
+      "say": "An index fund tracks the whole market. You buy a little of everything.",
+      "question_es": "¿Qué es un fondo indexado, según Pastor?",
+      "answers": [
+        "A fund that buys a little of the whole market"
+      ],
+      "distractors": [
+        "A single company",
+        "A loan to the government"
+      ],
+      "why_es": "Sigue a todo el mercado: un poco de todo.",
+      "item_ids": [
+        "gr-b2u4-l04",
+        "it-b2u4-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Ojo con las comisiones altas.",
+      "answers": [
+        "Watch out for high fees"
+      ],
+      "distractors": [
+        "on",
+        "fee",
+        "higher"
+      ],
+      "item_ids": [
+        "gr-b2u4-l04",
+        "it-b2u4-l04-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "A ___ is a loan you give to a company or a government.",
+      "answers": [
+        "bond"
+      ],
+      "distractors": [
+        "stock",
+        "share"
+      ],
+      "why_es": "Bono = préstamo que paga intereses.",
+      "item_ids": [
+        "gr-b2u4-l04"
+      ]
+    },
+    {
+      "id": "b2u4-l04-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Explain stocks to me like I'm your grandma.",
+          "options": [
+            {
+              "text": "A stock is a small piece of a company. If the company grows, your piece is worth more.",
+              "ok": true,
+              "reply": "Grandma understands! She wants to buy shares of the tortilla factory."
+            },
+            {
+              "text": "A stock is small piece of company. If company grows your piece worths more.",
+              "ok": false,
+              "reply": "Use: your piece is worth more."
+            }
+          ]
+        },
+        {
+          "say": "Why do people like index funds?",
+          "options": [
+            {
+              "text": "Because they're cheap, diversified, and you don't have to pick winners.",
+              "ok": true,
+              "reply": "Not picking winners. I like that. Less stress."
+            },
+            {
+              "text": "Because they're cheap and diversify and you don't have pick winners.",
+              "ok": false,
+              "reply": "Try: diversified, and you don't have to pick winners."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l04"
+      ]
+    },
+    {
+      "id": "b2u4-l04-ex06",
+      "type": "dictation",
+      "text": "Bonds are generally safer than stocks. Watch out for high fees.",
+      "item_ids": [
+        "it-b2u4-l04-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l04-ex07",
+      "type": "spot_error",
+      "sentence": "It's worth to compare fees before you invest.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "It's worth comparing fees before you invest.",
+      "why_es": "It's worth + -ing.",
+      "item_ids": [
+        "gr-b2u4-l04"
+      ]
+    },
+    {
+      "id": "b2u4-l04-ex08",
+      "type": "write",
+      "task_es": "Explica a un amigo la diferencia entre acciones, bonos y fondos indexados en 3 frases simples.",
+      "must": [],
+      "answers": [
+        "A stock is a piece of a company, so it can go up or down a lot. A bond is a loan to a company or government, and it pays interest. An index fund buys a little of everything, so it's more diversified.",
+        "Stocks are small parts of companies. Bonds are like loans that pay you back with interest. Index funds track the whole market and usually have low fees."
+      ],
+      "item_ids": [
+        "gr-b2u4-l04",
+        "it-b2u4-l04-k1"
+      ]
+    }
+  ]
+}

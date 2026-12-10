@@ -1,0 +1,204 @@
+{
+  "id": "b2u4-l07",
+  "unit_id": "b2u4",
+  "position": 7,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Chispa y Pastor discuten el riesgo",
+  "theme_es": "Inversiones",
+  "grammar_es": "debatir: I see your point, but; that's a fair point; I'm not convinced; probabilidad y futuro",
+  "can_do_es": "Participar en una discusión sobre riesgo con argumentos.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l07",
+      "kind": "grammar",
+      "text_en": "debatir: I see your point, but; that's a fair point; I'm not convinced; probabilidad y futuro",
+      "meaning_es": "Participar en una discusión sobre riesgo con argumentos."
+    },
+    {
+      "id": "it-b2u4-l07-k1",
+      "kind": "chunk",
+      "text_en": "That's a fair point.",
+      "meaning_es": "Es un punto válido."
+    },
+    {
+      "id": "it-b2u4-l07-k2",
+      "kind": "chunk",
+      "text_en": "I'm not entirely convinced.",
+      "meaning_es": "No estoy del todo convencido."
+    },
+    {
+      "id": "it-b2u4-l07-k3",
+      "kind": "chunk",
+      "text_en": "What's the worst-case scenario?",
+      "meaning_es": "¿Cuál es el peor escenario?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l07-ex01",
+      "type": "story",
+      "lines": [
+        "A friendly argument at the lab. Pastor wants to put everything in one hot tech stock.",
+        "Chispa: what's the worst-case scenario?",
+        "Pastor: it goes down a little.",
+        "Chispa: or it goes down ninety percent. It's happened before.",
+        "Pastor: that's a fair point. But I'm not entirely convinced. Your turn. Help them."
+      ],
+      "glossary": {
+        "friendly": "amistoso",
+        "hot": "de moda",
+        "worst-case scenario": "peor escenario",
+        "ninety percent": "noventa por ciento"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l07-ex02",
+      "type": "listen",
+      "say": "Chispa: or it goes down ninety percent. It's happened before.",
+      "question_es": "¿Qué teme Chispa?",
+      "answers": [
+        "The stock could lose almost all its value"
+      ],
+      "distractors": [
+        "The stock will surge",
+        "Pastor will lose his truck"
+      ],
+      "why_es": "Su peor escenario: perder el 90 %.",
+      "item_ids": [
+        "gr-b2u4-l07"
+      ]
+    },
+    {
+      "id": "b2u4-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "No estoy del todo convencido.",
+      "answers": [
+        "I'm not entirely convinced",
+        "I am not entirely convinced"
+      ],
+      "distractors": [
+        "convincing",
+        "entire",
+        "all"
+      ],
+      "item_ids": [
+        "gr-b2u4-l07",
+        "it-b2u4-l07-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "That's a ___ point. I hadn't thought about fees.",
+      "answers": [
+        "fair"
+      ],
+      "distractors": [
+        "fine",
+        "just"
+      ],
+      "why_es": "\"That's a fair point\" = es un buen punto.",
+      "item_ids": [
+        "gr-b2u4-l07",
+        "it-b2u4-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l07-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "This stock is going to the moon! I'll put all my savings in it.",
+          "options": [
+            {
+              "text": "What's the worst-case scenario if it drops?",
+              "ok": true,
+              "reply": "Hmm. I lose my savings?"
+            },
+            {
+              "text": "What is the worse case scenario?",
+              "ok": false,
+              "reply": "The phrase: the worst-case scenario."
+            }
+          ]
+        },
+        {
+          "say": "But it's a great company!",
+          "options": [
+            {
+              "text": "That's a fair point, but even great companies can fall. You could invest a small part.",
+              "ok": true,
+              "reply": "A small part... okay, maybe ten percent."
+            },
+            {
+              "text": "That's a fair point but great companies can't fall never.",
+              "ok": false,
+              "reply": "No double negative. And they can fall."
+            }
+          ]
+        },
+        {
+          "say": "Okay, ten percent in the stock. And the rest?",
+          "options": [
+            {
+              "text": "The rest in an index fund. The more you diversify, the less you risk.",
+              "ok": true,
+              "reply": "You and Chispa. Same brain. Okay."
+            },
+            {
+              "text": "The rest in an index fund. More you diversify, less you risk.",
+              "ok": false,
+              "reply": "Full structure: the more..., the less..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l07",
+        "it-b2u4-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l07-ex06",
+      "type": "dictation",
+      "text": "That's a fair point. What's the worst-case scenario?",
+      "item_ids": [
+        "it-b2u4-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l07-ex07",
+      "type": "spot_error",
+      "sentence": "I see you point, but I still think it's too risky.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I see your point, but I still think it's too risky.",
+      "why_es": "Posesivo: your point.",
+      "item_ids": [
+        "gr-b2u4-l07"
+      ]
+    },
+    {
+      "id": "b2u4-l07-ex08",
+      "type": "write",
+      "task_es": "Un amigo quiere invertir todos sus ahorros en algo muy arriesgado. Escríbele una respuesta respetuosa con contraargumentos.",
+      "must": [],
+      "answers": [
+        "That's a fair point, the company is growing fast. But what's the worst-case scenario? If it drops, you could lose years of savings. I'm not entirely convinced. Why not invest a small part and keep the rest diversified?",
+        "I see your point, crypto can go up a lot. But it's bound to have big drops too. The more you put in, the more you can lose. Maybe start with ten percent."
+      ],
+      "item_ids": [
+        "gr-b2u4-l07",
+        "it-b2u4-l07-k1",
+        "it-b2u4-l07-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "b2u3-l09",
+  "unit_id": "b2u3",
+  "position": 9,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Constelación 11",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades B2-1 a B2-3",
+  "can_do_es": "Recordar lo de las unidades B2-1 a B2-3 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades B2-1 a B2-3",
+      "meaning_es": "Recordar lo de las unidades B2-1 a B2-3 sin mirar."
+    },
+    {
+      "id": "it-b2u3-l09-k1",
+      "kind": "chunk",
+      "text_en": "Long story short,",
+      "meaning_es": "En resumen,"
+    },
+    {
+      "id": "it-b2u3-l09-k2",
+      "kind": "chunk",
+      "text_en": "I'll keep you posted.",
+      "meaning_es": "Te mantendré al tanto."
+    },
+    {
+      "id": "it-b2u3-l09-k3",
+      "kind": "chunk",
+      "text_en": "That's not what I said.",
+      "meaning_es": "Eso no es lo que dije."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l09-ex01",
+      "type": "listen",
+      "say": "That's not what I said. I said I'd think about it.",
+      "question_es": "¿Qué aclara Lía?",
+      "answers": [
+        "She only said she would think about it"
+      ],
+      "distractors": [
+        "She agreed to everything",
+        "She refused to do it"
+      ],
+      "why_es": "Aclara: solo dijo que lo pensaría.",
+      "item_ids": [
+        "gr-b2u3-l09",
+        "it-b2u3-l09-k3"
+      ]
+    },
+    {
+      "id": "b2u3-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Te mantendré al tanto.",
+      "answers": [
+        "I'll keep you posted",
+        "I will keep you posted"
+      ],
+      "distractors": [
+        "post",
+        "keeping",
+        "on"
+      ],
+      "item_ids": [
+        "gr-b2u3-l09",
+        "it-b2u3-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "She asked me ___ I had ever lived abroad.",
+      "answers": [
+        "if"
+      ],
+      "distractors": [
+        "that",
+        "do"
+      ],
+      "why_es": "Pregunta de sí/no reportada: if.",
+      "item_ids": [
+        "gr-b2u3-l09"
+      ]
+    },
+    {
+      "id": "b2u3-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "I've ___ working here for three years.",
+      "answers": [
+        "been"
+      ],
+      "distractors": [
+        "being",
+        "had"
+      ],
+      "why_es": "Present perfect continuous: have been working.",
+      "item_ids": [
+        "gr-b2u3-l09"
+      ]
+    },
+    {
+      "id": "b2u3-l09-ex05",
+      "type": "spot_error",
+      "sentence": "He denied to take the money.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "He denied taking the money.",
+      "why_es": "Deny + -ing.",
+      "item_ids": [
+        "gr-b2u3-l09"
+      ]
+    },
+    {
+      "id": "b2u3-l09-ex06",
+      "type": "dictation",
+      "text": "Long story short, I'll keep you posted.",
+      "item_ids": [
+        "it-b2u3-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l09-ex07",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Your friend asks: \"So, what did the doctor say?\"",
+          "options": [
+            {
+              "text": "She said it wasn't serious, but she told me to rest. I'll keep you posted.",
+              "ok": true,
+              "reply": "Relief! Thanks for reporting so well."
+            },
+            {
+              "text": "She said it isn't serious and told me rest.",
+              "ok": false,
+              "reply": "Try: She said it wasn't serious, and told me to rest."
+            }
+          ]
+        },
+        {
+          "say": "Someone says: \"You promised to help me move!\" But you didn't.",
+          "options": [
+            {
+              "text": "That's not what I said. I said I'd help if I was free.",
+              "ok": true,
+              "reply": "Clear and calm. Good repair."
+            },
+            {
+              "text": "That's not what I said. I said I help if I am free.",
+              "ok": false,
+              "reply": "Report it back: I said I'd help if I was free."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l09",
+        "it-b2u3-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l09-ex08",
+      "type": "write",
+      "task_es": "Cuenta lo que te dijo alguien importante esta semana y cómo reaccionaste. Usa al menos dos verbos de reporte.",
+      "must": [
+        "suggested"
+      ],
+      "answers": [
+        "My girlfriend said she was stressed about her exams. I suggested studying together on Saturday, and she agreed. I'll keep you posted.",
+        "My manager told me she was happy with my work. She suggested applying for the team leader position. I admitted feeling nervous about it."
+      ],
+      "item_ids": [
+        "gr-b2u3-l09",
+        "it-b2u3-l09-k2"
+      ]
+    }
+  ]
+}

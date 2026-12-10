@@ -1,0 +1,221 @@
+{
+  "id": "b2u2-l10",
+  "unit_id": "b2u2",
+  "position": 10,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Misión: entrevista conductual completa",
+  "theme_es": "Carrera e ingeniería",
+  "grammar_es": "todo lo de la unidad B2-2",
+  "can_do_es": "Superar una entrevista con preguntas conductuales y técnicas.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad B2-2",
+      "meaning_es": "Superar una entrevista con preguntas conductuales y técnicas."
+    },
+    {
+      "id": "it-b2u2-l10-k1",
+      "kind": "chunk",
+      "text_en": "I'd like to walk you through an example.",
+      "meaning_es": "Me gustaría explicarle un ejemplo."
+    },
+    {
+      "id": "it-b2u2-l10-k2",
+      "kind": "chunk",
+      "text_en": "Looking back, I'd do it differently.",
+      "meaning_es": "Mirando atrás, lo haría distinto."
+    },
+    {
+      "id": "it-b2u2-l10-k3",
+      "kind": "chunk",
+      "text_en": "I look forward to hearing from you.",
+      "meaning_es": "Quedo atento a sus noticias."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Final mission. Full interview. The Puente team is hiring, and you're the candidate.",
+        "Tuerca leads. Chispa observes and takes notes with a pen shaped like a test tube.",
+        "Four questions: yourself, an achievement, a failure, and your questions.",
+        "Use STAR. Use numbers. Use \"I\".",
+        "And end like a professional: I look forward to hearing from you."
+      ],
+      "glossary": {
+        "candidate": "candidato",
+        "observes": "observa",
+        "shaped like": "con forma de",
+        "failure": "fracaso"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l10-ex02",
+      "type": "listen",
+      "say": "Four questions: yourself, an achievement, a failure, and your questions.",
+      "question_es": "¿Cuál de estos temas aparece en la entrevista?",
+      "answers": [
+        "A failure"
+      ],
+      "distractors": [
+        "Your salary",
+        "Your favorite food"
+      ],
+      "why_es": "Pregunta difícil incluida: un fracaso.",
+      "item_ids": [
+        "gr-b2u2-l10"
+      ]
+    },
+    {
+      "id": "b2u2-l10-ex03",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Let's begin. Tell me about yourself.",
+          "options": [
+            {
+              "text": "I'm an electrical engineer. I've been working in industrial automation for six years, and I specialize in safety systems.",
+              "ok": true,
+              "reply": "Clear profile. Proceed."
+            },
+            {
+              "text": "I'm electrical engineer and I work in automation since six years.",
+              "ok": false,
+              "reply": "Try: I've been working in automation for six years."
+            }
+          ]
+        },
+        {
+          "say": "Tell me about your biggest achievement.",
+          "options": [
+            {
+              "text": "I'd like to walk you through an example. I led a team that automated a factory line, and as a result, production increased by eighteen percent.",
+              "ok": true,
+              "reply": "STAR plus numbers. Excellent."
+            },
+            {
+              "text": "I'd like to walk through you an example.",
+              "ok": false,
+              "reply": "Order: walk you through an example."
+            }
+          ]
+        },
+        {
+          "say": "Tell me about a time you failed.",
+          "options": [
+            {
+              "text": "I once underestimated a deadline. Looking back, I'd do it differently: now I always add a buffer and share risks early.",
+              "ok": true,
+              "reply": "Failure plus learning. Mature answer."
+            },
+            {
+              "text": "I never fail, I'm a perfectionist.",
+              "ok": false,
+              "reply": "Cliché. Give a real failure and what you learned."
+            }
+          ]
+        },
+        {
+          "say": "Any questions for us?",
+          "options": [
+            {
+              "text": "Yes. How does the team share knowledge? And when can I expect to hear back?",
+              "ok": true,
+              "reply": "Two good questions. Interview complete."
+            },
+            {
+              "text": "No. When is lunch?",
+              "ok": false,
+              "reply": "That's Kiko's question. Ask about the team or the role."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l10",
+        "it-b2u2-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Quedo atento a sus noticias.",
+      "answers": [
+        "I look forward to hearing from you"
+      ],
+      "distractors": [
+        "hear",
+        "forwards",
+        "of"
+      ],
+      "item_ids": [
+        "gr-b2u2-l10",
+        "it-b2u2-l10-k3"
+      ]
+    },
+    {
+      "id": "b2u2-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "Looking back, I ___ asked for help earlier.",
+      "answers": [
+        "would have"
+      ],
+      "distractors": [
+        "will have",
+        "had"
+      ],
+      "why_es": "Reflexión sobre el pasado: would have + participio.",
+      "item_ids": [
+        "gr-b2u2-l10",
+        "it-b2u2-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l10-ex06",
+      "type": "dictation",
+      "text": "I'd like to walk you through an example. I look forward to hearing from you.",
+      "item_ids": [
+        "it-b2u2-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l10-ex07",
+      "type": "spot_error",
+      "sentence": "I look forward to hear from you soon.",
+      "wrong": [
+        4
+      ],
+      "fixed": "I look forward to hearing from you soon.",
+      "why_es": "Look forward to + -ing.",
+      "item_ids": [
+        "gr-b2u2-l10",
+        "it-b2u2-l10-k3"
+      ]
+    },
+    {
+      "id": "b2u2-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe tu respuesta completa a \"Tell me about a time you failed\" con STAR y una reflexión final (looking back).",
+      "must": [
+        "Looking back",
+        "As a result"
+      ],
+      "answers": [
+        "The situation was that I was leading my first project, a website for a school. My task was to deliver it in two months. I didn't ask for help when I was overwhelmed, and we missed the deadline by two weeks. As a result, the client was unhappy. Looking back, I'd do it differently: now I share problems early and ask for support.",
+        "The situation was a sales presentation for a big client. My task was to prepare the numbers. I didn't double-check them, and there was a mistake on one slide. As a result, we lost credibility. Looking back, I'd ask a colleague to review my work. Now I always do."
+      ],
+      "item_ids": [
+        "gr-b2u2-l10",
+        "it-b2u2-l10-k2"
+      ]
+    }
+  ]
+}

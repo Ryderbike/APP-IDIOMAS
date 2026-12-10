@@ -1,0 +1,193 @@
+{
+  "id": "b1u8-l01",
+  "unit_id": "b1u8",
+  "position": 1,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "¿Te quedas o te vas?",
+  "theme_es": "Autoconocimiento y vivir fuera",
+  "grammar_es": "condicional 2 (primer contacto); should",
+  "can_do_es": "Entender un dilema y los consejos de varias personas.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l01",
+      "kind": "grammar",
+      "text_en": "condicional 2 (primer contacto); should",
+      "meaning_es": "Entender un dilema y los consejos de varias personas."
+    },
+    {
+      "id": "it-b1u8-l01-k1",
+      "kind": "chunk",
+      "text_en": "I got a job offer abroad.",
+      "meaning_es": "Me ofrecieron un trabajo en el extranjero."
+    },
+    {
+      "id": "it-b1u8-l01-k2",
+      "kind": "chunk",
+      "text_en": "If I were you, I'd take it.",
+      "meaning_es": "Yo que tú, lo aceptaría."
+    },
+    {
+      "id": "it-b1u8-l01-k3",
+      "kind": "chunk",
+      "text_en": "I can't make up my mind.",
+      "meaning_es": "No logro decidirme."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Big news in the lab. You got a job offer abroad. In Toronto.",
+        "Lía says: if I were you, I'd take it. Moving changed my life.",
+        "Tuerca says: you should compare salary, cost of living and taxes. With a spreadsheet.",
+        "Kiko says: if I moved, I'd miss my hammock. But you don't have a hammock.",
+        "And you? You can't make up your mind. Totally normal. Let's run the experiment."
+      ],
+      "glossary": {
+        "job offer": "oferta de trabajo",
+        "abroad": "en el extranjero",
+        "cost of living": "costo de vida",
+        "taxes": "impuestos",
+        "make up your mind": "decidirse"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l01-ex02",
+      "type": "listen",
+      "say": "Tuerca says: you should compare salary, cost of living and taxes. With a spreadsheet.",
+      "question_es": "¿Qué aconseja Tuerca?",
+      "answers": [
+        "Compare numbers in a spreadsheet"
+      ],
+      "distractors": [
+        "Take the job immediately",
+        "Buy a hammock"
+      ],
+      "why_es": "Tuerca quiere datos: sueldo, costo de vida e impuestos.",
+      "item_ids": [
+        "gr-b1u8-l01"
+      ]
+    },
+    {
+      "id": "b1u8-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "No logro decidirme.",
+      "answers": [
+        "I can't make up my mind"
+      ],
+      "distractors": [
+        "decide",
+        "made",
+        "minds"
+      ],
+      "item_ids": [
+        "gr-b1u8-l01",
+        "it-b1u8-l01-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "If I ___ you, I'd ask for more money.",
+      "answers": [
+        "were"
+      ],
+      "distractors": [
+        "am",
+        "will be"
+      ],
+      "why_es": "Frase fija para aconsejar: If I were you.",
+      "item_ids": [
+        "gr-b1u8-l01",
+        "it-b1u8-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l01-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "So, Toronto! Are you excited?",
+          "options": [
+            {
+              "text": "I'm excited, but I can't make up my mind.",
+              "ok": true,
+              "reply": "Normal. I cried for a week before Dublin."
+            },
+            {
+              "text": "I'm exciting, but I can't make my mind.",
+              "ok": false,
+              "reply": "Two fixes: I'm excited, and make up my mind."
+            }
+          ]
+        },
+        {
+          "say": "What would you miss the most?",
+          "options": [
+            {
+              "text": "If I moved, I'd miss my family and my friends.",
+              "ok": true,
+              "reply": "Yes. But video calls help. And visits."
+            },
+            {
+              "text": "If I move, I would miss my family.",
+              "ok": false,
+              "reply": "Imaginary situation: If I moved, I'd miss..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l01",
+        "it-b1u8-l01-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l01-ex06",
+      "type": "dictation",
+      "text": "I got a job offer abroad. I can't make up my mind.",
+      "item_ids": [
+        "it-b1u8-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l01-ex07",
+      "type": "spot_error",
+      "sentence": "If I would have more money, I'd travel more.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "If I had more money, I'd travel more.",
+      "why_es": "En la parte del if va pasado: If I had.",
+      "item_ids": [
+        "gr-b1u8-l01",
+        "it-b1u8-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l01-ex08",
+      "type": "write",
+      "task_es": "Imagina que te ofrecen un trabajo en otro país. Escribe qué harías y qué extrañarías.",
+      "must": [
+        "If I",
+        "I'd"
+      ],
+      "answers": [
+        "If I got an offer in Canada, I'd take it. I'd miss my family and the food. But I'd learn a lot.",
+        "If I moved to Spain, I'd miss my friends. I'd visit home every year."
+      ],
+      "item_ids": [
+        "gr-b1u8-l01",
+        "it-b1u8-l01-k2"
+      ]
+    }
+  ]
+}

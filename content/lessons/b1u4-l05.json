@@ -1,0 +1,192 @@
+{
+  "id": "b1u4-l05",
+  "unit_id": "b1u4",
+  "position": 5,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Pasos de un proceso",
+  "theme_es": "Ingeniería",
+  "grammar_es": "secuencia: first, next, after that, once, finally; imperativos",
+  "can_do_es": "Explicar un proceso paso a paso.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l05",
+      "kind": "grammar",
+      "text_en": "secuencia: first, next, after that, once, finally; imperativos",
+      "meaning_es": "Explicar un proceso paso a paso."
+    },
+    {
+      "id": "it-b1u4-l05-k1",
+      "kind": "chunk",
+      "text_en": "First, turn off the power.",
+      "meaning_es": "Primero, apaga la corriente."
+    },
+    {
+      "id": "it-b1u4-l05-k2",
+      "kind": "chunk",
+      "text_en": "Once it's dry, remove the tape.",
+      "meaning_es": "Una vez que esté seco, quita la cinta."
+    },
+    {
+      "id": "it-b1u4-l05-k3",
+      "kind": "chunk",
+      "text_en": "After that, test it again.",
+      "meaning_es": "Después de eso, pruébalo de nuevo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Procedure for replacing a fuse. Follow it exactly.",
+        "First, turn off the power. This is not optional.",
+        "Next, open the cover and remove the old fuse.",
+        "After that, insert the new one and close the cover.",
+        "Finally, turn the power on and test it. If it smokes, call me. Calmly."
+      ],
+      "glossary": {
+        "procedure": "procedimiento",
+        "fuse": "fusible",
+        "cover": "tapa",
+        "insert": "insertar",
+        "smokes": "echa humo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l05-ex02",
+      "type": "listen",
+      "say": "First, turn off the power. This is not optional.",
+      "question_es": "¿Qué es lo primero que hay que hacer?",
+      "answers": [
+        "Turn off the power"
+      ],
+      "distractors": [
+        "Remove the old fuse",
+        "Call Tuerca"
+      ],
+      "why_es": "\"First, turn off the power.\" Lo primero, siempre.",
+      "item_ids": [
+        "gr-b1u4-l05",
+        "it-b1u4-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Después de eso, pruébalo de nuevo.",
+      "answers": [
+        "After that test it again",
+        "After that try it again"
+      ],
+      "distractors": [
+        "then",
+        "testing",
+        "before"
+      ],
+      "item_ids": [
+        "gr-b1u4-l05",
+        "it-b1u4-l05-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "___ it's dry, you can paint the second layer.",
+      "answers": [
+        "Once"
+      ],
+      "distractors": [
+        "After that",
+        "First"
+      ],
+      "why_es": "\"Once\" = una vez que. Une dos acciones.",
+      "item_ids": [
+        "gr-b1u4-l05",
+        "it-b1u4-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l05-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Explain how to make coffee with a machine. Step one?",
+          "options": [
+            {
+              "text": "First, fill the tank with water.",
+              "ok": true,
+              "reply": "Correct. Hydration is critical."
+            },
+            {
+              "text": "First, you are filling the tank.",
+              "ok": false,
+              "reply": "Instructions use the imperative: Fill the tank."
+            }
+          ]
+        },
+        {
+          "say": "And then?",
+          "options": [
+            {
+              "text": "Next, add the coffee and press the button. After that, wait a minute.",
+              "ok": true,
+              "reply": "Procedure accepted. Coffee level: optimal."
+            },
+            {
+              "text": "Next, adding coffee and pressing button.",
+              "ok": false,
+              "reply": "Use imperatives: Add the coffee and press the button."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l05"
+      ]
+    },
+    {
+      "id": "b1u4-l05-ex06",
+      "type": "dictation",
+      "text": "First, turn off the power. After that, test it again.",
+      "item_ids": [
+        "it-b1u4-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l05-ex07",
+      "type": "spot_error",
+      "sentence": "Once the glue will be dry, you can use the chair.",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "Once the glue is dry, you can use the chair.",
+      "why_es": "Después de once va presente, no will.",
+      "item_ids": [
+        "gr-b1u4-l05"
+      ]
+    },
+    {
+      "id": "b1u4-l05-ex08",
+      "type": "write",
+      "task_es": "Explica un proceso que conoces bien (cocinar algo, instalar una app, arreglar algo) en 4 pasos.",
+      "must": [
+        "First",
+        "Finally"
+      ],
+      "answers": [
+        "First, download the app. Next, create an account. After that, connect your bank card. Finally, choose a plan.",
+        "First, boil the water. Next, add the pasta and salt. Once it's soft, drain it. Finally, add the sauce."
+      ],
+      "item_ids": [
+        "gr-b1u4-l05"
+      ]
+    }
+  ]
+}

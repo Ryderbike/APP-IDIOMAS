@@ -1,0 +1,190 @@
+{
+  "id": "b1u3-l08",
+  "unit_id": "b1u3",
+  "position": 8,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Cazar el error: una reseña con fallos",
+  "theme_es": "Dinero y compras",
+  "grammar_es": "repaso: cuantificadores, comparativos, contables",
+  "can_do_es": "Corregir una reseña de restaurante.",
+  "experiment_type": "cazar el error",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l08",
+      "kind": "grammar",
+      "text_en": "repaso: cuantificadores, comparativos, contables",
+      "meaning_es": "Corregir una reseña de restaurante."
+    },
+    {
+      "id": "it-b1u3-l08-k1",
+      "kind": "chunk",
+      "text_en": "The service was quick and friendly.",
+      "meaning_es": "El servicio fue rápido y amable."
+    },
+    {
+      "id": "it-b1u3-l08-k2",
+      "kind": "chunk",
+      "text_en": "The portions are generous.",
+      "meaning_es": "Las porciones son generosas."
+    },
+    {
+      "id": "it-b1u3-l08-k3",
+      "kind": "chunk",
+      "text_en": "I'd definitely come back.",
+      "meaning_es": "Sin duda volvería."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l08-ex01",
+      "type": "story",
+      "lines": [
+        "Someone wrote a review of my truck. Five stars. I cried.",
+        "But the review has mistakes, and Chispa can't sleep.",
+        "\"The tacos are more better than in Mexico.\" Too kind, and incorrect.",
+        "\"There is much people on Friday.\" True, but incorrect.",
+        "Help me fix it before I frame it."
+      ],
+      "glossary": {
+        "review": "reseña",
+        "stars": "estrellas",
+        "cried": "lloré",
+        "incorrect": "incorrecto",
+        "frame": "enmarcar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l08-ex02",
+      "type": "listen",
+      "say": "The tacos are more better than in Mexico. Too kind, and incorrect.",
+      "question_es": "¿Qué está mal en la frase?",
+      "answers": [
+        "\"More better\" should be \"better\""
+      ],
+      "distractors": [
+        "\"Tacos\" should be \"taco\"",
+        "\"Than\" should be \"that\""
+      ],
+      "why_es": "Better ya es comparativo; no lleva more.",
+      "item_ids": [
+        "gr-b1u3-l08"
+      ]
+    },
+    {
+      "id": "b1u3-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Sin duda volvería.",
+      "answers": [
+        "I'd definitely come back",
+        "I would definitely come back"
+      ],
+      "distractors": [
+        "will",
+        "coming",
+        "definitive"
+      ],
+      "item_ids": [
+        "gr-b1u3-l08",
+        "it-b1u3-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u3-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "There ___ a lot of people on Friday nights.",
+      "answers": [
+        "are"
+      ],
+      "distractors": [
+        "is",
+        "has"
+      ],
+      "why_es": "People es plural: there are.",
+      "item_ids": [
+        "gr-b1u3-l08"
+      ]
+    },
+    {
+      "id": "b1u3-l08-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "\"There is much people on Friday.\" How do we fix it?",
+          "options": [
+            {
+              "text": "There are a lot of people on Friday.",
+              "ok": true,
+              "reply": "Fixed! I can sleep now."
+            },
+            {
+              "text": "There are much people on Friday.",
+              "ok": false,
+              "reply": "People is countable: a lot of people or many people."
+            }
+          ]
+        },
+        {
+          "say": "\"The portions are generous and the price is the most cheap.\"",
+          "options": [
+            {
+              "text": "It should be \"the cheapest\".",
+              "ok": true,
+              "reply": "Yes. Short adjective, -est."
+            },
+            {
+              "text": "It should be \"the more cheap\".",
+              "ok": false,
+              "reply": "Superlative of cheap: the cheapest."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l08"
+      ]
+    },
+    {
+      "id": "b1u3-l08-ex06",
+      "type": "dictation",
+      "text": "The service was quick and friendly, and the portions are generous.",
+      "item_ids": [
+        "it-b1u3-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l08-ex07",
+      "type": "spot_error",
+      "sentence": "The salsa is spicyer than last time, and I love it.",
+      "wrong": [
+        3
+      ],
+      "fixed": "The salsa is spicier than last time, and I love it.",
+      "why_es": "Spicy termina en y: spicier.",
+      "item_ids": [
+        "gr-b1u3-l08"
+      ]
+    },
+    {
+      "id": "b1u3-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe una reseña corta (3 o 4 frases) de un lugar donde comiste hace poco.",
+      "must": [
+        "was"
+      ],
+      "answers": [
+        "The food was great and the portions are generous. It's cheaper than other places in the area. The service was quick and friendly. I'd definitely come back.",
+        "The coffee was the best in town, but there weren't many tables. I'd come back on a weekday."
+      ],
+      "item_ids": [
+        "gr-b1u3-l08",
+        "it-b1u3-l08-k1",
+        "it-b1u3-l08-k2"
+      ]
+    }
+  ]
+}

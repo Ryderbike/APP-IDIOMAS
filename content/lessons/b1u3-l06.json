@@ -1,0 +1,192 @@
+{
+  "id": "b1u3-l06",
+  "unit_id": "b1u3",
+  "position": 6,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Reclamar sin pelear",
+  "theme_es": "Dinero y compras",
+  "grammar_es": "quejarse con educación: I'm afraid, there seems to be, I was wondering if",
+  "can_do_es": "Reclamar con firmeza y amabilidad.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l06",
+      "kind": "grammar",
+      "text_en": "quejarse con educación: I'm afraid, there seems to be, I was wondering if",
+      "meaning_es": "Reclamar con firmeza y amabilidad."
+    },
+    {
+      "id": "it-b1u3-l06-k1",
+      "kind": "chunk",
+      "text_en": "I'm afraid there's a problem with my order.",
+      "meaning_es": "Me temo que hay un problema con mi pedido."
+    },
+    {
+      "id": "it-b1u3-l06-k2",
+      "kind": "chunk",
+      "text_en": "I think there's been a mistake.",
+      "meaning_es": "Creo que ha habido un error."
+    },
+    {
+      "id": "it-b1u3-l06-k3",
+      "kind": "chunk",
+      "text_en": "Would it be possible to change it?",
+      "meaning_es": "¿Sería posible cambiarlo?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Even the best taco truck makes mistakes. Rarely. Okay, sometimes.",
+        "Yesterday a customer said: \"This is wrong, you are terrible.\"",
+        "Another said: \"I'm afraid there's a problem with my order. Would it be possible to change it?\"",
+        "Guess who got a free dessert.",
+        "Being polite is not weak. It's strategic."
+      ],
+      "glossary": {
+        "rarely": "rara vez",
+        "i'm afraid": "me temo",
+        "free dessert": "postre gratis",
+        "polite": "educado",
+        "strategic": "estratégico"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l06-ex02",
+      "type": "listen",
+      "say": "Guess who got a free dessert.",
+      "question_es": "¿Quién recibió un postre gratis?",
+      "answers": [
+        "The polite customer"
+      ],
+      "distractors": [
+        "The angry customer",
+        "Both customers"
+      ],
+      "why_es": "Pastor premió al cliente educado. Ser amable es estratégico.",
+      "item_ids": [
+        "gr-b1u3-l06"
+      ]
+    },
+    {
+      "id": "b1u3-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Creo que ha habido un error.",
+      "answers": [
+        "I think there's been a mistake",
+        "I think there has been a mistake"
+      ],
+      "distractors": [
+        "was",
+        "mistaken",
+        "error"
+      ],
+      "item_ids": [
+        "gr-b1u3-l06",
+        "it-b1u3-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "I'm ___ there's a problem with my bill.",
+      "answers": [
+        "afraid"
+      ],
+      "distractors": [
+        "scared",
+        "fear"
+      ],
+      "why_es": "\"I'm afraid…\" suaviza una mala noticia o una queja.",
+      "item_ids": [
+        "gr-b1u3-l06",
+        "it-b1u3-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l06-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "You ordered three tacos, but you got two. What do you say?",
+          "options": [
+            {
+              "text": "Excuse me, I'm afraid there's a mistake. I ordered three tacos.",
+              "ok": true,
+              "reply": "Oh no! My apologies, amigo. One more coming."
+            },
+            {
+              "text": "Hey, you are wrong, I want three.",
+              "ok": false,
+              "reply": "Too direct. Try: I'm afraid there's a mistake."
+            }
+          ]
+        },
+        {
+          "say": "Sorry about that! What can I do?",
+          "options": [
+            {
+              "text": "Would it be possible to add some extra salsa?",
+              "ok": true,
+              "reply": "For you, a whole bottle."
+            },
+            {
+              "text": "Is possible add extra salsa?",
+              "ok": false,
+              "reply": "Try: Would it be possible to add extra salsa?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l06",
+        "it-b1u3-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l06-ex06",
+      "type": "dictation",
+      "text": "I'm afraid there's a problem with my order.",
+      "item_ids": [
+        "it-b1u3-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l06-ex07",
+      "type": "spot_error",
+      "sentence": "Would it be possible change my table? It's very noisy.",
+      "wrong": [
+        4
+      ],
+      "fixed": "Would it be possible to change my table? It's very noisy.",
+      "why_es": "Después de possible va to + verbo.",
+      "item_ids": [
+        "gr-b1u3-l06",
+        "it-b1u3-l06-k3"
+      ]
+    },
+    {
+      "id": "b1u3-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe una queja educada por un producto que compraste por internet y llegó roto.",
+      "must": [
+        "Would it be possible"
+      ],
+      "answers": [
+        "Hello, I'm afraid my order arrived broken. Would it be possible to send a new one or give me a refund?",
+        "Hi, I think there's been a mistake: I received the wrong size. Would it be possible to change it?"
+      ],
+      "item_ids": [
+        "gr-b1u3-l06",
+        "it-b1u3-l06-k2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "b2u6-l03",
+  "unit_id": "b2u6",
+  "position": 3,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "What I need is…: oraciones cleft",
+  "theme_es": "Dinero y negociación",
+  "grammar_es": "cleft sentences: What I need is…, It was… that…, The thing is…",
+  "can_do_es": "Poner énfasis en lo que de verdad importa.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l03",
+      "kind": "grammar",
+      "text_en": "cleft sentences: What I need is…, It was… that…, The thing is…",
+      "meaning_es": "Poner énfasis en lo que de verdad importa."
+    },
+    {
+      "id": "it-b2u6-l03-k1",
+      "kind": "chunk",
+      "text_en": "What I need is more time.",
+      "meaning_es": "Lo que necesito es más tiempo."
+    },
+    {
+      "id": "it-b2u6-l03-k2",
+      "kind": "chunk",
+      "text_en": "It was the price that worried me.",
+      "meaning_es": "Lo que me preocupaba era el precio."
+    },
+    {
+      "id": "it-b2u6-l03-k3",
+      "kind": "chunk",
+      "text_en": "The thing is, we can't afford it.",
+      "meaning_es": "El tema es que no nos lo podemos permitir."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Chispa taught me a trick to sound strong in negotiations.",
+        "Normal: I need a partner. Strong: what I need is a partner.",
+        "Normal: the price worried me. Strong: it was the price that worried me, not the contract.",
+        "And for bad news: the thing is, we can't pay that much.",
+        "These sentences put a spotlight on the important part. Like stage lights for words."
+      ],
+      "glossary": {
+        "trick": "truco",
+        "strong": "con fuerza",
+        "spotlight": "foco",
+        "stage lights": "luces de escenario"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u6-l03-ex02",
+      "type": "listen",
+      "say": "Normal: I need a partner. Strong: what I need is a partner.",
+      "question_es": "¿Qué hace la frase \"What I need is…\"?",
+      "answers": [
+        "It puts emphasis on what you need"
+      ],
+      "distractors": [
+        "It asks a question",
+        "It sounds more informal"
+      ],
+      "why_es": "Las cleft sentences dan énfasis.",
+      "item_ids": [
+        "gr-b2u6-l03",
+        "it-b2u6-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Lo que necesito es más tiempo.",
+      "answers": [
+        "What I need is more time"
+      ],
+      "distractors": [
+        "that",
+        "needs",
+        "which"
+      ],
+      "item_ids": [
+        "gr-b2u6-l03",
+        "it-b2u6-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "It was the contract ___ worried me, not the price.",
+      "answers": [
+        "that"
+      ],
+      "distractors": [
+        "what",
+        "who"
+      ],
+      "why_es": "Estructura: It was X that...",
+      "item_ids": [
+        "gr-b2u6-l03",
+        "it-b2u6-l03-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l03-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "The supplier wants to raise prices by twenty percent. What do you say?",
+          "options": [
+            {
+              "text": "The thing is, we can't afford twenty percent. What we can do is ten.",
+              "ok": true,
+              "reply": "Strong and clear. Supplier is sweating."
+            },
+            {
+              "text": "The thing is that we can't afford. What we can do it is ten.",
+              "ok": false,
+              "reply": "Try: What we can do is ten."
+            }
+          ]
+        },
+        {
+          "say": "Why did you reject the last offer?",
+          "options": [
+            {
+              "text": "It was the payment terms that bothered me, not the price.",
+              "ok": true,
+              "reply": "Precise. Now they know what to change."
+            },
+            {
+              "text": "It was the payment terms what bothered me.",
+              "ok": false,
+              "reply": "In this pattern: It was... that bothered me."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l03",
+        "it-b2u6-l03-k3"
+      ]
+    },
+    {
+      "id": "b2u6-l03-ex06",
+      "type": "dictation",
+      "text": "What I need is more time. The thing is, we can't afford it.",
+      "item_ids": [
+        "it-b2u6-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l03-ex07",
+      "type": "spot_error",
+      "sentence": "What I really wants is a flexible schedule.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "What I really want is a flexible schedule.",
+      "why_es": "Con I: want, sin -s.",
+      "item_ids": [
+        "gr-b2u6-l03"
+      ]
+    },
+    {
+      "id": "b2u6-l03-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases con énfasis sobre lo que quieres en tu trabajo o tu vida (What I need is, It's... that, The thing is).",
+      "must": [
+        "What I",
+        "The thing is"
+      ],
+      "answers": [
+        "What I need is a job with more learning. It's the people that make a company great. The thing is, I don't want to move cities.",
+        "What I want is a balance between work and family. It was my mentor that changed my career. The thing is, I need more experience first."
+      ],
+      "item_ids": [
+        "gr-b2u6-l03",
+        "it-b2u6-l03-k1"
+      ]
+    }
+  ]
+}

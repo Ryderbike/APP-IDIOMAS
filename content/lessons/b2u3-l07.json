@@ -1,0 +1,206 @@
+{
+  "id": "b2u3-l07",
+  "unit_id": "b2u3",
+  "position": 7,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Lía te cuenta la reunión",
+  "theme_es": "Vivir fuera y trabajo",
+  "grammar_es": "reportar lo dicho en una reunión: said, asked, suggested, agreed, pointed out",
+  "can_do_es": "Entender un resumen oral de una reunión y hacer preguntas.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l07",
+      "kind": "grammar",
+      "text_en": "reportar lo dicho en una reunión: said, asked, suggested, agreed, pointed out",
+      "meaning_es": "Entender un resumen oral de una reunión y hacer preguntas."
+    },
+    {
+      "id": "it-b2u3-l07-k1",
+      "kind": "chunk",
+      "text_en": "She pointed out that the budget was tight.",
+      "meaning_es": "Señaló que el presupuesto era justo."
+    },
+    {
+      "id": "it-b2u3-l07-k2",
+      "kind": "chunk",
+      "text_en": "We agreed to meet again next week.",
+      "meaning_es": "Acordamos reunirnos de nuevo la semana que viene."
+    },
+    {
+      "id": "it-b2u3-l07-k3",
+      "kind": "chunk",
+      "text_en": "Did anyone mention the deadline?",
+      "meaning_es": "¿Alguien mencionó la fecha límite?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l07-ex01",
+      "type": "story",
+      "lines": [
+        "You missed the Puente team meeting. Don't worry, I took notes.",
+        "Tuerca said the app would be ready in March. Pastor asked whether we had enough money.",
+        "Chispa pointed out that the budget was tight, and suggested looking for an investor.",
+        "Kiko admitted he had fallen asleep. Twice.",
+        "In the end, we agreed to meet again next Tuesday."
+      ],
+      "glossary": {
+        "missed": "te perdiste",
+        "took notes": "tomé notas",
+        "tight": "justo",
+        "investor": "inversor",
+        "in the end": "al final"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u3-l07-ex02",
+      "type": "listen",
+      "say": "Chispa pointed out that the budget was tight, and suggested looking for an investor.",
+      "question_es": "¿Qué propuso Chispa?",
+      "answers": [
+        "Looking for an investor"
+      ],
+      "distractors": [
+        "Launching in March",
+        "Cancelling the project"
+      ],
+      "why_es": "\"Suggested looking for an investor.\"",
+      "item_ids": [
+        "gr-b2u3-l07",
+        "it-b2u3-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Acordamos reunirnos de nuevo la semana que viene.",
+      "answers": [
+        "We agreed to meet again next week"
+      ],
+      "distractors": [
+        "meeting",
+        "agree",
+        "in"
+      ],
+      "item_ids": [
+        "gr-b2u3-l07",
+        "it-b2u3-l07-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "Pastor asked ___ we had enough money.",
+      "answers": [
+        "whether"
+      ],
+      "distractors": [
+        "that",
+        "what"
+      ],
+      "why_es": "Pregunta de sí/no reportada: whether o if.",
+      "item_ids": [
+        "gr-b2u3-l07"
+      ]
+    },
+    {
+      "id": "b2u3-l07-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "So, any questions about the meeting?",
+          "options": [
+            {
+              "text": "Yes. Did anyone mention the deadline?",
+              "ok": true,
+              "reply": "Tuerca said the app would be ready in March."
+            },
+            {
+              "text": "Yes. Somebody mentioned about the deadline?",
+              "ok": false,
+              "reply": "Try: Did anyone mention the deadline?"
+            }
+          ]
+        },
+        {
+          "say": "Anything else?",
+          "options": [
+            {
+              "text": "What did Pastor say about the money?",
+              "ok": true,
+              "reply": "He asked whether we had enough. Chispa said no, politely."
+            },
+            {
+              "text": "What Pastor said about the money?",
+              "ok": false,
+              "reply": "Question order: What did Pastor say?"
+            }
+          ]
+        },
+        {
+          "say": "Will you come next Tuesday?",
+          "options": [
+            {
+              "text": "Definitely. Could you tell me what time it starts?",
+              "ok": true,
+              "reply": "At ten. Bring coffee for Kiko."
+            },
+            {
+              "text": "Definitely. Could you tell me what time does it start?",
+              "ok": false,
+              "reply": "Indirect question: what time it starts."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l07",
+        "it-b2u3-l07-k3"
+      ]
+    },
+    {
+      "id": "b2u3-l07-ex06",
+      "type": "dictation",
+      "text": "She pointed out that the budget was tight. We agreed to meet again next week.",
+      "item_ids": [
+        "it-b2u3-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l07-ex07",
+      "type": "spot_error",
+      "sentence": "Tuerca said the app will be ready in March.",
+      "wrong": [
+        4,
+        5
+      ],
+      "fixed": "Tuerca said the app would be ready in March.",
+      "why_es": "En estilo indirecto, will pasa a would.",
+      "item_ids": [
+        "gr-b2u3-l07"
+      ]
+    },
+    {
+      "id": "b2u3-l07-ex08",
+      "type": "write",
+      "task_es": "Tu compañero faltó a una reunión. Escríbele un mensaje con lo que dijeron dos personas y lo que acordaron.",
+      "must": [
+        "said",
+        "agreed"
+      ],
+      "answers": [
+        "Hi Diego, you missed the meeting. Laura said the client was happy with the design. Tomás pointed out that we were behind schedule. We agreed to deliver the first version on Friday.",
+        "Hey! Quick summary: the boss said sales had gone up. Ana suggested hiring another person. We agreed to talk about it next month."
+      ],
+      "item_ids": [
+        "gr-b2u3-l07"
+      ]
+    }
+  ]
+}

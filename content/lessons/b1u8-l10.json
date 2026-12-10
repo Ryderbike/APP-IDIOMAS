@@ -1,0 +1,222 @@
+{
+  "id": "b1u8-l10",
+  "unit_id": "b1u8",
+  "position": 10,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Misión: pide y da consejo sobre un cambio de vida",
+  "theme_es": "Decisiones",
+  "grammar_es": "todo B1: condicional 2, modales, pros y contras, gerundio e infinitivo",
+  "can_do_es": "Pedir y dar consejo sobre mudarte o cambiar de trabajo.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l10",
+      "kind": "grammar",
+      "text_en": "todo B1: condicional 2, modales, pros y contras, gerundio e infinitivo",
+      "meaning_es": "Pedir y dar consejo sobre mudarte o cambiar de trabajo."
+    },
+    {
+      "id": "it-b1u8-l10-k1",
+      "kind": "chunk",
+      "text_en": "I've been thinking about...",
+      "meaning_es": "He estado pensando en..."
+    },
+    {
+      "id": "it-b1u8-l10-k2",
+      "kind": "chunk",
+      "text_en": "Have you thought about...?",
+      "meaning_es": "¿Has pensado en...?"
+    },
+    {
+      "id": "it-b1u8-l10-k3",
+      "kind": "chunk",
+      "text_en": "Whatever you decide, I've got your back.",
+      "meaning_es": "Decidas lo que decidas, cuentas conmigo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Last mission of B1. Season one ends here.",
+        "Two parts. First, you ask Lía for advice about a big change.",
+        "Then Lía asks you for advice. She's thinking about leaving Dublin. Plot twist!",
+        "Use everything: if I were you, you should, on the one hand, I'd go for it.",
+        "Season two starts soon. But first, help your friend."
+      ],
+      "glossary": {
+        "season": "temporada",
+        "plot twist": "giro de guion",
+        "leaving": "dejar, irse de",
+        "soon": "pronto"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l10-ex02",
+      "type": "listen",
+      "say": "Then Lía asks you for advice. She's thinking about leaving Dublin. Plot twist!",
+      "question_es": "¿Cuál es el giro de la historia?",
+      "answers": [
+        "Lía is thinking about leaving Dublin"
+      ],
+      "distractors": [
+        "Lía is moving to Toronto with you",
+        "Chispa is closing the lab"
+      ],
+      "why_es": "Lía también duda: piensa en irse de Dublín.",
+      "item_ids": [
+        "gr-b1u8-l10",
+        "it-b1u8-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l10-ex03",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Okay, your turn first. What's on your mind?",
+          "options": [
+            {
+              "text": "I've been thinking about changing careers. I want to work in tech.",
+              "ok": true,
+              "reply": "Big move! What's stopping you?"
+            },
+            {
+              "text": "I've been thinking to change careers.",
+              "ok": false,
+              "reply": "Thinking about + -ing: thinking about changing careers."
+            }
+          ]
+        },
+        {
+          "say": "Hmm. Have you thought about taking a course first?",
+          "options": [
+            {
+              "text": "That's a good idea. On the one hand it's safer, but on the other hand it takes time.",
+              "ok": true,
+              "reply": "True. But time passes anyway."
+            },
+            {
+              "text": "Is a good idea. In one hand is safe.",
+              "ok": false,
+              "reply": "Use: On the one hand, it's safer..."
+            }
+          ]
+        },
+        {
+          "say": "Now me. I've been thinking about leaving Dublin. I miss Canada. What would you do?",
+          "options": [
+            {
+              "text": "If I were you, I'd visit Canada first and see how you feel.",
+              "ok": true,
+              "reply": "Smart. Test before deciding. Very Chispa."
+            },
+            {
+              "text": "If I was you, I will visit Canada first.",
+              "ok": false,
+              "reply": "Second conditional: If I were you, I'd visit..."
+            }
+          ]
+        },
+        {
+          "say": "You're right. Thank you. You're a good friend.",
+          "options": [
+            {
+              "text": "Whatever you decide, I've got your back.",
+              "ok": true,
+              "reply": "And I've got yours. Season two, here we come!"
+            },
+            {
+              "text": "Whatever you decide, I have your back of you.",
+              "ok": false,
+              "reply": "The phrase is: I've got your back."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l10",
+        "it-b1u8-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "¿Has pensado en hacer un curso?",
+      "answers": [
+        "Have you thought about taking a course"
+      ],
+      "distractors": [
+        "take",
+        "think",
+        "in"
+      ],
+      "item_ids": [
+        "gr-b1u8-l10",
+        "it-b1u8-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "You should ___ to your manager before you decide.",
+      "answers": [
+        "talk"
+      ],
+      "distractors": [
+        "to talk",
+        "talking"
+      ],
+      "why_es": "Después de should: verbo base.",
+      "item_ids": [
+        "gr-b1u8-l10"
+      ]
+    },
+    {
+      "id": "b1u8-l10-ex06",
+      "type": "dictation",
+      "text": "I've been thinking about it. Whatever you decide, I've got your back.",
+      "item_ids": [
+        "it-b1u8-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l10-ex07",
+      "type": "spot_error",
+      "sentence": "You'd better to think about it before you quit.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "You'd better think about it before you quit.",
+      "why_es": "Después de had better, sin to.",
+      "item_ids": [
+        "gr-b1u8-l10",
+        "it-b1u8-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje a un amigo que duda si cambiar de trabajo o mudarse. Dale consejo con condicional 2, un modal y pros y contras. Termina con apoyo.",
+      "must": [
+        "If I were you"
+      ],
+      "answers": [
+        "Hey Tomás, I've been thinking about your situation. On the one hand, the new job pays more. On the other hand, you'd be far from your family. If I were you, I'd ask for a trial period. You should also talk to people who work there. Whatever you decide, I've got your back.",
+        "Hi Sofi! Moving to Berlin sounds amazing. The main advantage is the experience. The downside is the language. If I were you, I'd take a German course first. You don't have to decide today. I've got your back."
+      ],
+      "item_ids": [
+        "gr-b1u8-l10",
+        "it-b1u8-l10-k1",
+        "it-b1u8-l10-k3"
+      ]
+    }
+  ]
+}

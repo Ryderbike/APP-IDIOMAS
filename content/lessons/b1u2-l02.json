@@ -1,0 +1,189 @@
+{
+  "id": "b1u2-l02",
+  "unit_id": "b1u2",
+  "position": 2,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Lo que pasó y lo que estaba pasando",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "pasado continuo para el fondo, pasado simple para la acción; while y when",
+  "can_do_es": "Contar una escena con fondo y acción.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l02",
+      "kind": "grammar",
+      "text_en": "pasado continuo para el fondo, pasado simple para la acción; while y when",
+      "meaning_es": "Contar una escena con fondo y acción."
+    },
+    {
+      "id": "it-b1u2-l02-k1",
+      "kind": "chunk",
+      "text_en": "While I was walking home, I got lost.",
+      "meaning_es": "Mientras caminaba a casa, me perdí."
+    },
+    {
+      "id": "it-b1u2-l02-k2",
+      "kind": "chunk",
+      "text_en": "When I opened the door, the lights went out.",
+      "meaning_es": "Cuando abrí la puerta, se fue la luz."
+    },
+    {
+      "id": "it-b1u2-l02-k3",
+      "kind": "chunk",
+      "text_en": "Everyone was talking at the same time.",
+      "meaning_es": "Todos hablaban a la vez."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Chispa asked me to run an experiment. Here are two sentences.",
+        "One: I was walking home. That's a long scene, like a movie background.",
+        "Two: I got lost. That's a short event that interrupts it.",
+        "Put them together: while I was walking home, I got lost.",
+        "Long action, was plus -ing. Short action, simple past. Done."
+      ],
+      "glossary": {
+        "background": "fondo",
+        "interrupts": "interrumpe",
+        "got lost": "me perdí",
+        "scene": "escena"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l02-ex02",
+      "type": "listen",
+      "say": "While I was walking home, I got lost.",
+      "question_es": "¿Cuál es la acción que interrumpe?",
+      "answers": [
+        "Getting lost"
+      ],
+      "distractors": [
+        "Walking home",
+        "Both actions are long"
+      ],
+      "why_es": "La acción corta que interrumpe va en pasado simple: I got lost.",
+      "item_ids": [
+        "gr-b1u2-l02",
+        "it-b1u2-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Mientras caminaba a casa, me perdí.",
+      "answers": [
+        "While I was walking home I got lost",
+        "While I was walking home I lost my way"
+      ],
+      "distractors": [
+        "walked",
+        "were",
+        "getting"
+      ],
+      "item_ids": [
+        "gr-b1u2-l02",
+        "it-b1u2-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "When I opened the door, the lights ___ out.",
+      "answers": [
+        "went"
+      ],
+      "distractors": [
+        "were going",
+        "go"
+      ],
+      "why_es": "La acción corta y repentina va en pasado simple: went.",
+      "item_ids": [
+        "gr-b1u2-l02",
+        "it-b1u2-l02-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l02-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Experiment time! What were you doing at eight last night?",
+          "options": [
+            {
+              "text": "I was cooking dinner and listening to music.",
+              "ok": true,
+              "reply": "Multitasking. Very efficient."
+            },
+            {
+              "text": "I cooked dinner at eight and listened music.",
+              "ok": false,
+              "reply": "To describe a moment in progress: I was cooking..."
+            }
+          ]
+        },
+        {
+          "say": "And did anything interrupt you?",
+          "options": [
+            {
+              "text": "Yes, my sister called while I was cooking.",
+              "ok": true,
+              "reply": "Classic sister timing."
+            },
+            {
+              "text": "Yes, my sister was calling while I cooked.",
+              "ok": false,
+              "reply": "Swap them: my sister called while I was cooking."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l02"
+      ]
+    },
+    {
+      "id": "b1u2-l02-ex06",
+      "type": "dictation",
+      "text": "When I opened the door, the lights went out.",
+      "item_ids": [
+        "it-b1u2-l02-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l02-ex07",
+      "type": "spot_error",
+      "sentence": "While I walked to the station, it started to snow.",
+      "wrong": [
+        2
+      ],
+      "fixed": "While I was walking to the station, it started to snow.",
+      "why_es": "La acción larga de fondo va en pasado continuo: was walking.",
+      "item_ids": [
+        "gr-b1u2-l02"
+      ]
+    },
+    {
+      "id": "b1u2-l02-ex08",
+      "type": "write",
+      "task_es": "Describe un momento en que algo interrumpió lo que estabas haciendo. Usa while o when.",
+      "must": [
+        "was"
+      ],
+      "answers": [
+        "While I was working from a café, my laptop died. I lost an hour of work.",
+        "I was sleeping when my phone rang at three in the morning. It was a wrong number."
+      ],
+      "item_ids": [
+        "gr-b1u2-l02",
+        "it-b1u2-l02-k3"
+      ]
+    }
+  ]
+}

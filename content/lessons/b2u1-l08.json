@@ -1,0 +1,191 @@
+{
+  "id": "b2u1-l08",
+  "unit_id": "b2u1",
+  "position": 8,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Escribir: tu historia en 150 palabras",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "narración escrita: tiempos del pasado, emociones, conectores",
+  "can_do_es": "Escribir una historia personal breve y bien armada.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l08",
+      "kind": "grammar",
+      "text_en": "narración escrita: tiempos del pasado, emociones, conectores",
+      "meaning_es": "Escribir una historia personal breve y bien armada."
+    },
+    {
+      "id": "it-b2u1-l08-k1",
+      "kind": "chunk",
+      "text_en": "I'll never forget the day...",
+      "meaning_es": "Nunca olvidaré el día..."
+    },
+    {
+      "id": "it-b2u1-l08-k2",
+      "kind": "chunk",
+      "text_en": "I had no idea what was coming.",
+      "meaning_es": "No tenía idea de lo que venía."
+    },
+    {
+      "id": "it-b2u1-l08-k3",
+      "kind": "chunk",
+      "text_en": "That's when everything changed.",
+      "meaning_es": "Fue entonces cuando todo cambió."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l08-ex01",
+      "type": "story",
+      "lines": [
+        "Writing lab. Your story, 150 words, maximum impact.",
+        "Open with a hook: I'll never forget the day I quit my job.",
+        "Set the scene with past continuous: it was raining, I was sitting in my car.",
+        "Add the background with past perfect: I had been unhappy for months.",
+        "The turning point: that's when everything changed. Then the lesson. Done. Applause."
+      ],
+      "glossary": {
+        "hook": "gancho",
+        "set the scene": "ambientar la escena",
+        "turning point": "punto de inflexión",
+        "applause": "aplausos"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l08-ex02",
+      "type": "listen",
+      "say": "Open with a hook: I'll never forget the day I quit my job.",
+      "question_es": "¿Qué es un \"hook\"?",
+      "answers": [
+        "A first line that catches attention"
+      ],
+      "distractors": [
+        "The ending of the story",
+        "A grammar mistake"
+      ],
+      "why_es": "El gancho es la primera frase que atrapa al lector.",
+      "item_ids": [
+        "gr-b2u1-l08",
+        "it-b2u1-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "No tenía idea de lo que venía.",
+      "answers": [
+        "I had no idea what was coming"
+      ],
+      "distractors": [
+        "has",
+        "coming was",
+        "ideas"
+      ],
+      "item_ids": [
+        "gr-b2u1-l08",
+        "it-b2u1-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "It was raining, and I ___ in my car, thinking.",
+      "answers": [
+        "was sitting"
+      ],
+      "distractors": [
+        "sat down",
+        "had sat"
+      ],
+      "why_es": "Ambiente de fondo: past continuous.",
+      "item_ids": [
+        "gr-b2u1-l08"
+      ]
+    },
+    {
+      "id": "b2u1-l08-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Give me a hook. One sentence.",
+          "options": [
+            {
+              "text": "I'll never forget the day I got lost in Tokyo with no phone.",
+              "ok": true,
+              "reply": "Hooked! Continue."
+            },
+            {
+              "text": "I never forget the day I got lost.",
+              "ok": false,
+              "reply": "The fixed phrase: I'll never forget the day..."
+            }
+          ]
+        },
+        {
+          "say": "Now the turning point.",
+          "options": [
+            {
+              "text": "That's when a stranger offered to help me, and everything changed.",
+              "ok": true,
+              "reply": "Strangers. The best plot device."
+            },
+            {
+              "text": "That was when everything changes.",
+              "ok": false,
+              "reply": "In the past: that's when everything changed."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l08",
+        "it-b2u1-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l08-ex06",
+      "type": "dictation",
+      "text": "I'll never forget the day. I had no idea what was coming.",
+      "item_ids": [
+        "it-b2u1-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l08-ex07",
+      "type": "spot_error",
+      "sentence": "I have been unhappy for months when I finally quit.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "I had been unhappy for months when I finally quit.",
+      "why_es": "Antes de otro momento del pasado: had been.",
+      "item_ids": [
+        "gr-b2u1-l08"
+      ]
+    },
+    {
+      "id": "b2u1-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe tu historia en 120 a 150 palabras: gancho, escena, contexto, giro y aprendizaje.",
+      "must": [
+        "I'll never forget",
+        "That's when"
+      ],
+      "answers": [
+        "I'll never forget the day I almost didn't go to my friend's party. It was a cold Friday, and I was lying on the sofa, tired after a long week. I had been working late every night, and I wanted to sleep. At the last minute, my sister called and convinced me to go. That's when everything changed. At the party, I met a quiet engineer who was standing alone in the kitchen. We talked for three hours about bridges, music and travel. It turned out that we had studied at the same university, but we had never met. Two years later, we live together. Looking back, I'm grateful my sister didn't let me stay home."
+      ],
+      "item_ids": [
+        "gr-b2u1-l08",
+        "it-b2u1-l08-k1",
+        "it-b2u1-l08-k3"
+      ]
+    }
+  ]
+}
