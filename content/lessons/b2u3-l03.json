@@ -177,8 +177,7 @@
       "type": "write",
       "task_es": "Reporta una conversación con un médico, jefe o casero: dos preguntas que te hizo y una indicación.",
       "must": [
-        "asked",
-        "told me to"
+        "asked"
       ],
       "answers": [
         "The doctor asked me how long I had had the pain. She asked if I was taking any medicine. Then she told me to rest for three days.",

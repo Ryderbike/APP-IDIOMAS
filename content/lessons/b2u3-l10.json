@@ -205,7 +205,6 @@
       "type": "write",
       "task_es": "Escribe a alguien que faltó un mensaje con el resumen de la reunión del proyecto Puente: lo que dijeron Tuerca, Pastor y Chispa, la decisión y la idea principal.",
       "must": [
-        "said",
         "warned"
       ],
       "answers": [

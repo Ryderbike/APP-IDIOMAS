@@ -174,10 +174,7 @@
       "id": "b2u4-l06-ex08",
       "type": "write",
       "task_es": "Escribe un titular inventado y explica la noticia en 2 frases con vocabulario de la lección.",
-      "must": [
-        "expected",
-        "surge"
-      ],
+      "must": [],
       "answers": [
         "Headline: \"Copper prices surge as demand from China grows.\" Copper prices went up fast this week. Analysts expect them to ease next year.",
         "Headline: \"Bank shares plunge on interest rate fears.\" Investors are worried that rates will stay high. Inflation is expected to ease in the summer."

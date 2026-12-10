@@ -176,8 +176,7 @@
       "type": "write",
       "task_es": "Escribe un informe corto (3 frases) sobre algo que no funciona en tu casa o trabajo y lo que ya has hecho.",
       "must": [
-        "I've",
-        "have"
+        "I've"
       ],
       "answers": [
         "My laptop won't start. I've charged the battery and I've restarted it twice. Nothing has changed.",

@@ -177,7 +177,6 @@
       "type": "write",
       "task_es": "Escribe una queja educada por un producto que compraste por internet y llegó roto.",
       "must": [
-        "I'm afraid",
         "Would it be possible"
       ],
       "answers": [

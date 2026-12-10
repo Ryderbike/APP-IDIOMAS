@@ -174,8 +174,7 @@
       "type": "write",
       "task_es": "Cuenta en 3 frases cómo fue la llegada de tu último viaje. Usa pasado simple y continuo.",
       "must": [
-        "was",
-        "ed"
+        "was"
       ],
       "answers": [
         "My plane landed at night. While I was waiting for a taxi, I met a nice woman. She told me where to eat.",

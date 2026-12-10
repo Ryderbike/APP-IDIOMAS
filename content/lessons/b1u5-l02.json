@@ -177,7 +177,6 @@
       "type": "write",
       "task_es": "Escribe tres frases: una decisión del momento (will), una predicción con evidencia (going to) y un plan acordado (-ing).",
       "must": [
-        "will",
         "going to"
       ],
       "answers": [

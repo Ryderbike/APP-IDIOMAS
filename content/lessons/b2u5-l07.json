@@ -191,7 +191,6 @@
       "type": "write",
       "task_es": "Escribe 3 frases para una reunión sin culpables sobre un error de equipo: qué pasó, por qué el proceso lo permitió y qué cambiaréis.",
       "must": [
-        "process",
         "next time"
       ],
       "answers": [

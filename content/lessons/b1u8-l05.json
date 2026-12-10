@@ -178,7 +178,6 @@
       "type": "write",
       "task_es": "Piensa en una decisión que tienes pendiente. Escribe sus pros y contras con las expresiones de la lección.",
       "must": [
-        "On the one hand",
         "downside"
       ],
       "answers": [

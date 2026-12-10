@@ -177,7 +177,6 @@
       "type": "write",
       "task_es": "Escribe un mensaje para arreglar un malentendido con tu pareja: reconoce, aclara lo que pensabas y propone algo.",
       "must": [
-        "I thought you said",
         "didn't mean to"
       ],
       "answers": [

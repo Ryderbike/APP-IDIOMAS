@@ -1,0 +1,206 @@
+{
+  "id": "b2u8-l09",
+  "unit_id": "b2u8",
+  "position": 9,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Constelación 16",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de todo B2",
+  "can_do_es": "Recordar lo más importante de B2 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l09",
+      "kind": "grammar",
+      "text_en": "repaso de todo B2",
+      "meaning_es": "Recordar lo más importante de B2 sin mirar."
+    },
+    {
+      "id": "it-b2u8-l09-k1",
+      "kind": "chunk",
+      "text_en": "I've come a long way.",
+      "meaning_es": "He avanzado mucho."
+    },
+    {
+      "id": "it-b2u8-l09-k2",
+      "kind": "chunk",
+      "text_en": "It's been quite a journey.",
+      "meaning_es": "Ha sido todo un viaje."
+    },
+    {
+      "id": "it-b2u8-l09-k3",
+      "kind": "chunk",
+      "text_en": "There's always room for improvement.",
+      "meaning_es": "Siempre se puede mejorar."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l09-ex01",
+      "type": "listen",
+      "say": "I've come a long way, but there's always room for improvement.",
+      "question_es": "¿Qué dice Chispa sobre su progreso?",
+      "answers": [
+        "She has improved a lot and can still improve"
+      ],
+      "distractors": [
+        "She has nothing left to learn",
+        "She hasn't improved"
+      ],
+      "why_es": "Mucho avance, y siempre hay margen.",
+      "item_ids": [
+        "gr-b2u8-l09",
+        "it-b2u8-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Ha sido todo un viaje.",
+      "answers": [
+        "It's been quite a journey",
+        "It has been quite a journey"
+      ],
+      "distractors": [
+        "travel",
+        "quiet",
+        "was"
+      ],
+      "item_ids": [
+        "gr-b2u8-l09",
+        "it-b2u8-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "If I had started earlier, I ___ fluent by now.",
+      "answers": [
+        "would be"
+      ],
+      "distractors": [
+        "would have been",
+        "will be"
+      ],
+      "why_es": "Mixto: pasado → presente.",
+      "item_ids": [
+        "gr-b2u8-l09"
+      ]
+    },
+    {
+      "id": "b2u8-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "Despite ___ tired, she finished the course.",
+      "answers": [
+        "being"
+      ],
+      "distractors": [
+        "she was",
+        "be"
+      ],
+      "why_es": "Despite + -ing.",
+      "item_ids": [
+        "gr-b2u8-l09"
+      ]
+    },
+    {
+      "id": "b2u8-l09-ex05",
+      "type": "fill_gap",
+      "sentence": "The report, ___ was written in a hurry, had several mistakes.",
+      "answers": [
+        "which"
+      ],
+      "distractors": [
+        "that",
+        "what"
+      ],
+      "why_es": "Explicativa con coma: which.",
+      "item_ids": [
+        "gr-b2u8-l09"
+      ]
+    },
+    {
+      "id": "b2u8-l09-ex06",
+      "type": "spot_error",
+      "sentence": "She suggested to take a break before the exam.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "She suggested taking a break before the exam.",
+      "why_es": "Suggest + -ing.",
+      "item_ids": [
+        "gr-b2u8-l09"
+      ]
+    },
+    {
+      "id": "b2u8-l09-ex07",
+      "type": "dictation",
+      "text": "I've come a long way. It's been quite a journey.",
+      "item_ids": [
+        "it-b2u8-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l09-ex08",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Final night review! How do you feel about your English now?",
+          "options": [
+            {
+              "text": "I've come a long way. I'm much more confident, although there's always room for improvement.",
+              "ok": true,
+              "reply": "Confidence plus humility. The perfect formula."
+            },
+            {
+              "text": "I came a long way, there's always room of improvement.",
+              "ok": false,
+              "reply": "Up to now: I've come a long way. And: room for improvement."
+            }
+          ]
+        },
+        {
+          "say": "If you could tell your past self one thing, what would it be?",
+          "options": [
+            {
+              "text": "I'd tell myself to stop worrying about mistakes and to start speaking sooner.",
+              "ok": true,
+              "reply": "Stop worrying, start speaking. Framing that one."
+            },
+            {
+              "text": "I'd tell myself stop to worry about mistakes.",
+              "ok": false,
+              "reply": "Stop + -ing: stop worrying."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l09",
+        "it-b2u8-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l09-ex09",
+      "type": "write",
+      "task_es": "Escribe 4 frases sobre tu progreso en inglés usando present perfect, un condicional mixto, despite y una relativa.",
+      "must": [
+        "I've"
+      ],
+      "answers": [
+        "I've come a long way since I started B1. If I hadn't practiced every day, I wouldn't be this confident now. Despite being nervous, I've had two meetings in English. My girlfriend, who speaks English well, says my accent has improved.",
+        "It's been quite a journey. Despite my busy schedule, I've finished the course. If I had started earlier, I would have more options now. Puente, which I used every day, became a habit."
+      ],
+      "item_ids": [
+        "gr-b2u8-l09",
+        "it-b2u8-l09-k1",
+        "it-b2u8-l09-k3"
+      ]
+    }
+  ]
+}

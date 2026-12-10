@@ -1,0 +1,192 @@
+{
+  "id": "b2u8-l08",
+  "unit_id": "b2u8",
+  "position": 8,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Escribir: carta de motivación",
+  "theme_es": "Carrera y vivir fuera",
+  "grammar_es": "carta formal: I am writing to apply for, I believe I would be a strong fit, I am particularly drawn to; registro formal",
+  "can_do_es": "Escribir una carta de motivación convincente.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l08",
+      "kind": "grammar",
+      "text_en": "carta formal: I am writing to apply for, I believe I would be a strong fit, I am particularly drawn to; registro formal",
+      "meaning_es": "Escribir una carta de motivación convincente."
+    },
+    {
+      "id": "it-b2u8-l08-k1",
+      "kind": "chunk",
+      "text_en": "I am writing to apply for the position of...",
+      "meaning_es": "Le escribo para postular al puesto de..."
+    },
+    {
+      "id": "it-b2u8-l08-k2",
+      "kind": "chunk",
+      "text_en": "I believe I would be a strong fit.",
+      "meaning_es": "Creo que encajaría muy bien."
+    },
+    {
+      "id": "it-b2u8-l08-k3",
+      "kind": "chunk",
+      "text_en": "I am particularly drawn to...",
+      "meaning_es": "Me atrae especialmente..."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l08-ex01",
+      "type": "story",
+      "lines": [
+        "Motivation letter. The final document of the course.",
+        "Paragraph one: the purpose. I am writing to apply for the position of data analyst.",
+        "Paragraph two: why you. Achievements with numbers. Present perfect. Strong verbs.",
+        "Paragraph three: why them. I am particularly drawn to your work in renewable energy. Show research.",
+        "Paragraph four: close. I believe I would be a strong fit. I look forward to the opportunity to discuss my application. Formal register. No \"gonna\"."
+      ],
+      "glossary": {
+        "motivation letter": "carta de motivación",
+        "purpose": "propósito",
+        "renewable": "renovable",
+        "register": "registro",
+        "opportunity": "oportunidad"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l08-ex02",
+      "type": "listen",
+      "say": "Paragraph three: why them. I am particularly drawn to your work in renewable energy.",
+      "question_es": "¿Qué va en el tercer párrafo?",
+      "answers": [
+        "Why you want to work for that company"
+      ],
+      "distractors": [
+        "Your salary expectations",
+        "Your hobbies"
+      ],
+      "why_es": "Por qué ellos: demuestra que investigaste.",
+      "item_ids": [
+        "gr-b2u8-l08",
+        "it-b2u8-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Creo que encajaría muy bien.",
+      "answers": [
+        "I believe I would be a strong fit"
+      ],
+      "distractors": [
+        "fitting",
+        "strongly",
+        "will"
+      ],
+      "item_ids": [
+        "gr-b2u8-l08",
+        "it-b2u8-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "I am particularly drawn ___ your company's work in education.",
+      "answers": [
+        "to"
+      ],
+      "distractors": [
+        "by",
+        "for"
+      ],
+      "why_es": "Drawn to = atraído por.",
+      "item_ids": [
+        "gr-b2u8-l08",
+        "it-b2u8-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l08-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Read me your first sentence.",
+          "options": [
+            {
+              "text": "I am writing to apply for the position of junior engineer advertised on your website.",
+              "ok": true,
+              "reply": "Formal. Complete. Accepted."
+            },
+            {
+              "text": "I write for apply the junior engineer job.",
+              "ok": false,
+              "reply": "Try: I am writing to apply for the position of..."
+            }
+          ]
+        },
+        {
+          "say": "Why should they choose you?",
+          "options": [
+            {
+              "text": "Having led three projects in solar energy, I believe I would be a strong fit for your team.",
+              "ok": true,
+              "reply": "Participle clause in a cover letter. Impressive."
+            },
+            {
+              "text": "Having lead three projects I believe I'd be a strong fit.",
+              "ok": false,
+              "reply": "Lead, led, led: Having led."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l08",
+        "it-b2u8-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l08-ex06",
+      "type": "dictation",
+      "text": "I am writing to apply for the position. I believe I would be a strong fit.",
+      "item_ids": [
+        "it-b2u8-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l08-ex07",
+      "type": "spot_error",
+      "sentence": "I am particular drawn to your mission of making education accessible.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I am particularly drawn to your mission of making education accessible.",
+      "why_es": "Adverbio: particularly.",
+      "item_ids": [
+        "gr-b2u8-l08",
+        "it-b2u8-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe tu carta de motivación (160 a 200 palabras) para un trabajo o programa en el extranjero, con los cuatro párrafos.",
+      "must": [
+        "I am writing to apply",
+        "strong fit"
+      ],
+      "answers": [
+        "Dear Hiring Manager, I am writing to apply for the position of Data Analyst at GreenGrid in Toronto, advertised on your website. Over the past five years, I have worked as an analyst in the energy sector in Chile. In my current role, I have built forecasting models that reduced costs by twelve percent, and I have led a team of three analysts. Having presented results to international clients, I am comfortable communicating complex data in English. I am particularly drawn to GreenGrid's work on smart networks for small cities, which I followed closely after reading your report on rural energy access. Your focus on practical impact matches my own values. I believe I would be a strong fit for your team, both for my technical skills and for my experience working across cultures. Please find attached my CV. I look forward to the opportunity to discuss my application. Yours sincerely, Andrés"
+      ],
+      "item_ids": [
+        "gr-b2u8-l08",
+        "it-b2u8-l08-k1"
+      ]
+    }
+  ]
+}

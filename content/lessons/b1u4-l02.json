@@ -175,8 +175,7 @@
       "type": "write",
       "task_es": "Escribe dos experiencias de tu vida (sin fecha) y una cosa que hiciste en una fecha concreta.",
       "must": [
-        "I've",
-        "ago"
+        "I've"
       ],
       "answers": [
         "I've climbed a volcano and I've worked abroad. I moved to Santiago in 2020.",

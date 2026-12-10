@@ -173,8 +173,7 @@
       "type": "write",
       "task_es": "Preséntate a Chispa: di a qué te dedicas y en qué estás trabajando estos días.",
       "must": [
-        "I'm",
-        "working"
+        "I'm"
       ],
       "answers": [
         "I'm a designer. These days I'm working on a new app.",

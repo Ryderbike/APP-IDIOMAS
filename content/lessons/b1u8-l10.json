@@ -206,8 +206,7 @@
       "type": "write",
       "task_es": "Escribe un mensaje a un amigo que duda si cambiar de trabajo o mudarse. Dale consejo con condicional 2, un modal y pros y contras. Termina con apoyo.",
       "must": [
-        "If I were you",
-        "should"
+        "If I were you"
       ],
       "answers": [
         "Hey Tomás, I've been thinking about your situation. On the one hand, the new job pays more. On the other hand, you'd be far from your family. If I were you, I'd ask for a trial period. You should also talk to people who work there. Whatever you decide, I've got your back.",

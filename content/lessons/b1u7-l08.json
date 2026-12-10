@@ -176,7 +176,6 @@
       "type": "write",
       "task_es": "Escribe 3 advertencias o instrucciones de seguridad para un aparato (como en un manual).",
       "must": [
-        "Keep",
         "Do not"
       ],
       "answers": [

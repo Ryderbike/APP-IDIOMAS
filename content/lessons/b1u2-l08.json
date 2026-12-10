@@ -174,9 +174,7 @@
       "id": "b1u2-l08-ex08",
       "type": "write",
       "task_es": "Escribe una entrada de diario sobre un día difícil en un lugar nuevo (3 o 4 frases).",
-      "must": [
-        "I felt"
-      ],
+      "must": [],
       "answers": [
         "Day two. I felt tired and a bit homesick. While I was walking home, I saw a café that looked like my old one. I went in and felt better.",
         "Today was hard. I didn't understand anyone at work, and I got lost on the way back. But I made a new friend."

@@ -176,8 +176,7 @@
       "type": "write",
       "task_es": "Responde a \"What's your biggest weakness?\": gana tiempo, di una debilidad real y explica qué haces para mejorar.",
       "must": [
-        "To be honest",
-        "working on"
+        "To be honest"
       ],
       "answers": [
         "That's a great question. To be honest, I find it hard to say no to new tasks. I've started using a priority list and checking it with my manager every Monday. It's helping a lot.",

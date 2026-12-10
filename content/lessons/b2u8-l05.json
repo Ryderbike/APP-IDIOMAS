@@ -1,0 +1,192 @@
+{
+  "id": "b2u8-l05",
+  "unit_id": "b2u8",
+  "position": 5,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Metas propias y metas en pareja",
+  "theme_es": "Autoconocimiento y pareja",
+  "grammar_es": "hablar de metas: I'm aiming to, I'm determined to, we're planning to, by the time; future perfect y continuous",
+  "can_do_es": "Hablar de metas personales y compartidas con tu pareja.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l05",
+      "kind": "grammar",
+      "text_en": "hablar de metas: I'm aiming to, I'm determined to, we're planning to, by the time; future perfect y continuous",
+      "meaning_es": "Hablar de metas personales y compartidas con tu pareja."
+    },
+    {
+      "id": "it-b2u8-l05-k1",
+      "kind": "chunk",
+      "text_en": "I'm aiming to work abroad within two years.",
+      "meaning_es": "Mi meta es trabajar fuera en menos de dos años."
+    },
+    {
+      "id": "it-b2u8-l05-k2",
+      "kind": "chunk",
+      "text_en": "We're planning to move in together.",
+      "meaning_es": "Estamos planeando irnos a vivir juntos."
+    },
+    {
+      "id": "it-b2u8-l05-k3",
+      "kind": "chunk",
+      "text_en": "We want to grow together, not apart.",
+      "meaning_es": "Queremos crecer juntos, no separados."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Goal lab. Two kinds of goals: mine, and ours.",
+        "Mine: I'm aiming to publish a paper on opossum psychology. I'm determined to finish it by June.",
+        "Ours: when you're in a couple, some goals are shared. Where to live, how to save, how to spend weekends.",
+        "The trick: talk about both. I want to grow, and we want to grow together, not apart.",
+        "By the time you finish this course, you'll have built a habit. That's a goal achieved."
+      ],
+      "glossary": {
+        "psychology": "psicología",
+        "determined": "decidido",
+        "shared": "compartidas",
+        "apart": "separados",
+        "achieved": "logrado"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l05-ex02",
+      "type": "listen",
+      "say": "The trick: talk about both. I want to grow, and we want to grow together, not apart.",
+      "question_es": "¿Qué consejo da Chispa sobre las metas en pareja?",
+      "answers": [
+        "Talk about personal and shared goals"
+      ],
+      "distractors": [
+        "Only talk about shared goals",
+        "Keep your goals secret"
+      ],
+      "why_es": "Metas propias y compartidas, las dos.",
+      "item_ids": [
+        "gr-b2u8-l05",
+        "it-b2u8-l05-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Estamos planeando irnos a vivir juntos.",
+      "answers": [
+        "We're planning to move in together",
+        "We are planning to move in together"
+      ],
+      "distractors": [
+        "moving",
+        "living",
+        "to together"
+      ],
+      "item_ids": [
+        "gr-b2u8-l05",
+        "it-b2u8-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "I'm ___ to get my B2 certificate by December.",
+      "answers": [
+        "aiming"
+      ],
+      "distractors": [
+        "aiming at",
+        "aim"
+      ],
+      "why_es": "\"I'm aiming to\" = mi objetivo es.",
+      "item_ids": [
+        "gr-b2u8-l05"
+      ]
+    },
+    {
+      "id": "b2u8-l05-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "What's one personal goal for next year?",
+          "options": [
+            {
+              "text": "I'm determined to speak English fluently at work, and I'm aiming to get a certificate.",
+              "ok": true,
+              "reply": "Determined. I like that word on you."
+            },
+            {
+              "text": "I'm determined to speaking English.",
+              "ok": false,
+              "reply": "Determined + to + base verb: to speak."
+            }
+          ]
+        },
+        {
+          "say": "And a goal with your partner?",
+          "options": [
+            {
+              "text": "We're planning to travel to Europe together, and we want to save for it as a team.",
+              "ok": true,
+              "reply": "Shared goal, shared budget. Romantic science."
+            },
+            {
+              "text": "We're planning travel to Europe together.",
+              "ok": false,
+              "reply": "Don't forget \"to\": planning to travel."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l05",
+        "it-b2u8-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l05-ex06",
+      "type": "dictation",
+      "text": "I'm aiming to work abroad within two years. We want to grow together, not apart.",
+      "item_ids": [
+        "it-b2u8-l05-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l05-ex07",
+      "type": "spot_error",
+      "sentence": "By next year, we will save enough for the trip.",
+      "wrong": [
+        4,
+        5
+      ],
+      "fixed": "By next year, we will have saved enough for the trip.",
+      "why_es": "\"By + futuro\": future perfect.",
+      "item_ids": [
+        "gr-b2u8-l05"
+      ]
+    },
+    {
+      "id": "b2u8-l05-ex08",
+      "type": "write",
+      "task_es": "Escribe tus metas: dos personales y una compartida con tu pareja o alguien cercano. Usa aiming, determined y planning.",
+      "must": [
+        "I'm aiming to"
+      ],
+      "answers": [
+        "I'm aiming to get a job in an international company. I'm determined to run a half marathon. My girlfriend and I are planning to move in together next year.",
+        "I'm aiming to finish my master's by 2028. I'm determined to save twenty percent of my salary. We're planning to adopt a dog and travel to Patagonia."
+      ],
+      "item_ids": [
+        "gr-b2u8-l05",
+        "it-b2u8-l05-k2"
+      ]
+    }
+  ]
+}

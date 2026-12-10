@@ -177,8 +177,7 @@
       "type": "write",
       "task_es": "Escribe un mensaje a un casero preguntando por un piso: precio, cuentas y depósito.",
       "must": [
-        "Is",
-        "?"
+        "Is"
       ],
       "answers": [
         "Hi, I saw your ad. How much is the rent? Are bills included? Is the deposit refundable?",

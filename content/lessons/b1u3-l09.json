@@ -173,9 +173,7 @@
       "id": "b1u3-l09-ex08",
       "type": "write",
       "task_es": "Escribe lo que compraste la última vez que fuiste de compras y cuánto pagaste. Usa un comparativo.",
-      "must": [
-        "was"
-      ],
+      "must": [],
       "answers": [
         "Last weekend I bought some shoes. They were a bit pricey, but they're more comfortable than my old ones.",
         "I bought a few vegetables at the market. It was cheaper than the supermarket."

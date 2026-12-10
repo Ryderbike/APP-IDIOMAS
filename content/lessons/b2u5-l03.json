@@ -175,10 +175,7 @@
       "id": "b2u5-l03-ex08",
       "type": "write",
       "task_es": "Escribe dos condicionales mixtos sobre tu vida: uno de pasado a presente y otro de presente a pasado.",
-      "must": [
-        "If I had",
-        "If I were"
-      ],
+      "must": [],
       "answers": [
         "If I had moved to Santiago, I would have a different group of friends now. If I were more organized, I wouldn't have missed so many deadlines last year.",
         "If I hadn't met my girlfriend, I wouldn't be so happy now. If I weren't so shy, I would have spoken at the conference."

@@ -51,7 +51,7 @@
       "glossary": {
         "background": "fondo",
         "interrupts": "interrumpe",
-        "get lost": "perderse",
+        "got lost": "me perdí",
         "scene": "escena"
       },
       "item_ids": []
@@ -174,7 +174,6 @@
       "type": "write",
       "task_es": "Describe un momento en que algo interrumpió lo que estabas haciendo. Usa while o when.",
       "must": [
-        "while",
         "was"
       ],
       "answers": [

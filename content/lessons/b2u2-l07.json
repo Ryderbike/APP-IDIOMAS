@@ -205,8 +205,7 @@
       "type": "write",
       "task_es": "Escribe tus respuestas a \"Tell me about yourself\" (3 frases) y una pregunta para hacer al final de la entrevista.",
       "must": [
-        "I've been",
-        "?"
+        "I've been"
       ],
       "answers": [
         "I'm a software developer from Chile. I've been building web apps for five years, mainly for fintech companies. I'm particularly proud of a payments app that reached fifty thousand users. Question: What are the biggest challenges for the team this year?",

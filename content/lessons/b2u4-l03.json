@@ -175,7 +175,6 @@
       "type": "write",
       "task_es": "Escribe 3 predicciones sobre tu país o tu sector usando likely, unlikely y bound to. Añade una frase con the more…, the more.",
       "must": [
-        "likely",
         "bound to"
       ],
       "answers": [

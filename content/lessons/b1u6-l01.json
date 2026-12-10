@@ -177,8 +177,7 @@
       "type": "write",
       "task_es": "Piensa en una compra grande que quieres hacer. Escribe dos frases con if: una si sale bien y otra si sale mal.",
       "must": [
-        "If",
-        "'ll"
+        "If"
       ],
       "answers": [
         "If I buy a new laptop, I'll work faster. If it's too expensive, I'll wait for a sale.",

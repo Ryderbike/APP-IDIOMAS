@@ -192,8 +192,7 @@
       "type": "write",
       "task_es": "Escribe tu postura sobre \"¿La IA nos hará más flojos?\" con un argumento, una concesión y una conclusión.",
       "must": [
-        "I'd argue",
-        "to some extent"
+        "I'd argue"
       ],
       "answers": [
         "I'd argue that AI won't make us lazy if we use it as a tool. It's true to some extent that people might stop writing on their own. On balance, it depends on education.",

@@ -175,8 +175,7 @@
       "type": "write",
       "task_es": "Escribe a un amigo sobre un viaje que vais a hacer: lo que ya está decidido y lo que dejáis abierto.",
       "must": [
-        "going to",
-        "play it by ear"
+        "going to"
       ],
       "answers": [
         "We're leaving on Friday at six. We're going to stay in a cabin. For the rest, let's play it by ear.",

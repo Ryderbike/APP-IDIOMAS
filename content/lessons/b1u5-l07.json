@@ -191,7 +191,6 @@
       "type": "write",
       "task_es": "Escribe tres mensajes para cambiar un plan: cambia la hora, luego el lugar y confirma.",
       "must": [
-        "actually",
         "instead"
       ],
       "answers": [

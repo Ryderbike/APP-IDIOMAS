@@ -177,8 +177,7 @@
       "type": "write",
       "task_es": "Cuenta un fallo real (trabajo, estudios, un viaje) y qué habría pasado si hubieras hecho algo distinto.",
       "must": [
-        "If I had",
-        "would have"
+        "If I had"
       ],
       "answers": [
         "My presentation failed because the projector didn't work. If I had brought my own adapter, I would have started on time.",

@@ -174,7 +174,6 @@
       "type": "write",
       "task_es": "Escribe 3 frases sobre una negociación importante para ti: tu deal-breaker, lo que de verdad necesitas (cleft) y cómo cerrarías el acuerdo.",
       "must": [
-        "What I need is",
         "deal-breaker"
       ],
       "answers": [

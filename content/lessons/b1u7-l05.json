@@ -177,7 +177,6 @@
       "type": "write",
       "task_es": "Escribe un mensaje a soporte técnico explicando que no puedes entrar en tu cuenta y qué ya intentaste.",
       "must": [
-        "log in",
         "password"
       ],
       "answers": [

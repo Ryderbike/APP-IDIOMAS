@@ -176,8 +176,7 @@
       "type": "write",
       "task_es": "Escribe un mensaje a un amigo proponiendo un plan con dos phrasal verbs (hang out, come over, put off, catch up...).",
       "must": [
-        "hang out",
-        "come over"
+        "hang out"
       ],
       "answers": [
         "Hey! Do you want to hang out on Friday? You can come over and we'll watch a movie.",

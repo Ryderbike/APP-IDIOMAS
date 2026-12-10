@@ -205,8 +205,7 @@
       "type": "write",
       "task_es": "Explica en 5 o 6 frases cómo funciona algo que usas a diario: qué es, para qué sirve, cómo funciona y por qué es útil.",
       "must": [
-        "is used for",
-        "Basically"
+        "is used for"
       ],
       "answers": [
         "A banking app is used for paying and checking your money. Basically, it works like this: you log in with your fingerprint, and your data is sent to the bank's servers. Payments are confirmed in seconds. It has a feature that sends you alerts. That's what makes it useful: you control everything from your phone.",

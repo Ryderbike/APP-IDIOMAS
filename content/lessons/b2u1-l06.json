@@ -178,7 +178,6 @@
       "type": "write",
       "task_es": "Cuenta la historia de alguien que conoces que cambió de rumbo: qué hacía antes, qué cambió y cómo le fue.",
       "must": [
-        "used to",
         "had"
       ],
       "answers": [

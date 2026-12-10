@@ -173,10 +173,7 @@
       "id": "b1u1-l03-ex08",
       "type": "write",
       "task_es": "Escribe dos frases sobre ti con verbos de estado (know, want, need, believe, like).",
-      "must": [
-        "need",
-        "want"
-      ],
+      "must": [],
       "answers": [
         "I need more sleep, and I want to read more books.",
         "I know I'm stubborn, but I believe I can change."

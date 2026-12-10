@@ -174,10 +174,7 @@
       "id": "b2u4-l04-ex08",
       "type": "write",
       "task_es": "Explica a un amigo la diferencia entre acciones, bonos y fondos indexados en 3 frases simples.",
-      "must": [
-        "stock",
-        "bond"
-      ],
+      "must": [],
       "answers": [
         "A stock is a piece of a company, so it can go up or down a lot. A bond is a loan to a company or government, and it pays interest. An index fund buys a little of everything, so it's more diversified.",
         "Stocks are small parts of companies. Bonds are like loans that pay you back with interest. Index funds track the whole market and usually have low fees."

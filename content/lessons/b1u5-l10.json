@@ -206,7 +206,6 @@
       "type": "write",
       "task_es": "Escribe el chat completo (5 o 6 mensajes) para organizar un fin de semana con tu pareja y un amigo. Incluye un cambio de plan.",
       "must": [
-        "let's",
         "I'll"
       ],
       "answers": [

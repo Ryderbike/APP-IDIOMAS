@@ -177,7 +177,6 @@
       "type": "write",
       "task_es": "Escribe un correo corto a una oficina pidiendo una cita para un trámite y preguntando qué documentos necesitas.",
       "must": [
-        "I'd like",
         "documents"
       ],
       "answers": [

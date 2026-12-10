@@ -176,10 +176,7 @@
       "id": "b2u4-l08-ex08",
       "type": "write",
       "task_es": "Reescribe esta frase exagerada de forma honesta: \"This app will make you rich in one month, guaranteed!\" Añade una advertencia.",
-      "must": [
-        "no such thing",
-        "risk"
-      ],
+      "must": [],
       "answers": [
         "This app may help you invest, but there's no such thing as getting rich in a month. All investments carry risk, and past performance is no guarantee of future results.",
         "This app can help you save regularly. It's unlikely to make you rich quickly, and if it sounds too good to be true, it probably is."

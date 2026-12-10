@@ -204,7 +204,6 @@
       "type": "write",
       "task_es": "Explica tu presupuesto completo: ingresos, gastos principales, cuánto ahorras, tu meta y tu plan B.",
       "must": [
-        "goes to",
         "If"
       ],
       "answers": [

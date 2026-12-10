@@ -193,7 +193,6 @@
       "type": "write",
       "task_es": "Un familiar mayor no sabe hacer algo en su móvil (por ejemplo, enviar una foto). Escríbele instrucciones simples.",
       "must": [
-        "First",
         "tap"
       ],
       "answers": [

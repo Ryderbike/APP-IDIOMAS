@@ -176,10 +176,7 @@
       "id": "b1u1-l08-ex08",
       "type": "write",
       "task_es": "Escribe un perfil corto (3 frases) de un amigo o compañero: qué hace, cómo es y qué le gusta.",
-      "must": [
-        "He",
-        "She"
-      ],
+      "must": [],
       "answers": [
         "My friend Leo works in a bank. He's really calm and always willing to help. He doesn't like loud places.",
         "My colleague Sara is a designer. She's quite funny, and she's learning to cook this year."

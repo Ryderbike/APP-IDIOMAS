@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "published_at": "2026-12-09T00:00:00Z",
-  "notes": "Primera versión: 12 lecciones de la maqueta (6 B1 y 6 B2).",
+  "version": "1.1.0",
+  "published_at": "2026-12-10T00:00:00Z",
+  "notes": "Temario completo B1-B2: 16 unidades y 160 lecciones. Las 12 lecciones de la primera versión conservan su id.",
   "retired_ids": [],
   "units": [
     {
@@ -287,6 +287,25 @@
         "b2u7-l08",
         "b2u7-l09",
         "b2u7-l10"
+      ]
+    },
+    {
+      "id": "b2u8",
+      "position": 16,
+      "cefr": "B2",
+      "title_es": "Tu próximo capítulo",
+      "note_es": "metas, registro y tu charla final",
+      "lessons": [
+        "b2u8-l01",
+        "b2u8-l02",
+        "b2u8-l03",
+        "b2u8-l04",
+        "b2u8-l05",
+        "b2u8-l06",
+        "b2u8-l07",
+        "b2u8-l08",
+        "b2u8-l09",
+        "b2u8-l10"
       ]
     }
   ]

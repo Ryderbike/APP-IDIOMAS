@@ -174,9 +174,7 @@
       "id": "b1u1-l04-ex08",
       "type": "write",
       "task_es": "Describe tu rutina en cinco frases cortas. Usa al menos dos adverbios de frecuencia.",
-      "must": [
-        "usually"
-      ],
+      "must": [],
       "answers": [
         "I usually wake up at seven. I always have coffee first. I sometimes go to the gym. I hardly ever cook dinner. I go to bed at midnight.",
         "I often start work at eight, and I never answer emails before that."

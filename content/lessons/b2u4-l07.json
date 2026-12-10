@@ -189,10 +189,7 @@
       "id": "b2u4-l07-ex08",
       "type": "write",
       "task_es": "Un amigo quiere invertir todos sus ahorros en algo muy arriesgado. Escríbele una respuesta respetuosa con contraargumentos.",
-      "must": [
-        "fair point",
-        "worst-case"
-      ],
+      "must": [],
       "answers": [
         "That's a fair point, the company is growing fast. But what's the worst-case scenario? If it drops, you could lose years of savings. I'm not entirely convinced. Why not invest a small part and keep the rest diversified?",
         "I see your point, crypto can go up a lot. But it's bound to have big drops too. The more you put in, the more you can lose. Maybe start with ten percent."

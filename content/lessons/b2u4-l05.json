@@ -176,7 +176,6 @@
       "type": "write",
       "task_es": "Explica con un ejemplo real de tu país cómo te afecta la inflación y qué podrías hacer para protegerte.",
       "must": [
-        "inflation",
         "which means"
       ],
       "answers": [

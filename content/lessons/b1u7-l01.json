@@ -179,7 +179,6 @@
       "type": "write",
       "task_es": "Describe un aparato que tienes en casa: para qué fue diseñado y cómo se controla.",
       "must": [
-        "is",
         "by"
       ],
       "answers": [

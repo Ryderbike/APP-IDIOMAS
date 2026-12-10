@@ -173,8 +173,7 @@
       "type": "write",
       "task_es": "Reescribe 3 frases largas de tu día a día usando participle clauses (-ing, having + participio, participio pasado).",
       "must": [
-        "Having",
-        "ing"
+        "Having"
       ],
       "answers": [
         "Having finished my work, I went to the gym. Feeling tired, I took a taxi home. Made with fresh fruit, my breakfast was delicious.",

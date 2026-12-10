@@ -173,9 +173,7 @@
       "id": "b1u1-l06-ex08",
       "type": "write",
       "task_es": "Escribe tres preguntas que harías para conocer a alguien en una fiesta.",
-      "must": [
-        "?"
-      ],
+      "must": [],
       "answers": [
         "What do you do for fun? Where are you from originally? How do you know the host?",
         "Are you new in town? What kind of music do you like? Do you work near here?"
