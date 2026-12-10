@@ -1,0 +1,190 @@
+{
+  "id": "b2u6-l09",
+  "unit_id": "b2u6",
+  "position": 9,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Constelación 14",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades B2-1 a B2-6",
+  "can_do_es": "Recordar lo de las unidades B2-1 a B2-6 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades B2-1 a B2-6",
+      "meaning_es": "Recordar lo de las unidades B2-1 a B2-6 sin mirar."
+    },
+    {
+      "id": "it-b2u6-l09-k1",
+      "kind": "chunk",
+      "text_en": "Let's put it in writing.",
+      "meaning_es": "Pongámoslo por escrito."
+    },
+    {
+      "id": "it-b2u6-l09-k2",
+      "kind": "chunk",
+      "text_en": "That's a deal-breaker for me.",
+      "meaning_es": "Eso es inaceptable para mí, rompe el trato."
+    },
+    {
+      "id": "it-b2u6-l09-k3",
+      "kind": "chunk",
+      "text_en": "We're on the same page.",
+      "meaning_es": "Estamos en la misma sintonía."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l09-ex01",
+      "type": "listen",
+      "say": "No weekend work. That's a deal-breaker for me.",
+      "question_es": "¿Qué significa \"deal-breaker\"?",
+      "answers": [
+        "A condition that makes you reject a deal"
+      ],
+      "distractors": [
+        "A great offer",
+        "A small detail"
+      ],
+      "why_es": "Deal-breaker = algo que rompe el trato.",
+      "item_ids": [
+        "gr-b2u6-l09",
+        "it-b2u6-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Estamos en la misma sintonía.",
+      "answers": [
+        "We're on the same page",
+        "We are on the same page"
+      ],
+      "distractors": [
+        "in",
+        "pages",
+        "similar"
+      ],
+      "item_ids": [
+        "gr-b2u6-l09",
+        "it-b2u6-l09-k3"
+      ]
+    },
+    {
+      "id": "b2u6-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "___ the long hours, she loves her job.",
+      "answers": [
+        "Despite"
+      ],
+      "distractors": [
+        "Although",
+        "Whereas"
+      ],
+      "why_es": "Despite + sustantivo.",
+      "item_ids": [
+        "gr-b2u6-l09"
+      ]
+    },
+    {
+      "id": "b2u6-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "If we had read the contract, we ___ that clause.",
+      "answers": [
+        "would have noticed"
+      ],
+      "distractors": [
+        "would notice",
+        "had noticed"
+      ],
+      "why_es": "Condicional 3.",
+      "item_ids": [
+        "gr-b2u6-l09"
+      ]
+    },
+    {
+      "id": "b2u6-l09-ex05",
+      "type": "spot_error",
+      "sentence": "What I need it is a clear answer by Friday.",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "What I need is a clear answer by Friday.",
+      "why_es": "En la cleft no se repite it.",
+      "item_ids": [
+        "gr-b2u6-l09"
+      ]
+    },
+    {
+      "id": "b2u6-l09-ex06",
+      "type": "dictation",
+      "text": "We're on the same page. Let's put it in writing.",
+      "item_ids": [
+        "it-b2u6-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l09-ex07",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "So, we agree on price and dates?",
+          "options": [
+            {
+              "text": "Yes, I think we're on the same page. Let's put it in writing.",
+              "ok": true,
+              "reply": "Smart. Words fly, contracts stay."
+            },
+            {
+              "text": "Yes, we are in the same page. Let's put in writing.",
+              "ok": false,
+              "reply": "Fixed phrases: on the same page, put it in writing."
+            }
+          ]
+        },
+        {
+          "say": "One more thing: you'd work every weekend.",
+          "options": [
+            {
+              "text": "I'm afraid that's a deal-breaker for me. Would you be willing to discuss one weekend a month?",
+              "ok": true,
+              "reply": "Firm and open. Great negotiator."
+            },
+            {
+              "text": "That's a deal-breaker. Would you be willing discuss one weekend?",
+              "ok": false,
+              "reply": "Don't forget \"to\": willing to discuss."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l09",
+        "it-b2u6-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases sobre una negociación importante para ti: tu deal-breaker, lo que de verdad necesitas (cleft) y cómo cerrarías el acuerdo.",
+      "must": [
+        "What I need is",
+        "deal-breaker"
+      ],
+      "answers": [
+        "Working on Sundays is a deal-breaker for me. What I need is a fixed schedule. If we're on the same page, let's put it in writing.",
+        "A salary below my current one is a deal-breaker. What I really need is room to grow. Once we agree, I'd ask for the offer by email."
+      ],
+      "item_ids": [
+        "gr-b2u6-l09",
+        "it-b2u6-l09-k1"
+      ]
+    }
+  ]
+}

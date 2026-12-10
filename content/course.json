@@ -252,14 +252,32 @@
       ]
     },
     {
-      "id": "u02",
+      "id": "b2u6",
       "position": 14,
+      "cefr": "B2",
+      "title_es": "Negociar",
+      "note_es": "conseguir un buen trato sin romper la relación",
+      "lessons": [
+        "b2u6-l01",
+        "b2u6-l02",
+        "b2u6-l03",
+        "b2u6-l04",
+        "u02-l05",
+        "b2u6-l06",
+        "b2u6-l07",
+        "b2u6-l08",
+        "b2u6-l09",
+        "b2u6-l10"
+      ]
+    },
+    {
+      "id": "u02",
+      "position": 15,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",
       "lessons": [
-        "u02-l04",
-        "u02-l05"
+        "u02-l04"
       ]
     }
   ]
