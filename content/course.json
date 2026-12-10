@@ -119,13 +119,22 @@
       ]
     },
     {
-      "id": "u01",
+      "id": "b1u7",
       "position": 7,
       "cefr": "B1",
-      "title_es": "Base sólida",
-      "note_es": "para moverte sin miedo",
+      "title_es": "Cómo funciona",
+      "note_es": "explicar aparatos y apps",
       "lessons": [
-        "u01-l05"
+        "b1u7-l01",
+        "u01-l05",
+        "b1u7-l03",
+        "b1u7-l04",
+        "b1u7-l05",
+        "b1u7-l06",
+        "b1u7-l07",
+        "b1u7-l08",
+        "b1u7-l09",
+        "b1u7-l10"
       ]
     },
     {

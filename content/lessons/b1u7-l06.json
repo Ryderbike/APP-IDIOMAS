@@ -1,0 +1,196 @@
+{
+  "id": "b1u7-l06",
+  "unit_id": "b1u7",
+  "position": 6,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Instrucciones paso a paso",
+  "theme_es": "Tecnología",
+  "grammar_es": "imperativos, secuencia y pasiva en instrucciones; make sure",
+  "can_do_es": "Dar instrucciones claras para usar algo.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l06",
+      "kind": "grammar",
+      "text_en": "imperativos, secuencia y pasiva en instrucciones; make sure",
+      "meaning_es": "Dar instrucciones claras para usar algo."
+    },
+    {
+      "id": "it-b1u7-l06-k1",
+      "kind": "chunk",
+      "text_en": "Make sure it's switched off.",
+      "meaning_es": "Asegúrate de que esté apagado."
+    },
+    {
+      "id": "it-b1u7-l06-k2",
+      "kind": "chunk",
+      "text_en": "Don't forget to save your work.",
+      "meaning_es": "No olvides guardar tu trabajo."
+    },
+    {
+      "id": "it-b1u7-l06-k3",
+      "kind": "chunk",
+      "text_en": "It should be done in this order.",
+      "meaning_es": "Debe hacerse en este orden."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Instructions for updating the robot. It should be done in this order.",
+        "Step one: make sure your work is saved.",
+        "Step two: make sure the robot is switched off and connected.",
+        "Step three: open the app, tap \"Update\", and wait. Do not touch anything.",
+        "Step four: if the robot starts singing, the update has failed. Call me."
+      ],
+      "glossary": {
+        "updating": "actualizar",
+        "saved": "guardado",
+        "switched off": "apagado",
+        "tap": "tocar (pantalla)",
+        "failed": "fallado"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l06-ex02",
+      "type": "listen",
+      "say": "Step four: if the robot starts singing, the update has failed.",
+      "question_es": "¿Qué significa que el robot cante?",
+      "answers": [
+        "The update failed"
+      ],
+      "distractors": [
+        "The update worked",
+        "The robot is happy"
+      ],
+      "why_es": "Si canta, la actualización falló.",
+      "item_ids": [
+        "gr-b1u7-l06"
+      ]
+    },
+    {
+      "id": "b1u7-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Asegúrate de que esté apagado.",
+      "answers": [
+        "Make sure it's switched off",
+        "Make sure it is switched off"
+      ],
+      "distractors": [
+        "turned",
+        "making",
+        "of"
+      ],
+      "item_ids": [
+        "gr-b1u7-l06",
+        "it-b1u7-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "Don't forget ___ your work before you update.",
+      "answers": [
+        "to save"
+      ],
+      "distractors": [
+        "saving",
+        "save"
+      ],
+      "why_es": "Don't forget + to + verbo.",
+      "item_ids": [
+        "gr-b1u7-l06",
+        "it-b1u7-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l06-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Explain to a new intern how to start the coffee machine.",
+          "options": [
+            {
+              "text": "First, make sure the tank is full. Then press the green button.",
+              "ok": true,
+              "reply": "Clear and safe. Approved."
+            },
+            {
+              "text": "First, make sure the tank is fill.",
+              "ok": false,
+              "reply": "The tank is full (adjective)."
+            }
+          ]
+        },
+        {
+          "say": "And what should he never do?",
+          "options": [
+            {
+              "text": "Never open the lid while it's working.",
+              "ok": true,
+              "reply": "Correct. Burns are not efficient."
+            },
+            {
+              "text": "Never to open the lid while is working.",
+              "ok": false,
+              "reply": "Imperative: Never open the lid while it's working."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l06",
+        "it-b1u7-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l06-ex06",
+      "type": "dictation",
+      "text": "Make sure it's switched off. Don't forget to save your work.",
+      "item_ids": [
+        "it-b1u7-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l06-ex07",
+      "type": "spot_error",
+      "sentence": "Make sure that switch off the computer first.",
+      "wrong": [
+        2,
+        3,
+        4
+      ],
+      "fixed": "Make sure you switch off the computer first.",
+      "why_es": "Make sure + sujeto + verbo: make sure you switch off.",
+      "item_ids": [
+        "gr-b1u7-l06",
+        "it-b1u7-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe instrucciones (4 pasos) para usar algo que sabes manejar bien: una app, una máquina, un electrodoméstico.",
+      "must": [
+        "Make sure",
+        "Don't"
+      ],
+      "answers": [
+        "First, make sure the washing machine is empty. Then add the clothes and the soap. Choose the program and press start. Don't open the door until it beeps.",
+        "Open the app and log in. Make sure your location is on. Choose your destination and tap \"Request\". Don't forget to check the driver's name."
+      ],
+      "item_ids": [
+        "gr-b1u7-l06",
+        "it-b1u7-l06-k2",
+        "it-b1u7-l06-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "b1u7-l08",
+  "unit_id": "b1u7",
+  "position": 8,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Cazar el error: un manual mal traducido",
+  "theme_es": "Tecnología",
+  "grammar_es": "repaso: pasiva, relativas, imperativos",
+  "can_do_es": "Corregir instrucciones mal escritas.",
+  "experiment_type": "cazar el error",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l08",
+      "kind": "grammar",
+      "text_en": "repaso: pasiva, relativas, imperativos",
+      "meaning_es": "Corregir instrucciones mal escritas."
+    },
+    {
+      "id": "it-b1u7-l08-k1",
+      "kind": "chunk",
+      "text_en": "Read the instructions carefully.",
+      "meaning_es": "Lee las instrucciones con atención."
+    },
+    {
+      "id": "it-b1u7-l08-k2",
+      "kind": "chunk",
+      "text_en": "This product is not intended for children.",
+      "meaning_es": "Este producto no está pensado para niños."
+    },
+    {
+      "id": "it-b1u7-l08-k3",
+      "kind": "chunk",
+      "text_en": "Keep away from water.",
+      "meaning_es": "Mantener lejos del agua."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l08-ex01",
+      "type": "story",
+      "lines": [
+        "I bought a lamp online. The manual was written by a confused robot.",
+        "\"The lamp must to be plug to the wall.\" Two errors in eight words. A record.",
+        "\"Children which play with the lamp is not recommended.\"",
+        "\"Keep away of water and of Kiko.\" The last part is good advice.",
+        "Your task: fix the manual. Precision is kindness."
+      ],
+      "glossary": {
+        "manual": "manual",
+        "confused": "confundido",
+        "plug": "enchufar",
+        "record": "récord",
+        "precision": "precisión",
+        "kindness": "amabilidad"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l08-ex02",
+      "type": "listen",
+      "say": "Keep away of water and of Kiko. The last part is good advice.",
+      "question_es": "¿Qué parte del manual le parece buena a Tuerca?",
+      "answers": [
+        "Keeping it away from Kiko"
+      ],
+      "distractors": [
+        "Plugging it into the wall",
+        "The part about children"
+      ],
+      "why_es": "Le parece buen consejo alejarlo de Kiko. Pero ojo: se dice \"keep away from\".",
+      "item_ids": [
+        "gr-b1u7-l08",
+        "it-b1u7-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u7-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Mantener lejos del agua.",
+      "answers": [
+        "Keep away from water"
+      ],
+      "distractors": [
+        "of",
+        "keeping",
+        "waters"
+      ],
+      "item_ids": [
+        "gr-b1u7-l08",
+        "it-b1u7-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u7-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "This lamp must ___ plugged into the wall.",
+      "answers": [
+        "be"
+      ],
+      "distractors": [
+        "to be",
+        "being"
+      ],
+      "why_es": "Must + be + participio, sin to.",
+      "item_ids": [
+        "gr-b1u7-l08"
+      ]
+    },
+    {
+      "id": "b1u7-l08-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "\"The lamp must to be plug to the wall.\" Fix it.",
+          "options": [
+            {
+              "text": "\"The lamp must be plugged into the wall.\"",
+              "ok": true,
+              "reply": "Two errors fixed. Efficiency restored."
+            },
+            {
+              "text": "\"The lamp must be plug into the wall.\"",
+              "ok": false,
+              "reply": "One more: plugged, with -ed."
+            }
+          ]
+        },
+        {
+          "say": "\"Children which play with the lamp is not recommended.\" Fix it.",
+          "options": [
+            {
+              "text": "\"This product is not intended for children.\"",
+              "ok": true,
+              "reply": "Clearer and correct. Good."
+            },
+            {
+              "text": "\"Children which play with it are not recommended.\"",
+              "ok": false,
+              "reply": "Children are people: who. And better: This product is not intended for children."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l08",
+        "it-b1u7-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l08-ex06",
+      "type": "dictation",
+      "text": "Read the instructions carefully. Keep away from water.",
+      "item_ids": [
+        "it-b1u7-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l08-ex07",
+      "type": "spot_error",
+      "sentence": "This lamp was make in a factory that recycles plastic.",
+      "wrong": [
+        3
+      ],
+      "fixed": "This lamp was made in a factory that recycles plastic.",
+      "why_es": "Pasiva: was + participio, made.",
+      "item_ids": [
+        "gr-b1u7-l08"
+      ]
+    },
+    {
+      "id": "b1u7-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 advertencias o instrucciones de seguridad para un aparato (como en un manual).",
+      "must": [
+        "Keep",
+        "Do not"
+      ],
+      "answers": [
+        "Keep away from water. Do not open the battery cover. This product is not intended for children under eight.",
+        "Read the instructions carefully. Make sure it is switched off before cleaning. Do not use it outside."
+      ],
+      "item_ids": [
+        "gr-b1u7-l08",
+        "it-b1u7-l08-k1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "b1u7-l04",
+  "unit_id": "b1u7",
+  "position": 4,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Partes de un aparato",
+  "theme_es": "Tecnología",
+  "grammar_es": "vocabulario: screen, battery, charger, button, port, camera; it has / there's",
+  "can_do_es": "Describir las partes de un aparato y qué hacen.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l04",
+      "kind": "grammar",
+      "text_en": "vocabulario: screen, battery, charger, button, port, camera; it has / there's",
+      "meaning_es": "Describir las partes de un aparato y qué hacen."
+    },
+    {
+      "id": "it-b1u7-l04-k1",
+      "kind": "chunk",
+      "text_en": "The battery lasts all day.",
+      "meaning_es": "La batería dura todo el día."
+    },
+    {
+      "id": "it-b1u7-l04-k2",
+      "kind": "chunk",
+      "text_en": "Press and hold the power button.",
+      "meaning_es": "Mantén pulsado el botón de encendido."
+    },
+    {
+      "id": "it-b1u7-l04-k3",
+      "kind": "chunk",
+      "text_en": "The charging port is at the bottom.",
+      "meaning_es": "El puerto de carga está abajo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Anatomy of a phone. Lesson by Tuerca.",
+        "The screen shows information. The battery stores energy. It lasts all day if you are not Kiko.",
+        "The charging port is at the bottom. The camera is at the back.",
+        "The power button is on the side. Press and hold it to restart.",
+        "Do not hold it for ten minutes. That is not restarting. That is meditation."
+      ],
+      "glossary": {
+        "anatomy": "anatomía",
+        "stores": "almacena",
+        "lasts": "dura",
+        "at the back": "atrás",
+        "restart": "reiniciar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l04-ex02",
+      "type": "listen",
+      "say": "The charging port is at the bottom. The camera is at the back.",
+      "question_es": "¿Dónde está el puerto de carga?",
+      "answers": [
+        "At the bottom"
+      ],
+      "distractors": [
+        "At the back",
+        "On the side"
+      ],
+      "why_es": "\"At the bottom\" = en la parte de abajo.",
+      "item_ids": [
+        "gr-b1u7-l04",
+        "it-b1u7-l04-k3"
+      ]
+    },
+    {
+      "id": "b1u7-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Mantén pulsado el botón de encendido.",
+      "answers": [
+        "Press and hold the power button"
+      ],
+      "distractors": [
+        "push",
+        "holding",
+        "on"
+      ],
+      "item_ids": [
+        "gr-b1u7-l04",
+        "it-b1u7-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "My old phone's battery only ___ three hours.",
+      "answers": [
+        "lasts"
+      ],
+      "distractors": [
+        "takes",
+        "stays"
+      ],
+      "why_es": "\"Last\" = durar.",
+      "item_ids": [
+        "gr-b1u7-l04",
+        "it-b1u7-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l04-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Your laptop won't turn on. What do you check first?",
+          "options": [
+            {
+              "text": "First, I check if the charger is plugged in.",
+              "ok": true,
+              "reply": "Logical. Most problems are cables."
+            },
+            {
+              "text": "First, I check if the charger is plug.",
+              "ok": false,
+              "reply": "Plugged in: participle."
+            }
+          ]
+        },
+        {
+          "say": "Still nothing. Next?",
+          "options": [
+            {
+              "text": "I press and hold the power button for ten seconds.",
+              "ok": true,
+              "reply": "Correct. Hard reset. Classic."
+            },
+            {
+              "text": "I press and hold the button of power.",
+              "ok": false,
+              "reply": "We say: the power button."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l04",
+        "it-b1u7-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l04-ex06",
+      "type": "dictation",
+      "text": "The battery lasts all day. The charging port is at the bottom.",
+      "item_ids": [
+        "it-b1u7-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l04-ex07",
+      "type": "spot_error",
+      "sentence": "The camera is in the back of the phone.",
+      "wrong": [
+        3
+      ],
+      "fixed": "The camera is at the back of the phone.",
+      "why_es": "Para posiciones: at the back, at the bottom.",
+      "item_ids": [
+        "gr-b1u7-l04"
+      ]
+    },
+    {
+      "id": "b1u7-l04-ex08",
+      "type": "write",
+      "task_es": "Describe las partes de tu teléfono y dónde están. Di cuánto dura la batería.",
+      "must": [
+        "battery",
+        "at the"
+      ],
+      "answers": [
+        "The screen is big and bright. The camera is at the back, and the charging port is at the bottom. The battery lasts about a day.",
+        "My phone has two cameras at the back. The power button is on the side. The battery lasts only six hours, so I always carry a charger."
+      ],
+      "item_ids": [
+        "gr-b1u7-l04",
+        "it-b1u7-l04-k3"
+      ]
+    }
+  ]
+}

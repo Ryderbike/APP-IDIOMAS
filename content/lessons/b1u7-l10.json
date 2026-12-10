@@ -1,0 +1,222 @@
+{
+  "id": "b1u7-l10",
+  "unit_id": "b1u7",
+  "position": 10,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Misión: explica cómo funciona algo que usas",
+  "theme_es": "Tecnología",
+  "grammar_es": "todo lo de la unidad 7",
+  "can_do_es": "Explicar cómo funciona un aparato o app que usas.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad 7",
+      "meaning_es": "Explicar cómo funciona un aparato o app que usas."
+    },
+    {
+      "id": "it-b1u7-l10-k1",
+      "kind": "chunk",
+      "text_en": "Basically, it works like this.",
+      "meaning_es": "Básicamente, funciona así."
+    },
+    {
+      "id": "it-b1u7-l10-k2",
+      "kind": "chunk",
+      "text_en": "The data is stored in the cloud.",
+      "meaning_es": "Los datos se guardan en la nube."
+    },
+    {
+      "id": "it-b1u7-l10-k3",
+      "kind": "chunk",
+      "text_en": "That's what makes it useful.",
+      "meaning_es": "Eso es lo que lo hace útil."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Mission: explain how something works. Something you use every day.",
+        "An app, a machine, a car, a coffee maker. Your choice.",
+        "Say what it is, what it's used for, and how it works.",
+        "Use the passive: it is made, it is controlled, the data is stored.",
+        "Tuerca will ask questions. She asks many questions. Be ready."
+      ],
+      "glossary": {
+        "every day": "cada día",
+        "coffee maker": "cafetera",
+        "stored": "almacenados",
+        "ready": "listo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l10-ex02",
+      "type": "listen",
+      "say": "Say what it is, what it's used for, and how it works.",
+      "question_es": "¿Qué tres cosas hay que explicar?",
+      "answers": [
+        "What it is, what it's used for, and how it works"
+      ],
+      "distractors": [
+        "Its price, color and size",
+        "Who made it, when and where"
+      ],
+      "why_es": "Qué es, para qué sirve y cómo funciona.",
+      "item_ids": [
+        "gr-b1u7-l10"
+      ]
+    },
+    {
+      "id": "b1u7-l10-ex03",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Mission start. What are you going to explain?",
+          "options": [
+            {
+              "text": "I'm going to explain how a music streaming app works.",
+              "ok": true,
+              "reply": "Streaming. Interesting. Proceed."
+            },
+            {
+              "text": "I'm going explain how a music app works.",
+              "ok": false,
+              "reply": "Going to + verb: I'm going to explain."
+            }
+          ]
+        },
+        {
+          "say": "What is it used for?",
+          "options": [
+            {
+              "text": "It's used for listening to music without downloading it.",
+              "ok": true,
+              "reply": "Clear purpose. Continue."
+            },
+            {
+              "text": "It's used to listening music without download.",
+              "ok": false,
+              "reply": "Use: It's used for listening to music without downloading it."
+            }
+          ]
+        },
+        {
+          "say": "How does it work, basically?",
+          "options": [
+            {
+              "text": "Basically, the songs are stored on servers, and they're sent to your phone in small parts.",
+              "ok": true,
+              "reply": "Correct. That is streaming."
+            },
+            {
+              "text": "Basically, the songs store on servers and send to your phone.",
+              "ok": false,
+              "reply": "Passive: the songs are stored... and sent..."
+            }
+          ]
+        },
+        {
+          "say": "Why do people like it?",
+          "options": [
+            {
+              "text": "Because it learns what you like. That's what makes it useful.",
+              "ok": true,
+              "reply": "Recommendation algorithms. Kiko's favorite feature."
+            },
+            {
+              "text": "Because it learns what do you like.",
+              "ok": false,
+              "reply": "Inside a sentence: what you like."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l10",
+        "it-b1u7-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Los datos se guardan en la nube.",
+      "answers": [
+        "The data is stored in the cloud",
+        "The data are stored in the cloud"
+      ],
+      "distractors": [
+        "store",
+        "on",
+        "clouds"
+      ],
+      "item_ids": [
+        "gr-b1u7-l10",
+        "it-b1u7-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "It has a sensor ___ measures the temperature.",
+      "answers": [
+        "that"
+      ],
+      "distractors": [
+        "who",
+        "where"
+      ],
+      "why_es": "Cosa: that o which.",
+      "item_ids": [
+        "gr-b1u7-l10"
+      ]
+    },
+    {
+      "id": "b1u7-l10-ex06",
+      "type": "dictation",
+      "text": "Basically, it works like this. That's what makes it useful.",
+      "item_ids": [
+        "it-b1u7-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l10-ex07",
+      "type": "spot_error",
+      "sentence": "The photos are save automatically in the cloud.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "The photos are saved automatically in the cloud.",
+      "why_es": "Pasiva: are + participio, saved.",
+      "item_ids": [
+        "gr-b1u7-l10"
+      ]
+    },
+    {
+      "id": "b1u7-l10-ex08",
+      "type": "write",
+      "task_es": "Explica en 5 o 6 frases cómo funciona algo que usas a diario: qué es, para qué sirve, cómo funciona y por qué es útil.",
+      "must": [
+        "is used for",
+        "Basically"
+      ],
+      "answers": [
+        "A banking app is used for paying and checking your money. Basically, it works like this: you log in with your fingerprint, and your data is sent to the bank's servers. Payments are confirmed in seconds. It has a feature that sends you alerts. That's what makes it useful: you control everything from your phone.",
+        "My coffee maker is used for making espresso. Water is heated to ninety degrees, and then it's pushed through the coffee by a small pump. The machine is controlled by two buttons. It has a tank that holds one liter. That's what makes it useful: fresh coffee in one minute."
+      ],
+      "item_ids": [
+        "gr-b1u7-l10",
+        "it-b1u7-l10-k1",
+        "it-b1u7-l10-k3"
+      ]
+    }
+  ]
+}

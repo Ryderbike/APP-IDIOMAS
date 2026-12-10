@@ -1,0 +1,208 @@
+{
+  "id": "b1u7-l07",
+  "unit_id": "b1u7",
+  "position": 7,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Kiko no entiende su móvil nuevo",
+  "theme_es": "Tecnología",
+  "grammar_es": "pasiva, relativas y vocabulario digital en conversación",
+  "can_do_es": "Ayudar a alguien con un problema tecnológico.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l07",
+      "kind": "grammar",
+      "text_en": "pasiva, relativas y vocabulario digital en conversación",
+      "meaning_es": "Ayudar a alguien con un problema tecnológico."
+    },
+    {
+      "id": "it-b1u7-l07-k1",
+      "kind": "chunk",
+      "text_en": "How do I turn this off?",
+      "meaning_es": "¿Cómo apago esto?"
+    },
+    {
+      "id": "it-b1u7-l07-k2",
+      "kind": "chunk",
+      "text_en": "Swipe up from the bottom.",
+      "meaning_es": "Desliza hacia arriba desde abajo."
+    },
+    {
+      "id": "it-b1u7-l07-k3",
+      "kind": "chunk",
+      "text_en": "It's in the settings.",
+      "meaning_es": "Está en los ajustes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Kiko got a new phone. A gift from his cousin.",
+        "It has no buttons. Kiko is confused.",
+        "He asked the phone: how do I turn this off? The phone answered: \"Playing heavy metal.\"",
+        "Kiko screamed and dropped it into the sand.",
+        "Now he needs a patient human. That's you."
+      ],
+      "glossary": {
+        "gift": "regalo",
+        "confused": "confundido",
+        "screamed": "gritó",
+        "dropped": "dejó caer",
+        "sand": "arena"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l07-ex02",
+      "type": "listen",
+      "say": "He asked the phone: how do I turn this off? The phone answered: \"Playing heavy metal.\"",
+      "question_es": "¿Qué hizo el teléfono?",
+      "answers": [
+        "It played heavy metal"
+      ],
+      "distractors": [
+        "It turned off",
+        "It called his cousin"
+      ],
+      "why_es": "El asistente de voz entendió mal y puso heavy metal.",
+      "item_ids": [
+        "gr-b1u7-l07",
+        "it-b1u7-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Está en los ajustes.",
+      "answers": [
+        "It's in the settings",
+        "It is in the settings"
+      ],
+      "distractors": [
+        "on",
+        "setting",
+        "at"
+      ],
+      "item_ids": [
+        "gr-b1u7-l07",
+        "it-b1u7-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u7-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "To see your apps, swipe ___ from the bottom.",
+      "answers": [
+        "up"
+      ],
+      "distractors": [
+        "on",
+        "over"
+      ],
+      "why_es": "Swipe up = deslizar hacia arriba.",
+      "item_ids": [
+        "gr-b1u7-l07",
+        "it-b1u7-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l07-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Bro. How do I turn this off? There are no buttons!",
+          "options": [
+            {
+              "text": "Press and hold the side button and the volume button together.",
+              "ok": true,
+              "reply": "Whoa. It worked. You're a wizard."
+            },
+            {
+              "text": "Press and hold side button with volume together.",
+              "ok": false,
+              "reply": "Little words: the side button and the volume button."
+            }
+          ]
+        },
+        {
+          "say": "How do I make the text bigger? I can't read anything.",
+          "options": [
+            {
+              "text": "It's in the settings. Go to Display and choose a bigger size.",
+              "ok": true,
+              "reply": "Big letters. Big happiness."
+            },
+            {
+              "text": "It's on the settings. Go to Display.",
+              "ok": false,
+              "reply": "We say: in the settings."
+            }
+          ]
+        },
+        {
+          "say": "Last thing. Why was my photo deleted?",
+          "options": [
+            {
+              "text": "Maybe it was moved to the \"Recently Deleted\" folder. You can restore it.",
+              "ok": true,
+              "reply": "Found it! A photo of my hammock. Saved."
+            },
+            {
+              "text": "Maybe it moved to the deleted folder by itself.",
+              "ok": false,
+              "reply": "Passive: it was moved to the folder."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l07",
+        "it-b1u7-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u7-l07-ex06",
+      "type": "dictation",
+      "text": "How do I turn this off? Swipe up from the bottom.",
+      "item_ids": [
+        "it-b1u7-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l07-ex07",
+      "type": "spot_error",
+      "sentence": "My photos were delete by mistake.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "My photos were deleted by mistake.",
+      "why_es": "Pasiva: were + participio, deleted.",
+      "item_ids": [
+        "gr-b1u7-l07"
+      ]
+    },
+    {
+      "id": "b1u7-l07-ex08",
+      "type": "write",
+      "task_es": "Un familiar mayor no sabe hacer algo en su móvil (por ejemplo, enviar una foto). Escríbele instrucciones simples.",
+      "must": [
+        "First",
+        "tap"
+      ],
+      "answers": [
+        "First, open the photo. Then tap the share button at the bottom. Choose my name and tap send. That's it!",
+        "Open WhatsApp and choose our chat. Tap the plus sign. Choose the photo, then tap the blue arrow to send it."
+      ],
+      "item_ids": [
+        "gr-b1u7-l07"
+      ]
+    }
+  ]
+}
