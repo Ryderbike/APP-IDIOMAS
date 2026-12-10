@@ -1,0 +1,189 @@
+{
+  "id": "b2u5-l09",
+  "unit_id": "b2u5",
+  "position": 9,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Constelación 13",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades B2-1 a B2-5",
+  "can_do_es": "Recordar lo de las unidades B2-1 a B2-5 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades B2-1 a B2-5",
+      "meaning_es": "Recordar lo de las unidades B2-1 a B2-5 sin mirar."
+    },
+    {
+      "id": "it-b2u5-l09-k1",
+      "kind": "chunk",
+      "text_en": "Lesson learned.",
+      "meaning_es": "Lección aprendida."
+    },
+    {
+      "id": "it-b2u5-l09-k2",
+      "kind": "chunk",
+      "text_en": "It could have been worse.",
+      "meaning_es": "Pudo haber sido peor."
+    },
+    {
+      "id": "it-b2u5-l09-k3",
+      "kind": "chunk",
+      "text_en": "Hindsight is twenty-twenty.",
+      "meaning_es": "A toro pasado, todo se ve claro."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l09-ex01",
+      "type": "listen",
+      "say": "Hindsight is twenty-twenty. Now everything looks obvious.",
+      "question_es": "¿Qué significa la expresión?",
+      "answers": [
+        "It's easy to see mistakes after they happen"
+      ],
+      "distractors": [
+        "We see perfectly in the future",
+        "Mistakes are impossible to see"
+      ],
+      "why_es": "Mirando atrás, todo parece obvio.",
+      "item_ids": [
+        "gr-b2u5-l09",
+        "it-b2u5-l09-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Pudo haber sido peor.",
+      "answers": [
+        "It could have been worse",
+        "It could've been worse"
+      ],
+      "distractors": [
+        "can",
+        "worst",
+        "be"
+      ],
+      "item_ids": [
+        "gr-b2u5-l09",
+        "it-b2u5-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "If we had launched a week later, we ___ ready now.",
+      "answers": [
+        "would be"
+      ],
+      "distractors": [
+        "would have been",
+        "will be"
+      ],
+      "why_es": "Mixto: pasado → presente.",
+      "item_ids": [
+        "gr-b2u5-l09"
+      ]
+    },
+    {
+      "id": "b2u5-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "By the time we noticed, the server ___ down for an hour.",
+      "answers": [
+        "had been"
+      ],
+      "distractors": [
+        "has been",
+        "was being"
+      ],
+      "why_es": "Duración hasta un momento pasado: had been.",
+      "item_ids": [
+        "gr-b2u5-l09"
+      ]
+    },
+    {
+      "id": "b2u5-l09-ex05",
+      "type": "spot_error",
+      "sentence": "I wish I have listened to you.",
+      "wrong": [
+        3
+      ],
+      "fixed": "I wish I had listened to you.",
+      "why_es": "Arrepentimiento del pasado: I wish + past perfect.",
+      "item_ids": [
+        "gr-b2u5-l09"
+      ]
+    },
+    {
+      "id": "b2u5-l09-ex06",
+      "type": "dictation",
+      "text": "Lesson learned. It could have been worse.",
+      "item_ids": [
+        "it-b2u5-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l09-ex07",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "The deploy failed, but nobody noticed. Conclusion?",
+          "options": [
+            {
+              "text": "It could have been worse. Lesson learned: we should have tested it first.",
+              "ok": true,
+              "reply": "Balanced conclusion. Efficient."
+            },
+            {
+              "text": "It could be worse. Lesson learned: we should test it first.",
+              "ok": false,
+              "reply": "About the past: could have been, should have tested."
+            }
+          ]
+        },
+        {
+          "say": "Do you regret anything from your last project?",
+          "options": [
+            {
+              "text": "Hindsight is twenty-twenty, but I wish I had asked more questions at the start.",
+              "ok": true,
+              "reply": "Wise. Wishes recorded."
+            },
+            {
+              "text": "I wish I asked more questions.",
+              "ok": false,
+              "reply": "For past regrets: I wish I had asked."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l09",
+        "it-b2u5-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe sobre un error del pasado con una frase de cada tipo: condicional 3, should have y I wish.",
+      "must": [
+        "If I had",
+        "should have"
+      ],
+      "answers": [
+        "If I had saved more last year, I would have traveled to Japan. I should have cooked at home more often. I wish I hadn't bought that expensive phone.",
+        "I should have studied for that exam. If I had prepared better, I would have passed. Hindsight is twenty-twenty, but I wish I had asked for help."
+      ],
+      "item_ids": [
+        "gr-b2u5-l09",
+        "it-b2u5-l09-k3"
+      ]
+    }
+  ]
+}

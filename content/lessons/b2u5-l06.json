@@ -1,0 +1,194 @@
+{
+  "id": "b2u5-l06",
+  "unit_id": "b2u5",
+  "position": 6,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Causa raíz y compromisos técnicos",
+  "theme_es": "Ingeniería",
+  "grammar_es": "vocabulario de ingeniería: root cause, trade-off, bottleneck, workaround; due to, as a result of, led to",
+  "can_do_es": "Explicar causas y compromisos técnicos con precisión.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l06",
+      "kind": "grammar",
+      "text_en": "vocabulario de ingeniería: root cause, trade-off, bottleneck, workaround; due to, as a result of, led to",
+      "meaning_es": "Explicar causas y compromisos técnicos con precisión."
+    },
+    {
+      "id": "it-b2u5-l06-k1",
+      "kind": "chunk",
+      "text_en": "The root cause was a missing index.",
+      "meaning_es": "La causa raíz fue un índice que faltaba."
+    },
+    {
+      "id": "it-b2u5-l06-k2",
+      "kind": "chunk",
+      "text_en": "It was a trade-off between speed and safety.",
+      "meaning_es": "Fue un compromiso entre velocidad y seguridad."
+    },
+    {
+      "id": "it-b2u5-l06-k3",
+      "kind": "chunk",
+      "text_en": "The bottleneck was the database.",
+      "meaning_es": "El cuello de botella fue la base de datos."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Root cause analysis. The five whys.",
+        "Why did the site go down? The database was overloaded. Why? Every request did a full search.",
+        "Why? A missing index. Why? The index was removed to make writes faster. Why? A trade-off we made in a hurry.",
+        "The root cause was not the database. It was a decision without a review.",
+        "The workaround was to restart. The real fix: a review checklist. And the index. Obviously."
+      ],
+      "glossary": {
+        "five whys": "cinco porqués",
+        "overloaded": "sobrecargada",
+        "request": "solicitud",
+        "writes": "escrituras",
+        "workaround": "solución provisional"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l06-ex02",
+      "type": "listen",
+      "say": "The root cause was not the database. It was a decision without a review.",
+      "question_es": "¿Cuál fue la causa raíz real?",
+      "answers": [
+        "A decision made without a review"
+      ],
+      "distractors": [
+        "The database was too old",
+        "Too many users"
+      ],
+      "why_es": "La causa raíz fue una decisión sin revisión.",
+      "item_ids": [
+        "gr-b2u5-l06",
+        "it-b2u5-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Fue un compromiso entre velocidad y seguridad.",
+      "answers": [
+        "It was a trade-off between speed and safety"
+      ],
+      "distractors": [
+        "trade",
+        "among",
+        "off"
+      ],
+      "item_ids": [
+        "gr-b2u5-l06",
+        "it-b2u5-l06-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "A missing index ___ to the outage.",
+      "answers": [
+        "led"
+      ],
+      "distractors": [
+        "caused to",
+        "resulted"
+      ],
+      "why_es": "Lead to = provocar, llevar a.",
+      "item_ids": [
+        "gr-b2u5-l06",
+        "it-b2u5-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l06-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Explain the difference between a workaround and a fix.",
+          "options": [
+            {
+              "text": "A workaround solves the problem for now. A fix solves the root cause.",
+              "ok": true,
+              "reply": "Precise definition. Approved."
+            },
+            {
+              "text": "A workaround fixes the root and a fix is temporary.",
+              "ok": false,
+              "reply": "Inverted. A workaround is temporary."
+            }
+          ]
+        },
+        {
+          "say": "Why did we remove the index?",
+          "options": [
+            {
+              "text": "It was a trade-off: we wanted faster writes, but we didn't measure the impact on reads.",
+              "ok": true,
+              "reply": "Honest. That is the lesson."
+            },
+            {
+              "text": "It was a trade off, we wanted fast writes but no measure reads.",
+              "ok": false,
+              "reply": "Try: but we didn't measure the impact on reads."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l06",
+        "it-b2u5-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l06-ex06",
+      "type": "dictation",
+      "text": "The root cause was a missing index. The bottleneck was the database.",
+      "item_ids": [
+        "it-b2u5-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l06-ex07",
+      "type": "spot_error",
+      "sentence": "The outage was due to we removed the index.",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "The outage was due to the removal of the index.",
+      "why_es": "Due to + sustantivo, no una frase completa.",
+      "item_ids": [
+        "gr-b2u5-l06"
+      ]
+    },
+    {
+      "id": "b2u5-l06-ex08",
+      "type": "write",
+      "task_es": "Explica la causa raíz de un problema que conoces (trabajo, casa, ciudad) y qué compromiso lo provocó.",
+      "must": [
+        "root cause",
+        "trade-off"
+      ],
+      "answers": [
+        "The traffic in my city is terrible. The root cause is that there's almost no public transport. It was a trade-off: the city built more roads because it was cheaper.",
+        "Our team was always late. The root cause was too many meetings. It was a trade-off between communication and focus time."
+      ],
+      "item_ids": [
+        "gr-b2u5-l06",
+        "it-b2u5-l06-k2",
+        "it-b2u5-l06-k3"
+      ]
+    }
+  ]
+}

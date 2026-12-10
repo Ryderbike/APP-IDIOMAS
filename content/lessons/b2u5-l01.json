@@ -1,0 +1,193 @@
+{
+  "id": "b2u5-l01",
+  "unit_id": "b2u5",
+  "position": 1,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Puente se cae el día del lanzamiento",
+  "theme_es": "Ingeniería",
+  "grammar_es": "condicional 3 y modales en pasado (primer contacto)",
+  "can_do_es": "Entender el relato de un fallo técnico real.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l01",
+      "kind": "grammar",
+      "text_en": "condicional 3 y modales en pasado (primer contacto)",
+      "meaning_es": "Entender el relato de un fallo técnico real."
+    },
+    {
+      "id": "it-b2u5-l01-k1",
+      "kind": "chunk",
+      "text_en": "The site went down for three hours.",
+      "meaning_es": "El sitio estuvo caído tres horas."
+    },
+    {
+      "id": "it-b2u5-l01-k2",
+      "kind": "chunk",
+      "text_en": "We hadn't expected so much traffic.",
+      "meaning_es": "No habíamos esperado tanto tráfico."
+    },
+    {
+      "id": "it-b2u5-l01-k3",
+      "kind": "chunk",
+      "text_en": "If we had tested it, we would have noticed.",
+      "meaning_es": "Si lo hubiéramos probado, lo habríamos notado."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Launch day. Ten in the morning. Puente goes live.",
+        "Ten fifteen: two thousand users. Ten twenty: twenty thousand. A famous blogger had shared the link.",
+        "Ten twenty-one: the database collapsed. The site went down for three hours.",
+        "We hadn't expected so much traffic. If we had run a load test, we would have noticed.",
+        "Kiko said: \"So... success?\" Technically, yes. Emotionally, no."
+      ],
+      "glossary": {
+        "goes live": "se publica",
+        "shared": "compartió",
+        "collapsed": "colapsó",
+        "load test": "prueba de carga",
+        "technically": "técnicamente"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l01-ex02",
+      "type": "listen",
+      "say": "A famous blogger had shared the link.",
+      "question_es": "¿Por qué llegaron tantos usuarios?",
+      "answers": [
+        "A famous blogger shared the link"
+      ],
+      "distractors": [
+        "The team bought ads",
+        "Kiko invited his friends"
+      ],
+      "why_es": "Un bloguero famoso había compartido el enlace.",
+      "item_ids": [
+        "gr-b2u5-l01"
+      ]
+    },
+    {
+      "id": "b2u5-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "El sitio estuvo caído tres horas.",
+      "answers": [
+        "The site went down for three hours"
+      ],
+      "distractors": [
+        "go",
+        "during",
+        "hour"
+      ],
+      "item_ids": [
+        "gr-b2u5-l01",
+        "it-b2u5-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "If we had run a load test, we ___ the problem.",
+      "answers": [
+        "would have noticed"
+      ],
+      "distractors": [
+        "would notice",
+        "had noticed"
+      ],
+      "why_es": "Condicional 3: if + past perfect, would have + participio.",
+      "item_ids": [
+        "gr-b2u5-l01",
+        "it-b2u5-l01-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l01-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Three hours offline. What is your first reaction?",
+          "options": [
+            {
+              "text": "That must have been stressful. What exactly went wrong?",
+              "ok": true,
+              "reply": "Stressful: ninety-eight percent. Cause: database."
+            },
+            {
+              "text": "That must be stressful. What exactly went wrong?",
+              "ok": false,
+              "reply": "About the past: That must have been stressful."
+            }
+          ]
+        },
+        {
+          "say": "Could we have avoided it?",
+          "options": [
+            {
+              "text": "Probably. If we had tested with more users, we would have seen the limit.",
+              "ok": true,
+              "reply": "Correct analysis. Painful, but correct."
+            },
+            {
+              "text": "Probably. If we tested with more users, we would see the limit.",
+              "ok": false,
+              "reply": "Past: If we had tested..., we would have seen..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l01",
+        "it-b2u5-l01-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l01-ex06",
+      "type": "dictation",
+      "text": "The site went down for three hours. We hadn't expected so much traffic.",
+      "item_ids": [
+        "it-b2u5-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l01-ex07",
+      "type": "spot_error",
+      "sentence": "If we would have known, we would have prepared better.",
+      "wrong": [
+        2,
+        3,
+        4
+      ],
+      "fixed": "If we had known, we would have prepared better.",
+      "why_es": "En la parte del if: had + participio, nunca would.",
+      "item_ids": [
+        "gr-b2u5-l01"
+      ]
+    },
+    {
+      "id": "b2u5-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta un fallo real (trabajo, estudios, un viaje) y qué habría pasado si hubieras hecho algo distinto.",
+      "must": [
+        "If I had",
+        "would have"
+      ],
+      "answers": [
+        "My presentation failed because the projector didn't work. If I had brought my own adapter, I would have started on time.",
+        "Last year I missed a flight. If I had checked the time again, I wouldn't have lost two hundred dollars."
+      ],
+      "item_ids": [
+        "gr-b2u5-l01",
+        "it-b2u5-l01-k2"
+      ]
+    }
+  ]
+}

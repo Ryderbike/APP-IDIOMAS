@@ -1,0 +1,195 @@
+{
+  "id": "b2u5-l04",
+  "unit_id": "b2u5",
+  "position": 4,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Should have, must have, might have, can't have",
+  "theme_es": "Ingeniería",
+  "grammar_es": "modales en pasado: crítica (should have), deducción (must/can't have), posibilidad (might/could have)",
+  "can_do_es": "Criticar, deducir y especular sobre el pasado.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l04",
+      "kind": "grammar",
+      "text_en": "modales en pasado: crítica (should have), deducción (must/can't have), posibilidad (might/could have)",
+      "meaning_es": "Criticar, deducir y especular sobre el pasado."
+    },
+    {
+      "id": "it-b2u5-l04-k1",
+      "kind": "chunk",
+      "text_en": "We should have tested it.",
+      "meaning_es": "Deberíamos haberlo probado."
+    },
+    {
+      "id": "it-b2u5-l04-k2",
+      "kind": "chunk",
+      "text_en": "Someone must have changed the settings.",
+      "meaning_es": "Alguien debe haber cambiado la configuración."
+    },
+    {
+      "id": "it-b2u5-l04-k3",
+      "kind": "chunk",
+      "text_en": "It can't have been Kiko. He was asleep.",
+      "meaning_es": "No pudo haber sido Kiko. Estaba dormido."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Investigation mode. Somebody changed the server settings at midnight.",
+        "Kiko? It can't have been Kiko. He was asleep. We have the video. Twelve hours of snoring.",
+        "Pastor? He might have done it by accident. He was looking for the coffee app.",
+        "The logs show an admin password. It must have been someone with admin access.",
+        "Conclusion: we should have limited admin access. The real problem is the process, not the person."
+      ],
+      "glossary": {
+        "investigation": "investigación",
+        "snoring": "ronquidos",
+        "by accident": "sin querer",
+        "admin access": "acceso de administrador",
+        "process": "proceso"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l04-ex02",
+      "type": "listen",
+      "say": "It must have been someone with admin access.",
+      "question_es": "¿Qué deduce Tuerca?",
+      "answers": [
+        "It was someone with admin access"
+      ],
+      "distractors": [
+        "It was definitely Pastor",
+        "It was Kiko"
+      ],
+      "why_es": "Must have = deducción casi segura.",
+      "item_ids": [
+        "gr-b2u5-l04",
+        "it-b2u5-l04-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Deberíamos haberlo probado.",
+      "answers": [
+        "We should have tested it",
+        "We should've tested it"
+      ],
+      "distractors": [
+        "test",
+        "must",
+        "had"
+      ],
+      "item_ids": [
+        "gr-b2u5-l04",
+        "it-b2u5-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "The lights are off. They ___ have left already.",
+      "answers": [
+        "must"
+      ],
+      "distractors": [
+        "should",
+        "can't"
+      ],
+      "why_es": "Deducción lógica: must have left.",
+      "item_ids": [
+        "gr-b2u5-l04"
+      ]
+    },
+    {
+      "id": "b2u5-l04-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "The report was not sent. Your analysis?",
+          "options": [
+            {
+              "text": "Someone must have forgotten it. We should have set a reminder.",
+              "ok": true,
+              "reply": "Deduction and process fix. Excellent."
+            },
+            {
+              "text": "Someone must forgot it. We should set a reminder.",
+              "ok": false,
+              "reply": "Past modals: must have forgotten, should have set."
+            }
+          ]
+        },
+        {
+          "say": "Was it Chispa? She was at the dentist all day.",
+          "options": [
+            {
+              "text": "It can't have been Chispa. She was at the dentist.",
+              "ok": true,
+              "reply": "Correct. Alibi confirmed."
+            },
+            {
+              "text": "It mustn't have been Chispa.",
+              "ok": false,
+              "reply": "For impossible deductions: can't have been."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l04",
+        "it-b2u5-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l04-ex06",
+      "type": "dictation",
+      "text": "We should have tested it. Someone must have changed the settings.",
+      "item_ids": [
+        "it-b2u5-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l04-ex07",
+      "type": "spot_error",
+      "sentence": "She should had told us about the problem earlier.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "She should have told us about the problem earlier.",
+      "why_es": "Should + have + participio.",
+      "item_ids": [
+        "gr-b2u5-l04",
+        "it-b2u5-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l04-ex08",
+      "type": "write",
+      "task_es": "Piensa en algo que salió mal hace poco. Escribe una deducción (must have), una posibilidad (might have) y una crítica (should have).",
+      "must": [
+        "must have",
+        "should have"
+      ],
+      "answers": [
+        "My package didn't arrive. The driver must have gone to the wrong address. It might have been my fault, I might have written the wrong number. I should have checked the address twice.",
+        "My plant died. I must have watered it too much. The sun might have burned it. I should have read the instructions."
+      ],
+      "item_ids": [
+        "gr-b2u5-l04",
+        "it-b2u5-l04-k1",
+        "it-b2u5-l04-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "b2u5-l10",
+  "unit_id": "b2u5",
+  "position": 10,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Misión: presenta el postmortem",
+  "theme_es": "Ingeniería",
+  "grammar_es": "todo lo de la unidad B2-5",
+  "can_do_es": "Presentar oralmente un postmortem sin culpables, con causas y acciones.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad B2-5",
+      "meaning_es": "Presentar oralmente un postmortem sin culpables, con causas y acciones."
+    },
+    {
+      "id": "it-b2u5-l10-k1",
+      "kind": "chunk",
+      "text_en": "Let me walk you through what happened.",
+      "meaning_es": "Les explico lo que pasó."
+    },
+    {
+      "id": "it-b2u5-l10-k2",
+      "kind": "chunk",
+      "text_en": "In hindsight,",
+      "meaning_es": "En retrospectiva,"
+    },
+    {
+      "id": "it-b2u5-l10-k3",
+      "kind": "chunk",
+      "text_en": "Going forward, we will...",
+      "meaning_es": "De ahora en adelante, vamos a..."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Mission: present the postmortem to the whole Puente team. Chispa, Pastor, Kiko, Lía, and me.",
+        "Three minutes. Summary, timeline, root cause, what we should have done, and going forward.",
+        "No blame. Use the passive. Use past modals. Use one mixed conditional.",
+        "Kiko will ask an unexpected question. Lía will ask about the users.",
+        "If you finish under three minutes, Pastor will clap. He claps for everything."
+      ],
+      "glossary": {
+        "whole": "todo",
+        "unexpected": "inesperada",
+        "clap": "aplaudir"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l10-ex02",
+      "type": "listen",
+      "say": "Kiko will ask an unexpected question. Lía will ask about the users.",
+      "question_es": "¿Sobre qué preguntará Lía?",
+      "answers": [
+        "The users"
+      ],
+      "distractors": [
+        "The budget",
+        "The servers"
+      ],
+      "why_es": "Lía preguntará por los usuarios.",
+      "item_ids": [
+        "gr-b2u5-l10"
+      ]
+    },
+    {
+      "id": "b2u5-l10-ex03",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Go. Start your presentation.",
+          "options": [
+            {
+              "text": "Let me walk you through what happened. On launch day, the site was down for three hours due to database overload.",
+              "ok": true,
+              "reply": "Clear opening. Continue."
+            },
+            {
+              "text": "Let me walk through you what happened.",
+              "ok": false,
+              "reply": "Order: Let me walk you through what happened."
+            }
+          ]
+        },
+        {
+          "say": "Lía asks: \"How were the users affected?\"",
+          "options": [
+            {
+              "text": "About twenty thousand users couldn't log in. They were sent an apology and a free month.",
+              "ok": true,
+              "reply": "Impact and response. Complete."
+            },
+            {
+              "text": "Twenty thousand users couldn't logged in.",
+              "ok": false,
+              "reply": "After could: base verb, log in."
+            }
+          ]
+        },
+        {
+          "say": "Kiko asks: \"So whose fault was it?\"",
+          "options": [
+            {
+              "text": "It wasn't anyone's fault. The process allowed it. In hindsight, we should have run load tests.",
+              "ok": true,
+              "reply": "Kiko accepts. Kiko goes back to sleep."
+            },
+            {
+              "text": "It was Pastor's fault, he deleted the index.",
+              "ok": false,
+              "reply": "Blameless rule! Focus on the process."
+            }
+          ]
+        },
+        {
+          "say": "Final part. Going forward?",
+          "options": [
+            {
+              "text": "Going forward, we will review every database change, and if we had done that before, we'd be fine now.",
+              "ok": true,
+              "reply": "Mixed conditional included. Presentation complete. Pastor is clapping."
+            },
+            {
+              "text": "Going forward we review changes, if we did that before we are fine now.",
+              "ok": false,
+              "reply": "Try: Going forward, we will review... If we had done that, we'd be fine now."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l10",
+        "it-b2u5-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "En retrospectiva, deberíamos haberlo probado.",
+      "answers": [
+        "In hindsight we should have tested it",
+        "In hindsight we should've tested it"
+      ],
+      "distractors": [
+        "hindsights",
+        "test",
+        "must"
+      ],
+      "item_ids": [
+        "gr-b2u5-l10",
+        "it-b2u5-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "Going forward, every change ___ reviewed by two people.",
+      "answers": [
+        "will be"
+      ],
+      "distractors": [
+        "will",
+        "is being"
+      ],
+      "why_es": "Pasiva en futuro: will be reviewed.",
+      "item_ids": [
+        "gr-b2u5-l10",
+        "it-b2u5-l10-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l10-ex06",
+      "type": "dictation",
+      "text": "Let me walk you through what happened. Going forward, we will review every change.",
+      "item_ids": [
+        "it-b2u5-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l10-ex07",
+      "type": "spot_error",
+      "sentence": "In hindsight, we must have tested it more, it was our mistake.",
+      "wrong": [
+        3,
+        4,
+        5
+      ],
+      "fixed": "In hindsight, we should have tested it more, it was our mistake.",
+      "why_es": "Para crítica o arrepentimiento: should have. Must have es deducción.",
+      "item_ids": [
+        "gr-b2u5-l10",
+        "it-b2u5-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe tu presentación del postmortem del lanzamiento de Puente (150 a 200 palabras): resumen, cronología, causa raíz, qué deberíais haber hecho y qué haréis a partir de ahora.",
+      "must": [
+        "should have",
+        "Going forward"
+      ],
+      "answers": [
+        "Let me walk you through what happened on launch day. At ten in the morning, Puente went live. By ten twenty, twenty thousand users had arrived, because a famous blogger had shared the link. At ten twenty-one, the database was overloaded and the site went down for three hours. The root cause was a missing index, which had been removed to make writes faster. That decision was not reviewed, and our process allowed it. This isn't about blaming anyone. In hindsight, we should have run a load test, and we should have had a review step for database changes. If we had done that, the site would have survived, and we'd have thousands of happy users now. Going forward, we will review every database change, we will run load tests before each launch, and we will prepare a simple status page for users. Lesson learned."
+      ],
+      "item_ids": [
+        "gr-b2u5-l10",
+        "it-b2u5-l10-k1"
+      ]
+    }
+  ]
+}

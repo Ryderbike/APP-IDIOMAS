@@ -233,13 +233,31 @@
       ]
     },
     {
-      "id": "u02",
+      "id": "b2u5",
       "position": 13,
+      "cefr": "B2",
+      "title_es": "El postmortem",
+      "note_es": "aprender de un fallo sin buscar culpables",
+      "lessons": [
+        "b2u5-l01",
+        "b2u5-l02",
+        "b2u5-l03",
+        "b2u5-l04",
+        "u02-l03",
+        "b2u5-l06",
+        "b2u5-l07",
+        "b2u5-l08",
+        "b2u5-l09",
+        "b2u5-l10"
+      ]
+    },
+    {
+      "id": "u02",
+      "position": 14,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",
       "lessons": [
-        "u02-l03",
         "u02-l04",
         "u02-l05"
       ]

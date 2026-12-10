@@ -1,0 +1,194 @@
+{
+  "id": "b2u5-l02",
+  "unit_id": "b2u5",
+  "position": 2,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "If I had known…: el condicional 3",
+  "theme_es": "Ingeniería",
+  "grammar_es": "condicional 3: if + past perfect, would/could/might have + participio",
+  "can_do_es": "Hablar de pasados que no ocurrieron y sus consecuencias.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l02",
+      "kind": "grammar",
+      "text_en": "condicional 3: if + past perfect, would/could/might have + participio",
+      "meaning_es": "Hablar de pasados que no ocurrieron y sus consecuencias."
+    },
+    {
+      "id": "it-b2u5-l02-k1",
+      "kind": "chunk",
+      "text_en": "If I had known, I would have told you.",
+      "meaning_es": "Si lo hubiera sabido, te lo habría dicho."
+    },
+    {
+      "id": "it-b2u5-l02-k2",
+      "kind": "chunk",
+      "text_en": "We could have finished earlier.",
+      "meaning_es": "Podríamos haber terminado antes."
+    },
+    {
+      "id": "it-b2u5-l02-k3",
+      "kind": "chunk",
+      "text_en": "It might have worked.",
+      "meaning_es": "Podría haber funcionado."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment: rewriting the past. It does not change anything, but it teaches a lot.",
+        "Real past: I didn't check the logs. The bug stayed hidden.",
+        "Imagined past: if I had checked the logs, I would have found the bug.",
+        "Softer: I could have found it. Or: I might have found it. Less certain.",
+        "Formula: if plus had plus participle, comma, would have plus participle. Store this in memory."
+      ],
+      "glossary": {
+        "rewriting": "reescribir",
+        "logs": "registros",
+        "hidden": "oculto",
+        "certain": "seguro",
+        "store": "guardar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l02-ex02",
+      "type": "listen",
+      "say": "Softer: I could have found it. Or: I might have found it. Less certain.",
+      "question_es": "¿Qué expresa \"might have found\"?",
+      "answers": [
+        "Less certainty than \"would have\""
+      ],
+      "distractors": [
+        "That it really happened",
+        "A rule in the present"
+      ],
+      "why_es": "Would have = seguro; could/might have = posible.",
+      "item_ids": [
+        "gr-b2u5-l02",
+        "it-b2u5-l02-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Podríamos haber terminado antes.",
+      "answers": [
+        "We could have finished earlier",
+        "We could've finished earlier"
+      ],
+      "distractors": [
+        "can",
+        "finish",
+        "early"
+      ],
+      "item_ids": [
+        "gr-b2u5-l02",
+        "it-b2u5-l02-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "If she ___ the email, she would have come to the meeting.",
+      "answers": [
+        "had read"
+      ],
+      "distractors": [
+        "read",
+        "would read"
+      ],
+      "why_es": "Condicional 3: if + had + participio.",
+      "item_ids": [
+        "gr-b2u5-l02"
+      ]
+    },
+    {
+      "id": "b2u5-l02-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "You missed the deadline. What would have helped?",
+          "options": [
+            {
+              "text": "If I had asked for help earlier, we could have finished on time.",
+              "ok": true,
+              "reply": "Correct. And honest."
+            },
+            {
+              "text": "If I would ask for help earlier, we could finish on time.",
+              "ok": false,
+              "reply": "Third conditional: If I had asked..., we could have finished..."
+            }
+          ]
+        },
+        {
+          "say": "Would the client have accepted a delay?",
+          "options": [
+            {
+              "text": "They might have accepted it if we had told them sooner.",
+              "ok": true,
+              "reply": "Possible. Communication is a feature."
+            },
+            {
+              "text": "They might accept it if we told them sooner.",
+              "ok": false,
+              "reply": "Past possibility: might have accepted, if we had told."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l02",
+        "it-b2u5-l02-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l02-ex06",
+      "type": "dictation",
+      "text": "If I had known, I would have told you. It might have worked.",
+      "item_ids": [
+        "it-b2u5-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l02-ex07",
+      "type": "spot_error",
+      "sentence": "If they had been invited me, I would have gone.",
+      "wrong": [
+        2,
+        3,
+        4
+      ],
+      "fixed": "If they had invited me, I would have gone.",
+      "why_es": "Voz activa: had invited me. La pasiva sobra.",
+      "item_ids": [
+        "gr-b2u5-l02"
+      ]
+    },
+    {
+      "id": "b2u5-l02-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases sobre una decisión de tu pasado: qué pasó, qué habría pasado distinto y qué podría haber pasado.",
+      "must": [
+        "If I had",
+        "would have"
+      ],
+      "answers": [
+        "I didn't study engineering. If I had studied it, I would have moved to the north for mining. I might have earned more, but I wouldn't have met my girlfriend.",
+        "I didn't buy that apartment in 2019. If I had bought it, I would have paid much less. But I might have had problems with the loan."
+      ],
+      "item_ids": [
+        "gr-b2u5-l02",
+        "it-b2u5-l02-k3"
+      ]
+    }
+  ]
+}
