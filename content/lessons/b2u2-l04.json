@@ -1,0 +1,191 @@
+{
+  "id": "b2u2-l04",
+  "unit_id": "b2u2",
+  "position": 4,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Verbos de logro",
+  "theme_es": "Carrera e ingeniería",
+  "grammar_es": "verbos de acción para CV y entrevistas: led, built, reduced, launched, improved, managed; by + porcentaje",
+  "can_do_es": "Contar tus logros con verbos fuertes y números.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l04",
+      "kind": "grammar",
+      "text_en": "verbos de acción para CV y entrevistas: led, built, reduced, launched, improved, managed; by + porcentaje",
+      "meaning_es": "Contar tus logros con verbos fuertes y números."
+    },
+    {
+      "id": "it-b2u2-l04-k1",
+      "kind": "chunk",
+      "text_en": "I led a team of five engineers.",
+      "meaning_es": "Lideré un equipo de cinco ingenieros."
+    },
+    {
+      "id": "it-b2u2-l04-k2",
+      "kind": "chunk",
+      "text_en": "We reduced costs by twenty percent.",
+      "meaning_es": "Redujimos los costos en un veinte por ciento."
+    },
+    {
+      "id": "it-b2u2-l04-k3",
+      "kind": "chunk",
+      "text_en": "I launched a new feature.",
+      "meaning_es": "Lancé una nueva funcionalidad."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Weak sentence: I was responsible for the website. Boring. No data.",
+        "Strong sentence: I rebuilt the website and improved loading speed by forty percent.",
+        "Use action verbs: led, built, launched, reduced, improved, managed.",
+        "Add a number when possible. By twenty percent. In three months. For two thousand users.",
+        "Numbers are proof. I love proof."
+      ],
+      "glossary": {
+        "weak": "débil",
+        "rebuilt": "reconstruí",
+        "loading speed": "velocidad de carga",
+        "proof": "prueba"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l04-ex02",
+      "type": "listen",
+      "say": "Strong sentence: I rebuilt the website and improved loading speed by forty percent.",
+      "question_es": "¿Por qué es más fuerte esta frase?",
+      "answers": [
+        "It has an action verb and a number"
+      ],
+      "distractors": [
+        "It is longer",
+        "It uses \"responsible\""
+      ],
+      "why_es": "Verbo de acción + número = logro claro.",
+      "item_ids": [
+        "gr-b2u2-l04"
+      ]
+    },
+    {
+      "id": "b2u2-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Redujimos los costos en un veinte por ciento.",
+      "answers": [
+        "We reduced costs by twenty percent",
+        "We reduced costs by twenty per cent"
+      ],
+      "distractors": [
+        "in",
+        "reduce",
+        "of"
+      ],
+      "item_ids": [
+        "gr-b2u2-l04",
+        "it-b2u2-l04-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ a team of eight people during the project.",
+      "answers": [
+        "led"
+      ],
+      "distractors": [
+        "leaded",
+        "was leading by"
+      ],
+      "why_es": "Lead es irregular: led.",
+      "item_ids": [
+        "gr-b2u2-l04",
+        "it-b2u2-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l04-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Tell me about your biggest achievement.",
+          "options": [
+            {
+              "text": "I launched a payment system that reduced errors by thirty percent.",
+              "ok": true,
+              "reply": "Verb, result, number. Ideal."
+            },
+            {
+              "text": "I was responsible of a payment system.",
+              "ok": false,
+              "reply": "Weak. Use an action verb and a number: I launched..., reduced errors by..."
+            }
+          ]
+        },
+        {
+          "say": "And did you lead anyone?",
+          "options": [
+            {
+              "text": "Yes, I managed a team of four developers for two years.",
+              "ok": true,
+              "reply": "Leadership with data. Accepted."
+            },
+            {
+              "text": "Yes, I leaded a team of four.",
+              "ok": false,
+              "reply": "Lead, led, led."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l04",
+        "it-b2u2-l04-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l04-ex06",
+      "type": "dictation",
+      "text": "I led a team of five engineers. We reduced costs by twenty percent.",
+      "item_ids": [
+        "it-b2u2-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l04-ex07",
+      "type": "spot_error",
+      "sentence": "We improved the delivery time in fifteen percent.",
+      "wrong": [
+        5
+      ],
+      "fixed": "We improved the delivery time by fifteen percent.",
+      "why_es": "Para porcentajes de cambio: by.",
+      "item_ids": [
+        "gr-b2u2-l04"
+      ]
+    },
+    {
+      "id": "b2u2-l04-ex08",
+      "type": "write",
+      "task_es": "Escribe tres logros profesionales o académicos con verbos de acción y un número cada uno.",
+      "must": [
+        "by"
+      ],
+      "answers": [
+        "I led a team of six people in a mining project. I reduced maintenance costs by twelve percent. I trained thirty new employees in one year.",
+        "I launched an online store that sold two thousand products in its first month. I improved customer response time by half."
+      ],
+      "item_ids": [
+        "gr-b2u2-l04",
+        "it-b2u2-l04-k2",
+        "it-b2u2-l04-k3"
+      ]
+    }
+  ]
+}

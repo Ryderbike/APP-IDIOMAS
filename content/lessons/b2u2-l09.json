@@ -1,0 +1,187 @@
+{
+  "id": "b2u2-l09",
+  "unit_id": "b2u2",
+  "position": 9,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Constelación 10",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades B2-1 y B2-2",
+  "can_do_es": "Recordar lo de las unidades B2-1 y B2-2 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades B2-1 y B2-2",
+      "meaning_es": "Recordar lo de las unidades B2-1 y B2-2 sin mirar."
+    },
+    {
+      "id": "it-b2u2-l09-k1",
+      "kind": "chunk",
+      "text_en": "I'm a quick learner.",
+      "meaning_es": "Aprendo rápido."
+    },
+    {
+      "id": "it-b2u2-l09-k2",
+      "kind": "chunk",
+      "text_en": "I work well under pressure.",
+      "meaning_es": "Trabajo bien bajo presión."
+    },
+    {
+      "id": "it-b2u2-l09-k3",
+      "kind": "chunk",
+      "text_en": "It's been a steep learning curve.",
+      "meaning_es": "Ha sido una curva de aprendizaje empinada."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l09-ex01",
+      "type": "listen",
+      "say": "It's been a steep learning curve, but I've learned more this year than in five.",
+      "question_es": "¿Qué quiere decir \"steep learning curve\"?",
+      "answers": [
+        "Learning a lot, fast, with difficulty"
+      ],
+      "distractors": [
+        "Learning very slowly",
+        "Forgetting things easily"
+      ],
+      "why_es": "Una curva empinada: mucho que aprender en poco tiempo.",
+      "item_ids": [
+        "gr-b2u2-l09",
+        "it-b2u2-l09-k3"
+      ]
+    },
+    {
+      "id": "b2u2-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Trabajo bien bajo presión.",
+      "answers": [
+        "I work well under pressure"
+      ],
+      "distractors": [
+        "good",
+        "on",
+        "pressures"
+      ],
+      "item_ids": [
+        "gr-b2u2-l09",
+        "it-b2u2-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "I ___ for this company since 2020.",
+      "answers": [
+        "'ve been working"
+      ],
+      "distractors": [
+        "work",
+        "'m working"
+      ],
+      "why_es": "Desde un punto pasado hasta hoy: have been working.",
+      "item_ids": [
+        "gr-b2u2-l09"
+      ]
+    },
+    {
+      "id": "b2u2-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "By the time I got the offer, I ___ already accepted another job.",
+      "answers": [
+        "had"
+      ],
+      "distractors": [
+        "have",
+        "was"
+      ],
+      "why_es": "Antes de otro momento pasado: had.",
+      "item_ids": [
+        "gr-b2u2-l09"
+      ]
+    },
+    {
+      "id": "b2u2-l09-ex05",
+      "type": "spot_error",
+      "sentence": "We increased sales in thirty percent last year.",
+      "wrong": [
+        3
+      ],
+      "fixed": "We increased sales by thirty percent last year.",
+      "why_es": "Cambio en porcentaje: by.",
+      "item_ids": [
+        "gr-b2u2-l09"
+      ]
+    },
+    {
+      "id": "b2u2-l09-ex06",
+      "type": "dictation",
+      "text": "I'm a quick learner, and I work well under pressure.",
+      "item_ids": [
+        "it-b2u2-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l09-ex07",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Why should we hire you? One sentence.",
+          "options": [
+            {
+              "text": "Because I'm a quick learner, and I've already solved problems like yours.",
+              "ok": true,
+              "reply": "Short and relevant. Strong close."
+            },
+            {
+              "text": "Because I'm a fast learner and I solve problems like yours since years.",
+              "ok": false,
+              "reply": "Try: I've already solved problems like yours."
+            }
+          ]
+        },
+        {
+          "say": "How was your first year at your current job?",
+          "options": [
+            {
+              "text": "It's been a steep learning curve, but I've grown a lot.",
+              "ok": true,
+              "reply": "Honest and positive. Correct framing."
+            },
+            {
+              "text": "It was steep learning curve but I grew a lot.",
+              "ok": false,
+              "reply": "Up to now: It's been a steep learning curve."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l09",
+        "it-b2u2-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases para convencer a alguien de contratarte: una cualidad, un logro con número y una experiencia de aprendizaje.",
+      "must": [
+        "I've"
+      ],
+      "answers": [
+        "I'm a quick learner. I reduced customer complaints by forty percent in my last job. It's been a steep learning curve, but I've loved it.",
+        "I work well under pressure. I've delivered twelve projects on time. My first year as a manager was hard, but I've learned a lot."
+      ],
+      "item_ids": [
+        "gr-b2u2-l09",
+        "it-b2u2-l09-k1"
+      ]
+    }
+  ]
+}

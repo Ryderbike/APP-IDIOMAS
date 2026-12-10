@@ -1,0 +1,191 @@
+{
+  "id": "b2u2-l08",
+  "unit_id": "b2u2",
+  "position": 8,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Escribir: tu resumen profesional",
+  "theme_es": "Carrera e ingeniería",
+  "grammar_es": "perfil profesional para LinkedIn o CV: present perfect, verbos de logro, adjetivos precisos",
+  "can_do_es": "Escribir un resumen profesional breve y potente.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l08",
+      "kind": "grammar",
+      "text_en": "perfil profesional para LinkedIn o CV: present perfect, verbos de logro, adjetivos precisos",
+      "meaning_es": "Escribir un resumen profesional breve y potente."
+    },
+    {
+      "id": "it-b2u2-l08-k1",
+      "kind": "chunk",
+      "text_en": "I specialize in...",
+      "meaning_es": "Me especializo en..."
+    },
+    {
+      "id": "it-b2u2-l08-k2",
+      "kind": "chunk",
+      "text_en": "With a strong background in...",
+      "meaning_es": "Con una sólida formación en..."
+    },
+    {
+      "id": "it-b2u2-l08-k3",
+      "kind": "chunk",
+      "text_en": "I'm currently looking for...",
+      "meaning_es": "Actualmente busco..."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l08-ex01",
+      "type": "story",
+      "lines": [
+        "A professional summary is three to five sentences. No poetry.",
+        "Line one: who you are and what you specialize in.",
+        "Line two: experience, with present perfect and numbers.",
+        "Line three: what makes you different. A strong background in something.",
+        "Line four: what you are looking for now. Optional, but useful. That's it. Submit."
+      ],
+      "glossary": {
+        "professional summary": "resumen profesional",
+        "specialize": "especializarse",
+        "background": "formación, trayectoria",
+        "submit": "enviar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l08-ex02",
+      "type": "listen",
+      "say": "Line four: what you are looking for now. Optional, but useful.",
+      "question_es": "¿Qué va en la última línea?",
+      "answers": [
+        "What you're looking for now"
+      ],
+      "distractors": [
+        "Your hobbies",
+        "Your salary"
+      ],
+      "why_es": "La última línea dice qué buscas ahora.",
+      "item_ids": [
+        "gr-b2u2-l08"
+      ]
+    },
+    {
+      "id": "b2u2-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Actualmente busco un puesto en remoto.",
+      "answers": [
+        "I'm currently looking for a remote role",
+        "I am currently looking for a remote role"
+      ],
+      "distractors": [
+        "actually",
+        "search",
+        "roll"
+      ],
+      "item_ids": [
+        "gr-b2u2-l08",
+        "it-b2u2-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u2-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ in data analysis for the energy sector.",
+      "answers": [
+        "specialize"
+      ],
+      "distractors": [
+        "am specialize",
+        "specialized on"
+      ],
+      "why_es": "Specialize in: presente simple.",
+      "item_ids": [
+        "gr-b2u2-l08",
+        "it-b2u2-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l08-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Read me your first line.",
+          "options": [
+            {
+              "text": "I'm a civil engineer who specializes in bridge design.",
+              "ok": true,
+              "reply": "Clear. Specific. Approved."
+            },
+            {
+              "text": "I'm civil engineer specialized on bridges.",
+              "ok": false,
+              "reply": "Try: I'm a civil engineer who specializes in bridge design."
+            }
+          ]
+        },
+        {
+          "say": "And your experience line?",
+          "options": [
+            {
+              "text": "I've designed over fifteen bridges and I've led teams of up to ten people.",
+              "ok": true,
+              "reply": "Numbers. My favorite literary device."
+            },
+            {
+              "text": "I designed fifteen bridges since 2015.",
+              "ok": false,
+              "reply": "With since: I've designed... Or no \"since\" with past simple."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l08"
+      ]
+    },
+    {
+      "id": "b2u2-l08-ex06",
+      "type": "dictation",
+      "text": "I specialize in data. I'm currently looking for a new challenge.",
+      "item_ids": [
+        "it-b2u2-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l08-ex07",
+      "type": "spot_error",
+      "sentence": "With a strong background of finance, I help startups grow.",
+      "wrong": [
+        4
+      ],
+      "fixed": "With a strong background in finance, I help startups grow.",
+      "why_es": "Background in + área.",
+      "item_ids": [
+        "gr-b2u2-l08",
+        "it-b2u2-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe tu resumen profesional (4 frases): quién eres, experiencia con números, qué te diferencia y qué buscas.",
+      "must": [
+        "I've",
+        "I'm currently"
+      ],
+      "answers": [
+        "I'm a software engineer who specializes in mobile apps. I've built eight apps with more than two hundred thousand downloads. I combine technical skills with a strong background in design. I'm currently looking for a remote role in a product team.",
+        "I'm a financial analyst with a strong background in investment funds. I've managed portfolios worth over ten million dollars. I'm known for explaining complex data simply. I'm currently looking for a role in sustainable finance."
+      ],
+      "item_ids": [
+        "gr-b2u2-l08",
+        "it-b2u2-l08-k2"
+      ]
+    }
+  ]
+}

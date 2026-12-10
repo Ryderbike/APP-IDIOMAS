@@ -1,0 +1,222 @@
+{
+  "id": "b2u2-l07",
+  "unit_id": "b2u2",
+  "position": 7,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "La entrevista con Tuerca",
+  "theme_es": "Carrera e ingeniería",
+  "grammar_es": "todo lo de la unidad en una entrevista con varias preguntas",
+  "can_do_es": "Mantener una entrevista técnica y conductual completa.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l07",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad en una entrevista con varias preguntas",
+      "meaning_es": "Mantener una entrevista técnica y conductual completa."
+    },
+    {
+      "id": "it-b2u2-l07-k1",
+      "kind": "chunk",
+      "text_en": "Thanks for having me.",
+      "meaning_es": "Gracias por recibirme."
+    },
+    {
+      "id": "it-b2u2-l07-k2",
+      "kind": "chunk",
+      "text_en": "I'm particularly proud of...",
+      "meaning_es": "Estoy especialmente orgulloso de..."
+    },
+    {
+      "id": "it-b2u2-l07-k3",
+      "kind": "chunk",
+      "text_en": "Do you have any questions for us?",
+      "meaning_es": "¿Tiene alguna pregunta para nosotros?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Interview simulation. I am the interviewer. I am very serious. Kiko is the second interviewer. He is very not serious.",
+        "Question one: tell me about yourself. Two minutes maximum.",
+        "Question two: a project you are proud of.",
+        "Question three: do you have any questions for us?",
+        "Always say yes. A good question shows interest. \"When is lunch?\" is not a good question, Kiko."
+      ],
+      "glossary": {
+        "simulation": "simulación",
+        "interviewer": "entrevistador",
+        "proud of": "orgulloso de",
+        "shows interest": "demuestra interés"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l07-ex02",
+      "type": "listen",
+      "say": "Always say yes. A good question shows interest.",
+      "question_es": "¿Por qué hacer preguntas al final?",
+      "answers": [
+        "It shows interest in the job"
+      ],
+      "distractors": [
+        "It makes the interview longer",
+        "It's the rule of the company"
+      ],
+      "why_es": "Hacer preguntas demuestra interés.",
+      "item_ids": [
+        "gr-b2u2-l07"
+      ]
+    },
+    {
+      "id": "b2u2-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Estoy especialmente orgulloso de este proyecto.",
+      "answers": [
+        "I'm particularly proud of this project",
+        "I am particularly proud of this project"
+      ],
+      "distractors": [
+        "for",
+        "particular",
+        "proudly"
+      ],
+      "item_ids": [
+        "gr-b2u2-l07",
+        "it-b2u2-l07-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "Thanks for ___ me. I'm excited to be here.",
+      "answers": [
+        "having"
+      ],
+      "distractors": [
+        "receiving to",
+        "have"
+      ],
+      "why_es": "La fórmula: Thanks for having me.",
+      "item_ids": [
+        "gr-b2u2-l07",
+        "it-b2u2-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l07-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Welcome. Tell me about yourself.",
+          "options": [
+            {
+              "text": "Thanks for having me. I'm a mechanical engineer, and I've been working in renewable energy for four years.",
+              "ok": true,
+              "reply": "Concise. Relevant. Good start."
+            },
+            {
+              "text": "Thanks for have me. I'm engineer since four years.",
+              "ok": false,
+              "reply": "Try: Thanks for having me. I've been working... for four years."
+            }
+          ]
+        },
+        {
+          "say": "What project are you most proud of?",
+          "options": [
+            {
+              "text": "I'm particularly proud of a solar project where I reduced installation time by twenty-five percent.",
+              "ok": true,
+              "reply": "Number detected. Excellent."
+            },
+            {
+              "text": "I'm proud for a solar project.",
+              "ok": false,
+              "reply": "Proud of: I'm particularly proud of..."
+            }
+          ]
+        },
+        {
+          "say": "Tell me about a conflict with a colleague.",
+          "options": [
+            {
+              "text": "That's a good question. The situation was a disagreement about deadlines. I proposed a meeting, we found a middle ground, and as a result we delivered on time.",
+              "ok": true,
+              "reply": "STAR, compressed. Efficient."
+            },
+            {
+              "text": "Never I had conflicts with colleagues.",
+              "ok": false,
+              "reply": "Unbelievable. Better use STAR with a real example."
+            }
+          ]
+        },
+        {
+          "say": "Do you have any questions for us?",
+          "options": [
+            {
+              "text": "Yes. What does success look like in this role after six months?",
+              "ok": true,
+              "reply": "Strong question. Kiko is taking notes. Kind of."
+            },
+            {
+              "text": "No, everything is clear.",
+              "ok": false,
+              "reply": "Always ask something. For example: What does success look like in this role?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l07",
+        "it-b2u2-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l07-ex06",
+      "type": "dictation",
+      "text": "Thanks for having me. Do you have any questions for us?",
+      "item_ids": [
+        "it-b2u2-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l07-ex07",
+      "type": "spot_error",
+      "sentence": "I've been leading four projects and all of them finished on time.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I've led four projects and all of them finished on time.",
+      "why_es": "Cantidad de proyectos terminados: present perfect simple, I've led.",
+      "item_ids": [
+        "gr-b2u2-l07"
+      ]
+    },
+    {
+      "id": "b2u2-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe tus respuestas a \"Tell me about yourself\" (3 frases) y una pregunta para hacer al final de la entrevista.",
+      "must": [
+        "I've been",
+        "?"
+      ],
+      "answers": [
+        "I'm a software developer from Chile. I've been building web apps for five years, mainly for fintech companies. I'm particularly proud of a payments app that reached fifty thousand users. Question: What are the biggest challenges for the team this year?",
+        "I'm an industrial engineer. I've been working in supply chain for six years, and I've reduced delivery costs in my last two companies. Question: How do you measure success in this role?"
+      ],
+      "item_ids": [
+        "gr-b2u2-l07",
+        "it-b2u2-l07-k2",
+        "it-b2u2-l07-k3"
+      ]
+    }
+  ]
+}

@@ -176,8 +176,27 @@
       ]
     },
     {
-      "id": "u02",
+      "id": "b2u2",
       "position": 10,
+      "cefr": "B2",
+      "title_es": "La entrevista",
+      "note_es": "vender tu experiencia con datos",
+      "lessons": [
+        "b2u2-l01",
+        "b2u2-l02",
+        "u02-l06",
+        "b2u2-l04",
+        "b2u2-l05",
+        "b2u2-l06",
+        "b2u2-l07",
+        "b2u2-l08",
+        "b2u2-l09",
+        "b2u2-l10"
+      ]
+    },
+    {
+      "id": "u02",
+      "position": 11,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",
@@ -185,8 +204,7 @@
         "u02-l02",
         "u02-l03",
         "u02-l04",
-        "u02-l05",
-        "u02-l06"
+        "u02-l05"
       ]
     }
   ]
