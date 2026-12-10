@@ -290,6 +290,11 @@ describe('corrección con Gemini', () => {
     expect(JSON.stringify(st.data)).not.toContain(KEY);
     await api('/api/ai/correct', { cookie: cookieA, body: REQ });
     expect(sentKey).toBe(KEY);
+    // Formato nuevo de Google (empieza con "AQ.") también se acepta.
+    const NEW = 'AQ.FormatoNuevoDePrueba_1234567890';
+    vi.mocked(globalThis.fetch).mockImplementation(async (_i: RequestInfo | URL, init?: RequestInit) =>
+      new Response('{"models":[]}', { status: new Headers(init?.headers).get('x-goog-api-key') === NEW ? 200 : 400 }));
+    expect((await api('/api/ai/key', { cookie: cookieA, body: { key: NEW } })).status).toBe(200);
     expect((await api('/api/ai/key', { cookie: cookieA, method: 'DELETE' })).status).toBe(204);
     expect((await api('/api/ai/status', { cookie: cookieA })).data.source).toBe('cloudflare');
   });

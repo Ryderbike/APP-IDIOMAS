@@ -208,7 +208,7 @@
     <p class="small">Para que la IA revise lo que escribes, pega aquí tu clave de Gemini. La sacas gratis en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>.</p>
   {/if}
   <input type="text" autocomplete="username" value="puente-gemini" hidden readonly />
-  <label>{keyInfo?.enabled ? 'Cambiar por otra clave' : 'Clave de Gemini'}<input class="input" type="password" autocomplete="off" spellcheck="false" bind:value={keyInput} placeholder="AIza…" /></label>
+  <label>{keyInfo?.enabled ? 'Cambiar por otra clave' : 'Clave de Gemini'}<input class="input" type="password" autocomplete="off" spellcheck="false" bind:value={keyInput} placeholder="AIza… o AQ.…" /></label>
   <p class="muted small">Queda guardada en tu servidor y no vuelve a mostrarse completa. La pruebo con Google antes de guardarla.</p>
   <p class="error-text" role="alert">{keyMsg}</p>
   <div class="two">
