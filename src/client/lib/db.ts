@@ -68,8 +68,10 @@ export async function getAll<T>(store: StoreName): Promise<T[]> {
 }
 
 /** Guarda varias filas. Reintenta una vez; si sigue fallando, guarda en memoria y lanza para avisar. */
-export async function putMany(store: StoreName, rows: object[]): Promise<void> {
-  if (!rows.length) return;
+export async function putMany(store: StoreName, input: object[]): Promise<void> {
+  if (!input.length) return;
+  // Copia plana: las filas pueden venir envueltas por la reactividad de Svelte, que IndexedDB no sabe clonar.
+  const rows = JSON.parse(JSON.stringify(input)) as object[];
   for (const r of rows) memStore(store).set(keyOf(store, r as Record<string, unknown>), r);
   const db = await open();
   if (!db) return;

@@ -7,7 +7,7 @@ import { loadCourse, type LoadedCourse } from './course';
 import { MSG } from './messages';
 import { progress } from './progress.svelte';
 import { setMuted } from './sound';
-import { startSync, syncNow, syncState } from './sync.svelte';
+import { startSync, syncNow, syncState, syncStuck } from './sync.svelte';
 import { setSpeed } from './voice';
 
 export type Tab = 'ruta' | 'repaso' | 'progreso' | 'perfil';
@@ -109,6 +109,7 @@ class App {
     setInterval(() => {
       void processQueue();
       if (progress.saveError || memoryOnly) this.banner ||= 'saveFailed';
+      else if (syncStuck() && !this.shown.has('syncStuck')) { this.shown.add('syncStuck'); this.banner ||= 'syncStuck'; }
     }, 60_000);
   }
 

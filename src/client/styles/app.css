@@ -47,7 +47,7 @@ h1, h2, h3, .disp { font-family: var(--display); font-variation-settings: 'SOFT'
 .night .top { background: transparent; border-color: #4A3D6E; }
 .logo { font: 700 22px var(--display); font-variation-settings: 'SOFT' 100, 'WONK' 1; margin-right: auto; }
 .chip { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; font-size: 14px; padding: 3px 9px; border-radius: 99px; border: 1.5px solid currentColor; background: none; }
-.chip :global(svg), .chip svg { width: 16px; height: 16px; }
+.chip svg { width: 16px; height: 16px; }
 .body { flex: 1; overflow: auto; padding: 14px 16px 24px; scrollbar-width: thin; overscroll-behavior: contain; }
 .tabs { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1.5px solid var(--ink); background: var(--paper); padding-bottom: env(safe-area-inset-bottom); }
 .night .tabs { background: var(--night); border-color: #4A3D6E; }

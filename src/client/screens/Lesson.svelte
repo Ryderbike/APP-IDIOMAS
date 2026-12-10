@@ -23,6 +23,8 @@
   let { id }: { id: string } = $props();
 
   const course = app.course!;
+  // La lección no cambia mientras esta pantalla vive (App la monta con {#key}).
+  // svelte-ignore state_referenced_locally
   const lesson = course.lessonById.get(id)!;
   const sessionId = ulid();
   const startedAt = new Date().toISOString();
