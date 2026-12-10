@@ -62,13 +62,31 @@
       ]
     },
     {
-      "id": "u01",
+      "id": "b1u4",
       "position": 4,
+      "cefr": "B1",
+      "title_es": "El taller de Tuerca",
+      "note_es": "contar avances en el trabajo",
+      "lessons": [
+        "b1u4-l01",
+        "b1u4-l02",
+        "u01-l02",
+        "b1u4-l04",
+        "b1u4-l05",
+        "b1u4-l06",
+        "b1u4-l07",
+        "b1u4-l08",
+        "b1u4-l09",
+        "b1u4-l10"
+      ]
+    },
+    {
+      "id": "u01",
+      "position": 5,
       "cefr": "B1",
       "title_es": "Base sólida",
       "note_es": "para moverte sin miedo",
       "lessons": [
-        "u01-l02",
         "u01-l04",
         "u01-l05",
         "u01-l06"
@@ -76,7 +94,7 @@
     },
     {
       "id": "u02",
-      "position": 5,
+      "position": 6,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",

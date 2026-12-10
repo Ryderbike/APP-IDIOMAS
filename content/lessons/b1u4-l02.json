@@ -1,0 +1,192 @@
+{
+  "id": "b1u4-l02",
+  "unit_id": "b1u4",
+  "position": 2,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Has done o did",
+  "theme_es": "Ingeniería",
+  "grammar_es": "present perfect vs pasado simple: con y sin fecha",
+  "can_do_es": "Saber cuándo usar has done y cuándo did.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l02",
+      "kind": "grammar",
+      "text_en": "present perfect vs pasado simple: con y sin fecha",
+      "meaning_es": "Saber cuándo usar has done y cuándo did."
+    },
+    {
+      "id": "it-b1u4-l02-k1",
+      "kind": "chunk",
+      "text_en": "I've worked with metal before.",
+      "meaning_es": "He trabajado con metal antes."
+    },
+    {
+      "id": "it-b1u4-l02-k2",
+      "kind": "chunk",
+      "text_en": "I worked there in 2022.",
+      "meaning_es": "Trabajé allí en 2022."
+    },
+    {
+      "id": "it-b1u4-l02-k3",
+      "kind": "chunk",
+      "text_en": "Have you ever built a robot?",
+      "meaning_es": "¿Alguna vez has construido un robot?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment. Two sentences. One machine.",
+        "One: I have built three robots. No date. The result matters now.",
+        "Two: I built my first robot in 2019. A date. Finished time.",
+        "Rule: finished time, yesterday, last week, in 2019, use simple past.",
+        "No time, or life experience, use have plus past participle. Efficiency: 100 percent."
+      ],
+      "glossary": {
+        "built": "construido",
+        "matters": "importa",
+        "finished time": "tiempo terminado",
+        "past participle": "participio"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l02-ex02",
+      "type": "listen",
+      "say": "I built my first robot in 2019. A date. Finished time.",
+      "question_es": "¿Por qué esta frase va en pasado simple?",
+      "answers": [
+        "Because it has a finished date"
+      ],
+      "distractors": [
+        "Because it is about robots",
+        "Because it is a question"
+      ],
+      "why_es": "Con fecha terminada (in 2019) va pasado simple.",
+      "item_ids": [
+        "gr-b1u4-l02",
+        "it-b1u4-l02-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Alguna vez has construido un robot?",
+      "answers": [
+        "Have you ever built a robot"
+      ],
+      "distractors": [
+        "did",
+        "build",
+        "never"
+      ],
+      "item_ids": [
+        "gr-b1u4-l02",
+        "it-b1u4-l02-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ to Germany last year for a conference.",
+      "answers": [
+        "went"
+      ],
+      "distractors": [
+        "have gone",
+        "have been"
+      ],
+      "why_es": "Last year es tiempo terminado: pasado simple.",
+      "item_ids": [
+        "gr-b1u4-l02"
+      ]
+    },
+    {
+      "id": "b1u4-l02-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Have you ever worked in a factory?",
+          "options": [
+            {
+              "text": "Yes, I have. I worked in a car factory in 2021.",
+              "ok": true,
+              "reply": "Data accepted. Two tenses, both correct."
+            },
+            {
+              "text": "Yes, I have worked in a car factory in 2021.",
+              "ok": false,
+              "reply": "With a date, use simple past: I worked in 2021."
+            }
+          ]
+        },
+        {
+          "say": "What have you learned this year?",
+          "options": [
+            {
+              "text": "I've learned a lot about project management.",
+              "ok": true,
+              "reply": "Useful. Management is engineering for humans."
+            },
+            {
+              "text": "I learned a lot this year about management.",
+              "ok": false,
+              "reply": "Acceptable, but \"this year\" is not finished: I've learned."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l02",
+        "it-b1u4-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l02-ex06",
+      "type": "dictation",
+      "text": "Have you ever built a robot? I've worked with metal before.",
+      "item_ids": [
+        "it-b1u4-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l02-ex07",
+      "type": "spot_error",
+      "sentence": "I have visited London two years ago.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "I visited London two years ago.",
+      "why_es": "\"Two years ago\" es tiempo terminado: pasado simple.",
+      "item_ids": [
+        "gr-b1u4-l02"
+      ]
+    },
+    {
+      "id": "b1u4-l02-ex08",
+      "type": "write",
+      "task_es": "Escribe dos experiencias de tu vida (sin fecha) y una cosa que hiciste en una fecha concreta.",
+      "must": [
+        "I've",
+        "ago"
+      ],
+      "answers": [
+        "I've climbed a volcano and I've worked abroad. I moved to Santiago in 2020.",
+        "I've never broken a bone. I've visited Peru twice. I started my current job three years ago."
+      ],
+      "item_ids": [
+        "gr-b1u4-l02",
+        "it-b1u4-l02-k1",
+        "it-b1u4-l02-k2"
+      ]
+    }
+  ]
+}

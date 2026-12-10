@@ -1,0 +1,194 @@
+{
+  "id": "b1u4-l04",
+  "unit_id": "b1u4",
+  "position": 4,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Herramientas y materiales",
+  "theme_es": "Ingeniería",
+  "grammar_es": "vocabulario técnico; it's used for, it's made of",
+  "can_do_es": "Nombrar herramientas y materiales y decir para qué sirven.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l04",
+      "kind": "grammar",
+      "text_en": "vocabulario técnico; it's used for, it's made of",
+      "meaning_es": "Nombrar herramientas y materiales y decir para qué sirven."
+    },
+    {
+      "id": "it-b1u4-l04-k1",
+      "kind": "chunk",
+      "text_en": "It's used for cutting metal.",
+      "meaning_es": "Se usa para cortar metal."
+    },
+    {
+      "id": "it-b1u4-l04-k2",
+      "kind": "chunk",
+      "text_en": "It's made of steel.",
+      "meaning_es": "Está hecho de acero."
+    },
+    {
+      "id": "it-b1u4-l04-k3",
+      "kind": "chunk",
+      "text_en": "Hand me the screwdriver, please.",
+      "meaning_es": "Pásame el destornillador, por favor."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Inventory of the workshop. Listen carefully.",
+        "Screwdriver: it's used for turning screws. Obvious, but necessary.",
+        "Drill: it's used for making holes. Not for making noise at night, Kiko.",
+        "This frame is made of aluminium. Light and strong.",
+        "And this is a wrench. My best friend. My only friend."
+      ],
+      "glossary": {
+        "inventory": "inventario",
+        "screwdriver": "destornillador",
+        "drill": "taladro",
+        "holes": "agujeros",
+        "frame": "estructura, marco",
+        "wrench": "llave inglesa"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l04-ex02",
+      "type": "listen",
+      "say": "Drill: it's used for making holes. Not for making noise at night, Kiko.",
+      "question_es": "¿Para qué se usa el taladro?",
+      "answers": [
+        "To make holes"
+      ],
+      "distractors": [
+        "To turn screws",
+        "To cut metal"
+      ],
+      "why_es": "\"It's used for making holes\" = se usa para hacer agujeros.",
+      "item_ids": [
+        "gr-b1u4-l04",
+        "it-b1u4-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Está hecho de acero.",
+      "answers": [
+        "It's made of steel",
+        "It is made of steel"
+      ],
+      "distractors": [
+        "from",
+        "does",
+        "steels"
+      ],
+      "item_ids": [
+        "gr-b1u4-l04",
+        "it-b1u4-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "A saw is used ___ cutting wood.",
+      "answers": [
+        "for"
+      ],
+      "distractors": [
+        "to",
+        "by"
+      ],
+      "why_es": "\"Used for\" + -ing: used for cutting.",
+      "item_ids": [
+        "gr-b1u4-l04",
+        "it-b1u4-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l04-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "I need a tool to turn this screw. What do you give me?",
+          "options": [
+            {
+              "text": "Here's the screwdriver.",
+              "ok": true,
+              "reply": "Correct tool. Thank you."
+            },
+            {
+              "text": "Here's the drill, it's used to screw.",
+              "ok": false,
+              "reply": "Wrong tool. For screws: the screwdriver."
+            }
+          ]
+        },
+        {
+          "say": "What is this frame made of?",
+          "options": [
+            {
+              "text": "It's made of aluminium, I think. It's very light.",
+              "ok": true,
+              "reply": "Correct. Your eyes are good sensors."
+            },
+            {
+              "text": "It's made from aluminium, is very light.",
+              "ok": false,
+              "reply": "Good guess. And remember \"it\": It's very light."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l04",
+        "it-b1u4-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l04-ex06",
+      "type": "dictation",
+      "text": "Hand me the screwdriver, please. It's used for turning screws.",
+      "item_ids": [
+        "it-b1u4-l04-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l04-ex07",
+      "type": "spot_error",
+      "sentence": "This table is make of recycled wood.",
+      "wrong": [
+        3
+      ],
+      "fixed": "This table is made of recycled wood.",
+      "why_es": "Se dice \"made of\": participio.",
+      "item_ids": [
+        "gr-b1u4-l04"
+      ]
+    },
+    {
+      "id": "b1u4-l04-ex08",
+      "type": "write",
+      "task_es": "Describe una herramienta o aparato que usas en tu trabajo o casa: de qué está hecho y para qué sirve.",
+      "must": [
+        "used for",
+        "made of"
+      ],
+      "answers": [
+        "My laptop is made of aluminium. It's used for writing code and for watching movies.",
+        "My kitchen knife is made of steel. It's used for cutting vegetables. It's my favorite tool."
+      ],
+      "item_ids": [
+        "gr-b1u4-l04",
+        "it-b1u4-l04-k2"
+      ]
+    }
+  ]
+}
