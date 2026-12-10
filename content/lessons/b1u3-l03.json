@@ -1,0 +1,192 @@
+{
+  "id": "b1u3-l03",
+  "unit_id": "b1u3",
+  "position": 3,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Más barato, el mejor, tan bueno como",
+  "theme_es": "Dinero y compras",
+  "grammar_es": "comparativos, superlativos y as… as",
+  "can_do_es": "Comparar precios, productos y lugares.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l03",
+      "kind": "grammar",
+      "text_en": "comparativos, superlativos y as… as",
+      "meaning_es": "Comparar precios, productos y lugares."
+    },
+    {
+      "id": "it-b1u3-l03-k1",
+      "kind": "chunk",
+      "text_en": "It's cheaper than the supermarket.",
+      "meaning_es": "Es más barato que el supermercado."
+    },
+    {
+      "id": "it-b1u3-l03-k2",
+      "kind": "chunk",
+      "text_en": "This is the best taco in town.",
+      "meaning_es": "Este es el mejor taco de la ciudad."
+    },
+    {
+      "id": "it-b1u3-l03-k3",
+      "kind": "chunk",
+      "text_en": "It's not as spicy as it looks.",
+      "meaning_es": "No es tan picante como parece."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l03-ex01",
+      "type": "story",
+      "lines": [
+        "A new truck opened across the street. Burgers. Shiny.",
+        "Their prices are lower than mine. Their truck is bigger.",
+        "But are their burgers as good as my tacos? No. Science says no.",
+        "My tacos are the cheapest and the most delicious in town.",
+        "Okay, the second cheapest. But the most delicious, for sure."
+      ],
+      "glossary": {
+        "across the street": "al otro lado de la calle",
+        "shiny": "brillante",
+        "lower": "más bajos",
+        "for sure": "seguro"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l03-ex02",
+      "type": "listen",
+      "say": "Are their burgers as good as my tacos? No. Science says no.",
+      "question_es": "¿Qué piensa Pastor de las hamburguesas?",
+      "answers": [
+        "They are not as good as his tacos"
+      ],
+      "distractors": [
+        "They are better than his tacos",
+        "They are the cheapest in town"
+      ],
+      "why_es": "\"Not as good as\" = no tan bueno como.",
+      "item_ids": [
+        "gr-b1u3-l03"
+      ]
+    },
+    {
+      "id": "b1u3-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Es más barato que el supermercado.",
+      "answers": [
+        "It's cheaper than the supermarket",
+        "It is cheaper than the supermarket"
+      ],
+      "distractors": [
+        "more",
+        "that",
+        "cheapest"
+      ],
+      "item_ids": [
+        "gr-b1u3-l03",
+        "it-b1u3-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "This is the ___ taco I've ever eaten.",
+      "answers": [
+        "best"
+      ],
+      "distractors": [
+        "better",
+        "most good"
+      ],
+      "why_es": "Superlativo de good: the best.",
+      "item_ids": [
+        "gr-b1u3-l03",
+        "it-b1u3-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l03-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Be honest. My tacos or the burgers across the street?",
+          "options": [
+            {
+              "text": "Your tacos are better, and they're cheaper too.",
+              "ok": true,
+              "reply": "I knew it. You get extra salsa."
+            },
+            {
+              "text": "Your tacos are more good and more cheap.",
+              "ok": false,
+              "reply": "Short adjectives take -er: better, cheaper."
+            }
+          ]
+        },
+        {
+          "say": "Is my salsa too spicy?",
+          "options": [
+            {
+              "text": "It's not as spicy as it looks. It's perfect.",
+              "ok": true,
+              "reply": "Perfect is my favorite word."
+            },
+            {
+              "text": "It's not so spicy like it looks.",
+              "ok": false,
+              "reply": "Use: not as spicy as it looks."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l03",
+        "it-b1u3-l03-k3"
+      ]
+    },
+    {
+      "id": "b1u3-l03-ex06",
+      "type": "dictation",
+      "text": "This is the best taco in town, and it's cheaper than the supermarket.",
+      "item_ids": [
+        "it-b1u3-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l03-ex07",
+      "type": "spot_error",
+      "sentence": "This market is more cheap than the one near my house.",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "This market is cheaper than the one near my house.",
+      "why_es": "Adjetivos cortos: cheap, cheaper. Sin more.",
+      "item_ids": [
+        "gr-b1u3-l03",
+        "it-b1u3-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l03-ex08",
+      "type": "write",
+      "task_es": "Compara dos lugares donde compras comida (precio, calidad, distancia). Usa comparativos y un superlativo.",
+      "must": [
+        "than"
+      ],
+      "answers": [
+        "The market is cheaper than the supermarket, but it's farther. The bakery near my house has the best bread in the area.",
+        "My local shop is more expensive than the big supermarket, but it's the friendliest place in town."
+      ],
+      "item_ids": [
+        "gr-b1u3-l03",
+        "it-b1u3-l03-k1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "b1u3-l09",
+  "unit_id": "b1u3",
+  "position": 9,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Constelación 3",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades 1 a 3",
+  "can_do_es": "Recordar lo de las unidades 1 a 3 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades 1 a 3",
+      "meaning_es": "Recordar lo de las unidades 1 a 3 sin mirar."
+    },
+    {
+      "id": "it-b1u3-l09-k1",
+      "kind": "chunk",
+      "text_en": "It's a bit pricey.",
+      "meaning_es": "Es un poco caro."
+    },
+    {
+      "id": "it-b1u3-l09-k2",
+      "kind": "chunk",
+      "text_en": "I'm just looking, thanks.",
+      "meaning_es": "Solo estoy mirando, gracias."
+    },
+    {
+      "id": "it-b1u3-l09-k3",
+      "kind": "chunk",
+      "text_en": "Could I pay by card?",
+      "meaning_es": "¿Puedo pagar con tarjeta?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l09-ex01",
+      "type": "listen",
+      "say": "I'm just looking, thanks. Maybe later.",
+      "question_es": "¿Qué quiere decir el cliente?",
+      "answers": [
+        "He doesn't want help now"
+      ],
+      "distractors": [
+        "He wants to pay",
+        "He wants a discount"
+      ],
+      "why_es": "\"I'm just looking\" = solo estoy mirando.",
+      "item_ids": [
+        "gr-b1u3-l09",
+        "it-b1u3-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "¿Puedo pagar con tarjeta?",
+      "answers": [
+        "Could I pay by card",
+        "Can I pay by card"
+      ],
+      "distractors": [
+        "with",
+        "paying",
+        "cards"
+      ],
+      "item_ids": [
+        "gr-b1u3-l09",
+        "it-b1u3-l09-k3"
+      ]
+    },
+    {
+      "id": "b1u3-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "There's only ___ coffee left. Let's buy more.",
+      "answers": [
+        "a little"
+      ],
+      "distractors": [
+        "a few",
+        "many"
+      ],
+      "why_es": "Coffee es incontable: a little.",
+      "item_ids": [
+        "gr-b1u3-l09"
+      ]
+    },
+    {
+      "id": "b1u3-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "When I was a student, I ___ to eat cheap noodles every day.",
+      "answers": [
+        "used"
+      ],
+      "distractors": [
+        "use",
+        "was used"
+      ],
+      "why_es": "Hábito pasado: used to.",
+      "item_ids": [
+        "gr-b1u3-l09"
+      ]
+    },
+    {
+      "id": "b1u3-l09-ex05",
+      "type": "spot_error",
+      "sentence": "This jacket is nice, but it's the more expensive in the shop.",
+      "wrong": [
+        7,
+        8
+      ],
+      "fixed": "This jacket is nice, but it's the most expensive in the shop.",
+      "why_es": "Superlativo de adjetivo largo: the most expensive.",
+      "item_ids": [
+        "gr-b1u3-l09"
+      ]
+    },
+    {
+      "id": "b1u3-l09-ex06",
+      "type": "dictation",
+      "text": "It's a bit pricey. Could I pay by card?",
+      "item_ids": [
+        "it-b1u3-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l09-ex07",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "The shirt is forty dollars. What do you think?",
+          "options": [
+            {
+              "text": "It's a bit pricey. Would you take thirty?",
+              "ok": true,
+              "reply": "Thirty-five, because you're nice."
+            },
+            {
+              "text": "It's a bit pricy. You would take thirty?",
+              "ok": false,
+              "reply": "Try: Would you take thirty?"
+            }
+          ]
+        },
+        {
+          "say": "Okay, thirty-five. Cash or card?",
+          "options": [
+            {
+              "text": "Could I pay by card, please?",
+              "ok": true,
+              "reply": "Of course. The machine is old, but brave."
+            },
+            {
+              "text": "I can pay with card?",
+              "ok": false,
+              "reply": "Better: Could I pay by card?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l09",
+        "it-b1u3-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe lo que compraste la última vez que fuiste de compras y cuánto pagaste. Usa un comparativo.",
+      "must": [
+        "was"
+      ],
+      "answers": [
+        "Last weekend I bought some shoes. They were a bit pricey, but they're more comfortable than my old ones.",
+        "I bought a few vegetables at the market. It was cheaper than the supermarket."
+      ],
+      "item_ids": [
+        "gr-b1u3-l09",
+        "it-b1u3-l09-k1"
+      ]
+    }
+  ]
+}
