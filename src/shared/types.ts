@@ -1,0 +1,71 @@
+/**
+ * Tipos compartidos entre la app y el Worker.
+ * Contenido: lo que viene de content/ (dimensiones). Progreso: filas de la estrella que se sincronizan.
+ */
+
+// ---------- Contenido (dimensiones) ----------
+export type CharacterId = 'chispa' | 'lia' | 'pastor' | 'kiko' | 'tuerca';
+
+export interface Character {
+  id: CharacterId; name: string; role_es: string; personality_es: string; teaches_es: string;
+  hello: string; praise: string[]; oops: string[]; bg: string; color: string;
+  voice: { rate: number; pitch: number; lang: string };
+}
+
+export interface Item { id: string; kind: 'word' | 'chunk' | 'grammar'; text_en: string; meaning_es: string }
+
+interface ExBase { id: string; item_ids: string[]; character?: CharacterId }
+export interface StoryEx extends ExBase { type: 'story'; lines: string[]; glossary: Record<string, string> }
+export interface ListenEx extends ExBase { type: 'listen'; say: string; question_es: string; answers: string[]; distractors: string[]; why_es: string }
+export interface WordBankEx extends ExBase { type: 'word_bank'; prompt_es: string; answers: string[]; distractors: string[]; why_es?: string }
+export interface FillGapEx extends ExBase { type: 'fill_gap'; sentence: string; answers: string[]; distractors: string[]; why_es: string }
+export interface ConversationEx extends ExBase {
+  type: 'conversation'; turns: { say: string; options: { text: string; ok: boolean; reply: string }[] }[];
+}
+export interface DictationEx extends ExBase { type: 'dictation'; text: string }
+export interface SpotErrorEx extends ExBase { type: 'spot_error'; sentence: string; wrong: number[]; fixed: string; why_es: string }
+export interface WriteEx extends ExBase { type: 'write'; task_es: string; must: string[]; answers: string[] }
+export type Exercise = StoryEx | ListenEx | WordBankEx | FillGapEx | ConversationEx | DictationEx | SpotErrorEx | WriteEx;
+
+export interface Lesson {
+  id: string; unit_id: string; position: number; cefr: 'B1' | 'B2'; character: CharacterId;
+  title_es: string; theme_es: string; grammar_es: string; can_do_es: string; experiment_type: string;
+  xp_base: number; status: 'active' | 'retired'; items: Item[]; exercises: Exercise[];
+}
+
+export interface Unit { id: string; position: number; cefr: 'B1' | 'B2'; title_es: string; note_es: string; lessons: string[] }
+
+export interface Course {
+  version: string; published_at: string; notes: string; retired_ids: string[];
+  units: Unit[]; lessons: Lesson[]; characters: Character[];
+}
+
+// ---------- Progreso (se sincroniza) ----------
+/** Tabla central: una fila por ítem evaluado en una respuesta. Solo se añaden filas. */
+export interface FactAnswer {
+  answer_id: string; item_id: string; exercise_id: string; lesson_id: string; unit_id: string; session_id: string;
+  character_id: string; clip_id: string; version: string; user_id: string; date_key: number; answered_at: string;
+  answer_text: string; is_correct: 0 | 1; grade: 0 | 1 | 2 | 3; hints_used: number; audio_replays: number;
+  ms_share: number; xp_share: number; device_id: string;
+}
+
+/** Una sesión de estudio. Se escribe una sola vez, al terminar o salir. */
+export interface StudySession {
+  session_id: string; kind: 'lesson' | 'review' | 'practice'; lesson_id: string; started_at: string; ended_at: string;
+  completed: 0 | 1; xp: number; device_id: string; user_id: string;
+}
+
+/** Cambio de un ajuste. Gana el más reciente por updated_at. */
+export interface SettingChange { change_id: string; key: string; value: string; updated_at: string; device_id: string }
+
+export interface PushBody { answers: FactAnswer[]; sessions: StudySession[]; settings: SettingChange[] }
+export interface Cursor { a: number; s: number; c: number }
+export interface PullResult { answers: FactAnswer[]; sessions: StudySession[]; settings: SettingChange[]; cursor: Cursor; more: boolean }
+
+// ---------- IA ----------
+export interface CorrectRequest { task_es: string; expected: string[]; must: string[]; text: string; depth: 'short' | 'deep' }
+export interface CorrectResult {
+  ok: boolean; /** La frase está bien (puede tener detalles menores). */
+  corrected: string; explanation_es: string; tip_es?: string;
+}
+export type CorrectError = 'ai_off' | 'quota_short' | 'quota_deep' | 'bad_output' | 'blocked' | 'unavailable';

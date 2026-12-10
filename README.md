@@ -1,0 +1,49 @@
+# Puente
+
+App web privada para aprender inglés de B1 a B2, con interfaz en español y estilo "Cuaderno de viaje". Chispa (la zarigüeya científica), Lía, Pastor, Kiko y Tuerca te hablan en cada lección. Funciona sin internet y junta tu progreso entre todos tus aparatos.
+
+Uso personal, sin fines comerciales. Personajes, dibujos, sonidos y frases son originales.
+
+## Qué trae la versión 1
+- **Entrar con un código de seguridad** que eliges tú la primera vez. Se guarda solo como hash (PBKDF2). Cada aparato queda recordado un año; desde Perfil ves tus aparatos y puedes cerrar la sesión de uno perdido o cambiar el código.
+- **12 lecciones** (6 de B1 y 6 de B2) con historia, escuchar y responder, armar la frase, completar, conversación con ramas, dictado, cazar el error y **escribir tú**, corregido con la IA gratis de Gemini. Los fallos vuelven al final de la lección.
+- **Voces** del navegador, una por personaje, con el texto apareciendo palabra por palabra. **Sonidos** de agua y campanitas sintetizados (sin archivos).
+- **Repaso espaciado** (cielo de frases, modo noche): intervalos de 1, 3, 7, 16, 35 y 90 días.
+- **Racha** con calendario, **meta diaria** de XP y **tabla semanal** sin rivales (te comparas con tus propias semanas).
+- **Sin internet**: la app y las lecciones quedan guardadas; las respuestas se guardan en el aparato y se suben solas cuando vuelve la señal. Las frases escritas sin conexión se corrigen después (Perfil › Frases revisadas).
+- **Copia de seguridad** descargable e importable, y un panel técnico en Perfil.
+
+## Cómo está hecha
+Basada en la estructura de App pololos.
+- **Pantallas:** Svelte 5 + TypeScript (`src/client`).
+- **Servidor:** un Cloudflare Worker (`src/worker`) que sirve la app y la API, con base D1.
+- **Datos:** local primero. Cada aparato guarda todo en IndexedDB; D1 une los aparatos. Esquema en estrella con `fact_answer` al centro: solo se añaden filas, así dos aparatos nunca chocan. Racha, repaso y tablas se recalculan desde las respuestas (`src/shared/stats.ts`).
+- **IA:** el Worker guarda la clave de Gemini como secreto, rota modelos al agotarse la cuota (3.5/3.1 Flash Lite → Gemma 4 26B/31B; revisión a fondo con 3.8 Flash → 3.6 Flash → 3 Flash) y lleva la cuenta del día en D1. A Gemini solo va la frase y el ejercicio.
+- **Contenido:** `content/` (un JSON por lección). `npm run content` lo valida y genera `public/content/course.json`.
+- **Seguridad:** cookie `HttpOnly` + `Secure` + `SameSite=Strict`, defensa CSRF, 5 intentos por IP y 20 en total cada 15 minutos, CSP estricta sin scripts externos (las fuentes van incluidas).
+
+## Comandos
+| Comando | Qué hace |
+| --- | --- |
+| `npm i --legacy-peer-deps` | Instala dependencias |
+| `npm run dev` | App y servidor en local (crea una D1 local) |
+| `npm test` | Pruebas de reglas, API, sincronización, IA y ataques (dentro del motor de Cloudflare) |
+| `npm run check` | Revisión de tipos |
+| `npm run build` | Valida el contenido y compila para publicar |
+
+Para probar la IA en local crea `.dev.vars` con `GEMINI_API_KEY=tu-clave`.
+
+## Publicar en Cloudflare (plan gratis)
+1. En Cloudflare › Workers y Pages › Crear › Importar un repositorio, elige este repo. Comando de compilación: `npm run build`. Comando de publicación: `npx wrangler deploy`.
+2. La base D1 se crea sola en el primer deploy.
+3. Abre la app, entra y pega tu clave de Gemini en Perfil › Corrección con IA (se prueba con Google y queda en D1, sin volver al navegador). También sirve el secreto `GEMINI_API_KEY` en Cloudflare; la clave de la app tiene prioridad. Sin clave todo funciona menos la corrección con IA.
+4. Opcional: agrega el secreto `SETUP_CODE` si quieres que crear el código la primera vez pida además esa clave (útil si tardarás en entrar después de publicar).
+5. Abre la dirección del Worker y crea tu código de seguridad. En el teléfono, agrégala a la pantalla de inicio.
+
+Si Google cambia el nombre de un modelo, se edita `MODELS_SHORT` o `MODELS_DEEP` en `wrangler.jsonc`.
+
+## Pendiente para próximas versiones
+- Las 160 lecciones del temario completo y los controles tipo examen.
+- Voces generadas en tu PC y guardadas en R2 (hoy se usa la voz del navegador).
+- Práctica de reglas gramaticales en el repaso (hoy el cielo repasa frases).
+- Conversación hablada con Gemini Live.
