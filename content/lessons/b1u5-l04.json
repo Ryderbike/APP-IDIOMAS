@@ -1,0 +1,193 @@
+{
+  "id": "b1u5-l04",
+  "unit_id": "b1u5",
+  "position": 4,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Proponer una cita y decir que no con cariño",
+  "theme_es": "Planes y pareja",
+  "grammar_es": "proponer, aceptar y rechazar con suavidad: how about, I'd love to, I'm afraid I can't",
+  "can_do_es": "Proponer planes de pareja y decir no sin herir.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l04",
+      "kind": "grammar",
+      "text_en": "proponer, aceptar y rechazar con suavidad: how about, I'd love to, I'm afraid I can't",
+      "meaning_es": "Proponer planes de pareja y decir no sin herir."
+    },
+    {
+      "id": "it-b1u5-l04-k1",
+      "kind": "chunk",
+      "text_en": "How about dinner on Friday?",
+      "meaning_es": "¿Qué tal una cena el viernes?"
+    },
+    {
+      "id": "it-b1u5-l04-k2",
+      "kind": "chunk",
+      "text_en": "I'd love to, but I can't this week.",
+      "meaning_es": "Me encantaría, pero esta semana no puedo."
+    },
+    {
+      "id": "it-b1u5-l04-k3",
+      "kind": "chunk",
+      "text_en": "Can I take a rain check?",
+      "meaning_es": "¿Lo dejamos para otra ocasión?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Love tip from the hammock. Saying no is fine. How you say it matters.",
+        "Bad: no. Just no. Ouch.",
+        "Good: I'd love to, but I can't this week. Can I take a rain check?",
+        "Rain check means: not now, but I really want to, later.",
+        "And always propose another day. That's the magic."
+      ],
+      "glossary": {
+        "love tip": "consejo de amor",
+        "ouch": "auch",
+        "propose": "proponer",
+        "rain check": "dejarlo para otra ocasión"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l04-ex02",
+      "type": "listen",
+      "say": "Rain check means: not now, but I really want to, later.",
+      "question_es": "¿Qué significa \"rain check\"?",
+      "answers": [
+        "Not now, but later"
+      ],
+      "distractors": [
+        "Never",
+        "It's going to rain"
+      ],
+      "why_es": "\"Take a rain check\" = dejarlo para otro momento, con ganas.",
+      "item_ids": [
+        "gr-b1u5-l04",
+        "it-b1u5-l04-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Me encantaría, pero esta semana no puedo.",
+      "answers": [
+        "I'd love to but I can't this week",
+        "I would love to but I can't this week"
+      ],
+      "distractors": [
+        "like",
+        "can",
+        "weeks"
+      ],
+      "item_ids": [
+        "gr-b1u5-l04",
+        "it-b1u5-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "___ about a picnic in the park on Sunday?",
+      "answers": [
+        "How"
+      ],
+      "distractors": [
+        "What if",
+        "Why"
+      ],
+      "why_es": "\"How about…?\" propone un plan.",
+      "item_ids": [
+        "gr-b1u5-l04",
+        "it-b1u5-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l04-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Pretend I'm your girlfriend. \"Do you want to go to the cinema tonight?\"",
+          "options": [
+            {
+              "text": "I'd love to, but I'm really tired today. How about tomorrow?",
+              "ok": true,
+              "reply": "Smooth and sweet. She says yes."
+            },
+            {
+              "text": "No, I am tired. Maybe never.",
+              "ok": false,
+              "reply": "Ouch. Try: I'd love to, but I'm tired. How about tomorrow?"
+            }
+          ]
+        },
+        {
+          "say": "\"Okay! What do you want to do tomorrow?\"",
+          "options": [
+            {
+              "text": "How about dinner at that new Peruvian place?",
+              "ok": true,
+              "reply": "Ceviche date. Strong move."
+            },
+            {
+              "text": "What about we go to Peruvian place?",
+              "ok": false,
+              "reply": "Try: How about dinner at that new Peruvian place?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l04",
+        "it-b1u5-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l04-ex06",
+      "type": "dictation",
+      "text": "I'd love to, but I can't this week. Can I take a rain check?",
+      "item_ids": [
+        "it-b1u5-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l04-ex07",
+      "type": "spot_error",
+      "sentence": "I'd love going, but I have to work late.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I'd love to go, but I have to work late.",
+      "why_es": "Después de I'd love va to + verbo.",
+      "item_ids": [
+        "gr-b1u5-l04",
+        "it-b1u5-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l04-ex08",
+      "type": "write",
+      "task_es": "Tu pareja te propone un plan que no puedes hacer. Escribe tu respuesta: rechaza con cariño y propone otro día.",
+      "must": [
+        "I'd love to",
+        "How about"
+      ],
+      "answers": [
+        "I'd love to, but I have a work dinner on Friday. How about Saturday? I'll cook for you.",
+        "Aww, I'd love to go, but I'm visiting my mom. Can I take a rain check? How about Sunday afternoon?"
+      ],
+      "item_ids": [
+        "gr-b1u5-l04",
+        "it-b1u5-l04-k1"
+      ]
+    }
+  ]
+}

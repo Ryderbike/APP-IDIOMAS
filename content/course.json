@@ -81,20 +81,38 @@
       ]
     },
     {
-      "id": "u01",
+      "id": "b1u5",
       "position": 5,
+      "cefr": "B1",
+      "title_es": "La hamaca de Kiko",
+      "note_es": "planes, citas y slang amable",
+      "lessons": [
+        "b1u5-l01",
+        "b1u5-l02",
+        "b1u5-l03",
+        "b1u5-l04",
+        "u01-l04",
+        "b1u5-l06",
+        "b1u5-l07",
+        "b1u5-l08",
+        "b1u5-l09",
+        "b1u5-l10"
+      ]
+    },
+    {
+      "id": "u01",
+      "position": 6,
       "cefr": "B1",
       "title_es": "Base sólida",
       "note_es": "para moverte sin miedo",
       "lessons": [
-        "u01-l04",
         "u01-l05",
         "u01-l06"
       ]
     },
     {
       "id": "u02",
-      "position": 6,
+      "position": 7,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",

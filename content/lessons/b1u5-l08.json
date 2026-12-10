@@ -1,0 +1,194 @@
+{
+  "id": "b1u5-l08",
+  "unit_id": "b1u5",
+  "position": 8,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Cazar el error: un chat de grupo",
+  "theme_es": "Planes y slang",
+  "grammar_es": "repaso: futuros, phrasal verbs, tono en chat",
+  "can_do_es": "Corregir errores en mensajes de un grupo.",
+  "experiment_type": "cazar el error",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l08",
+      "kind": "grammar",
+      "text_en": "repaso: futuros, phrasal verbs, tono en chat",
+      "meaning_es": "Corregir errores en mensajes de un grupo."
+    },
+    {
+      "id": "it-b1u5-l08-k1",
+      "kind": "chunk",
+      "text_en": "Who's in?",
+      "meaning_es": "¿Quién se apunta?"
+    },
+    {
+      "id": "it-b1u5-l08-k2",
+      "kind": "chunk",
+      "text_en": "Count me in.",
+      "meaning_es": "Cuenta conmigo."
+    },
+    {
+      "id": "it-b1u5-l08-k3",
+      "kind": "chunk",
+      "text_en": "I'll sort out the drinks.",
+      "meaning_es": "Yo me encargo de las bebidas."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l08-ex01",
+      "type": "story",
+      "lines": [
+        "The lab has a group chat. It is chaos.",
+        "Chispa wrote: \"I will go to the cinema tomorrow, tickets are booked.\" Hmm.",
+        "Lía wrote: \"Count me on!\" Cute, but no.",
+        "Pastor wrote: \"I sort out the food.\" Missing something.",
+        "Help me fix the chat. I'm too relaxed to do it myself."
+      ],
+      "glossary": {
+        "chaos": "caos",
+        "booked": "reservadas",
+        "cute": "tierno",
+        "missing": "falta",
+        "relaxed": "relajado"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l08-ex02",
+      "type": "listen",
+      "say": "Lía wrote: \"Count me on!\" Cute, but no.",
+      "question_es": "¿Cómo se dice correctamente?",
+      "answers": [
+        "Count me in"
+      ],
+      "distractors": [
+        "Count on me in",
+        "Count me at"
+      ],
+      "why_es": "La frase es \"Count me in\" = cuenta conmigo.",
+      "item_ids": [
+        "gr-b1u5-l08",
+        "it-b1u5-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Yo me encargo de las bebidas.",
+      "answers": [
+        "I'll sort out the drinks",
+        "I will sort out the drinks"
+      ],
+      "distractors": [
+        "sorting",
+        "for",
+        "drink"
+      ],
+      "item_ids": [
+        "gr-b1u5-l08",
+        "it-b1u5-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "Movie night at my place on Friday. Who's ___?",
+      "answers": [
+        "in"
+      ],
+      "distractors": [
+        "on",
+        "at"
+      ],
+      "why_es": "\"Who's in?\" = ¿quién se apunta?",
+      "item_ids": [
+        "gr-b1u5-l08",
+        "it-b1u5-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l08-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Chispa wrote: \"I will go to the cinema tomorrow, tickets are booked.\" Fix?",
+          "options": [
+            {
+              "text": "\"I'm going to the cinema tomorrow\", because it's already arranged.",
+              "ok": true,
+              "reply": "Exactly. Booked plan, present continuous."
+            },
+            {
+              "text": "\"I go to the cinema tomorrow.\"",
+              "ok": false,
+              "reply": "Hmm. For a booked plan: I'm going to the cinema."
+            }
+          ]
+        },
+        {
+          "say": "Pastor wrote: \"I sort out the food.\" Fix?",
+          "options": [
+            {
+              "text": "\"I'll sort out the food.\" He's offering right now.",
+              "ok": true,
+              "reply": "Yes. Offer in the moment, will."
+            },
+            {
+              "text": "\"I sorting out the food.\"",
+              "ok": false,
+              "reply": "It's an offer now: I'll sort out the food."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l08",
+        "it-b1u5-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l08-ex06",
+      "type": "dictation",
+      "text": "Who's in? Count me in. I'll sort out the drinks.",
+      "item_ids": [
+        "it-b1u5-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l08-ex07",
+      "type": "spot_error",
+      "sentence": "Sorry, I can't come, the party is calling off.",
+      "wrong": [
+        6,
+        7
+      ],
+      "fixed": "Sorry, I can't come, the party has been called off.",
+      "why_es": "Se usa la pasiva: the party has been called off (la cancelaron).",
+      "item_ids": [
+        "gr-b1u5-l08"
+      ]
+    },
+    {
+      "id": "b1u5-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe tres mensajes de un grupo organizando una comida: uno propone, otro se apunta y otro ofrece traer algo.",
+      "must": [
+        "in",
+        "I'll"
+      ],
+      "answers": [
+        "Barbecue at my place on Saturday, who's in? Count me in! I'll sort out the drinks.",
+        "Picnic on Sunday at the lake? Count me in. I'll bring a cake."
+      ],
+      "item_ids": [
+        "gr-b1u5-l08",
+        "it-b1u5-l08-k1"
+      ]
+    }
+  ]
+}

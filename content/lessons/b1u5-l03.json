@@ -1,0 +1,192 @@
+{
+  "id": "b1u5-l03",
+  "unit_id": "b1u5",
+  "position": 3,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Phrasal verbs de planes",
+  "theme_es": "Planes y tiempo libre",
+  "grammar_es": "hang out, show up, call off, put off, come over, catch up",
+  "can_do_es": "Usar phrasal verbs para hacer y cambiar planes.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l03",
+      "kind": "grammar",
+      "text_en": "hang out, show up, call off, put off, come over, catch up",
+      "meaning_es": "Usar phrasal verbs para hacer y cambiar planes."
+    },
+    {
+      "id": "it-b1u5-l03-k1",
+      "kind": "chunk",
+      "text_en": "Do you want to hang out later?",
+      "meaning_es": "¿Quieres juntarte más tarde?"
+    },
+    {
+      "id": "it-b1u5-l03-k2",
+      "kind": "chunk",
+      "text_en": "They called off the party.",
+      "meaning_es": "Cancelaron la fiesta."
+    },
+    {
+      "id": "it-b1u5-l03-k3",
+      "kind": "chunk",
+      "text_en": "Come over whenever you want.",
+      "meaning_es": "Pasa por aquí cuando quieras."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Phrasal verbs are just verbs with a little friend. The friend changes everything.",
+        "Hang out: spend time together, no plan. My favorite sport.",
+        "Show up: arrive. Usually late, in my case.",
+        "Call off: cancel. Put off: move it to later.",
+        "Come over: come to my place. The hammock has space for two. Barely."
+      ],
+      "glossary": {
+        "spend time": "pasar tiempo",
+        "arrive": "llegar",
+        "cancel": "cancelar",
+        "move it to later": "aplazarlo",
+        "barely": "apenas"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l03-ex02",
+      "type": "listen",
+      "say": "Call off: cancel. Put off: move it to later.",
+      "question_es": "¿Qué significa \"put off\"?",
+      "answers": [
+        "To move something to later"
+      ],
+      "distractors": [
+        "To cancel forever",
+        "To arrive late"
+      ],
+      "why_es": "Put off = aplazar. Call off = cancelar.",
+      "item_ids": [
+        "gr-b1u5-l03"
+      ]
+    },
+    {
+      "id": "b1u5-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Cancelaron la fiesta.",
+      "answers": [
+        "They called off the party",
+        "They cancelled the party"
+      ],
+      "distractors": [
+        "put",
+        "out",
+        "calls"
+      ],
+      "item_ids": [
+        "gr-b1u5-l03",
+        "it-b1u5-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "My brother always shows ___ late to dinner.",
+      "answers": [
+        "up"
+      ],
+      "distractors": [
+        "off",
+        "over"
+      ],
+      "why_es": "Show up = aparecer, llegar.",
+      "item_ids": [
+        "gr-b1u5-l03"
+      ]
+    },
+    {
+      "id": "b1u5-l03-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Hey, want to hang out tonight?",
+          "options": [
+            {
+              "text": "Sure! Why don't you come over to my place?",
+              "ok": true,
+              "reply": "Bringing snacks. And the hammock. Joking. Maybe."
+            },
+            {
+              "text": "Sure! Why don't you come on to my place?",
+              "ok": false,
+              "reply": "To visit someone's home: come over."
+            }
+          ]
+        },
+        {
+          "say": "Oh no, I forgot. I have a family dinner.",
+          "options": [
+            {
+              "text": "No problem, let's put it off until Saturday.",
+              "ok": true,
+              "reply": "Saturday it is. You're a legend."
+            },
+            {
+              "text": "No problem, let's put it until Saturday.",
+              "ok": false,
+              "reply": "Don't forget \"off\": put it off."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l03",
+        "it-b1u5-l03-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l03-ex06",
+      "type": "dictation",
+      "text": "Do you want to hang out later? Come over whenever you want.",
+      "item_ids": [
+        "it-b1u5-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l03-ex07",
+      "type": "spot_error",
+      "sentence": "It rained so much that they called of the concert.",
+      "wrong": [
+        7
+      ],
+      "fixed": "It rained so much that they called off the concert.",
+      "why_es": "Es off, con dos f.",
+      "item_ids": [
+        "gr-b1u5-l03",
+        "it-b1u5-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l03-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje a un amigo proponiendo un plan con dos phrasal verbs (hang out, come over, put off, catch up...).",
+      "must": [
+        "hang out",
+        "come over"
+      ],
+      "answers": [
+        "Hey! Do you want to hang out on Friday? You can come over and we'll watch a movie.",
+        "We haven't caught up in ages. Can we hang out this weekend? Don't put it off again!"
+      ],
+      "item_ids": [
+        "gr-b1u5-l03",
+        "it-b1u5-l03-k1"
+      ]
+    }
+  ]
+}

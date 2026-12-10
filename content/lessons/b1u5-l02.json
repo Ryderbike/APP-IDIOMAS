@@ -1,0 +1,193 @@
+{
+  "id": "b1u5-l02",
+  "unit_id": "b1u5",
+  "position": 2,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Will, going to o -ing para el futuro",
+  "theme_es": "Planes y tiempo libre",
+  "grammar_es": "will (decisión del momento, predicción), going to (intención, evidencia), presente continuo (plan acordado)",
+  "can_do_es": "Elegir bien la forma de futuro.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l02",
+      "kind": "grammar",
+      "text_en": "will (decisión del momento, predicción), going to (intención, evidencia), presente continuo (plan acordado)",
+      "meaning_es": "Elegir bien la forma de futuro."
+    },
+    {
+      "id": "it-b1u5-l02-k1",
+      "kind": "chunk",
+      "text_en": "I'll get it.",
+      "meaning_es": "Yo voy. / Yo lo tomo."
+    },
+    {
+      "id": "it-b1u5-l02-k2",
+      "kind": "chunk",
+      "text_en": "It's going to rain.",
+      "meaning_es": "Va a llover."
+    },
+    {
+      "id": "it-b1u5-l02-k3",
+      "kind": "chunk",
+      "text_en": "We're having dinner at eight.",
+      "meaning_es": "Cenamos a las ocho."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Chispa says this is hard. I say it's chill. Three futures, three vibes.",
+        "The phone rings. I'll get it. Decision right now. Will.",
+        "Look at those clouds. It's going to rain. You see the evidence. Going to.",
+        "We're having dinner at eight. Table booked, plan fixed. Present continuous.",
+        "That's it. Now I'm going to rest. Intention. Ha."
+      ],
+      "glossary": {
+        "vibes": "onda, ambiente",
+        "rings": "suena",
+        "clouds": "nubes",
+        "evidence": "evidencia",
+        "booked": "reservada"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l02-ex02",
+      "type": "listen",
+      "say": "Look at those clouds. It's going to rain.",
+      "question_es": "¿Por qué usa \"going to\"?",
+      "answers": [
+        "Because he can see the evidence"
+      ],
+      "distractors": [
+        "Because he decided right now",
+        "Because it's a fixed plan"
+      ],
+      "why_es": "Ves nubes: hay evidencia. Going to.",
+      "item_ids": [
+        "gr-b1u5-l02",
+        "it-b1u5-l02-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Cenamos a las ocho.",
+      "answers": [
+        "We're having dinner at eight",
+        "We are having dinner at eight"
+      ],
+      "distractors": [
+        "will",
+        "dinners",
+        "have"
+      ],
+      "item_ids": [
+        "gr-b1u5-l02",
+        "it-b1u5-l02-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "Someone's at the door. — I ___ open it!",
+      "answers": [
+        "'ll"
+      ],
+      "distractors": [
+        "'m going to",
+        "'m opening"
+      ],
+      "why_es": "Decisión en el momento: I'll.",
+      "item_ids": [
+        "gr-b1u5-l02"
+      ]
+    },
+    {
+      "id": "b1u5-l02-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Bro, my phone is at two percent.",
+          "options": [
+            {
+              "text": "Don't worry, I'll lend you my charger.",
+              "ok": true,
+              "reply": "Hero. Total hero."
+            },
+            {
+              "text": "Don't worry, I'm going to lend you my charger.",
+              "ok": false,
+              "reply": "You just decided it now. So: I'll lend you..."
+            }
+          ]
+        },
+        {
+          "say": "What are your plans for the summer?",
+          "options": [
+            {
+              "text": "I'm going to visit my cousin in Lima. I've already bought the tickets.",
+              "ok": true,
+              "reply": "Lima! Bring me back some ceviche."
+            },
+            {
+              "text": "I will visit my cousin, I bought the tickets.",
+              "ok": false,
+              "reply": "With tickets bought, use: I'm going to visit / I'm visiting."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l02",
+        "it-b1u5-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l02-ex06",
+      "type": "dictation",
+      "text": "It's going to rain. I'll get my umbrella.",
+      "item_ids": [
+        "it-b1u5-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l02-ex07",
+      "type": "spot_error",
+      "sentence": "Look at that driver! He will crash!",
+      "wrong": [
+        5,
+        6
+      ],
+      "fixed": "Look at that driver! He's going to crash!",
+      "why_es": "Hay evidencia delante: going to.",
+      "item_ids": [
+        "gr-b1u5-l02"
+      ]
+    },
+    {
+      "id": "b1u5-l02-ex08",
+      "type": "write",
+      "task_es": "Escribe tres frases: una decisión del momento (will), una predicción con evidencia (going to) y un plan acordado (-ing).",
+      "must": [
+        "will",
+        "going to"
+      ],
+      "answers": [
+        "I'm tired, so I'll go to bed early. Look at the sky, it's going to snow. I'm flying to Madrid next Monday.",
+        "I'll have the soup, please. My sister is pregnant, she's going to have a baby in May. We're meeting at the café at six."
+      ],
+      "item_ids": [
+        "gr-b1u5-l02",
+        "it-b1u5-l02-k2"
+      ]
+    }
+  ]
+}
