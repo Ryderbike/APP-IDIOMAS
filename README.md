@@ -36,7 +36,7 @@ Para probar la IA en local crea `.dev.vars` con `GEMINI_API_KEY=tu-clave`.
 ## Publicar en Cloudflare (plan gratis)
 1. En Cloudflare › Workers y Pages › Crear › Importar un repositorio, elige este repo. Comando de compilación: `npm run build`. Comando de publicación: `npx wrangler deploy`.
 2. La base D1 se crea sola en el primer deploy.
-3. En el Worker `puente` › Configuración › Variables y secretos, agrega el secreto `GEMINI_API_KEY` (clave gratis de Google AI Studio). Sin ella todo funciona menos la corrección con IA.
+3. Abre la app, entra y pega tu clave de Gemini en Perfil › Corrección con IA (se prueba con Google y queda en D1, sin volver al navegador). También sirve el secreto `GEMINI_API_KEY` en Cloudflare; la clave de la app tiene prioridad. Sin clave todo funciona menos la corrección con IA.
 4. Opcional: agrega el secreto `SETUP_CODE` si quieres que crear el código la primera vez pida además esa clave (útil si tardarás en entrar después de publicar).
 5. Abre la dirección del Worker y crea tu código de seguridad. En el teléfono, agrégala a la pantalla de inicio.
 

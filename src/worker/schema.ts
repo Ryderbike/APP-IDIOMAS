@@ -35,6 +35,8 @@ const SCHEMA = [
     last_error TEXT NOT NULL DEFAULT '', PRIMARY KEY (model, date_pt))`,
   // Registro técnico de la IA: modelo, tiempo y resultado. Nunca el texto escrito.
   `CREATE TABLE IF NOT EXISTS ai_log (at INTEGER NOT NULL, model TEXT NOT NULL, ms INTEGER NOT NULL, outcome TEXT NOT NULL)`,
+  // Clave de Gemini puesta desde la app. Nunca se devuelve al navegador.
+  `CREATE TABLE IF NOT EXISTS app_secret (name TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at INTEGER NOT NULL)`,
 ];
 
 let ready: Promise<unknown> | undefined;

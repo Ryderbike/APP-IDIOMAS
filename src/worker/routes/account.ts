@@ -3,6 +3,7 @@ import {
   clearCookie, clientIp, createSession, destroySession, hashCode, LIMITS, randomB64, readCookie,
   releaseAttempt, reserveAttempt, safeEqual, validateCode,
 } from '../auth';
+import { getKey } from '../aikey';
 import type { Ctx } from '../env';
 import { HttpError, json, noContent, readJson, str } from '../http';
 import type { Router } from '../router';
@@ -27,7 +28,7 @@ export function accountRoutes(r: Router) {
       signedIn: !!c.user,
       userId: c.user?.user_id ?? null,
       deviceId: c.user?.device_id ?? null,
-      ai: !!c.env.GEMINI_API_KEY,
+      ai: !!(await getKey(c.env)).key,
     });
   });
 

@@ -270,6 +270,29 @@ describe('corrección con Gemini', () => {
     expect(r.data.models.length).toBe(7);
     expect(JSON.stringify(r.data)).not.toContain('I use to run');
   });
+
+  it('la clave se pone desde la app: se prueba, se usa y nunca vuelve completa', async () => {
+    const KEY = 'AIzaClaveDesdeLaApp_1234567890abcdWXYZ';
+    let sentKey = '';
+    vi.mocked(globalThis.fetch).mockImplementation(async (input: RequestInfo | URL, init?: RequestInit) => {
+      const url = String(input instanceof Request ? input.url : input);
+      sentKey = new Headers(init?.headers).get('x-goog-api-key') ?? '';
+      if (url.includes('/models?')) return new Response(sentKey === KEY ? '{"models":[]}' : '{"error":{"message":"API key not valid"}}', { status: sentKey === KEY ? 200 : 400 });
+      return geminiOk({ ok: true, corrected: 'ok ok', explanation_es: 'Bien.', tip_es: '' });
+    });
+    expect((await api('/api/ai/key', { body: { key: KEY } })).status).toBe(401);
+    expect((await api('/api/ai/key', { cookie: cookieA, body: { key: 'corta' } })).status).toBe(400);
+    expect((await api('/api/ai/key', { cookie: cookieA, body: { key: 'AIzaClaveFalsaQueGoogleRechaza_000000' } })).status).toBe(400);
+    const r = await api('/api/ai/key', { cookie: cookieA, body: { key: KEY } });
+    expect(r.status).toBe(200);
+    const st = await api('/api/ai/status', { cookie: cookieA });
+    expect(st.data).toMatchObject({ enabled: true, source: 'app', hint: '…WXYZ' });
+    expect(JSON.stringify(st.data)).not.toContain(KEY);
+    await api('/api/ai/correct', { cookie: cookieA, body: REQ });
+    expect(sentKey).toBe(KEY);
+    expect((await api('/api/ai/key', { cookie: cookieA, method: 'DELETE' })).status).toBe(204);
+    expect((await api('/api/ai/status', { cookie: cookieA })).data.source).toBe('cloudflare');
+  });
 });
 
 describe('cambiar el código y cerrar sesiones', () => {

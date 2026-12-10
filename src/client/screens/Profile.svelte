@@ -80,6 +80,35 @@
     } finally { codeBusy = false; }
   }
 
+  // ---------- clave de la IA ----------
+  let keyInfo = $state<null | { enabled: boolean; source: 'app' | 'cloudflare' | null; hint: string }>(null);
+  let keyInput = $state(''), keyMsg = $state(''), keyBusy = $state(false);
+  async function loadKey() {
+    try { const s = await api.get<{ enabled: boolean; source: 'app' | 'cloudflare' | null; hint: string }>('/api/ai/status'); keyInfo = { enabled: s.enabled, source: s.source, hint: s.hint }; }
+    catch { keyInfo = null; }
+  }
+  async function saveKey(e: SubmitEvent) {
+    e.preventDefault();
+    keyBusy = true;
+    keyMsg = '';
+    try {
+      await api.post('/api/ai/key', { key: keyInput.trim() }, 15_000);
+      keyInput = '';
+      SND.ok();
+      app.notify('Listo. La corrección con IA quedó activa en todos tus aparatos.', 'ok');
+      await loadKey();
+    } catch (err) {
+      const m = (err as Error).message;
+      keyMsg = m === 'offline' || m === 'timeout' ? 'Necesitas conexión para guardar la clave.' : m;
+    } finally { keyBusy = false; }
+  }
+  async function removeKey() {
+    keyBusy = true;
+    try { await api.del('/api/ai/key'); app.notify('Quité la clave de la app.'); await loadKey(); }
+    catch { keyMsg = 'No pude quitarla ahora. Intenta de nuevo.'; }
+    finally { keyBusy = false; }
+  }
+
   // ---------- copia ----------
   function download() {
     const blob = new Blob([JSON.stringify(progress.backup())], { type: 'application/json' });
@@ -120,7 +149,7 @@
     app.notify('Recalculé racha, repaso y tablas desde tus respuestas.');
   }
 
-  onMount(() => { void loadReviews(); void loadDevices(); });
+  onMount(() => { void loadReviews(); void loadDevices(); void loadKey(); });
 </script>
 
 <h2 class="ttl">Perfil</h2>
@@ -170,6 +199,23 @@
   </ul>
   {#if reviews.some((r) => !r.result)}<button class="mini" onclick={async () => { await processQueue(); await loadReviews(); }}>Revisar pendientes ahora</button>{/if}
 {/if}
+
+<h3 class="section-title">Corrección con IA</h3>
+<form class="card settings" onsubmit={saveKey}>
+  {#if keyInfo?.enabled}
+    <p class="small ok">Activa, con la clave que termina en <b>{keyInfo.hint}</b>{keyInfo.source === 'cloudflare' ? ' (puesta en Cloudflare)' : ''}.</p>
+  {:else}
+    <p class="small">Para que la IA revise lo que escribes, pega aquí tu clave de Gemini. La sacas gratis en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>.</p>
+  {/if}
+  <input type="text" autocomplete="username" value="puente-gemini" hidden readonly />
+  <label>{keyInfo?.enabled ? 'Cambiar por otra clave' : 'Clave de Gemini'}<input class="input" type="password" autocomplete="off" spellcheck="false" bind:value={keyInput} placeholder="AIza…" /></label>
+  <p class="muted small">Queda guardada en tu servidor y no vuelve a mostrarse completa. La pruebo con Google antes de guardarla.</p>
+  <p class="error-text" role="alert">{keyMsg}</p>
+  <div class="two">
+    <button class="btn" disabled={keyBusy || keyInput.trim().length < 20}>{keyBusy ? 'Probando…' : 'Guardar clave'}</button>
+    {#if keyInfo?.source === 'app'}<button type="button" class="btn ghost" disabled={keyBusy} onclick={removeKey}>Quitar clave</button>{/if}
+  </div>
+</form>
 
 <h3 class="section-title">Tus aparatos</h3>
 {#if devError}<p class="muted">{devError}</p>{/if}
@@ -235,7 +281,7 @@
     <button class="mini" onclick={loadAi}>Ver uso de la IA</button>
   </div>
   {#if ai}
-    <p class="small">{ai.enabled ? `Corrección con IA activa. Día de cuota (hora del Pacífico): ${ai.day}.` : 'Corrección con IA apagada: falta la clave GEMINI_API_KEY en Cloudflare.'}</p>
+    <p class="small">{ai.enabled ? `Corrección con IA activa. Día de cuota (hora del Pacífico): ${ai.day}.` : 'Corrección con IA apagada: falta la clave (ponla arriba, en Corrección con IA).'}</p>
     <ul class="list small">
       {#each ai.models as m (m.model)}<li>{m.model}: {m.used}/{m.limit}{m.paused ? ' · en pausa' : ''}</li>{/each}
     </ul>
@@ -263,6 +309,7 @@
   .rv p { margin: 0; font-size: 15px; }
   .rv .mine { font-style: italic; }
   .rv .ok b { color: var(--ok-ink); }
+  p.ok b { color: var(--ok-ink); }
   .rv .mini { justify-self: start; }
   .dev { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
   .two { display: flex; gap: 8px; flex-wrap: wrap; }

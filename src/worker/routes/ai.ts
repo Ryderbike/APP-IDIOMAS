@@ -1,6 +1,7 @@
+import { checkKey, deleteKey, saveKey } from '../aikey';
 import { AiError, correct, status } from '../gemini';
 import type { Ctx } from '../env';
-import { json, oneOf, readJson, str } from '../http';
+import { HttpError, json, noContent, oneOf, readJson, str } from '../http';
 import type { Router } from '../router';
 
 const strList = (v: unknown, max: number) =>
@@ -29,4 +30,21 @@ export function aiRoutes(r: Router) {
   });
 
   r.on('GET', '/api/ai/status', async (c: Ctx) => json(await status(c.env)));
+
+  /** Guarda la clave de Gemini desde Perfil, después de comprobar que funciona. */
+  r.on('POST', '/api/ai/key', async (c: Ctx) => {
+    const body = await readJson(c.req);
+    const key = typeof body.key === 'string' ? body.key.trim() : '';
+    if (!/^[A-Za-z0-9_-]{20,200}$/.test(key)) throw new HttpError(400, 'Esa clave no tiene el formato de una clave de Gemini. Cópiala completa desde Google AI Studio.');
+    const check = await checkKey(c.env, key);
+    if (check === 'bad') throw new HttpError(400, 'Google no aceptó esa clave. Revisa que esté completa y activa.');
+    if (check === 'unreachable') throw new HttpError(502, 'No pude comprobar la clave con Google ahora. Intenta de nuevo en un rato.');
+    await saveKey(c.env, key);
+    return json({ ok: true, hint: `…${key.slice(-4)}` });
+  });
+
+  r.on('DELETE', '/api/ai/key', async (c: Ctx) => {
+    await deleteKey(c.env);
+    return noContent();
+  });
 }

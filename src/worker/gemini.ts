@@ -1,9 +1,10 @@
 /**
  * Corrección de escritura con la API gratuita de Gemini.
- * La clave vive solo aquí (secreto del Worker). El Worker elige el modelo, salta los agotados,
+ * La clave vive solo en el servidor (puesta desde la app o como secreto del Worker). El Worker elige el modelo, salta los agotados,
  * corta los que tardan y valida la respuesta; la app siempre recibe el mismo formato.
  */
 import type { CorrectError, CorrectRequest, CorrectResult } from '../shared/types';
+import { getKey } from './aikey';
 import type { Env } from './env';
 
 export const DEFAULT_SHORT = 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemma-4-26b-a4b-it,gemma-4-31b-it';
@@ -103,7 +104,8 @@ const listFrom = (v: string | undefined, fallback: string) =>
 
 /** Corrige una frase. Lanza AiError con un código que la app traduce a un mensaje humano. */
 export async function correct(env: Env, req: CorrectRequest, waitUntil: (p: Promise<unknown>) => void): Promise<CorrectResult & { model: string }> {
-  if (!env.GEMINI_API_KEY) throw new AiError('ai_off');
+  const { key } = await getKey(env);
+  if (!key) throw new AiError('ai_off');
   const models = req.depth === 'deep' ? listFrom(env.MODELS_DEEP, DEFAULT_DEEP) : listFrom(env.MODELS_SHORT, DEFAULT_SHORT);
   const day = quotaDay();
   const now = Date.now();
@@ -126,7 +128,7 @@ export async function correct(env: Env, req: CorrectRequest, waitUntil: (p: Prom
     try {
       res = await fetch(`${base}/models/${model}:generateContent`, {
         method: 'POST',
-        headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+        headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(ATTEMPT_MS),
       });
@@ -194,9 +196,12 @@ export async function status(env: Env) {
   const day = quotaDay();
   const all = [...listFrom(env.MODELS_SHORT, DEFAULT_SHORT), ...listFrom(env.MODELS_DEEP, DEFAULT_DEEP)];
   const q = await quotas(env, all, day);
+  const { key, source } = await getKey(env);
   const { results: recent } = await env.DB.prepare('SELECT at, model, ms, outcome FROM ai_log ORDER BY at DESC LIMIT 20').all();
   return {
-    enabled: !!env.GEMINI_API_KEY,
+    enabled: !!key,
+    source,
+    hint: key ? `…${key.slice(-4)}` : '',
     day,
     models: all.map((m) => ({
       model: m, used: q.get(m)?.requests ?? 0, limit: DAILY_LIMIT[m] ?? 20,
