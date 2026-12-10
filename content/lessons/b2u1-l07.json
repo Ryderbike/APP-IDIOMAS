@@ -1,0 +1,208 @@
+{
+  "id": "b2u1-l07",
+  "unit_id": "b2u1",
+  "position": 7,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "El elenco cuenta su peor día",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "narrar con past perfect, emociones y conectores en conversación",
+  "can_do_es": "Escuchar y reaccionar a historias con empatía.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l07",
+      "kind": "grammar",
+      "text_en": "narrar con past perfect, emociones y conectores en conversación",
+      "meaning_es": "Escuchar y reaccionar a historias con empatía."
+    },
+    {
+      "id": "it-b2u1-l07-k1",
+      "kind": "chunk",
+      "text_en": "That must have been awful.",
+      "meaning_es": "Eso debe haber sido horrible."
+    },
+    {
+      "id": "it-b2u1-l07-k2",
+      "kind": "chunk",
+      "text_en": "What happened next?",
+      "meaning_es": "¿Qué pasó después?"
+    },
+    {
+      "id": "it-b2u1-l07-k3",
+      "kind": "chunk",
+      "text_en": "I can totally relate.",
+      "meaning_es": "Me identifico totalmente."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Campfire night at the lab. Everyone tells their worst day.",
+        "Pastor: the day my truck caught fire. I had just bought it.",
+        "Tuerca: the day a bridge I had designed failed a test. Nobody was hurt. I cried. Internally.",
+        "Kiko: the day the hammock broke. He says it's not funny. It's a little funny.",
+        "Now it's your turn. And remember: listen, react, ask."
+      ],
+      "glossary": {
+        "campfire": "fogata",
+        "caught fire": "se incendió",
+        "hurt": "herido",
+        "internally": "por dentro",
+        "react": "reaccionar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l07-ex02",
+      "type": "listen",
+      "say": "Tuerca: the day a bridge I had designed failed a test.",
+      "question_es": "¿Cuál fue el peor día de Tuerca?",
+      "answers": [
+        "A bridge she designed failed a test"
+      ],
+      "distractors": [
+        "Her truck caught fire",
+        "Her hammock broke"
+      ],
+      "why_es": "\"A bridge I had designed failed a test\": el puente que había diseñado falló la prueba.",
+      "item_ids": [
+        "gr-b2u1-l07"
+      ]
+    },
+    {
+      "id": "b2u1-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Me identifico totalmente.",
+      "answers": [
+        "I can totally relate"
+      ],
+      "distractors": [
+        "related",
+        "relating",
+        "total"
+      ],
+      "item_ids": [
+        "gr-b2u1-l07",
+        "it-b2u1-l07-k3"
+      ]
+    },
+    {
+      "id": "b2u1-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "That ___ have been awful. I'm so sorry.",
+      "answers": [
+        "must"
+      ],
+      "distractors": [
+        "should",
+        "would"
+      ],
+      "why_es": "\"Must have been\" = debe de haber sido (deducción).",
+      "item_ids": [
+        "gr-b2u1-l07",
+        "it-b2u1-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l07-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "The truck caught fire the week I had bought it. Can you believe it?",
+          "options": [
+            {
+              "text": "Oh no! That must have been awful. What happened next?",
+              "ok": true,
+              "reply": "The firefighters ate tacos. Silver lining."
+            },
+            {
+              "text": "Oh no! That must be awful. What happened then after?",
+              "ok": false,
+              "reply": "About the past: That must have been awful. What happened next?"
+            }
+          ]
+        },
+        {
+          "say": "And you? What was your worst day?",
+          "options": [
+            {
+              "text": "The day I lost my job. I had just signed a lease for a new flat.",
+              "ok": true,
+              "reply": "Ay, terrible timing. How did you get through it?"
+            },
+            {
+              "text": "The day I lost my job. I just had signed a lease.",
+              "ok": false,
+              "reply": "Order: I had just signed a lease."
+            }
+          ]
+        },
+        {
+          "say": "How did you get through it?",
+          "options": [
+            {
+              "text": "My friends helped me a lot. Looking back, it pushed me to find a better job.",
+              "ok": true,
+              "reply": "That's the story. Pain, then growth."
+            },
+            {
+              "text": "My friends helped me. Looking back, it pushed me find better job.",
+              "ok": false,
+              "reply": "Push someone to do: pushed me to find."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l07",
+        "it-b2u1-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l07-ex06",
+      "type": "dictation",
+      "text": "That must have been awful. What happened next?",
+      "item_ids": [
+        "it-b2u1-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l07-ex07",
+      "type": "spot_error",
+      "sentence": "By the time the firefighters arrived, we already put out the fire.",
+      "wrong": [
+        5,
+        7,
+        8
+      ],
+      "fixed": "By the time the firefighters arrived, we had already put out the fire.",
+      "why_es": "La acción anterior: had already put out.",
+      "item_ids": [
+        "gr-b2u1-l07"
+      ]
+    },
+    {
+      "id": "b2u1-l07-ex08",
+      "type": "write",
+      "task_es": "Cuenta tu peor día en 4 o 5 frases y qué aprendiste. Usa past perfect y un conector como looking back.",
+      "must": [
+        "had",
+        "Looking back"
+      ],
+      "answers": [
+        "My worst day was when I failed my driving test for the third time. I had practiced for months. I felt ashamed and frustrated. Looking back, it taught me to stay calm under pressure.",
+        "The worst day of my life was when my dog died. I had had him for fifteen years. All of a sudden the house felt empty. Looking back, I'm grateful for every walk."
+      ],
+      "item_ids": [
+        "gr-b2u1-l07",
+        "it-b2u1-l07-k2"
+      ]
+    }
+  ]
+}

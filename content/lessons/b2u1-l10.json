@@ -1,0 +1,220 @@
+{
+  "id": "b2u1-l10",
+  "unit_id": "b2u1",
+  "position": 10,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Misión: cuenta tu historia con un giro",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "todo lo de la unidad: tiempos del pasado, emociones, conectores narrativos",
+  "can_do_es": "Contar una historia personal con un giro y una reflexión.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad: tiempos del pasado, emociones, conectores narrativos",
+      "meaning_es": "Contar una historia personal con un giro y una reflexión."
+    },
+    {
+      "id": "it-b2u1-l10-k1",
+      "kind": "chunk",
+      "text_en": "You won't believe what happened.",
+      "meaning_es": "No vas a creer lo que pasó."
+    },
+    {
+      "id": "it-b2u1-l10-k2",
+      "kind": "chunk",
+      "text_en": "Little did I know...",
+      "meaning_es": "Poco sabía yo..."
+    },
+    {
+      "id": "it-b2u1-l10-k3",
+      "kind": "chunk",
+      "text_en": "The moral of the story is...",
+      "meaning_es": "La moraleja de la historia es..."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Mission: the storytelling night. The whole lab is listening.",
+        "Tell a real story from your life. One with a twist.",
+        "Use the tools: hook, scene, background, twist, lesson.",
+        "Emotions with nuance, please. No \"good\" or \"bad\".",
+        "Lía brought tea. Kiko brought popcorn. Tuerca brought a stopwatch. Of course."
+      ],
+      "glossary": {
+        "storytelling": "contar historias",
+        "nuance": "matiz",
+        "popcorn": "palomitas",
+        "stopwatch": "cronómetro"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l10-ex02",
+      "type": "listen",
+      "say": "Use the tools: hook, scene, background, twist, lesson.",
+      "question_es": "¿Qué partes debe tener la historia?",
+      "answers": [
+        "Hook, scene, background, twist and lesson"
+      ],
+      "distractors": [
+        "Only a funny ending",
+        "A list of dates"
+      ],
+      "why_es": "Las cinco piezas de la lección anterior.",
+      "item_ids": [
+        "gr-b2u1-l10"
+      ]
+    },
+    {
+      "id": "b2u1-l10-ex03",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "The lab is ready. Start with your hook.",
+          "options": [
+            {
+              "text": "You won't believe what happened on my first day at university.",
+              "ok": true,
+              "reply": "Already hooked. Go on."
+            },
+            {
+              "text": "You won't believe what happen on my first day.",
+              "ok": false,
+              "reply": "In the past: what happened."
+            }
+          ]
+        },
+        {
+          "say": "Set the scene. Where were you?",
+          "options": [
+            {
+              "text": "I was standing in the wrong classroom, and I had been there for twenty minutes.",
+              "ok": true,
+              "reply": "The wrong classroom! Classic."
+            },
+            {
+              "text": "I stood in the wrong classroom and I was there for twenty minutes.",
+              "ok": false,
+              "reply": "Richer: I was standing..., and I had been there for twenty minutes."
+            }
+          ]
+        },
+        {
+          "say": "And the twist?",
+          "options": [
+            {
+              "text": "Little did I know, the professor in that class would become my mentor.",
+              "ok": true,
+              "reply": "Wow. Plot twist accepted."
+            },
+            {
+              "text": "Little I knew the professor will become my mentor.",
+              "ok": false,
+              "reply": "The phrase: Little did I know... would become."
+            }
+          ]
+        },
+        {
+          "say": "And the moral of the story?",
+          "options": [
+            {
+              "text": "The moral of the story is that mistakes can open unexpected doors.",
+              "ok": true,
+              "reply": "Mistakes are data. And doors. Bravo."
+            },
+            {
+              "text": "The moral of the story are that mistakes open doors.",
+              "ok": false,
+              "reply": "Singular: The moral of the story is..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l10",
+        "it-b2u1-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Poco sabía yo...",
+      "answers": [
+        "Little did I know"
+      ],
+      "distractors": [
+        "knew",
+        "do",
+        "small"
+      ],
+      "item_ids": [
+        "gr-b2u1-l10",
+        "it-b2u1-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "I felt ___ when I realized it wasn't a disaster.",
+      "answers": [
+        "relieved"
+      ],
+      "distractors": [
+        "relieving",
+        "relief"
+      ],
+      "why_es": "Emoción que sientes: -ed.",
+      "item_ids": [
+        "gr-b2u1-l10"
+      ]
+    },
+    {
+      "id": "b2u1-l10-ex06",
+      "type": "dictation",
+      "text": "You won't believe what happened. The moral of the story is simple.",
+      "item_ids": [
+        "it-b2u1-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l10-ex07",
+      "type": "spot_error",
+      "sentence": "Little did I knew that she would become my wife.",
+      "wrong": [
+        3
+      ],
+      "fixed": "Little did I know that she would become my wife.",
+      "why_es": "Después de did va el verbo base: know.",
+      "item_ids": [
+        "gr-b2u1-l10",
+        "it-b2u1-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe tu historia con giro (120 a 180 palabras) para contarla en voz alta: gancho, escena, contexto, giro, emociones y moraleja.",
+      "must": [
+        "had",
+        "moral"
+      ],
+      "answers": [
+        "You won't believe how I got my first job. It was a hot afternoon in January, and I was waiting for a bus that never came. I had been sending CVs for six months, and I was completely frustrated. I decided to walk home, and on the way I stopped at a small café to get some water. The owner was arguing with his computer. I offered to help, and I fixed his printer in two minutes. Little did I know, he was the brother of the manager of a big engineering company. A week later, I had an interview there. I was thrilled. The moral of the story is that small kindness can change your life."
+      ],
+      "item_ids": [
+        "gr-b2u1-l10",
+        "it-b2u1-l10-k2",
+        "it-b2u1-l10-k3"
+      ]
+    }
+  ]
+}

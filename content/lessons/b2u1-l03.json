@@ -1,0 +1,192 @@
+{
+  "id": "b2u1-l03",
+  "unit_id": "b2u1",
+  "position": 3,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Used to, would, be used to, get used to",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "used to y would para hábitos pasados; be used to / get used to + -ing",
+  "can_do_es": "Distinguir hábitos pasados de cosas a las que te acostumbras.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l03",
+      "kind": "grammar",
+      "text_en": "used to y would para hábitos pasados; be used to / get used to + -ing",
+      "meaning_es": "Distinguir hábitos pasados de cosas a las que te acostumbras."
+    },
+    {
+      "id": "it-b2u1-l03-k1",
+      "kind": "chunk",
+      "text_en": "We would spend every summer at the lake.",
+      "meaning_es": "Pasábamos todos los veranos en el lago."
+    },
+    {
+      "id": "it-b2u1-l03-k2",
+      "kind": "chunk",
+      "text_en": "I'm used to the rain now.",
+      "meaning_es": "Ya estoy acostumbrada a la lluvia."
+    },
+    {
+      "id": "it-b2u1-l03-k3",
+      "kind": "chunk",
+      "text_en": "It took me months to get used to it.",
+      "meaning_es": "Me tomó meses acostumbrarme."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l03-ex01",
+      "type": "story",
+      "lines": [
+        "When I was a little leaf, we would spend every summer by the lake in Ontario.",
+        "My grandmother used to tell stories about the first winters.",
+        "In Dublin, I had to get used to a lot: rain sideways, shops closing early, people saying \"grand\".",
+        "It took me months to get used to driving on the left. Well, being blown on the left.",
+        "Now I'm used to all of it. Except the price of rent. Nobody gets used to that."
+      ],
+      "glossary": {
+        "sideways": "de lado",
+        "closing early": "cerrando temprano",
+        "blown": "llevada por el viento",
+        "except": "excepto"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l03-ex02",
+      "type": "listen",
+      "say": "It took me months to get used to driving on the left.",
+      "question_es": "¿Qué expresa \"get used to\"?",
+      "answers": [
+        "The process of becoming familiar with something"
+      ],
+      "distractors": [
+        "A habit in the past",
+        "Something you don't like"
+      ],
+      "why_es": "Get used to = el proceso de acostumbrarse. Be used to = ya estar acostumbrado.",
+      "item_ids": [
+        "gr-b2u1-l03",
+        "it-b2u1-l03-k3"
+      ]
+    },
+    {
+      "id": "b2u1-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Ya estoy acostumbrada a la lluvia.",
+      "answers": [
+        "I'm used to the rain now",
+        "I am used to the rain now"
+      ],
+      "distractors": [
+        "use",
+        "get",
+        "rains"
+      ],
+      "item_ids": [
+        "gr-b2u1-l03",
+        "it-b2u1-l03-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "When we were kids, my dad ___ wake us up with music.",
+      "answers": [
+        "would"
+      ],
+      "distractors": [
+        "was used to",
+        "is used to"
+      ],
+      "why_es": "Hábito repetido del pasado: would o used to.",
+      "item_ids": [
+        "gr-b2u1-l03"
+      ]
+    },
+    {
+      "id": "b2u1-l03-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "What did you use to do every summer as a kid?",
+          "options": [
+            {
+              "text": "We would go to my grandparents' farm and pick fruit all day.",
+              "ok": true,
+              "reply": "Fruit-picking summers. I'm jealous."
+            },
+            {
+              "text": "We were used to go to the farm.",
+              "ok": false,
+              "reply": "For past habits: we used to go or we would go."
+            }
+          ]
+        },
+        {
+          "say": "What's something you had to get used to as an adult?",
+          "options": [
+            {
+              "text": "I had to get used to working in English, and now I'm used to it.",
+              "ok": true,
+              "reply": "Look at you. Grammar and growth."
+            },
+            {
+              "text": "I had to get used to work in English.",
+              "ok": false,
+              "reply": "After \"get used to\", -ing: working."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l03",
+        "it-b2u1-l03-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l03-ex06",
+      "type": "dictation",
+      "text": "We would spend every summer at the lake. It took me months to get used to it.",
+      "item_ids": [
+        "it-b2u1-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l03-ex07",
+      "type": "spot_error",
+      "sentence": "I'm not used to wake up so early.",
+      "wrong": [
+        4
+      ],
+      "fixed": "I'm not used to waking up so early.",
+      "why_es": "Be used to + -ing: waking.",
+      "item_ids": [
+        "gr-b2u1-l03",
+        "it-b2u1-l03-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l03-ex08",
+      "type": "write",
+      "task_es": "Cuenta algo que hacías de niño (would/used to) y algo a lo que tuviste que acostumbrarte de adulto.",
+      "must": [
+        "used to",
+        "get used to"
+      ],
+      "answers": [
+        "As a kid, I would spend hours building things with my dad. When I started working, I had to get used to sitting in an office all day. Now I'm used to it, but I still miss building things.",
+        "My family used to have huge Sunday lunches. When I moved out, it was hard to get used to eating alone."
+      ],
+      "item_ids": [
+        "gr-b2u1-l03",
+        "it-b2u1-l03-k2"
+      ]
+    }
+  ]
+}

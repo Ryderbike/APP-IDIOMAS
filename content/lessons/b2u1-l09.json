@@ -1,0 +1,188 @@
+{
+  "id": "b2u1-l09",
+  "unit_id": "b2u1",
+  "position": 9,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Constelación 9",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de la unidad B2-1 y de B1",
+  "can_do_es": "Recordar lo de la unidad B2-1 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l09",
+      "kind": "grammar",
+      "text_en": "repaso de la unidad B2-1 y de B1",
+      "meaning_es": "Recordar lo de la unidad B2-1 sin mirar."
+    },
+    {
+      "id": "it-b2u1-l09-k1",
+      "kind": "chunk",
+      "text_en": "It's a long story.",
+      "meaning_es": "Es una larga historia."
+    },
+    {
+      "id": "it-b2u1-l09-k2",
+      "kind": "chunk",
+      "text_en": "To cut a long story short,",
+      "meaning_es": "Para resumir,"
+    },
+    {
+      "id": "it-b2u1-l09-k3",
+      "kind": "chunk",
+      "text_en": "It changed my perspective.",
+      "meaning_es": "Cambió mi forma de ver las cosas."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l09-ex01",
+      "type": "listen",
+      "say": "To cut a long story short, I missed the flight and stayed an extra week.",
+      "question_es": "¿Qué hace la expresión \"to cut a long story short\"?",
+      "answers": [
+        "It summarizes the story"
+      ],
+      "distractors": [
+        "It makes the story longer",
+        "It starts a joke"
+      ],
+      "why_es": "Sirve para resumir: en resumen...",
+      "item_ids": [
+        "gr-b2u1-l09",
+        "it-b2u1-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Cambió mi forma de ver las cosas.",
+      "answers": [
+        "It changed my perspective"
+      ],
+      "distractors": [
+        "changes",
+        "perspectives",
+        "of"
+      ],
+      "item_ids": [
+        "gr-b2u1-l09",
+        "it-b2u1-l09-k3"
+      ]
+    },
+    {
+      "id": "b2u1-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "I was exhausted because I ___ all night.",
+      "answers": [
+        "had been studying"
+      ],
+      "distractors": [
+        "have studied",
+        "am studying"
+      ],
+      "why_es": "Causa de un estado pasado, acción larga: past perfect continuous.",
+      "item_ids": [
+        "gr-b2u1-l09"
+      ]
+    },
+    {
+      "id": "b2u1-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "When I was a child, we ___ go fishing with my grandpa.",
+      "answers": [
+        "would"
+      ],
+      "distractors": [
+        "were used to",
+        "are used to"
+      ],
+      "why_es": "Hábito pasado: would.",
+      "item_ids": [
+        "gr-b2u1-l09"
+      ]
+    },
+    {
+      "id": "b2u1-l09-ex05",
+      "type": "spot_error",
+      "sentence": "I'm finally used to drive on the left.",
+      "wrong": [
+        4
+      ],
+      "fixed": "I'm finally used to driving on the left.",
+      "why_es": "Be used to + -ing.",
+      "item_ids": [
+        "gr-b2u1-l09"
+      ]
+    },
+    {
+      "id": "b2u1-l09-ex06",
+      "type": "dictation",
+      "text": "It's a long story. To cut a long story short, it changed my perspective.",
+      "item_ids": [
+        "it-b2u1-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l09-ex07",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Why did you start learning English? Short version!",
+          "options": [
+            {
+              "text": "It's a long story, but to cut it short, I wanted better job opportunities.",
+              "ok": true,
+              "reply": "Efficient storytelling. Tuerca approves."
+            },
+            {
+              "text": "It's long story, to cut short, I wanted better jobs.",
+              "ok": false,
+              "reply": "Try: It's a long story, but to cut it short..."
+            }
+          ]
+        },
+        {
+          "say": "Has a trip ever changed your perspective?",
+          "options": [
+            {
+              "text": "Yes, when I visited Japan, it changed my perspective on respect and order.",
+              "ok": true,
+              "reply": "Beautiful data."
+            },
+            {
+              "text": "Yes, when I visited Japan it changed my perspective of respect.",
+              "ok": false,
+              "reply": "Usually: perspective on something."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l09",
+        "it-b2u1-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases sobre una experiencia que cambió tu forma de ver algo. Usa had y una emoción precisa.",
+      "must": [
+        "had",
+        "perspective"
+      ],
+      "answers": [
+        "I had never volunteered before I worked at a shelter. I felt overwhelmed at first, but it changed my perspective on poverty.",
+        "Before I lived alone, I had never cooked. I was frustrated for weeks. It changed my perspective on my mom's work."
+      ],
+      "item_ids": [
+        "gr-b2u1-l09",
+        "it-b2u1-l09-k3"
+      ]
+    }
+  ]
+}

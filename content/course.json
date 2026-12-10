@@ -157,13 +157,31 @@
       ]
     },
     {
-      "id": "u02",
+      "id": "b2u1",
       "position": 9,
+      "cefr": "B2",
+      "title_es": "Historias que te cambiaron",
+      "note_es": "contar tu historia con un giro",
+      "lessons": [
+        "b2u1-l01",
+        "u02-l01",
+        "b2u1-l03",
+        "b2u1-l04",
+        "b2u1-l05",
+        "b2u1-l06",
+        "b2u1-l07",
+        "b2u1-l08",
+        "b2u1-l09",
+        "b2u1-l10"
+      ]
+    },
+    {
+      "id": "u02",
+      "position": 10,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",
       "lessons": [
-        "u02-l01",
         "u02-l02",
         "u02-l03",
         "u02-l04",
