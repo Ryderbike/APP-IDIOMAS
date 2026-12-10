@@ -214,8 +214,27 @@
       ]
     },
     {
-      "id": "u02",
+      "id": "b2u4",
       "position": 12,
+      "cefr": "B2",
+      "title_es": "Mercados y riesgo",
+      "note_es": "invertir con la cabeza fría",
+      "lessons": [
+        "b2u4-l01",
+        "b2u4-l02",
+        "b2u4-l03",
+        "b2u4-l04",
+        "b2u4-l05",
+        "b2u4-l06",
+        "b2u4-l07",
+        "b2u4-l08",
+        "b2u4-l09",
+        "b2u4-l10"
+      ]
+    },
+    {
+      "id": "u02",
+      "position": 13,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",

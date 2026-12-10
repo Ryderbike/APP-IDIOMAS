@@ -1,0 +1,193 @@
+{
+  "id": "b2u4-l08",
+  "unit_id": "b2u4",
+  "position": 8,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Cazar el error: un consejo financiero exagerado",
+  "theme_es": "Inversiones",
+  "grammar_es": "detectar exageraciones y errores: guaranteed, never, always; corregir con hedging",
+  "can_do_es": "Detectar promesas falsas y corregir un texto financiero.",
+  "experiment_type": "cazar el error",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l08",
+      "kind": "grammar",
+      "text_en": "detectar exageraciones y errores: guaranteed, never, always; corregir con hedging",
+      "meaning_es": "Detectar promesas falsas y corregir un texto financiero."
+    },
+    {
+      "id": "it-b2u4-l08-k1",
+      "kind": "chunk",
+      "text_en": "There's no such thing as a guaranteed return.",
+      "meaning_es": "No existe la rentabilidad garantizada."
+    },
+    {
+      "id": "it-b2u4-l08-k2",
+      "kind": "chunk",
+      "text_en": "Past performance is no guarantee of future results.",
+      "meaning_es": "Rendimientos pasados no garantizan resultados futuros."
+    },
+    {
+      "id": "it-b2u4-l08-k3",
+      "kind": "chunk",
+      "text_en": "It sounds too good to be true.",
+      "meaning_es": "Suena demasiado bueno para ser verdad."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l08-ex01",
+      "type": "story",
+      "lines": [
+        "My cousin sent me a video. A man in a rented car says: \"Guaranteed thirty percent a month!\"",
+        "Chispa almost fainted. Again.",
+        "Rule one: there's no such thing as a guaranteed return.",
+        "Rule two: if it sounds too good to be true, it probably is.",
+        "The man in the video also had grammar mistakes. Help me find them. Then block my cousin."
+      ],
+      "glossary": {
+        "rented": "alquilado",
+        "guaranteed": "garantizado",
+        "return": "rentabilidad",
+        "fainted": "se desmayó",
+        "block": "bloquear"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l08-ex02",
+      "type": "listen",
+      "say": "Rule two: if it sounds too good to be true, it probably is.",
+      "question_es": "¿Qué dice la regla dos?",
+      "answers": [
+        "If it sounds too good to be true, it probably is"
+      ],
+      "distractors": [
+        "Always trust videos",
+        "Guaranteed returns are real"
+      ],
+      "why_es": "Si suena demasiado bueno, probablemente es falso.",
+      "item_ids": [
+        "gr-b2u4-l08",
+        "it-b2u4-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Suena demasiado bueno para ser verdad.",
+      "answers": [
+        "It sounds too good to be true"
+      ],
+      "distractors": [
+        "very",
+        "truth",
+        "sound"
+      ],
+      "item_ids": [
+        "gr-b2u4-l08",
+        "it-b2u4-l08-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "There's no ___ thing as a guaranteed return.",
+      "answers": [
+        "such"
+      ],
+      "distractors": [
+        "so",
+        "same"
+      ],
+      "why_es": "Expresión fija: there's no such thing as...",
+      "item_ids": [
+        "gr-b2u4-l08",
+        "it-b2u4-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l08-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "The video says: \"This investment never loses money.\" Your reaction?",
+          "options": [
+            {
+              "text": "It sounds too good to be true. Every investment carries some risk.",
+              "ok": true,
+              "reply": "Correct. \"Never\" is a red flag."
+            },
+            {
+              "text": "It sounds too good for being true.",
+              "ok": false,
+              "reply": "The phrase: too good to be true."
+            }
+          ]
+        },
+        {
+          "say": "It also says: \"It went up last year, so it will go up again.\"",
+          "options": [
+            {
+              "text": "Past performance is no guarantee of future results.",
+              "ok": true,
+              "reply": "Beautiful sentence. Frame it."
+            },
+            {
+              "text": "Past performance guarantees future results.",
+              "ok": false,
+              "reply": "Opposite! Past performance is no guarantee."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l08",
+        "it-b2u4-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l08-ex06",
+      "type": "dictation",
+      "text": "It sounds too good to be true. There's no such thing as a guaranteed return.",
+      "item_ids": [
+        "it-b2u4-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l08-ex07",
+      "type": "spot_error",
+      "sentence": "This fund have gave amazing returns every year.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "This fund has given amazing returns every year.",
+      "why_es": "Present perfect con it: has given.",
+      "item_ids": [
+        "gr-b2u4-l08"
+      ]
+    },
+    {
+      "id": "b2u4-l08-ex08",
+      "type": "write",
+      "task_es": "Reescribe esta frase exagerada de forma honesta: \"This app will make you rich in one month, guaranteed!\" Añade una advertencia.",
+      "must": [
+        "no such thing",
+        "risk"
+      ],
+      "answers": [
+        "This app may help you invest, but there's no such thing as getting rich in a month. All investments carry risk, and past performance is no guarantee of future results.",
+        "This app can help you save regularly. It's unlikely to make you rich quickly, and if it sounds too good to be true, it probably is."
+      ],
+      "item_ids": [
+        "gr-b2u4-l08",
+        "it-b2u4-l08-k2"
+      ]
+    }
+  ]
+}

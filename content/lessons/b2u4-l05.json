@@ -1,0 +1,193 @@
+{
+  "id": "b2u4-l05",
+  "unit_id": "b2u4",
+  "position": 5,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Inflación y diversificación con ejemplos",
+  "theme_es": "Inversiones",
+  "grammar_es": "explicar causas y efectos: as a result, which means that, due to; comparativos de grado",
+  "can_do_es": "Explicar la inflación y por qué diversificar.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l05",
+      "kind": "grammar",
+      "text_en": "explicar causas y efectos: as a result, which means that, due to; comparativos de grado",
+      "meaning_es": "Explicar la inflación y por qué diversificar."
+    },
+    {
+      "id": "it-b2u4-l05-k1",
+      "kind": "chunk",
+      "text_en": "Inflation eats away at your savings.",
+      "meaning_es": "La inflación se come tus ahorros."
+    },
+    {
+      "id": "it-b2u4-l05-k2",
+      "kind": "chunk",
+      "text_en": "Due to inflation, prices went up.",
+      "meaning_es": "Debido a la inflación, subieron los precios."
+    },
+    {
+      "id": "it-b2u4-l05-k3",
+      "kind": "chunk",
+      "text_en": "Which means that your money is worth less.",
+      "meaning_es": "Lo que significa que tu dinero vale menos."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Inflation experiment. Day one: a taco costs three dollars. A year later: three dollars and thirty cents.",
+        "Your money didn't change, but it buys less. Which means that inflation eats away at your savings.",
+        "Cash under the mattress loses value every year. A sad, quiet leak.",
+        "Diversification is the shield. Some stocks, some bonds, maybe some property.",
+        "When one goes down, another may go up. Not magic. Just math."
+      ],
+      "glossary": {
+        "cents": "centavos",
+        "mattress": "colchón",
+        "leak": "fuga",
+        "shield": "escudo",
+        "property": "propiedad, inmuebles"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l05-ex02",
+      "type": "listen",
+      "say": "Cash under the mattress loses value every year. A sad, quiet leak.",
+      "question_es": "¿Qué le pasa al dinero bajo el colchón?",
+      "answers": [
+        "It loses value because of inflation"
+      ],
+      "distractors": [
+        "It grows slowly",
+        "It stays exactly the same"
+      ],
+      "why_es": "Con inflación, compra menos cada año.",
+      "item_ids": [
+        "gr-b2u4-l05"
+      ]
+    },
+    {
+      "id": "b2u4-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "La inflación se come tus ahorros.",
+      "answers": [
+        "Inflation eats away at your savings"
+      ],
+      "distractors": [
+        "eat",
+        "of",
+        "saving"
+      ],
+      "item_ids": [
+        "gr-b2u4-l05",
+        "it-b2u4-l05-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "___ to high inflation, the central bank raised interest rates.",
+      "answers": [
+        "Due"
+      ],
+      "distractors": [
+        "Because",
+        "Since"
+      ],
+      "why_es": "Due to + sustantivo: due to high inflation.",
+      "item_ids": [
+        "gr-b2u4-l05"
+      ]
+    },
+    {
+      "id": "b2u4-l05-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Why is saving in cash not enough?",
+          "options": [
+            {
+              "text": "Because inflation eats away at your savings, which means you can buy less every year.",
+              "ok": true,
+              "reply": "Exactly. Quiet, slow, dangerous."
+            },
+            {
+              "text": "Because inflation eats your savings, what means you buy less.",
+              "ok": false,
+              "reply": "Use \"which means\": which means you can buy less."
+            }
+          ]
+        },
+        {
+          "say": "So what's the shield?",
+          "options": [
+            {
+              "text": "Diversification. If one investment goes down, another may go up.",
+              "ok": true,
+              "reply": "Shield up. Scientist approved."
+            },
+            {
+              "text": "Diversify. If one investment will go down, other may go up.",
+              "ok": false,
+              "reply": "After if: goes down. And: another may go up."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l05",
+        "it-b2u4-l05-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l05-ex06",
+      "type": "dictation",
+      "text": "Due to inflation, prices went up. Which means that your money is worth less.",
+      "item_ids": [
+        "it-b2u4-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l05-ex07",
+      "type": "spot_error",
+      "sentence": "Prices went up due to the company raised salaries.",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "Prices went up because the company raised salaries.",
+      "why_es": "Due to va con sustantivo. Con una frase completa: because.",
+      "item_ids": [
+        "gr-b2u4-l05",
+        "it-b2u4-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l05-ex08",
+      "type": "write",
+      "task_es": "Explica con un ejemplo real de tu país cómo te afecta la inflación y qué podrías hacer para protegerte.",
+      "must": [
+        "inflation",
+        "which means"
+      ],
+      "answers": [
+        "In Chile, the price of bread went up a lot last year. That means my salary buys less, which means I need to invest some of my savings. I could diversify between a fund and a savings account in UF.",
+        "Due to inflation, my rent increased by ten percent. My savings account pays less than inflation, which means I'm losing money. I'm going to look at index funds."
+      ],
+      "item_ids": [
+        "gr-b2u4-l05",
+        "it-b2u4-l05-k2",
+        "it-b2u4-l05-k3"
+      ]
+    }
+  ]
+}

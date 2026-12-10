@@ -1,0 +1,191 @@
+{
+  "id": "b2u4-l02",
+  "unit_id": "b2u4",
+  "position": 2,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Will be doing y will have done",
+  "theme_es": "Inversiones",
+  "grammar_es": "future continuous (acción en curso en el futuro) y future perfect (terminada antes de un momento futuro)",
+  "can_do_es": "Hablar del futuro con precisión: en curso o ya terminado.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l02",
+      "kind": "grammar",
+      "text_en": "future continuous (acción en curso en el futuro) y future perfect (terminada antes de un momento futuro)",
+      "meaning_es": "Hablar del futuro con precisión: en curso o ya terminado."
+    },
+    {
+      "id": "it-b2u4-l02-k1",
+      "kind": "chunk",
+      "text_en": "This time next year, I'll be living abroad.",
+      "meaning_es": "A esta hora el año que viene, estaré viviendo fuera."
+    },
+    {
+      "id": "it-b2u4-l02-k2",
+      "kind": "chunk",
+      "text_en": "By 2030, I'll have saved enough.",
+      "meaning_es": "Para 2030, habré ahorrado lo suficiente."
+    },
+    {
+      "id": "it-b2u4-l02-k3",
+      "kind": "chunk",
+      "text_en": "Will you be using the car tonight?",
+      "meaning_es": "¿Vas a usar el coche esta noche?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Time-travel experiment. Two futures.",
+        "Future continuous: a picture of the future, action in progress. This time tomorrow, I'll be presenting to investors. Gulp.",
+        "Future perfect: action finished before a future moment. By Friday, I'll have finished the report.",
+        "Key words: by, by the time, by then. They love future perfect.",
+        "Bonus: \"Will you be using the car?\" is a very polite way to ask. Science and manners."
+      ],
+      "glossary": {
+        "time-travel": "viaje en el tiempo",
+        "in progress": "en curso",
+        "gulp": "glup",
+        "manners": "modales"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l02-ex02",
+      "type": "listen",
+      "say": "This time tomorrow, I'll be presenting to investors.",
+      "question_es": "¿Qué estará haciendo Chispa mañana a esta hora?",
+      "answers": [
+        "Presenting to investors"
+      ],
+      "distractors": [
+        "Finishing the report",
+        "Using the car"
+      ],
+      "why_es": "Future continuous: acción en curso en un momento futuro.",
+      "item_ids": [
+        "gr-b2u4-l02"
+      ]
+    },
+    {
+      "id": "b2u4-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Para 2030, habré ahorrado lo suficiente.",
+      "answers": [
+        "By 2030 I'll have saved enough",
+        "By 2030 I will have saved enough"
+      ],
+      "distractors": [
+        "saving",
+        "until",
+        "enought"
+      ],
+      "item_ids": [
+        "gr-b2u4-l02",
+        "it-b2u4-l02-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "By the time you arrive, we ___ dinner.",
+      "answers": [
+        "'ll have finished"
+      ],
+      "distractors": [
+        "'ll be finish",
+        "finish"
+      ],
+      "why_es": "Terminado antes de que llegues: future perfect.",
+      "item_ids": [
+        "gr-b2u4-l02"
+      ]
+    },
+    {
+      "id": "b2u4-l02-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Picture your life in five years. What will you be doing?",
+          "options": [
+            {
+              "text": "I'll be working as a team lead, hopefully in another country.",
+              "ok": true,
+              "reply": "A future in progress. Lovely picture."
+            },
+            {
+              "text": "I'll be work as a team lead.",
+              "ok": false,
+              "reply": "Future continuous: I'll be working."
+            }
+          ]
+        },
+        {
+          "say": "And what will you have achieved by then?",
+          "options": [
+            {
+              "text": "By then, I'll have paid off my car and saved for a house deposit.",
+              "ok": true,
+              "reply": "Two achievements. Ambitious and clear."
+            },
+            {
+              "text": "By then, I'll pay off my car.",
+              "ok": false,
+              "reply": "With \"by then\": I'll have paid off."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l02",
+        "it-b2u4-l02-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l02-ex06",
+      "type": "dictation",
+      "text": "This time next year, I'll be living abroad. By 2030, I'll have saved enough.",
+      "item_ids": [
+        "it-b2u4-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l02-ex07",
+      "type": "spot_error",
+      "sentence": "This time tomorrow I'll lie on a beach in Brazil.",
+      "wrong": [
+        4
+      ],
+      "fixed": "This time tomorrow I'll be lying on a beach in Brazil.",
+      "why_es": "Acción en curso en un momento futuro: will be + -ing.",
+      "item_ids": [
+        "gr-b2u4-l02"
+      ]
+    },
+    {
+      "id": "b2u4-l02-ex08",
+      "type": "write",
+      "task_es": "Escribe sobre tu vida dentro de diez años: dos cosas que estarás haciendo y dos que habrás logrado.",
+      "must": [
+        "I'll be",
+        "I'll have"
+      ],
+      "answers": [
+        "In ten years, I'll be living near the sea and I'll be working remotely. I'll have bought a house, and I'll have visited twenty countries.",
+        "By 2035, I'll have finished my master's and I'll have saved for my kids' education. I'll be running my own small company."
+      ],
+      "item_ids": [
+        "gr-b2u4-l02",
+        "it-b2u4-l02-k2",
+        "it-b2u4-l02-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "b2u4-l03",
+  "unit_id": "b2u4",
+  "position": 3,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Likely, bound to, the more… the more",
+  "theme_es": "Inversiones",
+  "grammar_es": "probabilidad: likely/unlikely to, bound to, may well; the more…, the more…",
+  "can_do_es": "Hablar de probabilidades y relaciones de causa con precisión.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l03",
+      "kind": "grammar",
+      "text_en": "probabilidad: likely/unlikely to, bound to, may well; the more…, the more…",
+      "meaning_es": "Hablar de probabilidades y relaciones de causa con precisión."
+    },
+    {
+      "id": "it-b2u4-l03-k1",
+      "kind": "chunk",
+      "text_en": "Prices are likely to rise.",
+      "meaning_es": "Es probable que suban los precios."
+    },
+    {
+      "id": "it-b2u4-l03-k2",
+      "kind": "chunk",
+      "text_en": "It's bound to happen sooner or later.",
+      "meaning_es": "Tarde o temprano va a pasar, seguro."
+    },
+    {
+      "id": "it-b2u4-l03-k3",
+      "kind": "chunk",
+      "text_en": "The more you diversify, the less you risk.",
+      "meaning_es": "Cuanto más diversificas, menos arriesgas."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Probability lab. Not everything is \"maybe\".",
+        "Likely to: probable. Interest rates are likely to fall this year.",
+        "Unlikely to: improbable. Pastor's cousin is unlikely to become a millionaire.",
+        "Bound to: almost certain. Markets are bound to drop at some point. They always do.",
+        "And my favorite formula: the more you learn, the less you panic."
+      ],
+      "glossary": {
+        "probability": "probabilidad",
+        "interest rates": "tasas de interés",
+        "millionaire": "millonario",
+        "certain": "seguro",
+        "formula": "fórmula"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l03-ex02",
+      "type": "listen",
+      "say": "Bound to: almost certain. Markets are bound to drop at some point.",
+      "question_es": "¿Qué significa \"bound to\"?",
+      "answers": [
+        "Almost certain to happen"
+      ],
+      "distractors": [
+        "Impossible",
+        "Not very probable"
+      ],
+      "why_es": "Bound to = es casi seguro que pasará.",
+      "item_ids": [
+        "gr-b2u4-l03"
+      ]
+    },
+    {
+      "id": "b2u4-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Cuanto más diversificas, menos arriesgas.",
+      "answers": [
+        "The more you diversify the less you risk"
+      ],
+      "distractors": [
+        "most",
+        "least",
+        "risks"
+      ],
+      "item_ids": [
+        "gr-b2u4-l03",
+        "it-b2u4-l03-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "Prices are ___ to rise next year, according to the bank.",
+      "answers": [
+        "likely"
+      ],
+      "distractors": [
+        "probably",
+        "possible"
+      ],
+      "why_es": "Be likely to + verbo.",
+      "item_ids": [
+        "gr-b2u4-l03",
+        "it-b2u4-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l03-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Will the stock market go up next year?",
+          "options": [
+            {
+              "text": "Nobody knows, but in the long run it's likely to grow.",
+              "ok": true,
+              "reply": "Humble and correct. Rare in finance."
+            },
+            {
+              "text": "Nobody knows, but it's probably to grow.",
+              "ok": false,
+              "reply": "The structure: it's likely to grow."
+            }
+          ]
+        },
+        {
+          "say": "Will there be a crash in the next ten years?",
+          "options": [
+            {
+              "text": "A drop is bound to happen at some point, so I keep a long-term view.",
+              "ok": true,
+              "reply": "Calm investor detected."
+            },
+            {
+              "text": "A drop is bound happen.",
+              "ok": false,
+              "reply": "Don't forget \"to\": bound to happen."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l03",
+        "it-b2u4-l03-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l03-ex06",
+      "type": "dictation",
+      "text": "Prices are likely to rise. The more you diversify, the less you risk.",
+      "item_ids": [
+        "it-b2u4-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l03-ex07",
+      "type": "spot_error",
+      "sentence": "The much you save, the more options you have.",
+      "wrong": [
+        1
+      ],
+      "fixed": "The more you save, the more options you have.",
+      "why_es": "La estructura es the more…, the more…",
+      "item_ids": [
+        "gr-b2u4-l03"
+      ]
+    },
+    {
+      "id": "b2u4-l03-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 predicciones sobre tu país o tu sector usando likely, unlikely y bound to. Añade una frase con the more…, the more.",
+      "must": [
+        "likely",
+        "bound to"
+      ],
+      "answers": [
+        "Remote work is likely to grow. My company is unlikely to hire this year. Prices are bound to go up. The more I learn, the more confident I feel.",
+        "AI is bound to change my job. Salaries are unlikely to rise much. The more skills you have, the safer you are."
+      ],
+      "item_ids": [
+        "gr-b2u4-l03",
+        "it-b2u4-l03-k1"
+      ]
+    }
+  ]
+}
