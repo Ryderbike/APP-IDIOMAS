@@ -1,0 +1,189 @@
+{
+  "id": "b2u7-l09",
+  "unit_id": "b2u7",
+  "position": 9,
+  "cefr": "B2",
+  "character": "kiko",
+  "title_es": "Constelación 15",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades B2-1 a B2-7",
+  "can_do_es": "Recordar lo de las unidades B2-1 a B2-7 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades B2-1 a B2-7",
+      "meaning_es": "Recordar lo de las unidades B2-1 a B2-7 sin mirar."
+    },
+    {
+      "id": "it-b2u7-l09-k1",
+      "kind": "chunk",
+      "text_en": "It's a double-edged sword.",
+      "meaning_es": "Es un arma de doble filo."
+    },
+    {
+      "id": "it-b2u7-l09-k2",
+      "kind": "chunk",
+      "text_en": "Only time will tell.",
+      "meaning_es": "Solo el tiempo lo dirá."
+    },
+    {
+      "id": "it-b2u7-l09-k3",
+      "kind": "chunk",
+      "text_en": "It's easier said than done.",
+      "meaning_es": "Es más fácil decirlo que hacerlo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l09-ex01",
+      "type": "listen",
+      "say": "Technology is a double-edged sword. It helps, and it hurts.",
+      "question_es": "¿Qué significa \"double-edged sword\"?",
+      "answers": [
+        "Something with good and bad effects"
+      ],
+      "distractors": [
+        "A dangerous weapon only",
+        "Something very old"
+      ],
+      "why_es": "Arma de doble filo: tiene efectos buenos y malos.",
+      "item_ids": [
+        "gr-b2u7-l09",
+        "it-b2u7-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Solo el tiempo lo dirá.",
+      "answers": [
+        "Only time will tell"
+      ],
+      "distractors": [
+        "tells",
+        "times",
+        "say"
+      ],
+      "item_ids": [
+        "gr-b2u7-l09",
+        "it-b2u7-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "Having ___ the article, I changed my mind.",
+      "answers": [
+        "read"
+      ],
+      "distractors": [
+        "reading",
+        "to read"
+      ],
+      "why_es": "Having + participio.",
+      "item_ids": [
+        "gr-b2u7-l09"
+      ]
+    },
+    {
+      "id": "b2u7-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "My laptop, ___ battery lasts ten hours, is perfect for travel.",
+      "answers": [
+        "whose"
+      ],
+      "distractors": [
+        "which",
+        "who's"
+      ],
+      "why_es": "Posesión: whose.",
+      "item_ids": [
+        "gr-b2u7-l09"
+      ]
+    },
+    {
+      "id": "b2u7-l09-ex05",
+      "type": "spot_error",
+      "sentence": "Unplug from your phone? It's easier say than done.",
+      "wrong": [
+        6
+      ],
+      "fixed": "Unplug from your phone? It's easier said than done.",
+      "why_es": "La expresión: easier said than done.",
+      "item_ids": [
+        "gr-b2u7-l09",
+        "it-b2u7-l09-k3"
+      ]
+    },
+    {
+      "id": "b2u7-l09-ex06",
+      "type": "dictation",
+      "text": "It's a double-edged sword. Only time will tell.",
+      "item_ids": [
+        "it-b2u7-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l09-ex07",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Will AI take our jobs?",
+          "options": [
+            {
+              "text": "Only time will tell. It's a double-edged sword.",
+              "ok": true,
+              "reply": "Wise coconut energy."
+            },
+            {
+              "text": "Only the time will tell. It's a double edge sword.",
+              "ok": false,
+              "reply": "No \"the\": Only time will tell. And: double-edged."
+            }
+          ]
+        },
+        {
+          "say": "Just use your phone less, bro. Easy.",
+          "options": [
+            {
+              "text": "It's easier said than done. I take your point, though.",
+              "ok": true,
+              "reply": "Fair. I say it from a hammock with no phone."
+            },
+            {
+              "text": "Is easier say than done.",
+              "ok": false,
+              "reply": "Try: It's easier said than done."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l09",
+        "it-b2u7-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases sobre una tecnología que usas: por qué es de doble filo, qué es difícil cambiar y qué crees que pasará.",
+      "must": [
+        "double-edged sword",
+        "easier said than done"
+      ],
+      "answers": [
+        "My smartphone is a double-edged sword: it helps me work, but it distracts me. Using it less is easier said than done. Only time will tell if I can change.",
+        "Social media is a double-edged sword. Quitting it is easier said than done. Only time will tell how it affects us."
+      ],
+      "item_ids": [
+        "gr-b2u7-l09",
+        "it-b2u7-l09-k2"
+      ]
+    }
+  ]
+}

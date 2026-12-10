@@ -1,0 +1,190 @@
+{
+  "id": "b2u7-l02",
+  "unit_id": "b2u7",
+  "position": 2,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Relativas con comas: which, whose",
+  "theme_es": "Tecnología",
+  "grammar_es": "relativas explicativas (non-defining): which, who, whose, where; which para toda la frase",
+  "can_do_es": "Añadir información extra con precisión.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l02",
+      "kind": "grammar",
+      "text_en": "relativas explicativas (non-defining): which, who, whose, where; which para toda la frase",
+      "meaning_es": "Añadir información extra con precisión."
+    },
+    {
+      "id": "it-b2u7-l02-k1",
+      "kind": "chunk",
+      "text_en": "The app, which launched last year, has a million users.",
+      "meaning_es": "La app, que se lanzó el año pasado, tiene un millón de usuarios."
+    },
+    {
+      "id": "it-b2u7-l02-k2",
+      "kind": "chunk",
+      "text_en": "Ada, whose code we use, lives in Lagos.",
+      "meaning_es": "Ada, cuyo código usamos, vive en Lagos."
+    },
+    {
+      "id": "it-b2u7-l02-k3",
+      "kind": "chunk",
+      "text_en": "The server crashed, which delayed the launch.",
+      "meaning_es": "El servidor se cayó, lo que retrasó el lanzamiento."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment. Defining versus non-defining clauses.",
+        "Defining: the engineer who built the robot. Necessary. Which engineer? That one.",
+        "Non-defining: Tuerca, who built the robot, is very modest. Extra information. Commas. No \"that\".",
+        "Whose: possession. Ada, whose code we use, lives in Lagos.",
+        "Special: which for a whole sentence. The server crashed, which delayed the launch. Efficient."
+      ],
+      "glossary": {
+        "defining": "especificativa",
+        "non-defining": "explicativa",
+        "necessary": "necesaria",
+        "modest": "modesta",
+        "possession": "posesión"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l02-ex02",
+      "type": "listen",
+      "say": "Ada, whose code we use, lives in Lagos.",
+      "question_es": "¿Qué expresa \"whose\"?",
+      "answers": [
+        "Possession: the code belongs to Ada"
+      ],
+      "distractors": [
+        "A place",
+        "A time"
+      ],
+      "why_es": "Whose = cuyo, cuya. El código es de Ada.",
+      "item_ids": [
+        "gr-b2u7-l02",
+        "it-b2u7-l02-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Ada, cuyo código usamos, vive en Lagos.",
+      "answers": [
+        "Ada whose code we use lives in Lagos"
+      ],
+      "distractors": [
+        "who",
+        "which",
+        "uses"
+      ],
+      "item_ids": [
+        "gr-b2u7-l02",
+        "it-b2u7-l02-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "The meeting was cancelled, ___ gave us more time to code.",
+      "answers": [
+        "which"
+      ],
+      "distractors": [
+        "what",
+        "that"
+      ],
+      "why_es": "Which se refiere a toda la frase anterior.",
+      "item_ids": [
+        "gr-b2u7-l02"
+      ]
+    },
+    {
+      "id": "b2u7-l02-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Describe your city with a non-defining clause.",
+          "options": [
+            {
+              "text": "Valparaíso, which is famous for its hills, is where I grew up.",
+              "ok": true,
+              "reply": "Grammatically excellent. Hills noted."
+            },
+            {
+              "text": "Valparaíso, that is famous for its hills, is where I grew up.",
+              "ok": false,
+              "reply": "With commas: which, not that."
+            }
+          ]
+        },
+        {
+          "say": "The client changed the requirements again. Comment with \"which\".",
+          "options": [
+            {
+              "text": "The client changed the requirements again, which means we'll need more time.",
+              "ok": true,
+              "reply": "Correct and accurate. Sigh."
+            },
+            {
+              "text": "The client changed the requirements again, what means more time.",
+              "ok": false,
+              "reply": "For the whole sentence: which."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l02"
+      ]
+    },
+    {
+      "id": "b2u7-l02-ex06",
+      "type": "dictation",
+      "text": "The server crashed, which delayed the launch.",
+      "item_ids": [
+        "it-b2u7-l02-k3"
+      ]
+    },
+    {
+      "id": "b2u7-l02-ex07",
+      "type": "spot_error",
+      "sentence": "My manager, who's office is next to mine, is very kind.",
+      "wrong": [
+        2
+      ],
+      "fixed": "My manager, whose office is next to mine, is very kind.",
+      "why_es": "Posesión: whose. Who's es who is.",
+      "item_ids": [
+        "gr-b2u7-l02"
+      ]
+    },
+    {
+      "id": "b2u7-l02-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases con relativas explicativas: una persona (who), algo con posesión (whose) y un comentario sobre toda una frase (which).",
+      "must": [
+        "who",
+        "whose"
+      ],
+      "answers": [
+        "My sister, who lives in Spain, works in tech. My friend Pablo, whose company makes drones, is coming to visit. I lost my phone, which was a disaster.",
+        "Linus, who created Linux, is Finnish. My neighbor, whose dog barks all night, is very nice. The train was late, which made me miss my meeting."
+      ],
+      "item_ids": [
+        "gr-b2u7-l02",
+        "it-b2u7-l02-k1"
+      ]
+    }
+  ]
+}

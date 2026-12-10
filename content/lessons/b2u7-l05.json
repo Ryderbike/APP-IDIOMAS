@@ -1,0 +1,192 @@
+{
+  "id": "b2u7-l05",
+  "unit_id": "b2u7",
+  "position": 5,
+  "cefr": "B2",
+  "character": "kiko",
+  "title_es": "Idioms frecuentes con su contexto",
+  "theme_es": "Tecnología y vida",
+  "grammar_es": "idioms B2 frecuentes: the ball is in your court, cutting corners, back to square one, a game changer, on the fence",
+  "can_do_es": "Usar idioms comunes en el momento justo.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l05",
+      "kind": "grammar",
+      "text_en": "idioms B2 frecuentes: the ball is in your court, cutting corners, back to square one, a game changer, on the fence",
+      "meaning_es": "Usar idioms comunes en el momento justo."
+    },
+    {
+      "id": "it-b2u7-l05-k1",
+      "kind": "chunk",
+      "text_en": "It's a game changer.",
+      "meaning_es": "Cambia las reglas del juego."
+    },
+    {
+      "id": "it-b2u7-l05-k2",
+      "kind": "chunk",
+      "text_en": "We're back to square one.",
+      "meaning_es": "Volvemos a empezar de cero."
+    },
+    {
+      "id": "it-b2u7-l05-k3",
+      "kind": "chunk",
+      "text_en": "I'm still on the fence.",
+      "meaning_es": "Todavía no me decido."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Idioms: phrases that don't mean what they say. Like me pretending to work.",
+        "A game changer: something that changes everything. Smartphones were a game changer.",
+        "Back to square one: start again from zero. The update failed, back to square one.",
+        "Cutting corners: doing something badly to save time or money. Tuerca hates it.",
+        "On the fence: you can't decide. Am I for or against AI? On the fence, bro."
+      ],
+      "glossary": {
+        "pretending": "fingiendo",
+        "square one": "casilla uno",
+        "cutting corners": "hacer las cosas a medias",
+        "fence": "cerca, valla"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l05-ex02",
+      "type": "listen",
+      "say": "Cutting corners: doing something badly to save time or money. Tuerca hates it.",
+      "question_es": "¿Qué es \"cutting corners\"?",
+      "answers": [
+        "Doing something badly to save time or money"
+      ],
+      "distractors": [
+        "Building a fence",
+        "Starting again"
+      ],
+      "why_es": "Ahorrar esfuerzo a costa de la calidad.",
+      "item_ids": [
+        "gr-b2u7-l05"
+      ]
+    },
+    {
+      "id": "b2u7-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Volvemos a empezar de cero.",
+      "answers": [
+        "We're back to square one",
+        "We are back to square one"
+      ],
+      "distractors": [
+        "zero",
+        "squares",
+        "at"
+      ],
+      "item_ids": [
+        "gr-b2u7-l05",
+        "it-b2u7-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "I made you an offer. Now the ball is in your ___.",
+      "answers": [
+        "court"
+      ],
+      "distractors": [
+        "field",
+        "hand"
+      ],
+      "why_es": "\"The ball is in your court\" = te toca a ti decidir.",
+      "item_ids": [
+        "gr-b2u7-l05"
+      ]
+    },
+    {
+      "id": "b2u7-l05-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Is AI going to change your job?",
+          "options": [
+            {
+              "text": "I think it's a game changer, but I'm still on the fence about how much.",
+              "ok": true,
+              "reply": "Honest. Nuanced. Very B2."
+            },
+            {
+              "text": "I think it's a game change but I'm on the wall about it.",
+              "ok": false,
+              "reply": "The idioms: a game changer, on the fence."
+            }
+          ]
+        },
+        {
+          "say": "The client rejected all our designs. Now what?",
+          "options": [
+            {
+              "text": "Well, we're back to square one, but at least we know what they don't want.",
+              "ok": true,
+              "reply": "Positive. Kiko approves."
+            },
+            {
+              "text": "Well, we're back to the square, but we know.",
+              "ok": false,
+              "reply": "The idiom: back to square one."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l05",
+        "it-b2u7-l05-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l05-ex06",
+      "type": "dictation",
+      "text": "It's a game changer. I'm still on the fence.",
+      "item_ids": [
+        "it-b2u7-l05-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l05-ex07",
+      "type": "spot_error",
+      "sentence": "If we cut the corners now, we'll pay for it later.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "If we cut corners now, we'll pay for it later.",
+      "why_es": "El idiom es cut corners, sin the.",
+      "item_ids": [
+        "gr-b2u7-l05"
+      ]
+    },
+    {
+      "id": "b2u7-l05-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases de tu vida o trabajo con tres idioms de la lección.",
+      "must": [
+        "on the fence",
+        "game changer"
+      ],
+      "answers": [
+        "Remote work was a game changer for me. I'm on the fence about going back to the office. The ball is in my boss's court now.",
+        "My first plan failed, so I was back to square one. I don't like cutting corners. Learning English has been a game changer."
+      ],
+      "item_ids": [
+        "gr-b2u7-l05",
+        "it-b2u7-l05-k2",
+        "it-b2u7-l05-k3"
+      ]
+    }
+  ]
+}

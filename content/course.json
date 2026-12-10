@@ -271,13 +271,22 @@
       ]
     },
     {
-      "id": "u02",
+      "id": "b2u7",
       "position": 15,
       "cefr": "B2",
-      "title_es": "Soltura",
-      "note_es": "para matizar y convencer",
+      "title_es": "El futuro de la tecnología",
+      "note_es": "opinar con matices sobre la IA",
       "lessons": [
-        "u02-l04"
+        "b2u7-l01",
+        "b2u7-l02",
+        "b2u7-l03",
+        "u02-l04",
+        "b2u7-l05",
+        "b2u7-l06",
+        "b2u7-l07",
+        "b2u7-l08",
+        "b2u7-l09",
+        "b2u7-l10"
       ]
     }
   ]
