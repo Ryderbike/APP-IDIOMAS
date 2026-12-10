@@ -1,0 +1,191 @@
+{
+  "id": "b1u2-l01",
+  "unit_id": "b1u2",
+  "position": 1,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "El vuelo de Lía",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "pasado simple y continuo",
+  "can_do_es": "Entender un relato corto de un viaje.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l01",
+      "kind": "grammar",
+      "text_en": "pasado simple y continuo",
+      "meaning_es": "Entender un relato corto de un viaje."
+    },
+    {
+      "id": "it-b1u2-l01-k1",
+      "kind": "chunk",
+      "text_en": "The plane landed late.",
+      "meaning_es": "El avión aterrizó tarde."
+    },
+    {
+      "id": "it-b1u2-l01-k2",
+      "kind": "chunk",
+      "text_en": "I was waiting for my bag.",
+      "meaning_es": "Estaba esperando mi maleta."
+    },
+    {
+      "id": "it-b1u2-l01-k3",
+      "kind": "chunk",
+      "text_en": "It started to rain.",
+      "meaning_es": "Empezó a llover."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l01-ex01",
+      "type": "story",
+      "lines": [
+        "I left Canada on a windy Tuesday. Literally. The wind carried me.",
+        "The plane landed late, and everyone looked tired.",
+        "While I was waiting for my bag, it started to rain. Inside the airport. A leak.",
+        "A man in a green jacket helped me find the bus.",
+        "That was my first hour in Dublin. Wet, but welcome."
+      ],
+      "glossary": {
+        "literally": "literalmente",
+        "landed": "aterrizó",
+        "leak": "gotera",
+        "jacket": "chaqueta",
+        "wet": "mojada"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l01-ex02",
+      "type": "listen",
+      "say": "While I was waiting for my bag, it started to rain.",
+      "question_es": "¿Qué estaba haciendo Lía cuando empezó a llover?",
+      "answers": [
+        "Waiting for her bag"
+      ],
+      "distractors": [
+        "Taking the bus",
+        "Talking to a man"
+      ],
+      "why_es": "\"I was waiting\" = estaba esperando, la acción de fondo. \"It started\" = lo que pasó de golpe.",
+      "item_ids": [
+        "gr-b1u2-l01",
+        "it-b1u2-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "El avión aterrizó tarde.",
+      "answers": [
+        "The plane landed late"
+      ],
+      "distractors": [
+        "lands",
+        "lately",
+        "was"
+      ],
+      "item_ids": [
+        "gr-b1u2-l01",
+        "it-b1u2-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "A man in a green jacket ___ me find the bus.",
+      "answers": [
+        "helped"
+      ],
+      "distractors": [
+        "was helping",
+        "helps"
+      ],
+      "why_es": "Es una acción terminada y concreta en la historia: pasado simple.",
+      "item_ids": [
+        "gr-b1u2-l01"
+      ]
+    },
+    {
+      "id": "b1u2-l01-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Hi! I'm Lía. I just arrived. How was your last trip?",
+          "options": [
+            {
+              "text": "It was long. My flight was delayed two hours.",
+              "ok": true,
+              "reply": "Two hours! I'd have blown away by then."
+            },
+            {
+              "text": "It was long. My flight delayed two hours.",
+              "ok": false,
+              "reply": "Add \"was\": My flight was delayed."
+            }
+          ]
+        },
+        {
+          "say": "What were you doing when the flight finally boarded?",
+          "options": [
+            {
+              "text": "I was eating a terrible sandwich.",
+              "ok": true,
+              "reply": "Airport sandwiches. A universal tragedy."
+            },
+            {
+              "text": "I ate a terrible sandwich when it boarded.",
+              "ok": false,
+              "reply": "For background action we say: I was eating..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l01"
+      ]
+    },
+    {
+      "id": "b1u2-l01-ex06",
+      "type": "dictation",
+      "text": "I was waiting for my bag when it started to rain.",
+      "item_ids": [
+        "it-b1u2-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l01-ex07",
+      "type": "spot_error",
+      "sentence": "The plane land late, so I missed the first bus.",
+      "wrong": [
+        2
+      ],
+      "fixed": "The plane landed late, so I missed the first bus.",
+      "why_es": "Es pasado: land pasa a landed.",
+      "item_ids": [
+        "gr-b1u2-l01",
+        "it-b1u2-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta en 3 frases cómo fue la llegada de tu último viaje. Usa pasado simple y continuo.",
+      "must": [
+        "was",
+        "ed"
+      ],
+      "answers": [
+        "My plane landed at night. While I was waiting for a taxi, I met a nice woman. She told me where to eat.",
+        "I arrived in Lima at six. It was raining, and I was very tired, but I found my hotel quickly."
+      ],
+      "item_ids": [
+        "gr-b1u2-l01",
+        "it-b1u2-l01-k1",
+        "it-b1u2-l01-k3"
+      ]
+    }
+  ]
+}

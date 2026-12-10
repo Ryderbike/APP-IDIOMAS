@@ -1,0 +1,190 @@
+{
+  "id": "b1u2-l08",
+  "unit_id": "b1u2",
+  "position": 8,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Cazar el error: el diario de la primera semana",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "repaso: pasado simple, continuo y used to",
+  "can_do_es": "Corregir un diario personal con errores típicos.",
+  "experiment_type": "cazar el error",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l08",
+      "kind": "grammar",
+      "text_en": "repaso: pasado simple, continuo y used to",
+      "meaning_es": "Corregir un diario personal con errores típicos."
+    },
+    {
+      "id": "it-b1u2-l08-k1",
+      "kind": "chunk",
+      "text_en": "I felt a bit homesick.",
+      "meaning_es": "Me sentí un poco nostálgica."
+    },
+    {
+      "id": "it-b1u2-l08-k2",
+      "kind": "chunk",
+      "text_en": "I made my first friend.",
+      "meaning_es": "Hice mi primera amiga."
+    },
+    {
+      "id": "it-b1u2-l08-k3",
+      "kind": "chunk",
+      "text_en": "Everything was new to me.",
+      "meaning_es": "Todo era nuevo para mí."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l08-ex01",
+      "type": "story",
+      "lines": [
+        "I wrote a diary during my first week. Chispa read it.",
+        "She found eleven mistakes and one coffee stain.",
+        "Day three: I was feel homesick. I missed my tree.",
+        "Day five: I maked my first friend. Her name is Aoife.",
+        "Your job: be the editor. Be kind. I'm a sensitive leaf."
+      ],
+      "glossary": {
+        "diary": "diario",
+        "coffee stain": "mancha de café",
+        "homesick": "nostálgico, con morriña",
+        "missed": "extrañaba",
+        "editor": "editor"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l08-ex02",
+      "type": "listen",
+      "say": "Day three: I was feel homesick. I missed my tree.",
+      "question_es": "¿Cómo se sentía Lía el tercer día?",
+      "answers": [
+        "Homesick"
+      ],
+      "distractors": [
+        "Very excited",
+        "Angry with Chispa"
+      ],
+      "why_es": "\"Homesick\" = echar de menos tu casa. Y ojo: se dice \"I felt homesick\".",
+      "item_ids": [
+        "gr-b1u2-l08"
+      ]
+    },
+    {
+      "id": "b1u2-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Hice mi primera amiga.",
+      "answers": [
+        "I made my first friend"
+      ],
+      "distractors": [
+        "maked",
+        "did",
+        "friends"
+      ],
+      "item_ids": [
+        "gr-b1u2-l08",
+        "it-b1u2-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "On day one, everything ___ new to me.",
+      "answers": [
+        "was"
+      ],
+      "distractors": [
+        "were",
+        "is being"
+      ],
+      "why_es": "Everything va en singular: was.",
+      "item_ids": [
+        "gr-b1u2-l08",
+        "it-b1u2-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l08-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "I read Lía's diary. Sentence one: \"I was feel homesick.\" Correct?",
+          "options": [
+            {
+              "text": "No. It should be \"I felt homesick\" or \"I was feeling homesick\".",
+              "ok": true,
+              "reply": "Two correct answers! Double data."
+            },
+            {
+              "text": "No. It should be \"I was felt homesick.\"",
+              "ok": false,
+              "reply": "Hmm. Either \"I felt\" or \"I was feeling\"."
+            }
+          ]
+        },
+        {
+          "say": "Next: \"I maked my first friend.\"",
+          "options": [
+            {
+              "text": "Make is irregular. It's \"I made my first friend\".",
+              "ok": true,
+              "reply": "Correct. Irregular verbs: the gremlins of English."
+            },
+            {
+              "text": "It's \"I did my first friend\".",
+              "ok": false,
+              "reply": "We \"make\" friends: I made my first friend."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l08",
+        "it-b1u2-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l08-ex06",
+      "type": "dictation",
+      "text": "I felt a bit homesick, but I made my first friend.",
+      "item_ids": [
+        "it-b1u2-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l08-ex07",
+      "type": "spot_error",
+      "sentence": "On Monday I goed to the supermarket and got lost.",
+      "wrong": [
+        3
+      ],
+      "fixed": "On Monday I went to the supermarket and got lost.",
+      "why_es": "Go es irregular: went.",
+      "item_ids": [
+        "gr-b1u2-l08"
+      ]
+    },
+    {
+      "id": "b1u2-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe una entrada de diario sobre un día difícil en un lugar nuevo (3 o 4 frases).",
+      "must": [
+        "I felt"
+      ],
+      "answers": [
+        "Day two. I felt tired and a bit homesick. While I was walking home, I saw a café that looked like my old one. I went in and felt better.",
+        "Today was hard. I didn't understand anyone at work, and I got lost on the way back. But I made a new friend."
+      ],
+      "item_ids": [
+        "gr-b1u2-l08",
+        "it-b1u2-l08-k1"
+      ]
+    }
+  ]
+}

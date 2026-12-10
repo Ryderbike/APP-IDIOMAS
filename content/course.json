@@ -24,8 +24,27 @@
       ]
     },
     {
-      "id": "u01",
+      "id": "b1u2",
       "position": 2,
+      "cefr": "B1",
+      "title_es": "Aterrizaje en Dublín",
+      "note_es": "tu primera semana en otro país",
+      "lessons": [
+        "b1u2-l01",
+        "b1u2-l02",
+        "b1u2-l03",
+        "b1u2-l04",
+        "b1u2-l05",
+        "b1u2-l06",
+        "b1u2-l07",
+        "b1u2-l08",
+        "b1u2-l09",
+        "b1u2-l10"
+      ]
+    },
+    {
+      "id": "u01",
+      "position": 3,
       "cefr": "B1",
       "title_es": "Base sólida",
       "note_es": "para moverte sin miedo",
@@ -39,7 +58,7 @@
     },
     {
       "id": "u02",
-      "position": 3,
+      "position": 4,
       "cefr": "B2",
       "title_es": "Soltura",
       "note_es": "para matizar y convencer",
