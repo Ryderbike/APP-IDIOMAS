@@ -1,0 +1,195 @@
+{
+  "id": "b1u8-l06",
+  "unit_id": "b1u8",
+  "position": 6,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Decidir en pareja: mudarse juntos o a distancia",
+  "theme_es": "Decisiones y pareja",
+  "grammar_es": "condicional 2, should, pros y contras; how do you feel about",
+  "can_do_es": "Hablar en pareja de una decisión importante con empatía.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l06",
+      "kind": "grammar",
+      "text_en": "condicional 2, should, pros y contras; how do you feel about",
+      "meaning_es": "Hablar en pareja de una decisión importante con empatía."
+    },
+    {
+      "id": "it-b1u8-l06-k1",
+      "kind": "chunk",
+      "text_en": "How do you feel about it?",
+      "meaning_es": "¿Cómo te sientes al respecto?"
+    },
+    {
+      "id": "it-b1u8-l06-k2",
+      "kind": "chunk",
+      "text_en": "We're in this together.",
+      "meaning_es": "Estamos juntos en esto."
+    },
+    {
+      "id": "it-b1u8-l06-k3",
+      "kind": "chunk",
+      "text_en": "Let's think it through.",
+      "meaning_es": "Pensémoslo bien."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment with two hearts. Very delicate.",
+        "One partner gets a job in another city. Do they move together, or try long distance?",
+        "Step one: ask, don't decide alone. How do you feel about it?",
+        "Step two: listen. Really listen. Not just wait for your turn.",
+        "Step three: think it through together. We're in this together. Beautiful data."
+      ],
+      "glossary": {
+        "partner": "pareja",
+        "long distance": "a distancia",
+        "alone": "solo",
+        "listen": "escuchar",
+        "turn": "turno"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l06-ex02",
+      "type": "listen",
+      "say": "Step one: ask, don't decide alone. How do you feel about it?",
+      "question_es": "¿Cuál es el primer paso según Chispa?",
+      "answers": [
+        "Ask your partner how they feel"
+      ],
+      "distractors": [
+        "Decide quickly",
+        "Make a spreadsheet"
+      ],
+      "why_es": "Primero preguntar, no decidir solo.",
+      "item_ids": [
+        "gr-b1u8-l06",
+        "it-b1u8-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Estamos juntos en esto.",
+      "answers": [
+        "We're in this together",
+        "We are in this together"
+      ],
+      "distractors": [
+        "on",
+        "togethers",
+        "with"
+      ],
+      "item_ids": [
+        "gr-b1u8-l06",
+        "it-b1u8-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "If we ___ to another city, would you be happy?",
+      "answers": [
+        "moved"
+      ],
+      "distractors": [
+        "move",
+        "will move"
+      ],
+      "why_es": "Condicional 2: if + pasado.",
+      "item_ids": [
+        "gr-b1u8-l06"
+      ]
+    },
+    {
+      "id": "b1u8-l06-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Imagine your girlfriend got a job in another city. What do you ask first?",
+          "options": [
+            {
+              "text": "How do you feel about it? Do you want to go?",
+              "ok": true,
+              "reply": "Perfect start. Her feelings first."
+            },
+            {
+              "text": "What do you feel about it? You go?",
+              "ok": false,
+              "reply": "Natural question: How do you feel about it?"
+            }
+          ]
+        },
+        {
+          "say": "She says: \"I don't know. What would you do?\"",
+          "options": [
+            {
+              "text": "If I were you, I'd take it. We could try long distance for a while. We're in this together.",
+              "ok": true,
+              "reply": "Supportive and honest. Gold."
+            },
+            {
+              "text": "If I was you, I take it.",
+              "ok": false,
+              "reply": "Use: If I were you, I'd take it."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l06",
+        "it-b1u8-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l06-ex06",
+      "type": "dictation",
+      "text": "How do you feel about it? Let's think it through.",
+      "item_ids": [
+        "it-b1u8-l06-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l06-ex07",
+      "type": "spot_error",
+      "sentence": "If we will live together, we'd save money on rent.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "If we lived together, we'd save money on rent.",
+      "why_es": "Condicional 2: if + pasado, lived.",
+      "item_ids": [
+        "gr-b1u8-l06",
+        "it-b1u8-l06-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje cariñoso a tu pareja sobre una decisión que deben tomar juntos (viaje, mudanza, trabajo).",
+      "must": [
+        "How do you feel",
+        "together"
+      ],
+      "answers": [
+        "Hey love, I've been thinking about the job in Valparaíso. How do you feel about it? If we moved, we'd be closer to the sea. Let's think it through together this weekend.",
+        "I know this decision is hard. We're in this together. How do you feel about long distance for six months? If it's too hard, we'll find another way."
+      ],
+      "item_ids": [
+        "gr-b1u8-l06",
+        "it-b1u8-l06-k1",
+        "it-b1u8-l06-k3"
+      ]
+    }
+  ]
+}
