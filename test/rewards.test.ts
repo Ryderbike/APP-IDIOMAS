@@ -15,12 +15,12 @@ const session = (day: string, id = ulid()): StudySession => ({ session_id: id, k
 
 describe('voltios', () => {
   it('los registros nuevos se pueden sincronizar', () => {
-    for (const k of ['premio', 'compra', 'outfit', 'speaking', 'theme']) expect(SETTING_KEYS).toContain(k);
+    for (const k of ['premio', 'compra', 'speaking', 'theme']) expect(SETTING_KEYS).toContain(k);
   });
   it('un premio cobrado en dos aparatos cuenta una vez y las compras descuentan', () => {
-    const w = wallet([{ completed: 1 }, { completed: 0 }], [log('premio', 'cofre-b1u1-6:100'), log('premio', 'cofre-b1u1-6:100'), log('premio', 'mes-2026-12:100'), log('compra', 'gorra'), log('compra', 'gorra')], TZ);
-    expect(w.volts).toBe(VOLT_SESSION + 200 - SHOP.gorra.cost);
-    expect(w.owned.has('gorra')).toBe(true);
+    const w = wallet([{ completed: 1 }, { completed: 0 }], [log('premio', 'cofre-b1u1-6:100'), log('premio', 'cofre-b1u1-6:100'), log('premio', 'mes-2026-12:100'), log('compra', 'protector')], TZ);
+    expect(w.volts).toBe(VOLT_SESSION + 200 - SHOP.protector.cost);
+    expect(w.freezeDays).toHaveLength(1);
   });
   it('un premio dañado o exagerado no rompe el saldo', () => {
     expect(wallet([], [log('premio', 'x:nada'), log('premio', 'y:999999'), log('compra', 'inexistente')], TZ).volts).toBe(100);

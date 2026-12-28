@@ -45,7 +45,7 @@ export const I = {
   n_perfil: f('<circle cx="12" cy="7.5" r="5"/><path d="M12 14c5.3 0 8.7 2.7 9.4 6.8a1 1 0 0 1-1 1.2H3.6a1 1 0 0 1-1-1.2C3.3 16.7 6.7 14 12 14z"/>'),
 } as const;
 
-/** Cofre del laboratorio: cerrado, listo para abrir o vacío. */
+/** Cofre: cerrado, listo para abrir o vacío. */
 export const chestSVG = (state: 'locked' | 'ready' | 'open') => {
   const [a, b, c] = state === 'ready' ? ['#FFB81F', '#E08E00', '#7A4A12'] : state === 'open' ? ['#C9A25A', '#A8843F', '#6F5526'] : ['var(--node)', 'var(--node-edge)', 'var(--node-ink)'];
   const lid = state === 'open' ? '<path d="M12 22 18 6a5 5 0 0 1 4.7-3h18.6A5 5 0 0 1 46 6l6 16z" fill="' + b + '"/><path d="M13 22h38v6H13z" fill="#3B2C12"/>' : `<path d="M10 27v-7A11 11 0 0 1 21 9h22a11 11 0 0 1 11 11v7z" fill="${a}"/>`;

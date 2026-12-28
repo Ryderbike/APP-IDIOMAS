@@ -85,4 +85,4 @@ export function cleanSetting(v: unknown): SettingChange | null {
  * Ajustes que existen. Un ajuste desconocido se ignora.
  * 'premio' y 'compra' son un registro: cuenta cada fila, no solo la última (ver src/shared/rewards.ts).
  */
-export const SETTING_KEYS = ['daily_xp_goal', 'timezone', 'display_name', 'sound', 'voice_speed', 'theme', 'outfit', 'speaking', 'premio', 'compra'] as const;
+export const SETTING_KEYS = ['daily_xp_goal', 'timezone', 'display_name', 'sound', 'voice_speed', 'theme', 'speaking', 'premio', 'compra'] as const;

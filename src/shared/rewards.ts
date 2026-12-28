@@ -9,24 +9,18 @@ export const VOLT_SESSION = 5;
 export const BOOST_MIN = 15;
 export const MAX_FREEZES = 2;
 
-export type OutfitId = 'lab' | 'casco' | 'gorra' | 'audifonos' | 'piloto';
 export const SHOP = {
   protector: { cost: 100, title: 'Protector de racha', text: 'Si un día no llegas a la meta, tu racha no se corta. Se usa solo.' },
   doble: { cost: 40, title: 'XP doble', text: `Durante ${BOOST_MIN} minutos, cada acierto vale el doble.` },
-  casco: { cost: 120, title: 'Casco de obra', text: 'Préstamo de Tuerca. Chispa promete no perderlo.' },
-  gorra: { cost: 120, title: 'Gorra', text: 'Para los días sin laboratorio.' },
-  audifonos: { cost: 180, title: 'Audífonos', text: 'Para practicar el oído con estilo.' },
-  piloto: { cost: 250, title: 'Traje de piloto', text: 'Por si el experimento despega.' },
 } as const;
 export type ShopId = keyof typeof SHOP;
-export const OUTFITS: OutfitId[] = ['lab', 'casco', 'gorra', 'audifonos', 'piloto'];
 
-export interface Wallet { volts: number; claimed: Set<string>; owned: Set<string>; freezeDays: string[]; boostUntil: number }
+export interface Wallet { volts: number; claimed: Set<string>; freezeDays: string[]; boostUntil: number }
 
-/** Saldo y compras. Un premio cobrado en dos aparatos a la vez cuenta una sola vez, y un traje repetido también. */
+/** Saldo y compras. Un premio cobrado en dos aparatos a la vez cuenta una sola vez. */
 export function wallet(sessions: Pick<StudySession, 'completed'>[], log: SettingChange[], tz: string): Wallet {
   let volts = sessions.reduce((n, s) => n + (s.completed ? VOLT_SESSION : 0), 0);
-  const claimed = new Set<string>(), owned = new Set<string>(['lab']), freezeDays: string[] = [];
+  const claimed = new Set<string>(), freezeDays: string[] = [];
   let boostUntil = 0;
   for (const r of [...log].sort((a, b) => (a.updated_at < b.updated_at ? -1 : 1))) {
     if (r.key === 'premio') {
@@ -36,14 +30,12 @@ export function wallet(sessions: Pick<StudySession, 'completed'>[], log: Setting
       volts += Math.min(100, Math.max(0, Number(n) || 0));
     } else if (r.key === 'compra' && r.value in SHOP) {
       const id = r.value as ShopId;
-      if (id !== 'protector' && id !== 'doble' && owned.has(id)) continue;
       volts -= SHOP[id].cost;
       if (id === 'protector') freezeDays.push(localDay(r.updated_at, tz));
-      else if (id === 'doble') boostUntil = Math.max(boostUntil, Date.parse(r.updated_at)) + BOOST_MIN * 60_000;
-      else owned.add(id);
+      else boostUntil = Math.max(boostUntil, Date.parse(r.updated_at)) + BOOST_MIN * 60_000;
     }
   }
-  return { volts: Math.max(0, volts), claimed, owned, freezeDays, boostUntil };
+  return { volts: Math.max(0, volts), claimed, freezeDays, boostUntil };
 }
 
 // ---------- misiones ----------
@@ -99,7 +91,7 @@ export function badges(v: { streak: number; xp: number; sessions: number; phrase
   return [
     b('racha', 'Corriente continua', (n) => `Llega a ${n} días de racha`, v.streak, [3, 7, 14, 30, 100, 365]),
     b('xp', 'Alto voltaje', (n) => `Junta ${n} XP`, v.xp, [250, 1000, 3000, 10000, 25000]),
-    b('sesiones', 'Residente del laboratorio', (n) => `Termina ${n} sesiones`, v.sessions, [5, 25, 100, 250, 480]),
+    b('sesiones', 'Constancia pura', (n) => `Termina ${n} sesiones`, v.sessions, [5, 25, 100, 250, 480]),
     b('frases', 'Memoria de largo plazo', (n) => `Fija ${n} frases o palabras`, v.phrases, [10, 50, 150, 400, 900]),
     b('perfecto', 'Sin margen de error', (n) => `Termina ${n} sesiones sin errores`, v.perfect, [1, 10, 40, 120]),
     b('oro', 'Nivel dorado', (n) => `Supera ${n} ${n === 1 ? 'reto dorado' : 'retos dorados'}`, v.gold, [1, 5, 20, 80, 160]),

@@ -45,7 +45,7 @@
 <main class="auth">
   <div class="in">
     <div class="hero rise">
-      <Character id="chispa" size={150} bind:el />
+      <Character size={150} bind:el />
       <h1>{creating ? 'Hola. Crea tu código' : 'Entra a Triolingo'}</h1>
       <p class="lede">
         {#if creating}

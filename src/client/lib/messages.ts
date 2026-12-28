@@ -1,13 +1,13 @@
 /**
  * Mensajes de contingencia (plan de datos › IA y contingencias).
  * Reglas: primero qué pasó, después qué puedes hacer; dicen que no perdiste nada cuando es verdad;
- * sin códigos ni nombres de modelos; Chispa solo en fallos leves.
+ * sin códigos ni nombres de modelos.
  */
 export const MSG = {
   offlineOpen: 'Estás sin conexión. Puedes seguir con la lección; las frases que escribas las reviso cuando vuelva la señal.',
   cutDuringCorrection: 'Se cortó la conexión justo ahora. Guardé tu frase y te la corrijo en cuanto vuelva.',
   serverDown: 'No logro llegar al servidor. Sigue con la lección; lo intento de nuevo en un rato.',
-  thinking: 'Chispa está pensando…',
+  thinking: 'Revisando tu texto…',
   tooSlow: 'Esto está tardando demasiado. Guardé tu frase para revisarla después.',
   courseStale: 'Hay lecciones nuevas, pero no pude descargarlas. Sigues con las que ya tenías.',
   newVersion: 'Hay una versión nueva de Triolingo. Se instala cuando termines esta lección.',

@@ -4,7 +4,7 @@
  */
 import { DEFAULT_TZ, dateKey, localDay } from '../../shared/dates';
 import { ulid } from '../../shared/ids';
-import { dayStats, quests, SHOP, wallet, type OutfitId, type Quest, type ShopId } from '../../shared/rewards';
+import { dayStats, quests, SHOP, wallet, type Quest, type ShopId } from '../../shared/rewards';
 import { daily, dueCards, lessons as lessonAgg, srsCards, streak, weeks } from '../../shared/stats';
 import type { FactAnswer, SettingChange, StudySession } from '../../shared/types';
 import { getAll, putMany, type LocalAnswer, type LocalSession, type LocalSetting } from './db';
@@ -16,7 +16,6 @@ export const DEFAULTS: Record<string, string> = {
   sound: '1',
   voice_speed: '1',
   theme: 'auto',
-  outfit: 'lab',
   speaking: '1',
 };
 /** Registros: cuenta cada fila, no la última. */
@@ -55,7 +54,6 @@ class Progress {
   quests = $derived(quests(this.today, dayStats(this.answers, this.sessions, this.today, this.tz), this.goal));
   /** Misiones listas para cobrar. */
   claimable = $derived(this.quests.filter((q) => q.have >= q.need && !this.wallet.claimed.has(q.id)));
-  outfit = $derived((this.wallet.owned.has(this.settings.outfit) ? this.settings.outfit : 'lab') as OutfitId);
   boosted = $derived(this.wallet.boostUntil > this.now);
   weeks = $derived(weeks(this.days));
   lessons = $derived(lessonAgg(this.answers, this.sessions));

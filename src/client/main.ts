@@ -4,6 +4,7 @@ import { app } from './lib/app.svelte';
 import { MSG } from './lib/messages';
 import { bootTheme } from './lib/theme';
 import './styles/app.css';
+import './styles/mascot.css';
 
 bootTheme();
 mount(App, { target: document.getElementById('app')! });

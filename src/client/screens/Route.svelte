@@ -127,7 +127,6 @@
   {@const flip = ui % 2 === 1}
   {@const st = stops(u)}
   {@const lit = litTo(st)}
-  {@const host = course.lessonById.get(u.lessons[0])!.character}
   {@const locked = u.lessons.every((id) => nodes.get(id)!.state === 'locked')}
   <section class="unit" style="--u:var(--c{(u.position - 1) % 4});--ue:var(--c{(u.position - 1) % 4}e)">
     <header>
@@ -178,10 +177,9 @@
           {/if}
         </div>
       {/each}
-      {#each [2, 6, 10] as k (k)}
+      {#each [4, 10] as k (k)}
         {#if k < st.length - 1}
-          {@const who = k === 6 ? 'chispa' : host}
-          {#if k !== 10 || st.length > 12}<div class="mate" class:off={locked} style="top:{py(k)}px;--x:{px(k, flip) > 0 ? -104 : 104}px"><Character id={who === 'chispa' && host === 'chispa' && k === 6 ? 'tuerca' : who} size={112} /></div>{/if}
+          {#if k !== 10 || st.length > 12}<div class="mate" class:off={locked} style="top:{py(k)}px;--x:{px(k, flip) > 0 ? -104 : 104}px"><Character size={112} /></div>{/if}
         {/if}
       {/each}
     </div>

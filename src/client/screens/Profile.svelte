@@ -1,7 +1,6 @@
 <script lang="ts">
-  /** Perfil: elenco, ajustes, frases revisadas por la IA, aparatos, código, copia de seguridad y panel técnico. */
+  /** Perfil: personaje, ajustes, frases revisadas por la IA, aparatos, código, copia de seguridad y panel técnico. */
   import { onMount } from 'svelte';
-  import type { CharacterId } from '../../shared/types';
   import { cleanAnswer, cleanSession, cleanSetting } from '../../shared/validate';
   import Character from '../components/Character.svelte';
   import { forgetReview, listReviews, processQueue } from '../lib/ai';
@@ -18,15 +17,15 @@
   import { react, setSpeed, speak } from '../lib/voice';
 
   const course = app.course!;
-  const cast = Object.values(course.cast);
 
-  // ---------- elenco ----------
-  const faces: Record<string, HTMLSpanElement | null> = $state(Object.fromEntries(cast.map((c) => [c.id, null])));
-  const lines: Record<string, HTMLParagraphElement | null> = $state({});
-  function hello(id: CharacterId) {
+  // ---------- personaje ----------
+  const guide = course.guide;
+  let face = $state<HTMLSpanElement | null>(null);
+  let line = $state<HTMLParagraphElement | null>(null);
+  function hello() {
     SND.tap();
-    react(faces[id], 'happy');
-    void speak(lines[id], `“${course.cast[id].hello}”`, course.cast[id], { face: faces[id] });
+    react(face, 'happy');
+    void speak(line, `“${guide.hello}”`, guide, { face });
   }
 
   // ---------- ajustes ----------
@@ -264,21 +263,17 @@
   </div>
 </div>
 
-<h2 class="section-title">El elenco</h2>
-<div class="cast">
-  {#each cast as c (c.id)}
-    <article class="cc">
-      <div class="art"><Character id={c.id} size={128} bind:el={faces[c.id]} /></div>
-      <h3>{c.name}</h3>
-      <p class="role">{c.role_es}</p>
-      <p>{c.personality_es}</p>
-      <p><b>Enseña:</b> {c.teaches_es}</p>
-      <p class="line" bind:this={lines[c.id]}>“{c.hello}”</p>
-      <button class="mini" onclick={() => hello(c.id)}>{@html I.play}Escuchar</button>
-    </article>
-  {/each}
-</div>
-
+<h2 class="section-title">Quién te acompaña</h2>
+<article class="card guide">
+  <Character size={128} bind:el={face} />
+  <div>
+    <h3>{guide.name}</h3>
+    <p class="role">{guide.role_es}</p>
+    <p>{guide.personality_es}</p>
+    <p class="line" bind:this={line}>“{guide.hello}”</p>
+    <button class="mini" onclick={hello}>{@html I.play}Escuchar</button>
+  </div>
+</article>
 
 <details class="tech">
   <summary>Panel técnico</summary>
@@ -305,14 +300,13 @@
 <button class="btn ghost block out" onclick={() => app.logout()}>Cerrar sesión en este aparato</button>
 
 <style>
-  .cast { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
-  .cc { background: var(--surface); border: 2px solid var(--line); border-radius: var(--r); padding: 14px 16px 16px; display: grid; gap: 5px; align-content: start; }
-  .cc .art { display: grid; place-items: center; padding: 6px 0 4px; }
-  .cc h3 { font-size: 21px; }
-  .cc .role { font-weight: 700; color: var(--pri-ink); }
-  .cc p { margin: 0; font-size: 15px; line-height: 1.4; }
-  .cc .line { color: var(--mute); min-height: 1.4em; }
-  .cc .mini { justify-self: start; margin-top: 4px; }
+  .guide { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+  .guide > div { flex: 1 1 240px; display: grid; gap: 5px; }
+  .guide h3 { font-size: 21px; }
+  .guide p { margin: 0; font-size: 15px; line-height: 1.4; }
+  .guide .role { font-weight: 700; color: var(--pri-ink); }
+  .guide .line { color: var(--mute); min-height: 1.4em; }
+  .guide .mini { justify-self: start; margin-top: 4px; }
   .settings { display: grid; gap: 14px; }
   .settings label { display: grid; gap: 5px; font-weight: 700; font-size: 15px; }
   .settings label small { font-weight: 400; }

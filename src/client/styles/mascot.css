@@ -1,0 +1,13 @@
+/* Movimientos del personaje (dibujo en lib/cast.ts). Las poses son clases de .ch: happy, sad, think, talk y ride. */
+.ch { display: inline-block; flex: none; line-height: 0; }
+.ch svg { width: 100%; height: 100%; overflow: visible; }
+.ch .bd { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 3.4s ease-in-out infinite; }
+.ch.talk .bd { animation: talk 0.24s ease-in-out infinite alternate; }
+.ch.happy .bd { animation: jump 0.55s var(--out) 2; }
+.ch.sad .bd { animation: shake 0.45s ease-in-out; }
+.ch.think .bd { animation: think 1.4s ease-in-out infinite; }
+@keyframes breathe { 50% { transform: scale(1.012, 0.982); } }
+@keyframes talk { to { transform: scale(0.985, 1.03); } }
+@keyframes jump { 15% { transform: scale(1.06, 0.92); } 50% { transform: translateY(-13%) scale(0.97, 1.05); } 85% { transform: scale(1.05, 0.94); } }
+@keyframes shake { 25% { transform: translateX(-4%); } 75% { transform: translateX(4%); } }
+@keyframes think { 50% { transform: rotate(5deg); } }

@@ -6,7 +6,6 @@
   import { onDestroy, tick } from 'svelte';
   import { ulid } from '../../shared/ids';
   import { XP } from '../../shared/stats';
-  import type { CharacterId } from '../../shared/types';
   import Character from '../components/Character.svelte';
   import { app } from '../lib/app.svelte';
   import { I } from '../lib/art';
@@ -48,7 +47,6 @@
   let replays = 0;
 
   const item = $derived(current ? course.itemById.get(current) : undefined);
-  const who = $derived<CharacterId>(item ? course.lessonById.get(item.lesson_id)?.character ?? 'chispa' : 'chispa');
 
   function open(id: string) {
     SND.drop();
@@ -70,7 +68,7 @@
   }
   function hear() {
     replays++;
-    if (item) void speak(enEl, item.text_en, course.cast[who], { face });
+    if (item) void speak(enEl, item.text_en, course.guide, { face });
   }
 
   async function grade(g: 0 | 2 | 3) {
@@ -82,7 +80,7 @@
     graded++;
     await progress.record({
       itemIds: [item.id], exerciseId: 'review', lessonId: item.lesson_id, unitId: course.lessonById.get(item.lesson_id)?.unit_id ?? '',
-      sessionId, characterId: who, text: '', correct: ok, grade: g, ms: Date.now() - shownAt, xp: gain, replays: Math.max(0, replays - 1),
+      sessionId, characterId: course.guide.id, text: '', correct: ok, grade: g, ms: Date.now() - shownAt, xp: gain, replays: Math.max(0, replays - 1),
     });
     nudge();
     const nextId = sessionQueue[0];
@@ -121,13 +119,13 @@
     {/each}
   </div>
 {:else}
-  <div class="empty"><Character id="chispa" size={120} /><button class="btn" onclick={() => app.go('ruta')}>Ir a la ruta</button></div>
+  <div class="empty"><Character size={120} /><button class="btn" onclick={() => app.go('ruta')}>Ir a la ruta</button></div>
 {/if}
 
 {#if current && item}
   {#key current}
     <div class="rcard">
-      <div class="who"><Character id={who} size={56} bind:el={face} /><span>¿Cómo se dice?</span></div>
+      <div class="who"><Character size={56} bind:el={face} /><span>¿Cómo se dice?</span></div>
       <p class="es">{item.meaning_es}</p>
       {#if revealed}
         <div class="en" lang="en" bind:this={enEl}></div>

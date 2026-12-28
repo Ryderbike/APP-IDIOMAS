@@ -1,6 +1,6 @@
 /*
  * Triolingo. Superficies limpias, botones con canto, un cable que se enciende a medida que avanzas y el naranja
- * de Chispa como acento. Claro y oscuro salen de las mismas variables.
+ * de seguridad como acento. Claro y oscuro salen de las mismas variables.
  * Fuentes: Archivo ancha (títulos y botones), Atkinson Hyperlegible Next (lectura).
  */
 @import '@fontsource-variable/archivo/wdth.css';
@@ -86,38 +86,7 @@ textarea { min-height: 120px; resize: none; }
 .head { display: grid; gap: 4px; margin: 4px 0 18px; }
 .head p { margin: 0; color: var(--mute); max-width: 60ch; }
 
-/* ---------- personajes ---------- */
-.ch { display: inline-block; flex: none; line-height: 0; }
-.ch svg { width: 100%; height: 100%; overflow: visible; }
-.ch :is(.ey, .mo, .mo2, .ar, .hat, .ea, .tl, .hd, .sg) { transform-box: fill-box; transform-origin: center; }
-.ch .mo, .ch .e-joy, .ch .e-out { display: none; }
-.ch.talk .mo, .ch.happy .mo, .ch.happy .e-joy, .ch.sad .e-out { display: inline; }
-.ch.talk .ms, .ch.talk .fg, .ch.happy .ms, .ch.happy .fg, .ch.happy .e-ok, .ch.sad .e-ok { display: none; }
-.ch .ey { animation: blink 4.6s infinite; }
-.ch .bd { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 3.4s ease-in-out infinite; }
-.ch .tl { transform-origin: 0 100%; animation: tail 3.8s ease-in-out infinite; }
-.ch .ar { transform-origin: 10% 90%; }
-.ch .hd { transform-origin: 50% 90%; animation: nod 5.6s ease-in-out infinite; }
-.ch .ea { animation: ear 6s ease-in-out infinite; }
-.ch-pastor .hat { animation: hat 5s ease-in-out infinite; transform-origin: 50% 100%; }
-.ch.talk .mo, .ch.talk .mo2 { animation: talk 0.17s ease-in-out infinite alternate; transform-origin: 50% 0; }
-.ch.happy .ar { animation: wave 0.32s ease-in-out 4 alternate; }
-.ch.happy .bd { animation: jump 0.55s var(--out) 2; }
-.ch.sad .bd { animation: shake 0.45s ease-in-out; }
-.ch-chispa.sad .bd { animation: dead 1.6s ease-in-out; }
-.ch.think .hd { animation: think 1.4s ease-in-out infinite; }
-@keyframes blink { 0%, 95%, 100% { transform: scaleY(1); } 97.5% { transform: scaleY(0.08); } }
-@keyframes breathe { 50% { transform: scale(1.012, 0.982); } }
-@keyframes nod { 0%, 60%, 100% { transform: rotate(0); } 72%, 88% { transform: rotate(-3.5deg); } }
-@keyframes think { 50% { transform: rotate(7deg) translateY(2px); } }
-@keyframes tail { 50% { transform: rotate(-9deg); } }
-@keyframes ear { 0%, 90%, 100% { transform: none; } 94% { transform: scale(0.9, 1.06); } }
-@keyframes hat { 0%, 80%, 100% { transform: rotate(0); } 88% { transform: translateY(-12%) rotate(-7deg); } }
-@keyframes talk { from { transform: scaleY(0.3); } to { transform: scaleY(1.05); } }
-@keyframes wave { to { transform: rotate(-20deg); } }
-@keyframes jump { 15% { transform: scale(1.06, 0.92); } 50% { transform: translateY(-13%) scale(0.97, 1.05); } 85% { transform: scale(1.05, 0.94); } }
-@keyframes shake { 25% { transform: translateX(-4%); } 75% { transform: translateX(4%); } }
-@keyframes dead { 15%, 72% { transform: rotate(-86deg) translate(24%, 44%); } }
+/* ---------- movimientos ---------- */
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
 @keyframes pop { from { transform: scale(0.7); opacity: 0; } }
 @keyframes slide { from { opacity: 0; transform: translateX(28px); } }

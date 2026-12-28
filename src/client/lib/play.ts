@@ -3,7 +3,7 @@ import {
   buildControl, buildGold, buildJump, buildPractice, buildReview, buildSession, CONTROL_PASS, controlKey, findExercise, goldKey, jumpKey, JUMP_PASS,
   LIVES, pathNodes, reviewQueue, SESSION_NAMES, SESSIONS, sessionKey, type PracticeKind, type SessionCtx,
 } from '../../shared/path';
-import type { CharacterId, Exercise, StudySession } from '../../shared/types';
+import type { Exercise, StudySession } from '../../shared/types';
 import type { LoadedCourse } from './course';
 import { canHear } from './hear';
 import { progress } from './progress.svelte';
@@ -13,7 +13,7 @@ export type Play =
   | { kind: 'salto'; unitId: string } | { kind: 'repaso' } | { kind: 'errores' } | { kind: 'practica'; what: PracticeKind };
 
 export interface Prepared {
-  title: string; sub: string; exercises: Exercise[]; character: CharacterId;
+  title: string; sub: string; exercises: Exercise[];
   /** Cómo queda guardada la sesión. */
   save: { kind: StudySession['kind']; lesson_id: string };
   /** Lección a la que pertenecen los ejercicios sin lesson_id propio. */
@@ -56,23 +56,23 @@ export const dueItems = (course: LoadedCourse) => reviewQueue(progress.cards.val
 
 export function prepare(p: Play, course: LoadedCourse): Prepared {
   const ctx: SessionCtx = { course, review: dueItems(course) };
-  const base = { exam: null, lives: null, bonus: 5, lessonId: '', character: 'chispa' as CharacterId };
+  const base = { exam: null, lives: null, bonus: 5, lessonId: '' };
   const out = ((): Prepared => {
     switch (p.kind) {
       case 'nodo': {
         const l = course.lessonById.get(p.lessonId)!;
         return {
-          ...base, title: l.title_es, sub: SESSION_NAMES[p.n - 1], exercises: buildSession(l, p.n, ctx), character: l.character, lessonId: l.id, bonus: 10,
+          ...base, title: l.title_es, sub: SESSION_NAMES[p.n - 1], exercises: buildSession(l, p.n, ctx), lessonId: l.id, bonus: 10,
           save: { kind: 'lesson', lesson_id: sessionKey(l.id, p.n) }, last: p.n === SESSIONS,
         };
       }
       case 'oro': {
         const l = course.lessonById.get(p.lessonId)!;
-        return { ...base, title: l.title_es, sub: 'Reto dorado', exercises: buildGold(l, ctx), character: l.character, lessonId: l.id, lives: LIVES, bonus: 30, save: { kind: 'lesson', lesson_id: goldKey(l.id) } };
+        return { ...base, title: l.title_es, sub: 'Reto dorado', exercises: buildGold(l, ctx), lessonId: l.id, lives: LIVES, bonus: 30, save: { kind: 'lesson', lesson_id: goldKey(l.id) } };
       }
       case 'control': {
         const s = course.sections.find((x) => x.id === p.sectionId)!;
-        return { ...base, title: course.controls?.find((c) => c.section_id === s.id)?.title_es ?? `Control ${s.code}`, sub: s.title_es, exercises: buildControl(s, ctx), character: 'tuerca', exam: CONTROL_PASS, bonus: 40, save: { kind: 'lesson', lesson_id: controlKey(s.id) } };
+        return { ...base, title: course.controls?.find((c) => c.section_id === s.id)?.title_es ?? `Control ${s.code}`, sub: s.title_es, exercises: buildControl(s, ctx), exam: CONTROL_PASS, bonus: 40, save: { kind: 'lesson', lesson_id: controlKey(s.id) } };
       }
       case 'salto': {
         const nodes = pathNodes(course.sections, progress.lessons);
@@ -87,7 +87,7 @@ export function prepare(p: Play, course: LoadedCourse): Prepared {
       case 'errores': return { ...base, title: 'Tus errores', sub: 'Práctica', exercises: mistakes(course, 10), save: { kind: 'practice', lesson_id: '' } };
       case 'practica':
         return {
-          ...base, title: { escucha: 'Oído', habla: 'Pronunciación', palabras: 'Vocabulario' }[p.what], sub: 'Práctica', character: ({ escucha: 'kiko', habla: 'pastor', palabras: 'lia' } as const)[p.what],
+          ...base, title: { escucha: 'Oído', habla: 'Pronunciación', palabras: 'Vocabulario' }[p.what], sub: 'Práctica',
           exercises: buildPractice(p.what, seenLessons(course), ctx), save: { kind: 'practice', lesson_id: '' },
         };
     }

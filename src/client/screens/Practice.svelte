@@ -37,7 +37,7 @@
   <input id="q" class="input" placeholder="Buscar en inglés o español" bind:value={q} autocomplete="off" />
   <ul class="words">
     {#each found.slice(0, 300) as { c, i } (i.id)}
-      <li><button class="mini" aria-label="Oír: {i.text_en}" onclick={() => void speak(null, i.text_en, course.cast[course.lessonById.get(i.lesson_id)?.character ?? 'chispa'])}>{@html I.play}</button>
+      <li><button class="mini" aria-label="Oír: {i.text_en}" onclick={() => void speak(null, i.text_en, course.guide)}>{@html I.play}</button>
         <div><b lang="en">{i.text_en}</b><span>{i.meaning_es}</span></div>
         <span class="lvl" role="img" aria-label="Firmeza {Math.min(4, c.step + 1)} de 4">{#each Array(4) as _, k (k)}<i class:on={k < (c.streak_correct ? c.step + 1 : 0)}></i>{/each}</span></li>
     {:else}<li class="none muted">{q ? 'Nada con esa búsqueda.' : 'Termina una sesión y aquí aparecen tus palabras.'}</li>{/each}

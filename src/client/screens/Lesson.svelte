@@ -10,7 +10,7 @@
   import { XP } from '../../shared/stats';
   import { VOLT_SESSION } from '../../shared/rewards';
   import { matches, missingWords, norm, offlineWriteCheck } from '../../shared/text';
-  import type { CharacterId, Exercise, MatchEx, WriteEx } from '../../shared/types';
+  import type { Exercise, MatchEx, WriteEx } from '../../shared/types';
   import Character from '../components/Character.svelte';
   import Modal from '../components/Modal.svelte';
   import { correctWrite, enqueue, type Outcome } from '../lib/ai';
@@ -60,8 +60,7 @@
 
   const ex = $derived(queue[i] as Q | undefined);
   const lessonOf = (e: Exercise | undefined) => course.lessonById.get(e?.lesson_id ?? run.lessonId);
-  const who = $derived<CharacterId>(ex?.character ?? lessonOf(ex)?.character ?? run.character);
-  const cast = $derived(course.cast[who]);
+  const guide = course.guide;
   const pct = $derived(finished ? 100 : Math.min(100, (i / Math.max(1, queue.length)) * 100));
 
   // Estado por ejercicio
@@ -159,12 +158,12 @@
     if (!e) return;
     replays++;
     if (e.type === 'listen') {
-      const r = await speak(sayEl, e.say, cast, { face });
+      const r = await speak(sayEl, e.say, guide, { face });
       if (!r.ok && hidden) { hidden = false; app.notify(MSG.audioFailed, 'warn', 'audio'); }
-    } else if (e.type === 'meaning') { await speak(e.dir === 'en_es' ? sayEl : null, e.say ?? e.prompt, cast, { face }); }
-    else if (e.type === 'speak') { await speak(sayEl, e.text, cast, { face }); }
+    } else if (e.type === 'meaning') { await speak(e.dir === 'en_es' ? sayEl : null, e.say ?? e.prompt, guide, { face }); }
+    else if (e.type === 'speak') { await speak(sayEl, e.text, guide, { face }); }
     else if (e.type === 'dictation' || e.type === 'tap_hear') {
-      const r = await speak(null, e.text, cast, { face });
+      const r = await speak(null, e.text, guide, { face });
       if (!r.ok) { app.notify(MSG.audioFailed, 'warn', 'audio'); }
     }
   }
@@ -174,8 +173,8 @@
     for (const p of storyEls) if (p) p.innerHTML = '';
     for (let k = 0; k < e.lines.length; k++) {
       if (ex !== e) return;
-      const r = await speak(storyEls[k], e.lines[k], cast, { face, glossary: e.glossary });
-      if (!r.ok && ex === e) { for (let j = k + 1; j < e.lines.length; j++) await speak(storyEls[j], e.lines[j], cast, { silent: true, glossary: e.glossary }); return; }
+      const r = await speak(storyEls[k], e.lines[k], guide, { face, glossary: e.glossary });
+      if (!r.ok && ex === e) { for (let j = k + 1; j < e.lines.length; j++) await speak(storyEls[j], e.lines[j], guide, { silent: true, glossary: e.glossary }); return; }
     }
   }
   function toggleSlow() {
@@ -214,7 +213,7 @@
     if (me.st === 'ok' || me.st === 'no') return;
     for (const x of col) if (x.st === 'on') x.st = '';
     me.st = 'on';
-    if (side === 'l') void speak(null, me.t, cast, { face });
+    if (side === 'l') void speak(null, me.t, guide, { face });
     const mate = other.find((x) => x.st === 'on');
     if (!mate) { SND.tap(); return; }
     if (mate.id === me.id) {
@@ -240,7 +239,7 @@
     for (const p of e.pairs) {
       const l = lessonOf(e);
       await progress.record({
-        itemIds: [p.item_id], exerciseId: e.id, lessonId: l?.id ?? '', unitId: l?.unit_id ?? '', sessionId, characterId: who, text: p.es,
+        itemIds: [p.item_id], exerciseId: e.id, lessonId: l?.id ?? '', unitId: l?.unit_id ?? '', sessionId, characterId: guide.id, text: p.es,
         correct: !missed.has(p.item_id), ms, xp: XP.match / e.pairs.length,
       });
     }
@@ -259,7 +258,7 @@
     SND.drop();
     heard = '';
     mic = 'on';
-    const r = await hear(cast.voice.lang, (t) => (heard = t));
+    const r = await hear(guide.voice.lang, (t) => (heard = t));
     if (ex !== e || checking) return;
     mic = 'done';
     if ('error' in r) {
@@ -353,7 +352,7 @@
     const l = lessonOf(e);
     recorded++;
     await progress.record({
-      itemIds: e.item_ids, exerciseId: e.id, lessonId: l?.id ?? '', unitId: l?.unit_id ?? '', sessionId, characterId: who,
+      itemIds: e.item_ids, exerciseId: e.id, lessonId: l?.id ?? '', unitId: l?.unit_id ?? '', sessionId, characterId: guide.id,
       text, correct: ok, ms: Date.now() - stepStart, xp: gain, replays: Math.max(0, replays - 1), answerId,
     });
     nudge();
@@ -364,8 +363,8 @@
     if (s.ok) { if (combo >= 3) SND.combo(combo); else SND.ok(); react(face, 'happy'); } else { SND.bad(); react(face, 'sad'); }
     void tick().then(async () => {
       const title = document.getElementById('sheet-title');
-      await speak(title, pick(s.ok ? cast.praise : cast.oops), cast, { silent: true });
-      if (speakAnswer && sheet === s && s.ans) void speak(null, s.ans, cast, { face });
+      await speak(title, pick(s.ok ? guide.praise : guide.oops), guide, { silent: true });
+      if (speakAnswer && sheet === s && s.ans) void speak(null, s.ans, guide, { face });
     });
   }
 
@@ -438,7 +437,7 @@
     await new Promise((r) => setTimeout(r, matchMedia('(prefers-reduced-motion: reduce)').matches ? 50 : 650));
     const el = document.querySelector<HTMLElement>(`[data-msg="${m.id}"] .bub`);
     const f = document.querySelector<HTMLElement>(`[data-msg="${m.id}"] .ch`);
-    if (el) await speak(el, text, cast, { face: f });
+    if (el) await speak(el, text, guide, { face: f });
     body?.scrollTo({ top: body.scrollHeight, behavior: 'smooth' });
     return f;
   }
@@ -494,7 +493,7 @@
     if (passed) SND.done(); else SND.bad();
     await tick();
     react(face, passed ? 'happy' : 'sad');
-    void speak(null, !passed ? 'Not this time. Now we know what to practice.' : miss === 0 ? 'Perfect run. Not a single explosion.' : 'Done! Mistakes became data. Great work.', course.cast[run.character], { face });
+    void speak(null, !passed ? 'Not this time. Now we know what to practice.' : miss === 0 ? 'Perfect run. Not a single mistake.' : 'Done! Mistakes became data. Great work.', guide, { face });
   }
   /** Al cerrar el resumen: si hoy se encendió la racha, se celebra; si no, de vuelta a la app. */
   function goOn() {
@@ -572,7 +571,7 @@
 {#snippet sound(what: 'text' | 'big')}
   {#if what === 'big'}
     <div class="scene big-s">
-      <Character id={who} size={110} bind:el={face} />
+      <Character size={110} bind:el={face} />
       <div class="big">
         <button class="play" aria-label="Escuchar" onclick={() => { setSlow(false); slowOn = false; void say(); }}>{@html I.play}</button>
         <button class="play s" aria-label="Escuchar lento" onclick={() => { setSlow(true); void say().then(() => setSlow(slowOn)); }}>{@html I.slow}</button>
@@ -597,7 +596,7 @@
   <div class="body" bind:this={body} onclick={storyClick}>
     <div class="in" class:mid={finished}>
     {#if !run.exercises.length}
-      <div class="done"><Character id="chispa" size={150} /><h1>Nada por aquí todavía</h1><p class="muted">Haz un par de sesiones de la ruta y vuelve.</p></div>
+      <div class="done"><Character size={150} /><h1>Nada por aquí todavía</h1><p class="muted">Haz un par de sesiones de la ruta y vuelve.</p></div>
     {:else if finished && stage === 'racha'}
       <div class="done streak">
         <span class="flame">{@html I.flame}</span>
@@ -608,7 +607,7 @@
     {:else if finished}
       <div class="done">
         {#if passed}<div class="sparks" aria-hidden="true">{#each Array(14) as _, k (k)}<i style="--a:{k * 25.7}deg;--d:{90 + (k % 3) * 34}px;--h:var(--{['volt', 'c0', 'c1', 'c2'][k % 4]})"></i>{/each}</div>{/if}
-        <Character id={run.character} size={170} bind:el={face} />
+        <Character size={170} bind:el={face} />
         <h1>{#if !passed}{exam ? `${Math.round(score * 100)}%: ${score >= run.exam! - 0.15 ? 'te faltó poco' : 'todavía no'}` : 'Se acabaron las vidas'}{:else if exam}{play.kind === 'salto' ? 'Salto logrado' : 'Control aprobado'}{:else if play.kind === 'oro'}Nivel dorado{:else if run.last}Nivel completo{:else if miss === 0}Sin un solo error{:else}Sesión terminada{/if}</h1>
         <p class="muted">{#if !passed}{exam ? `Se aprueba con ${Math.round(run.exam! * 100)}%. Mira abajo qué repasar y vuelve a intentarlo cuando quieras.` : 'Repasa el nivel y vuelve por el oro.'}{:else}{run.title}{/if}</p>
         <div class="stats num">
@@ -629,9 +628,9 @@
       <div class="step">
         {#if ex._retry}<span class="tag re">Otra oportunidad</span>{:else if ex._review}<span class="tag">Repaso</span>{/if}
         {#if ex.type === 'story'}
-          <h1>Escucha a {cast.name}</h1>
+          <h1>Escucha a {guide.name}</h1>
           <div class="scene">
-            <Character id={who} size={110} bind:el={face} />
+            <Character size={110} bind:el={face} />
             <div class="bub story" lang="en">
               {#each ex.lines as _, k (k)}<p bind:this={storyEls[k]}></p>{/each}
               <div class="ctl" lang="es"><button class="mini" onclick={() => { SND.tap(); void runStory(); }}>{@html I.play}Otra vez</button><button class="mini" aria-pressed={slowOn} onclick={toggleSlow}>{@html I.slow}Lento</button></div>
@@ -641,7 +640,7 @@
         {:else if ex.type === 'listen'}
           <h1>{ex.question_es}</h1>
           <div class="scene">
-            <Character id={who} size={110} bind:el={face} />
+            <Character size={110} bind:el={face} />
             <div class="bub">
               <div class:hide={hidden} bind:this={sayEl} lang="en"></div>
               <div class="ctl">{@render sound('text')}{#if hidden && !exam}<button class="mini" onclick={() => (hidden = false)}>{@html I.eye}Ver texto</button>{/if}</div>
@@ -651,7 +650,7 @@
         {:else if ex.type === 'meaning'}
           <h1>{ex.dir === 'en_es' ? '¿Qué significa?' : '¿Cómo se dice?'}</h1>
           <div class="scene">
-            <Character id={who} size={110} bind:el={face} />
+            <Character size={110} bind:el={face} />
             <div class="bub big-t">{#if ex.dir === 'en_es'}<div bind:this={sayEl} lang="en"></div><div class="ctl">{@render sound('text')}</div>{:else}{ex.prompt}{/if}</div>
           </div>
           {@render opts()}
@@ -664,7 +663,7 @@
           {@const tail = parts[1].match(/^(\S*)([\s\S]*)$/)!}
           <h1>Completa la frase</h1>
           <div class="scene">
-            <Character id={who} size={110} bind:el={face} />
+            <Character size={110} bind:el={face} />
             <div class="bub big-t" lang="en">{parts[0]}<span class="nb"><span class="blank" class:fill={picked !== null}>{picked !== null ? options[picked].t : '\u00a0'}</span>{tail[1]}</span>{tail[2]}{#if ex.hint_es}<p class="tr" lang="es">{ex.hint_es}</p>{/if}</div>
           </div>
           {@render opts(true)}
@@ -679,7 +678,7 @@
           </div>
         {:else if ex.type === 'word_bank'}
           <h1>Dilo en inglés</h1>
-          <div class="scene"><Character id={who} size={110} bind:el={face} /><div class="bub big-t">{ex.prompt_es}</div></div>
+          <div class="scene"><Character size={110} bind:el={face} /><div class="bub big-t">{ex.prompt_es}</div></div>
           {@render board()}
         {:else if ex.type === 'tap_hear'}
           <h1>Arma lo que oyes</h1>
@@ -694,7 +693,7 @@
         {:else if ex.type === 'speak'}
           <h1>Dilo en voz alta</h1>
           <div class="scene">
-            <Character id={who} size={110} bind:el={face} />
+            <Character size={110} bind:el={face} />
             <div class="bub big-t">
               {#if heard}<div lang="en">{#each ex.text.split(' ') as w, k (k)}<span class="sw" class:hit={hits[k]}>{w}</span>{' '}{/each}</div>
               {:else}<div bind:this={sayEl} lang="en"></div>{/if}
@@ -705,16 +704,16 @@
           <button class="micb" class:live={mic === 'on'} disabled={checking} onclick={record}>{@html I.mic}<span>{mic === 'on' ? 'Te escucho…' : tries ? 'Otra vez' : 'Toca y habla'}</span></button>
         {:else if ex.type === 'spot_error'}
           <h1>Toca la palabra que está mal</h1>
-          <div class="scene"><Character id={who} size={110} bind:el={face} />
+          <div class="scene"><Character size={110} bind:el={face} />
             <div class="bub big-t fix" lang="en">{#each ex.sentence.split(' ') as w, k (k)}<button aria-pressed={tapped === k} disabled={checking} onclick={() => { SND.tap(); tapped = k; canCheck = true; }}>{w}</button>{' '}{/each}</div>
           </div>
         {:else if ex.type === 'conversation'}
-          <h1>Conversa con {cast.name}</h1>
+          <h1>Conversa con {guide.name}</h1>
           <div class="chat" lang="en">
             {#each chat as m (m.id)}
               <div class="msg" class:me={m.me} class:hint={m.hint} data-msg={m.id}>
                 {#if m.me}<div class="bub">{m.text}</div>
-                {:else}<Character id={who} size={54} /><div class="bub"><span class="dots"><i></i><i></i><i></i></span></div>{/if}
+                {:else}<Character size={54} /><div class="bub"><span class="dots"><i></i><i></i><i></i></span></div>{/if}
               </div>
             {/each}
           </div>
@@ -725,7 +724,7 @@
           </div>
         {:else if ex.type === 'write'}
           <h1>{ex.task_es}</h1>
-          <div class="scene"><Character id={who} size={90} cls={thinking ? 'think' : ''} bind:el={face} /><div class="bub">{thinking ? MSG.thinking : 'Escribe como te salga. Después lo pulimos.'}</div></div>
+          <div class="scene"><Character size={90} cls={thinking ? 'think' : ''} bind:el={face} /><div class="bub">{thinking ? MSG.thinking : 'Escribe como te salga. Después lo pulimos.'}</div></div>
           {#if privacyNote}<p class="privacy">{MSG.privacyOnce}</p>{/if}
           {#if ex.must.length}
             <p class="must">Usa: {#each ex.must as m (m)}<span lang="en" class:have={!writeHasMust(ex).includes(m)}>{m}</span>{/each}</p>
@@ -775,7 +774,7 @@
 
 {#if confirming}
   <Modal title="¿Salir de la sesión?" onclose={() => (confirming = false)}>
-    <div class="out"><Character id="chispa" size={120} />
+    <div class="out"><Character size={120} />
       <p>Lo que respondiste queda guardado, pero esta sesión empezará desde el principio.</p>
       <!-- svelte-ignore a11y_autofocus -->
       <button class="btn block" autofocus onclick={() => (confirming = false)}>Seguir estudiando</button>

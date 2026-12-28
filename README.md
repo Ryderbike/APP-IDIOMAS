@@ -1,6 +1,6 @@
 # Triolingo
 
-App web privada para aprender inglés de B1 a B2, con interfaz en español. Chispa (la zarigüeya científica), Lía, Pastor, Kiko y Tuerca te acompañan por una ruta de sesiones cortas. Tiene un diseño para PC, tableta y teléfono, en claro y oscuro. Funciona sin internet y junta tu progreso entre todos tus aparatos.
+App web privada para aprender inglés de B1 a B2, con interfaz en español. Un solo personaje te acompaña por una ruta de sesiones cortas. Tiene un diseño para PC, tableta y teléfono, en claro y oscuro. Funciona sin internet y junta tu progreso entre todos tus aparatos.
 
 Uso personal, sin fines comerciales. Personajes, dibujos, sonidos y frases son originales.
 
@@ -12,7 +12,7 @@ La app se llamaba Puente. Los nombres técnicos siguen siendo `puente` (Worker, 
 - **176 lecciones** en 16 unidades (8 de B1, temporada "Primer año fuera", y 8 de B2, "El proyecto Puente") con historia, escuchar y responder, armar la frase, completar, conversación con ramas, dictado, cazar el error y **escribir tú**, corregido con la IA gratis de Gemini. Los fallos vuelven al final de la lección.
 - **Ruta** por subniveles (B1.1, B1.2, B2.1, B2.2). Cada nivel tiene tres sesiones de unos 4 minutos (Descubre, Practica, Úsalo) que empiezan repasando algo anterior, y un reto dorado opcional con tres vidas. Hay una prueba para saltar a cada unidad y un control al final de cada subnivel (`src/shared/path.ts`).
 - **Práctica**: repaso del día, tus errores, oído, pronunciación, vocabulario y lista de palabras.
-- **Misiones diarias, cofres y tienda** con voltios, que solo se ganan estudiando: protector de racha, XP doble y trajes para Chispa (`src/shared/rewards.ts`). Todo se calcula desde las respuestas, las sesiones y dos registros en `setting_log` (`premio` y `compra`).
+- **Misiones diarias, cofres y tienda** con voltios, que solo se ganan estudiando: protector de racha y XP doble (`src/shared/rewards.ts`). Todo se calcula desde las respuestas, las sesiones y dos registros en `setting_log` (`premio` y `compra`).
 - **Hablar**: usa el reconocimiento de voz del navegador (Chrome, Edge, Safari). Donde no existe, esos ejercicios no aparecen. Se apaga en Perfil.
 - **Voces** del navegador, una por personaje, con el texto apareciendo palabra por palabra. **Sonidos** de agua y campanitas sintetizados (sin archivos).
 - **Repaso espaciado** (cielo de frases, modo noche): intervalos de 1, 3, 7, 16, 35 y 90 días.

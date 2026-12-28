@@ -12,7 +12,7 @@
   const ls = $derived(unit.lessons.map((id) => course.lessonById.get(id)!));
   const rules = $derived(ls.filter((l) => l.grammar_es && !/^repaso/i.test(l.grammar_es)));
   let view = $state<'frases' | 'reglas' | 'palabras'>('frases');
-  const hear = (l: Lesson, i: Item) => void speak(null, i.text_en, course.cast[l.character]);
+  const hear = (i: Item) => void speak(null, i.text_en, course.guide);
 </script>
 
 <Modal title={unit.title_es} onclose={() => { stopVoice(); onclose(); }}>
@@ -25,7 +25,7 @@
     <ul class="g">
       {#each ls as l (l.id)}
         {#each view === 'frases' ? chunksOf(l) : lessonWords(l) as i (i.id)}
-          <li class="p"><button class="mini" aria-label="Oír: {i.text_en}" onclick={() => hear(l, i)}>{@html I.play}</button><div><b lang="en">{i.text_en}</b><span>{i.meaning_es}</span></div></li>
+          <li class="p"><button class="mini" aria-label="Oír: {i.text_en}" onclick={() => hear(i)}>{@html I.play}</button><div><b lang="en">{i.text_en}</b><span>{i.meaning_es}</span></div></li>
         {/each}
       {/each}
     </ul>

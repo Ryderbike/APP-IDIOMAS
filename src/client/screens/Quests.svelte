@@ -27,13 +27,13 @@
     <div class="row"><div class="meter" style="--c:var(--volt)"><i style="width:{Math.min(100, (100 * n) / MONTH_GOAL)}%"></i></div><b class="num">{n}/{MONTH_GOAL}</b></div>
     {#if n >= MONTH_GOAL}<button class="btn gold" disabled={progress.wallet.claimed.has(prize)} onclick={claim}>{progress.wallet.claimed.has(prize) ? 'Cobrado' : 'Cobrar 100 voltios'}</button>{/if}
   </div>
-  <Character id="chispa" size={124} cls={progress.claimable.length ? 'happy' : ''} />
+  <Character size={124} cls={progress.claimable.length ? 'happy' : ''} />
 </section>
 
 <div class="ttl"><h2>Misiones de hoy</h2><span class="muted small num">Quedan {left} h</span></div>
 <section class="card"><QuestList /></section>
 
-<button class="card shop" onclick={() => { SND.tap(); app.go('tienda'); }}><span class="ic">{@html I.n_tienda}</span><span><b>Tienda</b><small>Tienes {progress.wallet.volts} voltios. Protege tu racha o viste a Chispa.</small></span>{@html I.arrow}</button>
+<button class="card shop" onclick={() => { SND.tap(); app.go('tienda'); }}><span class="ic">{@html I.n_tienda}</span><span><b>Tienda</b><small>Tienes {progress.wallet.volts} voltios. Protege tu racha o duplica tu XP.</small></span>{@html I.arrow}</button>
 
 <style>
   .month { display: flex; align-items: center; gap: 10px; background: var(--c2); color: #fff; border-radius: 20px; box-shadow: 0 5px 0 var(--c2e); padding: 18px 14px 18px 22px; }
