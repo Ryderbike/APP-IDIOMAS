@@ -3,7 +3,6 @@
   "unit_id": "b1u5",
   "position": 7,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Los dos, ninguno, prefiero",
   "theme_es": "Relaciones",
   "grammar_es": "both, either, neither y would rather",
@@ -42,7 +41,7 @@
       "id": "b1u5-l11-ex01",
       "type": "story",
       "lines": [
-        "Lía wants to go hiking. Pastor wants to go dancing. Both options sound tiring.",
+        "Emma wants to go hiking. Marco wants to go dancing. Both options sound tiring.",
         "I'd rather stay in and watch the clouds. Clouds are free.",
         "Saturday or Sunday? Either day works for me. I'm very flexible, like jelly.",
         "Neither of them believes me. They think I'll fall asleep.",
@@ -60,9 +59,9 @@
       "id": "b1u5-l11-ex02",
       "type": "listen",
       "say": "Saturday or Sunday? Either day works for me.",
-      "question_es": "¿Qué día prefiere Kiko?",
+      "question_es": "¿Qué día prefiere {name}?",
       "answers": [
-        "He doesn't mind, both are fine"
+        "{He} doesn't mind, both are fine"
       ],
       "distractors": [
         "Only Saturday",
@@ -128,7 +127,6 @@
     {
       "id": "b1u5-l11-ex06",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Cinema or beach? You choose, my friend.",

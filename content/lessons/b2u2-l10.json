@@ -3,7 +3,6 @@
   "unit_id": "b2u2",
   "position": 10,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Misión: entrevista conductual completa",
   "theme_es": "Carrera e ingeniería",
   "grammar_es": "todo lo de la unidad B2-2",
@@ -43,7 +42,7 @@
       "type": "story",
       "lines": [
         "Final mission. Full interview. The Puente team is hiring, and you're the candidate.",
-        "Tuerca leads. Chispa observes and takes notes with a pen shaped like a test tube.",
+        "I lead. Nora observes and takes notes with a very small pencil.",
         "Four questions: yourself, an achievement, a failure, and your questions.",
         "Use STAR. Use numbers. Use \"I\".",
         "And end like a professional: I look forward to hearing from you."
@@ -51,7 +50,6 @@
       "glossary": {
         "candidate": "candidato",
         "observes": "observa",
-        "shaped like": "con forma de",
         "failure": "fracaso"
       },
       "item_ids": []
@@ -76,7 +74,6 @@
     {
       "id": "b2u2-l10-ex03",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Let's begin. Tell me about yourself.",
@@ -134,7 +131,7 @@
             {
               "text": "No. When is lunch?",
               "ok": false,
-              "reply": "That's Kiko's question. Ask about the team or the role."
+              "reply": "That's Leo's question. Ask about the team or the role."
             }
           ]
         }

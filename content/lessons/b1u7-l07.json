@@ -3,8 +3,7 @@
   "unit_id": "b1u7",
   "position": 7,
   "cefr": "B1",
-  "character": "kiko",
-  "title_es": "Kiko no entiende su móvil nuevo",
+  "title_es": "Un móvil sin botones",
   "theme_es": "Tecnología",
   "grammar_es": "pasiva, relativas y vocabulario digital en conversación",
   "can_do_es": "Ayudar a alguien con un problema tecnológico.",
@@ -42,11 +41,11 @@
       "id": "b1u7-l07-ex01",
       "type": "story",
       "lines": [
-        "Kiko got a new phone. A gift from his cousin.",
-        "It has no buttons. Kiko is confused.",
-        "He asked the phone: how do I turn this off? The phone answered: \"Playing heavy metal.\"",
-        "Kiko screamed and dropped it into the sand.",
-        "Now he needs a patient human. That's you."
+        "I got a new phone. A gift from my cousin.",
+        "It has no buttons. I'm confused.",
+        "I asked the phone: how do I turn this off? The phone answered: \"Playing heavy metal.\"",
+        "I screamed and dropped it into the sand. I meant to do that.",
+        "Now I need a patient human. That's you."
       ],
       "glossary": {
         "gift": "regalo",
@@ -60,14 +59,14 @@
     {
       "id": "b1u7-l07-ex02",
       "type": "listen",
-      "say": "He asked the phone: how do I turn this off? The phone answered: \"Playing heavy metal.\"",
+      "say": "I asked the phone: how do I turn this off? The phone answered: \"Playing heavy metal.\"",
       "question_es": "¿Qué hizo el teléfono?",
       "answers": [
         "It played heavy metal"
       ],
       "distractors": [
         "It turned off",
-        "It called his cousin"
+        "It called a cousin"
       ],
       "why_es": "El asistente de voz entendió mal y puso heavy metal.",
       "item_ids": [
@@ -113,7 +112,6 @@
     {
       "id": "b1u7-l07-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Bro. How do I turn this off? There are no buttons!",
@@ -151,7 +149,7 @@
             {
               "text": "Maybe it was moved to the \"Recently Deleted\" folder. You can restore it.",
               "ok": true,
-              "reply": "Found it! A photo of my hammock. Saved."
+              "reply": "Found it! A photo of my tricycle. Saved."
             },
             {
               "text": "Maybe it moved to the deleted folder by itself.",

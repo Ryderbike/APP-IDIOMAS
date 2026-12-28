@@ -3,8 +3,7 @@
   "unit_id": "b1u3",
   "position": 1,
   "cefr": "B1",
-  "character": "pastor",
-  "title_es": "Pastor abre en Austin",
+  "title_es": "{name} abre en Austin",
   "theme_es": "Dinero y compras",
   "grammar_es": "contables e incontables; there is / there are",
   "can_do_es": "Entender a alguien que cuenta cómo abrió su negocio.",
@@ -61,7 +60,7 @@
       "id": "b1u3-l01-ex02",
       "type": "listen",
       "say": "There weren't many customers at first. Three people and a dog.",
-      "question_es": "¿Cuántos clientes tenía Pastor al principio?",
+      "question_es": "¿Cuántos clientes tenía {name} al principio?",
       "answers": [
         "Very few"
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b1u3-l01-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Welcome, amigo! Do you know how I started this truck?",

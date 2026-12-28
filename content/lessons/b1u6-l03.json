@@ -3,7 +3,6 @@
   "unit_id": "b1u6",
   "position": 3,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Unless, when, as soon as",
   "theme_es": "Inversiones básicas",
   "grammar_es": "unless, when, as soon as, as long as con presente para el futuro",
@@ -42,10 +41,10 @@
       "id": "b1u6-l03-ex01",
       "type": "story",
       "lines": [
-        "Experiment: four little words that control money.",
+        "Try this: four little words that control money.",
         "Unless: if not. I won't invest unless I understand it. My golden rule.",
         "When: it will happen, I just don't know the date. When I get paid, I'll save ten percent.",
-        "As soon as: immediately after. As soon as the market opens, Pastor panics.",
+        "As soon as: immediately after. As soon as the market opens, Marco panics.",
         "As long as: only with this condition. As long as you have a plan, it's fine."
       ],
       "glossary": {
@@ -61,7 +60,7 @@
       "id": "b1u6-l03-ex02",
       "type": "listen",
       "say": "Unless: if not. I won't invest unless I understand it.",
-      "question_es": "¿Cuál es la regla de oro de Chispa?",
+      "question_es": "¿Cuál es la regla de oro de {name}?",
       "answers": [
         "Don't invest in what you don't understand"
       ],
@@ -112,7 +111,6 @@
     {
       "id": "b1u6-l03-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Would you invest in a coin your cousin recommends?",
@@ -135,7 +133,7 @@
             {
               "text": "As soon as I get my next salary, I'll save a fixed amount.",
               "ok": true,
-              "reply": "Automatic saving. Beautiful science."
+              "reply": "Automatic saving. Beautiful."
             },
             {
               "text": "As soon as I will get my salary.",

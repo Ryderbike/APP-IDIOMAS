@@ -3,12 +3,11 @@
   "unit_id": "b2u3",
   "position": 5,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Choque cultural",
   "theme_es": "Vivir fuera",
   "grammar_es": "although, whereas, despite, get used to + -ing",
   "can_do_es": "Comparar culturas y matizar con conectores.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -45,7 +44,7 @@
         "In Spain, dinner starts at ten. In Ireland, people eat at six.",
         "At first I found it strange, whereas now I barely notice.",
         "I'm getting used to the rain, although I still miss the sun.",
-        "Even though I'm a leaf, I've learned to love autumn."
+        "Even though I love summer, I've learned to love autumn."
       ],
       "glossary": {
         "whereas": "mientras que",

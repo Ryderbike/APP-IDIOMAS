@@ -3,7 +3,6 @@
   "unit_id": "b2u7",
   "position": 2,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Relativas con comas: which, whose",
   "theme_es": "Tecnología",
   "grammar_es": "relativas explicativas (non-defining): which, who, whose, where; which para toda la frase",
@@ -42,9 +41,9 @@
       "id": "b2u7-l02-ex01",
       "type": "story",
       "lines": [
-        "Experiment. Defining versus non-defining clauses.",
+        "Quick test. Defining versus non-defining clauses.",
         "Defining: the engineer who built the robot. Necessary. Which engineer? That one.",
-        "Non-defining: Tuerca, who built the robot, is very modest. Extra information. Commas. No \"that\".",
+        "Non-defining: Rita, who built the robot, is very modest. Extra information. Commas. No \"that\".",
         "Whose: possession. Ada, whose code we use, lives in Lagos.",
         "Special: which for a whole sentence. The server crashed, which delayed the launch. Efficient."
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b2u7-l02-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Describe your city with a non-defining clause.",

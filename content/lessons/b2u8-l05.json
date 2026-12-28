@@ -3,12 +3,11 @@
   "unit_id": "b2u8",
   "position": 5,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Metas propias y metas en pareja",
   "theme_es": "Autoconocimiento y pareja",
   "grammar_es": "hablar de metas: I'm aiming to, I'm determined to, we're planning to, by the time; future perfect y continuous",
   "can_do_es": "Hablar de metas personales y compartidas con tu pareja.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,14 +41,13 @@
       "id": "b2u8-l05-ex01",
       "type": "story",
       "lines": [
-        "Goal lab. Two kinds of goals: mine, and ours.",
-        "Mine: I'm aiming to publish a paper on opossum psychology. I'm determined to finish it by June.",
+        "Goal time. Two kinds of goals: mine, and ours.",
+        "Mine: I'm aiming to cross the country on my tricycle. I'm determined to finish by June.",
         "Ours: when you're in a couple, some goals are shared. Where to live, how to save, how to spend weekends.",
         "The trick: talk about both. I want to grow, and we want to grow together, not apart.",
         "By the time you finish this course, you'll have built a habit. That's a goal achieved."
       ],
       "glossary": {
-        "psychology": "psicología",
         "determined": "decidido",
         "shared": "compartidas",
         "apart": "separados",
@@ -61,7 +59,7 @@
       "id": "b2u8-l05-ex02",
       "type": "listen",
       "say": "The trick: talk about both. I want to grow, and we want to grow together, not apart.",
-      "question_es": "¿Qué consejo da Chispa sobre las metas en pareja?",
+      "question_es": "¿Qué consejo da {name} sobre las metas en pareja?",
       "answers": [
         "Talk about personal and shared goals"
       ],
@@ -112,7 +110,6 @@
     {
       "id": "b2u8-l05-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "What's one personal goal for next year?",
@@ -135,7 +132,7 @@
             {
               "text": "We're planning to travel to Europe together, and we want to save for it as a team.",
               "ok": true,
-              "reply": "Shared goal, shared budget. Romantic science."
+              "reply": "Shared goal, shared budget. Very romantic."
             },
             {
               "text": "We're planning travel to Europe together.",

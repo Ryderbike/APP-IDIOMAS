@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 8,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Escribir: el postmortem",
   "theme_es": "Ingeniería",
   "grammar_es": "informe escrito: summary, timeline, root cause, impact, action items; pasiva y modales en pasado",
@@ -112,7 +111,6 @@
     {
       "id": "b2u5-l08-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Write the summary in two sentences.",

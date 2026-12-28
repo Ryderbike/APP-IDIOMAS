@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 4,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Should have, must have, might have, can't have",
   "theme_es": "Ingeniería",
   "grammar_es": "modales en pasado: crítica (should have), deducción (must/can't have), posibilidad (might/could have)",
@@ -33,8 +32,8 @@
     {
       "id": "it-b2u5-l04-k3",
       "kind": "chunk",
-      "text_en": "It can't have been Kiko. He was asleep.",
-      "meaning_es": "No pudo haber sido Kiko. Estaba dormido."
+      "text_en": "It can't have been Leo. He was asleep.",
+      "meaning_es": "No pudo haber sido Leo. Estaba dormido."
     }
   ],
   "exercises": [
@@ -43,8 +42,8 @@
       "type": "story",
       "lines": [
         "Investigation mode. Somebody changed the server settings at midnight.",
-        "Kiko? It can't have been Kiko. He was asleep. We have the video. Twelve hours of snoring.",
-        "Pastor? He might have done it by accident. He was looking for the coffee app.",
+        "Leo? It can't have been Leo. He was asleep. We have the video. Twelve hours of snoring.",
+        "Marco? He might have done it by accident. He was looking for the coffee app.",
         "The logs show an admin password. It must have been someone with admin access.",
         "Conclusion: we should have limited admin access. The real problem is the process, not the person."
       ],
@@ -61,13 +60,13 @@
       "id": "b2u5-l04-ex02",
       "type": "listen",
       "say": "It must have been someone with admin access.",
-      "question_es": "¿Qué deduce Tuerca?",
+      "question_es": "¿Qué deduce {name}?",
       "answers": [
         "It was someone with admin access"
       ],
       "distractors": [
-        "It was definitely Pastor",
-        "It was Kiko"
+        "It was definitely Marco",
+        "It was Leo"
       ],
       "why_es": "Must have = deducción casi segura.",
       "item_ids": [
@@ -112,7 +111,6 @@
     {
       "id": "b2u5-l04-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "The report was not sent. Your analysis?",
@@ -130,15 +128,15 @@
           ]
         },
         {
-          "say": "Was it Chispa? She was at the dentist all day.",
+          "say": "Was it Nora? She was at the dentist all day.",
           "options": [
             {
-              "text": "It can't have been Chispa. She was at the dentist.",
+              "text": "It can't have been Nora. She was at the dentist.",
               "ok": true,
               "reply": "Correct. Alibi confirmed."
             },
             {
-              "text": "It mustn't have been Chispa.",
+              "text": "It mustn't have been Nora.",
               "ok": false,
               "reply": "For impossible deductions: can't have been."
             }

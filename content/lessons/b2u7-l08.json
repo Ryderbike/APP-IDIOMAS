@@ -3,7 +3,6 @@
   "unit_id": "b2u7",
   "position": 8,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Escribir: un ensayo de opinión corto",
   "theme_es": "Tecnología",
   "grammar_es": "ensayo de opinión: introducción con postura, dos argumentos, contraargumento, conclusión; conectores formales",
@@ -111,7 +110,6 @@
     {
       "id": "b2u7-l08-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Give me your introduction. Topic: social media and young people.",

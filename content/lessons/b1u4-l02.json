@@ -3,7 +3,6 @@
   "unit_id": "b1u4",
   "position": 2,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Has done o did",
   "theme_es": "Ingeniería",
   "grammar_es": "present perfect vs pasado simple: con y sin fecha",
@@ -42,7 +41,7 @@
       "id": "b1u4-l02-ex01",
       "type": "story",
       "lines": [
-        "Experiment. Two sentences. One machine.",
+        "Quick test. Two sentences. One machine.",
         "One: I have built three robots. No date. The result matters now.",
         "Two: I built my first robot in 2019. A date. Finished time.",
         "Rule: finished time, yesterday, last week, in 2019, use simple past.",
@@ -110,7 +109,6 @@
     {
       "id": "b1u4-l02-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Have you ever worked in a factory?",

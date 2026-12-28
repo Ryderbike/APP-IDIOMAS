@@ -3,7 +3,6 @@
   "unit_id": "b1u5",
   "position": 2,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Will, going to o -ing para el futuro",
   "theme_es": "Planes y tiempo libre",
   "grammar_es": "will (decisión del momento, predicción), going to (intención, evidencia), presente continuo (plan acordado)",
@@ -42,7 +41,7 @@
       "id": "b1u5-l02-ex01",
       "type": "story",
       "lines": [
-        "Chispa says this is hard. I say it's chill. Three futures, three vibes.",
+        "Nora says this is hard. I say it's chill. Three futures, three vibes.",
         "The phone rings. I'll get it. Decision right now. Will.",
         "Look at those clouds. It's going to rain. You see the evidence. Going to.",
         "We're having dinner at eight. Table booked, plan fixed. Present continuous.",
@@ -112,7 +111,6 @@
     {
       "id": "b1u5-l02-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Bro, my phone is at two percent.",

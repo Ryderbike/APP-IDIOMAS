@@ -3,7 +3,6 @@
   "unit_id": "b2u3",
   "position": 7,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Ojalá",
   "theme_es": "Relaciones",
   "grammar_es": "wish e if only: presente (I wish I knew), pasado (I wish I had known) y quejas (I wish you would)",
@@ -46,7 +45,7 @@
         "Last week my friend was upset. I wish I had called her that same night.",
         "And my flatmate leaves his shoes everywhere. I wish he would stop!",
         "One word, three feelings: a dream, a regret and a complaint.",
-        "If only the wind asked before moving me."
+        "If only wishes had wheels."
       ],
       "glossary": {
         "smell": "huelen",
@@ -60,13 +59,13 @@
       "id": "b2u3-l11-ex02",
       "type": "listen",
       "say": "I wish I had called her that same night.",
-      "question_es": "¿Llamó Lía a su amiga esa noche?",
+      "question_es": "¿Llamó {name} a su amiga esa noche?",
       "answers": [
-        "No, and she regrets it"
+        "No, and {he} regrets it"
       ],
       "distractors": [
         "Yes, right away",
-        "No, but she isn't sorry"
+        "No, but {he} isn't sorry"
       ],
       "why_es": "I wish + past perfect: algo que no pasó y ahora lamentas.",
       "item_ids": [
@@ -128,7 +127,6 @@
     {
       "id": "b2u3-l11-ex06",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "You look sad. What happened?",

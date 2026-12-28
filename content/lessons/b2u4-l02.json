@@ -3,7 +3,6 @@
   "unit_id": "b2u4",
   "position": 2,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Will be doing y will have done",
   "theme_es": "Inversiones",
   "grammar_es": "future continuous (acción en curso en el futuro) y future perfect (terminada antes de un momento futuro)",
@@ -42,14 +41,13 @@
       "id": "b2u4-l02-ex01",
       "type": "story",
       "lines": [
-        "Time-travel experiment. Two futures.",
+        "Time travel. Two futures.",
         "Future continuous: a picture of the future, action in progress. This time tomorrow, I'll be presenting to investors. Gulp.",
         "Future perfect: action finished before a future moment. By Friday, I'll have finished the report.",
         "Key words: by, by the time, by then. They love future perfect.",
-        "Bonus: \"Will you be using the car?\" is a very polite way to ask. Science and manners."
+        "Bonus: \"Will you be using the car?\" is a very polite way to ask. Grammar and manners."
       ],
       "glossary": {
-        "time-travel": "viaje en el tiempo",
         "in progress": "en curso",
         "gulp": "glup",
         "manners": "modales"
@@ -60,7 +58,7 @@
       "id": "b2u4-l02-ex02",
       "type": "listen",
       "say": "This time tomorrow, I'll be presenting to investors.",
-      "question_es": "¿Qué estará haciendo Chispa mañana a esta hora?",
+      "question_es": "¿Qué estará haciendo {name} mañana a esta hora?",
       "answers": [
         "Presenting to investors"
       ],
@@ -110,7 +108,6 @@
     {
       "id": "b2u4-l02-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Picture your life in five years. What will you be doing?",

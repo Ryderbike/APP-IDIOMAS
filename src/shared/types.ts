@@ -4,10 +4,11 @@
  */
 
 // ---------- Contenido (dimensiones) ----------
-export type CharacterId = 'chispa' | 'lia' | 'pastor' | 'kiko' | 'tuerca';
+/** El único personaje. Las respuestas viejas guardan ids del elenco anterior ('chispa', 'lia'…) y siguen siendo válidas. */
+export type CharacterId = 'guia';
 
 export interface Character {
-  id: CharacterId; name: string; role_es: string; personality_es: string; teaches_es: string;
+  id: CharacterId; name: string; pronoun: 'he' | 'she'; fruit_en: string; role_es: string; personality_es: string; teaches_es: string;
   hello: string; praise: string[]; oops: string[]; bg: string; color: string;
   voice: { rate: number; pitch: number; lang: string };
 }
@@ -15,7 +16,7 @@ export interface Character {
 export interface Item { id: string; kind: 'word' | 'chunk' | 'grammar'; text_en: string; meaning_es: string; /** Solo en palabras: frase de ejemplo que la contiene una vez. */ example_en?: string }
 
 /** lesson_id solo viene en ejercicios que se mezclan desde otra lección (repaso, controles, errores). */
-interface ExBase { id: string; item_ids: string[]; character?: CharacterId; lesson_id?: string; /** Abre la sesión como repaso de algo anterior. */ _review?: boolean }
+interface ExBase { id: string; item_ids: string[]; lesson_id?: string; /** Abre la sesión como repaso de algo anterior. */ _review?: boolean }
 export interface StoryEx extends ExBase { type: 'story'; lines: string[]; glossary: Record<string, string> }
 export interface ListenEx extends ExBase { type: 'listen'; say: string; question_es: string; answers: string[]; distractors: string[]; why_es: string }
 export interface WordBankEx extends ExBase { type: 'word_bank'; prompt_es: string; answers: string[]; distractors: string[]; why_es?: string }
@@ -36,7 +37,7 @@ export type Exercise = StoryEx | ListenEx | WordBankEx | FillGapEx | Conversatio
   | MatchEx | MeaningEx | TapHearEx | SpeakEx | ReadEx;
 
 export interface Lesson {
-  id: string; unit_id: string; position: number; cefr: 'B1' | 'B2'; character: CharacterId;
+  id: string; unit_id: string; position: number; cefr: 'B1' | 'B2';
   title_es: string; theme_es: string; grammar_es: string; can_do_es: string; experiment_type: string;
   xp_base: number; status: 'active' | 'retired'; items: Item[]; exercises: Exercise[];
 }

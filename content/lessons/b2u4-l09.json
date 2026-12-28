@@ -3,7 +3,6 @@
   "unit_id": "b2u4",
   "position": 9,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Constelación 12",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades B2-1 a B2-4",
@@ -42,7 +41,7 @@
       "id": "b2u4-l09-ex01",
       "type": "listen",
       "say": "It's a long-term game. Don't check the price every hour.",
-      "question_es": "¿Qué aconseja Chispa?",
+      "question_es": "¿Qué aconseja {name}?",
       "answers": [
         "To think long term"
       ],
@@ -130,7 +129,6 @@
     {
       "id": "b2u4-l09-ex07",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "The market dropped five percent today. Are you worried?",
@@ -138,7 +136,7 @@
             {
               "text": "Not really. It's a long-term game, and it's not worth losing sleep over.",
               "ok": true,
-              "reply": "Zen investor. Teach Pastor."
+              "reply": "Zen investor. Teach my cousin."
             },
             {
               "text": "Not really. Is long term game, not worth to lose sleep.",

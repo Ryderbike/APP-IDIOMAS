@@ -3,8 +3,7 @@
   "unit_id": "b2u1",
   "position": 7,
   "cefr": "B2",
-  "character": "chispa",
-  "title_es": "El elenco cuenta su peor día",
+  "title_es": "El peor día de cada uno",
   "theme_es": "Autoconocimiento",
   "grammar_es": "narrar con past perfect, emociones y conectores en conversación",
   "can_do_es": "Escuchar y reaccionar a historias con empatía.",
@@ -42,10 +41,10 @@
       "id": "b2u1-l07-ex01",
       "type": "story",
       "lines": [
-        "Campfire night at the lab. Everyone tells their worst day.",
-        "Pastor: the day my truck caught fire. I had just bought it.",
-        "Tuerca: the day a bridge I had designed failed a test. Nobody was hurt. I cried. Internally.",
-        "Kiko: the day the hammock broke. He says it's not funny. It's a little funny.",
+        "Campfire night with my friends. Everyone tells their worst day.",
+        "Marco: the day my truck caught fire. I had just bought it.",
+        "Rita: the day a bridge I had designed failed a test. Nobody was hurt. I cried. Internally.",
+        "Leo: the day his bed broke. He says it's not funny. It's a little funny.",
         "Now it's your turn. And remember: listen, react, ask."
       ],
       "glossary": {
@@ -60,14 +59,14 @@
     {
       "id": "b2u1-l07-ex02",
       "type": "listen",
-      "say": "Tuerca: the day a bridge I had designed failed a test.",
-      "question_es": "¿Cuál fue el peor día de Tuerca?",
+      "say": "Rita: the day a bridge I had designed failed a test.",
+      "question_es": "¿Cuál fue el peor día de Rita?",
       "answers": [
         "A bridge she designed failed a test"
       ],
       "distractors": [
         "Her truck caught fire",
-        "Her hammock broke"
+        "Her bed broke"
       ],
       "why_es": "\"A bridge I had designed failed a test\": el puente que había diseñado falló la prueba.",
       "item_ids": [
@@ -111,7 +110,6 @@
     {
       "id": "b2u1-l07-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "The truck caught fire the week I had bought it. Can you believe it?",

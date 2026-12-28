@@ -1,14 +1,14 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "published_at": "2026-12-28T00:00:00Z",
-  "notes": "Ruta en 4 tramos (B1.1 a B2.2): 16 lecciones nuevas de gramática, vocabulario por unidad y 4 controles. Los ids anteriores no cambian.",
+  "notes": "Un solo personaje cuenta todas las lecciones. Ruta en 4 tramos (B1.1 a B2.2): 16 lecciones nuevas de gramática, vocabulario por unidad y 4 controles. Los ids anteriores no cambian.",
   "retired_ids": [],
   "units": [
     {
       "id": "b1u1",
       "position": 1,
       "cefr": "B1",
-      "title_es": "El laboratorio de Chispa",
+      "title_es": "Hola, copiloto",
       "note_es": "quién eres y cómo funcionas",
       "lessons": [
         "b1u1-l01",
@@ -48,7 +48,7 @@
       "id": "b1u3",
       "position": 3,
       "cefr": "B1",
-      "title_es": "El food truck de Pastor",
+      "title_es": "Un food truck en Austin",
       "note_es": "pedir, reclamar y regatear",
       "lessons": [
         "b1u3-l01",
@@ -68,7 +68,7 @@
       "id": "b1u4",
       "position": 4,
       "cefr": "B1",
-      "title_es": "El taller de Tuerca",
+      "title_es": "El taller",
       "note_es": "contar avances en el trabajo",
       "lessons": [
         "b1u4-l01",
@@ -88,7 +88,7 @@
       "id": "b1u5",
       "position": 5,
       "cefr": "B1",
-      "title_es": "La hamaca de Kiko",
+      "title_es": "Sin prisa",
       "note_es": "planes, citas y slang amable",
       "lessons": [
         "b1u5-l01",

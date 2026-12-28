@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 9,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Constelación 13",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades B2-1 a B2-5",
@@ -130,7 +129,6 @@
     {
       "id": "b2u5-l09-ex07",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "The deploy failed, but nobody noticed. Conclusion?",

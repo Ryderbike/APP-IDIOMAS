@@ -3,7 +3,6 @@
   "unit_id": "b1u6",
   "position": 9,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Constelación 6",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades 1 a 6",
@@ -42,7 +41,7 @@
       "id": "b1u6-l09-ex01",
       "type": "listen",
       "say": "Saving is boring now, but it pays off in the long run.",
-      "question_es": "¿Qué dice Pastor del ahorro?",
+      "question_es": "¿Qué dice {name} del ahorro?",
       "answers": [
         "It's worth it in the long term"
       ],
@@ -130,7 +129,6 @@
     {
       "id": "b1u6-l09-ex07",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "My cousin wants me to invest in his \"magic\" coffee machine.",

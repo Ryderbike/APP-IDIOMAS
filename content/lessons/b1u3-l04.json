@@ -3,12 +3,11 @@
   "unit_id": "b1u3",
   "position": 4,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "La carta y los ingredientes",
   "theme_es": "Dinero y compras",
   "grammar_es": "vocabulario de comida; describir platos: made with, comes with",
   "can_do_es": "Entender una carta y preguntar qué lleva un plato.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,11 +41,11 @@
       "id": "b1u3-l04-ex01",
       "type": "story",
       "lines": [
-        "Today I'm writing a new menu. Chispa is my food scientist.",
+        "Today I'm writing a new menu. Nora is my official taster.",
         "The special is made with slow-cooked pork, pineapple and fresh cilantro.",
         "It comes with beans and a cold drink.",
-        "For vegetarians, there's a mushroom taco. Kiko says it tastes like peace.",
-        "Chispa wants a taco made with cheese and more cheese. I said no. She is still sad."
+        "For vegetarians, there's a mushroom taco. Leo says it tastes like peace.",
+        "Nora wants a taco made with cheese and more cheese. I said no. She is still sad."
       ],
       "glossary": {
         "slow-cooked": "cocinado a fuego lento",
@@ -110,7 +109,6 @@
     {
       "id": "b1u3-l04-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Hello, amigo! Ready to order?",
@@ -133,7 +131,7 @@
             {
               "text": "Yes. Is there anything vegetarian?",
               "ok": true,
-              "reply": "The mushroom taco. Kiko's favorite."
+              "reply": "The mushroom taco. Leo's favorite."
             },
             {
               "text": "Yes. There is something vegetarian?",

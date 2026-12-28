@@ -3,7 +3,6 @@
   "unit_id": "b1u8",
   "position": 2,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "If + pasado: el condicional 2",
   "theme_es": "Autoconocimiento",
   "grammar_es": "condicional 2: if + pasado, would + verbo; If I were",
@@ -42,11 +41,11 @@
       "id": "b1u8-l02-ex01",
       "type": "story",
       "lines": [
-        "Imagination lab. Today we build worlds that don't exist.",
-        "If I had a million dollars, I'd build a bigger lab. With a pool. For science.",
+        "Imagination time. Today we build worlds that don't exist.",
+        "If I had a million dollars, I'd build a bigger workshop. With a pool. For the tires.",
         "The trick: the past here doesn't mean past. It means imaginary.",
         "If + past, then would + verb. If I were taller, I'd reach the top shelf.",
-        "Real life? I'm short and broke. But in the experiment, I'm rich."
+        "Real life? I'm short and broke. But in my imagination, I'm rich."
       ],
       "glossary": {
         "build": "construir",
@@ -112,10 +111,9 @@
     {
       "id": "b1u8-l02-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
-          "say": "Experiment! What would you do if you won the lottery?",
+          "say": "Imagine! What would you do if you won the lottery?",
           "options": [
             {
               "text": "I'd pay my debts and travel around South America.",

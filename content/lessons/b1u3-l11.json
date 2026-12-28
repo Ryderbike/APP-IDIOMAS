@@ -3,7 +3,6 @@
   "unit_id": "b1u3",
   "position": 7,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Demasiado, suficiente, tan",
   "theme_es": "Comida",
   "grammar_es": "too, enough, so y such",
@@ -127,7 +126,6 @@
     {
       "id": "b1u3-l11-ex06",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "How was the food, my friend?",

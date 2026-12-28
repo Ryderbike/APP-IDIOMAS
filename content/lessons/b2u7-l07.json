@@ -3,8 +3,7 @@
   "unit_id": "b2u7",
   "position": 7,
   "cefr": "B2",
-  "character": "kiko",
-  "title_es": "Debate: Kiko contra Tuerca",
+  "title_es": "Debate: ¿la IA nos hará flojos?",
   "theme_es": "Tecnología",
   "grammar_es": "debatir: I'd argue that, That's true to some extent, I take your point, but",
   "can_do_es": "Defender una opinión y responder a contraargumentos.",
@@ -42,10 +41,10 @@
       "id": "b2u7-l07-ex01",
       "type": "story",
       "lines": [
-        "Live debate at the lab. Topic: will AI make us lazy?",
-        "Kiko says: yes, and that's great. More time for hammocks.",
-        "Tuerca says: no. It will make us more productive. Productivity is happiness.",
-        "Chispa is the moderator. She brought a bell.",
+        "Live debate with my friends. Topic: will AI make us lazy?",
+        "{name} says: yes, and that's great. More time for naps.",
+        "Rita says: no. It will make us more productive. Productivity is happiness.",
+        "I'm the moderator. I brought my tricycle bell.",
         "You will join. Pick a side, but listen to the other one. That's the B2 skill."
       ],
       "glossary": {
@@ -61,7 +60,7 @@
       "id": "b2u7-l07-ex02",
       "type": "listen",
       "say": "Pick a side, but listen to the other one. That's the B2 skill.",
-      "question_es": "¿Qué habilidad B2 menciona Kiko?",
+      "question_es": "¿Qué habilidad B2 menciona {name}?",
       "answers": [
         "Defending your side while listening to the other"
       ],
@@ -112,7 +111,6 @@
     {
       "id": "b2u7-l07-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "AI will make us lazy, and I'm happy about it. Agree?",
@@ -120,7 +118,7 @@
             {
               "text": "That's true to some extent, but I'd argue that it depends on how we use it.",
               "ok": true,
-              "reply": "Ugh, nuance. Tuerca is smiling."
+              "reply": "Ugh, nuance. Rita is smiling."
             },
             {
               "text": "That's true at some extent, but I'd argue depends how we use.",
@@ -150,7 +148,7 @@
             {
               "text": "On balance, AI is a game changer, as long as we stay curious and keep thinking for ourselves.",
               "ok": true,
-              "reply": "Chispa rings the bell. Point to you."
+              "reply": "I ring the bell. Point to you."
             },
             {
               "text": "On balance AI is game changer as long we stay curious.",

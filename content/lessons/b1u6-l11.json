@@ -3,7 +3,6 @@
   "unit_id": "b1u6",
   "position": 7,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Depende de, pagar por, gastar en",
   "theme_es": "Dinero",
   "grammar_es": "verbos y adjetivos con preposición: depend on, pay for, spend on, worried about, good at",
@@ -60,7 +59,7 @@
       "id": "b1u6-l11-ex02",
       "type": "listen",
       "say": "I spend too much money on avocados.",
-      "question_es": "¿En qué gasta demasiado Pastor?",
+      "question_es": "¿En qué gasta demasiado {name}?",
       "answers": [
         "On avocados"
       ],
@@ -125,7 +124,6 @@
     {
       "id": "b1u6-l11-ex06",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "So, will you buy the new oven?",

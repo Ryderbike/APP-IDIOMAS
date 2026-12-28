@@ -3,12 +3,11 @@
   "unit_id": "b1u8",
   "position": 6,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Decidir en pareja: mudarse juntos o a distancia",
   "theme_es": "Decisiones y pareja",
   "grammar_es": "condicional 2, should, pros y contras; how do you feel about",
   "can_do_es": "Hablar en pareja de una decisión importante con empatía.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,11 +41,11 @@
       "id": "b1u8-l06-ex01",
       "type": "story",
       "lines": [
-        "Experiment with two hearts. Very delicate.",
+        "A trip for two hearts. Very delicate.",
         "One partner gets a job in another city. Do they move together, or try long distance?",
         "Step one: ask, don't decide alone. How do you feel about it?",
         "Step two: listen. Really listen. Not just wait for your turn.",
-        "Step three: think it through together. We're in this together. Beautiful data."
+        "Step three: think it through together. We're in this together. Beautiful."
       ],
       "glossary": {
         "partner": "pareja",
@@ -61,7 +60,7 @@
       "id": "b1u8-l06-ex02",
       "type": "listen",
       "say": "Step one: ask, don't decide alone. How do you feel about it?",
-      "question_es": "¿Cuál es el primer paso según Chispa?",
+      "question_es": "¿Cuál es el primer paso según {name}?",
       "answers": [
         "Ask your partner how they feel"
       ],
@@ -112,7 +111,6 @@
     {
       "id": "b1u8-l06-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Imagine your girlfriend got a job in another city. What do you ask first?",

@@ -3,7 +3,6 @@
   "unit_id": "b1u5",
   "position": 10,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Misión: organiza el fin de semana",
   "theme_es": "Planes y pareja",
   "grammar_es": "planes por chat: futuros, phrasal verbs, proponer y cambiar",
@@ -77,7 +76,6 @@
     {
       "id": "b1u5-l10-ex03",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Group chat open. What's the plan, boss?",
@@ -85,7 +83,7 @@
             {
               "text": "I've got an idea. Are you free on Saturday? Let's go to the lake.",
               "ok": true,
-              "reply": "Lake! My hammock fits in the car."
+              "reply": "Lake! My tricycle fits in the car."
             },
             {
               "text": "I have idea. You are free Saturday?",
@@ -115,7 +113,7 @@
             {
               "text": "Okay, let's go on Sunday instead. Does that work for everyone?",
               "ok": true,
-              "reply": "Sunday works. Kiko approves."
+              "reply": "Sunday works. I approve."
             },
             {
               "text": "Okay, we will go Sunday instead, works for everyone?",
@@ -209,7 +207,7 @@
         "I'll"
       ],
       "answers": [
-        "Me: Are you free on Saturday? Let's go to the lake. Ana: I'd love to, but I have yoga in the morning. Me: No problem, let's push it back to the afternoon. Kiko: It's going to rain on Saturday. Me: Okay, let's go on Sunday instead. I'll bring snacks. Ana: It's a plan!",
+        "Me: Are you free on Saturday? Let's go to the lake. Ana: I'd love to, but I have yoga in the morning. Me: No problem, let's push it back to the afternoon. Leo: It's going to rain on Saturday. Me: Okay, let's go on Sunday instead. I'll bring snacks. Ana: It's a plan!",
         "Me: I've got an idea, picnic on Saturday? Sofi: Count me in! Leo: I can't on Saturday, can we put it off until Sunday? Me: Sure, Sunday at noon. I'll sort out the food. Sofi: It's a plan!"
       ],
       "item_ids": [

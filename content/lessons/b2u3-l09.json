@@ -3,7 +3,6 @@
   "unit_id": "b2u3",
   "position": 9,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Constelación 11",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades B2-1 a B2-3",
@@ -42,13 +41,13 @@
       "id": "b2u3-l09-ex01",
       "type": "listen",
       "say": "That's not what I said. I said I'd think about it.",
-      "question_es": "¿Qué aclara Lía?",
+      "question_es": "¿Qué aclara {name}?",
       "answers": [
-        "She only said she would think about it"
+        "{He} only said {he} would think about it"
       ],
       "distractors": [
-        "She agreed to everything",
-        "She refused to do it"
+        "{He} agreed to everything",
+        "{He} refused to do it"
       ],
       "why_es": "Aclara: solo dijo que lo pensaría.",
       "item_ids": [
@@ -131,7 +130,6 @@
     {
       "id": "b2u3-l09-ex07",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Your friend asks: \"So, what did the doctor say?\"",

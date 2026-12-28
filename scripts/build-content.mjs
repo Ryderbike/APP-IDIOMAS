@@ -16,7 +16,23 @@ const course = read('course.json');
 const characters = read('characters.json');
 const vocab = read('vocab.json');
 const controls = read('controls.json');
-const lessons = readdirSync(join(root, 'content/lessons')).filter((f) => f.endsWith('.json')).sort().map((f) => read(`lessons/${f}`));
+// Un solo personaje cuenta todo. Los textos lo nombran con marcadores, así su nombre vive solo en characters.json.
+const guide = characters[0];
+const pron = { he: ['he', 'his', 'him'], she: ['she', 'her', 'her'] }[guide.pronoun] ?? ['they', 'their', 'them'];
+const TOKENS = { name: guide.name, fruit: guide.fruit_en, he: pron[0], his: pron[1], him: pron[2] };
+const upper = (s) => s[0].toUpperCase() + s.slice(1);
+const fill = (o, where) => {
+  if (typeof o === 'string') {
+    return o.replace(/\{(\w+)\}/g, (m, k) => {
+      const low = k.toLowerCase();
+      if (!TOKENS[low]) { fail(where, `marcador desconocido ${m}`); return m; }
+      return k === low ? TOKENS[low] : upper(TOKENS[low]);
+    });
+  }
+  if (Array.isArray(o)) return o.map((x) => fill(x, where));
+  return o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, fill(v, where)])) : o;
+};
+const lessons = readdirSync(join(root, 'content/lessons')).filter((f) => f.endsWith('.json')).sort().map((f) => fill(read(`lessons/${f}`), f));
 
 // Vocabulario: 24 palabras por unidad, repartidas de tres en tres entre sus lecciones (no en el repaso ni en la misión).
 const PER_LESSON = 3;
@@ -36,7 +52,6 @@ for (const u of course.units) {
 }
 
 const ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
-const charIds = new Set(characters.map((c) => c.id));
 const seen = new Set();
 const unique = (id, where) => {
   if (!ID.test(id)) fail(where, `id no válido "${id}"`);
@@ -46,6 +61,7 @@ const unique = (id, where) => {
 const nonEmpty = (arr, where, what) => { if (!Array.isArray(arr) || !arr.length || arr.some((x) => typeof x !== 'string' || !x.trim())) fail(where, `${what} vacío`); };
 
 if (!/^\d+\.\d+\.\d+$/.test(course.version)) fail('course.json', 'versión no válida');
+if (characters.length !== 1) fail('characters.json', 'la app tiene un solo personaje');
 for (const c of characters) {
   if (!c.voice || typeof c.voice.rate !== 'number') fail(`personaje ${c.id}`, 'falta la voz');
   nonEmpty(c.praise, `personaje ${c.id}`, 'praise');
@@ -63,13 +79,11 @@ for (const u of course.units) {
 for (const l of lessons) {
   const at = `lección ${l.id}`;
   unique(l.id, at);
-  if (!charIds.has(l.character)) fail(at, `personaje desconocido ${l.character}`);
   const items = new Set();
   for (const it of l.items) { unique(it.id, at); items.add(it.id); if (!it.text_en || !it.meaning_es) fail(at, `ítem ${it.id} incompleto`); }
   for (const ex of l.exercises) {
     const w = `${at} › ${ex.id}`;
     unique(ex.id, w);
-    if (ex.character && !charIds.has(ex.character)) fail(w, `personaje desconocido ${ex.character}`);
     for (const i of ex.item_ids) if (!items.has(i)) fail(w, `ítem inexistente ${i}`);
     if (ex.type !== 'story' && !ex.item_ids.length) fail(w, 'no practica ningún ítem');
     switch (ex.type) {

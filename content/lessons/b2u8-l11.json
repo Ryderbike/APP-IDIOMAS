@@ -3,7 +3,6 @@
   "unit_id": "b2u8",
   "position": 7,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Yo mismo, el uno al otro",
   "theme_es": "Metas",
   "grammar_es": "reflexivos y recíprocos: myself, by myself, each other; push yourself, teach yourself",
@@ -66,7 +65,7 @@
       ],
       "distractors": [
         "Each person helped only themselves",
-        "Lía helped everybody alone"
+        "{name} helped everybody alone"
       ],
       "why_es": "Each other = el uno al otro, de forma mutua.",
       "item_ids": [
@@ -128,7 +127,6 @@
     {
       "id": "b2u8-l11-ex06",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "You've changed so much! How did you learn to code?",

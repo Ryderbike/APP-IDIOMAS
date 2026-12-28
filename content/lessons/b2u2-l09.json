@@ -3,7 +3,6 @@
   "unit_id": "b2u2",
   "position": 9,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Constelación 10",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades B2-1 y B2-2",
@@ -129,7 +128,6 @@
     {
       "id": "b2u2-l09-ex07",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Why should we hire you? One sentence.",

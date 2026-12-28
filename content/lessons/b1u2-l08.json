@@ -3,7 +3,6 @@
   "unit_id": "b1u2",
   "position": 8,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Cazar el error: el diario de la primera semana",
   "theme_es": "Vivir fuera",
   "grammar_es": "repaso: pasado simple, continuo y used to",
@@ -42,11 +41,11 @@
       "id": "b1u2-l08-ex01",
       "type": "story",
       "lines": [
-        "I wrote a diary during my first week. Chispa read it.",
+        "I wrote a diary during my first week. Nora read it.",
         "She found eleven mistakes and one coffee stain.",
-        "Day three: I was feel homesick. I missed my tree.",
+        "Day three: I was feel homesick. I missed my family.",
         "Day five: I maked my first friend. Her name is Aoife.",
-        "Your job: be the editor. Be kind. I'm a sensitive leaf."
+        "Your job: be the editor. Be kind. I'm a sensitive {fruit}."
       ],
       "glossary": {
         "diary": "diario",
@@ -60,14 +59,14 @@
     {
       "id": "b1u2-l08-ex02",
       "type": "listen",
-      "say": "Day three: I was feel homesick. I missed my tree.",
-      "question_es": "¿Cómo se sentía Lía el tercer día?",
+      "say": "Day three: I was feel homesick. I missed my family.",
+      "question_es": "¿Cómo se sentía {name} el tercer día?",
       "answers": [
         "Homesick"
       ],
       "distractors": [
         "Very excited",
-        "Angry with Chispa"
+        "Angry with Nora"
       ],
       "why_es": "\"Homesick\" = echar de menos tu casa. Y ojo: se dice \"I felt homesick\".",
       "item_ids": [
@@ -111,10 +110,9 @@
     {
       "id": "b1u2-l08-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
-          "say": "I read Lía's diary. Sentence one: \"I was feel homesick.\" Correct?",
+          "say": "Open my diary. Sentence one: \"I was feel homesick.\" Correct?",
           "options": [
             {
               "text": "No. It should be \"I felt homesick\" or \"I was feeling homesick\".",

@@ -3,7 +3,6 @@
   "unit_id": "b2u1",
   "position": 3,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Used to, would, be used to, get used to",
   "theme_es": "Vivir fuera",
   "grammar_es": "used to y would para hábitos pasados; be used to / get used to + -ing",
@@ -42,16 +41,15 @@
       "id": "b2u1-l03-ex01",
       "type": "story",
       "lines": [
-        "When I was a little leaf, we would spend every summer by the lake in Ontario.",
+        "When I was little, we would spend every summer by the lake.",
         "My grandmother used to tell stories about the first winters.",
         "In Dublin, I had to get used to a lot: rain sideways, shops closing early, people saying \"grand\".",
-        "It took me months to get used to driving on the left. Well, being blown on the left.",
+        "It took me months to get used to driving on the left. Well, pedaling on the left.",
         "Now I'm used to all of it. Except the price of rent. Nobody gets used to that."
       ],
       "glossary": {
         "sideways": "de lado",
         "closing early": "cerrando temprano",
-        "blown": "llevada por el viento",
         "except": "excepto"
       },
       "item_ids": []
@@ -111,7 +109,6 @@
     {
       "id": "b2u1-l03-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "What did you use to do every summer as a kid?",

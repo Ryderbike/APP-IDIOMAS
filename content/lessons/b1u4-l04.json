@@ -3,12 +3,11 @@
   "unit_id": "b1u4",
   "position": 4,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Herramientas y materiales",
   "theme_es": "Ingeniería",
   "grammar_es": "vocabulario técnico; it's used for, it's made of",
   "can_do_es": "Nombrar herramientas y materiales y decir para qué sirven.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -44,9 +43,9 @@
       "lines": [
         "Inventory of the workshop. Listen carefully.",
         "Screwdriver: it's used for turning screws. Obvious, but necessary.",
-        "Drill: it's used for making holes. Not for making noise at night, Kiko.",
+        "Drill: it's used for making holes. Not for making noise at night, Leo.",
         "This frame is made of aluminium. Light and strong.",
-        "And this is a wrench. My best friend. My only friend."
+        "And this is a wrench. My best friend. My oldest friend."
       ],
       "glossary": {
         "inventory": "inventario",
@@ -61,7 +60,7 @@
     {
       "id": "b1u4-l04-ex02",
       "type": "listen",
-      "say": "Drill: it's used for making holes. Not for making noise at night, Kiko.",
+      "say": "Drill: it's used for making holes. Not for making noise at night, Leo.",
       "question_es": "¿Para qué se usa el taladro?",
       "answers": [
         "To make holes"
@@ -114,7 +113,6 @@
     {
       "id": "b1u4-l04-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "I need a tool to turn this screw. What do you give me?",

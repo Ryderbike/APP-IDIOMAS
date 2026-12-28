@@ -3,7 +3,6 @@
   "unit_id": "b2u4",
   "position": 8,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Cazar el error: un consejo financiero exagerado",
   "theme_es": "Inversiones",
   "grammar_es": "detectar exageraciones y errores: guaranteed, never, always; corregir con hedging",
@@ -43,7 +42,7 @@
       "type": "story",
       "lines": [
         "My cousin sent me a video. A man in a rented car says: \"Guaranteed thirty percent a month!\"",
-        "Chispa almost fainted. Again.",
+        "Nora almost fainted. Again.",
         "Rule one: there's no such thing as a guaranteed return.",
         "Rule two: if it sounds too good to be true, it probably is.",
         "The man in the video also had grammar mistakes. Help me find them. Then block my cousin."
@@ -112,7 +111,6 @@
     {
       "id": "b2u4-l08-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "The video says: \"This investment never loses money.\" Your reaction?",

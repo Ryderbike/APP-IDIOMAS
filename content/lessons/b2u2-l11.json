@@ -3,7 +3,6 @@
   "unit_id": "b2u2",
   "position": 7,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Una raíz, cuatro palabras",
   "theme_es": "Trabajo",
   "grammar_es": "formación de palabras: -tion, -ment, -ity, -able, un-, ir-, -ly",
@@ -126,7 +125,6 @@
     {
       "id": "b2u2-l11-ex06",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "What was your main achievement?",

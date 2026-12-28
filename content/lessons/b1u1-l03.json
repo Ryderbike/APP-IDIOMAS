@@ -3,7 +3,6 @@
   "unit_id": "b1u1",
   "position": 3,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Verbos que no van en -ing",
   "theme_es": "Autoconocimiento",
   "grammar_es": "verbos de estado: know, want, believe, need, like",
@@ -42,11 +41,11 @@
       "id": "b1u1-l03-ex01",
       "type": "story",
       "lines": [
-        "Experiment number two. Listen carefully.",
+        "Lesson two. Listen carefully.",
         "I am drinking coffee. Fine. I am wanting coffee. Weird!",
         "Some verbs describe states, not actions: know, want, need, believe, like.",
         "You can't watch a person \"knowing\" something. It just is.",
-        "So we say \"I know\", \"I want\", \"I need\". No -ing. Science."
+        "So we say \"I know\", \"I want\", \"I need\". No -ing. Easy."
       ],
       "glossary": {
         "states": "estados",
@@ -60,12 +59,12 @@
       "id": "b1u1-l03-ex02",
       "type": "listen",
       "say": "I am wanting coffee. Weird!",
-      "question_es": "¿Por qué Chispa dice que la frase es rara?",
+      "question_es": "¿Por qué {name} dice que la frase es rara?",
       "answers": [
         "Because \"want\" is a state, so we don't use -ing"
       ],
       "distractors": [
-        "Because she doesn't like coffee",
+        "Because {he} doesn't like coffee",
         "Because \"am\" is the wrong verb"
       ],
       "why_es": "Want, know, need, believe, like… son verbos de estado y casi nunca van con -ing.",
@@ -113,12 +112,12 @@
       "type": "conversation",
       "turns": [
         {
-          "say": "Quick test. Do you understand this experiment?",
+          "say": "Quick test. Do you understand this rule?",
           "options": [
             {
               "text": "Yes, I understand it now.",
               "ok": true,
-              "reply": "Excellent. Your brain is a fine laboratory."
+              "reply": "Excellent. Your brain has good brakes."
             },
             {
               "text": "Yes, I'm understanding it now.",

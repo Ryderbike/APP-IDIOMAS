@@ -3,6 +3,7 @@ import data from '../public/content/course.json';
 import { buildControl, buildGold, buildJump, buildReview, buildSession, chunksOf, findExercise, lessonWords, pathNodes, reviewQueue, seeded, sections, sessionsDone, type PathCourse } from '../src/shared/path';
 import { lessons, type LessonRow, type SrsCard } from '../src/shared/stats';
 import { norm } from '../src/shared/text';
+import { cleanAnswer } from '../src/shared/validate';
 import type { Course, Exercise, StudySession } from '../src/shared/types';
 
 const raw = data as unknown as Course;
@@ -121,5 +122,27 @@ describe('controles', () => {
     const l = course.lessonById.get('b1u1-l01')!;
     for (const n of [2, 3]) for (const e of buildSession(l, n, { course })) expect(findExercise(course, l.id, e.id)?.id).toBe(e.id);
     expect(findExercise(course, 'b1u2-l03', 'ctl-b1-1-ex01')?.type).toBe('read');
+  });
+});
+
+describe('un solo personaje', () => {
+  it('no queda ninguna mención al elenco anterior ni marcadores sin resolver', () => {
+    const text = JSON.stringify(raw);
+    expect(raw.characters.map((c) => c.id)).toEqual(['guia']);
+    expect(text.match(/.{0,30}\b(Chispa|Kiko|Tuerca|Lía|Pastor)\b.{0,30}/g) ?? []).toEqual([]);
+    expect(text.match(/\{\w+\}/g) ?? []).toEqual([]);
+  });
+  it('las respuestas guardadas con el elenco anterior siguen siendo válidas', () => {
+    const id = '01HZZZZZZZZZZZZZZZZZZZZZZZ';
+    for (const character_id of ['chispa', 'lia', 'pastor', 'kiko', 'tuerca', 'guia']) {
+      expect(cleanAnswer({
+        answer_id: id, item_id: 'it-b1u1-l01-k1', exercise_id: 'b1u1-l01-ex02', lesson_id: 'b1u1-l01', unit_id: 'b1u1', session_id: id, character_id, clip_id: '',
+        version: '1.0.0', date_key: 20261210, answered_at: '2026-12-10T10:00:00Z', answer_text: '', is_correct: 1, grade: 2, hints_used: 0, audio_replays: 0, ms_share: 1, xp_share: 1, device_id: id,
+      }, 'u')).not.toBeNull();
+    }
+  });
+  it('los ids de lecciones, frases y ejercicios publicados no cambian', () => {
+    const ids = raw.lessons.filter((l) => !l.id.endsWith('-l11')).flatMap((l) => [l.id, ...l.items.filter((i) => i.kind !== 'word').map((i) => i.id), ...l.exercises.map((e) => e.id)]).sort();
+    expect([ids.length, seeded(ids.join())()]).toEqual([2082, 0.4130076044239104]);
   });
 });

@@ -3,7 +3,6 @@
   "unit_id": "b2u7",
   "position": 3,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Participle clauses: Having finished…",
   "theme_es": "Tecnología",
   "grammar_es": "participle clauses: -ing (al mismo tiempo / causa), having + participio (antes), participio pasado (pasiva)",
@@ -42,14 +41,13 @@
       "id": "b2u7-l03-ex01",
       "type": "story",
       "lines": [
-        "Compression experiment. Fewer words, same meaning.",
+        "Shorter sentences. Fewer words, same meaning.",
         "Long: after we had finished the tests, we deployed the update. Short: having finished the tests, we deployed the update.",
         "Long: because she didn't know the answer, she asked. Short: not knowing the answer, she asked.",
         "Passive: the system, which was built in 2020, is old. Short: built in 2020, the system is now outdated.",
         "Warning: the subject must be the same in both parts. Otherwise, chaos."
       ],
       "glossary": {
-        "compression": "compresión",
         "deployed": "desplegamos",
         "outdated": "obsoleto",
         "otherwise": "si no",
@@ -61,7 +59,7 @@
       "id": "b2u7-l03-ex02",
       "type": "listen",
       "say": "Warning: the subject must be the same in both parts.",
-      "question_es": "¿Qué regla advierte Tuerca?",
+      "question_es": "¿Qué regla advierte {name}?",
       "answers": [
         "Both parts must have the same subject"
       ],
@@ -110,7 +108,6 @@
     {
       "id": "b2u7-l03-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Compress: \"After she had read the report, she called the client.\"",

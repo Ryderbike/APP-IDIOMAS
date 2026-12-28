@@ -3,7 +3,6 @@
   "unit_id": "b1u4",
   "position": 3,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Recién llegada",
   "theme_es": "Vivir fuera",
   "grammar_es": "present perfect con just, yet, already; pedir ayuda",
@@ -42,7 +41,7 @@
       "id": "u01-l02-ex01",
       "type": "story",
       "lines": [
-        "I've just moved to Dublin, and the wind keeps trying to take me home.",
+        "I've just moved to Dublin, and the wind keeps pushing my tricycle.",
         "Yesterday I got lost on my way to the bank.",
         "A stranger walked me all the way there.",
         "I haven't figured out the buses yet, but I'm getting there."
@@ -117,7 +116,7 @@
             {
               "text": "Yes, I moved in last week.",
               "ok": true,
-              "reply": "Welcome! I'm Lía, flat four. I blow around a lot."
+              "reply": "Welcome! I'm {name}, flat four. The one with the tricycle."
             },
             {
               "text": "Yes, I have moved in last week.",

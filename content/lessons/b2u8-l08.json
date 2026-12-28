@@ -3,7 +3,6 @@
   "unit_id": "b2u8",
   "position": 8,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Escribir: carta de motivación",
   "theme_es": "Carrera y vivir fuera",
   "grammar_es": "carta formal: I am writing to apply for, I believe I would be a strong fit, I am particularly drawn to; registro formal",
@@ -112,7 +111,6 @@
     {
       "id": "b2u8-l08-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Read me your first sentence.",

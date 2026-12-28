@@ -3,7 +3,6 @@
   "unit_id": "b1u3",
   "position": 9,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Constelación 3",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades 1 a 3",
@@ -131,7 +130,6 @@
     {
       "id": "b1u3-l09-ex07",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "The shirt is forty dollars. What do you think?",

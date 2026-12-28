@@ -3,7 +3,6 @@
   "unit_id": "b2u1",
   "position": 7,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Cansado no es agotado",
   "theme_es": "Historias",
   "grammar_es": "adjetivos graduables y extremos: very tired / absolutely exhausted; quite, really, completely",
@@ -42,9 +41,9 @@
       "id": "b2u1-l11-ex01",
       "type": "story",
       "lines": [
-        "My first experiment was not very bad. It was absolutely terrible.",
+        "My first invention was not very bad. It was absolutely terrible.",
         "I was very tired at noon. By midnight, I was absolutely exhausted.",
-        "The lab was really cold, and then it was freezing. My coffee became a sculpture.",
+        "The workshop was really cold, and then it was freezing. My coffee became a sculpture.",
         "You can be very hungry, but you can't be very starving. Starving is already the maximum.",
         "So give extreme words an extreme friend: absolutely, completely, totally."
       ],
@@ -59,7 +58,7 @@
     {
       "id": "b2u1-l11-ex02",
       "type": "listen",
-      "say": "The lab was really cold, and then it was freezing.",
+      "say": "The workshop was really cold, and then it was freezing.",
       "question_es": "¿Qué pasó con la temperatura?",
       "answers": [
         "It got even colder"
@@ -126,7 +125,6 @@
     {
       "id": "b2u1-l11-ex06",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "So, how was your first week in the new job?",
