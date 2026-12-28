@@ -1,0 +1,189 @@
+{
+  "id": "u01-l02",
+  "unit_id": "u01",
+  "position": 2,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Recién llegada",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "present perfect con just, yet, already; pedir ayuda",
+  "can_do_es": "Pedir ayuda y contar tus primeros días en otro país.",
+  "experiment_type": "misión real",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u01-l02",
+      "kind": "grammar",
+      "text_en": "present perfect con just, yet, already; pedir ayuda",
+      "meaning_es": "Pedir ayuda y contar tus primeros días en otro país."
+    },
+    {
+      "id": "it-u01-l02-k1",
+      "kind": "chunk",
+      "text_en": "I've just moved here.",
+      "meaning_es": "Me acabo de mudar aquí."
+    },
+    {
+      "id": "it-u01-l02-k2",
+      "kind": "chunk",
+      "text_en": "I haven't figured it out yet.",
+      "meaning_es": "Todavía no lo he entendido."
+    },
+    {
+      "id": "it-u01-l02-k3",
+      "kind": "chunk",
+      "text_en": "Could you speak a little more slowly?",
+      "meaning_es": "¿Podrías hablar un poco más despacio?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u01-l02-ex01",
+      "type": "story",
+      "lines": [
+        "I've just moved to Dublin, and the wind keeps trying to take me home.",
+        "Yesterday I got lost on my way to the bank.",
+        "A stranger walked me all the way there.",
+        "I haven't figured out the buses yet, but I'm getting there."
+      ],
+      "glossary": {
+        "i've just moved": "me acabo de mudar",
+        "got lost": "me perdí",
+        "walked me": "me acompañó",
+        "figured out": "entendido",
+        "getting there": "voy avanzando"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u01-l02-ex02",
+      "type": "listen",
+      "say": "Excuse me, could you tell me how to get to the station?",
+      "question_es": "Elige la mejor respuesta",
+      "answers": [
+        "Sure. Go straight and turn left at the pharmacy."
+      ],
+      "distractors": [
+        "Yes, I could.",
+        "I go to the station every day."
+      ],
+      "why_es": "\"Could you tell me...?\" es una petición. Responder solo \"Yes, I could\" suena a broma.",
+      "item_ids": [
+        "gr-u01-l02"
+      ]
+    },
+    {
+      "id": "u01-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Acabo de abrir una cuenta en el banco.",
+      "answers": [
+        "I have just opened a bank account",
+        "I've just opened a bank account"
+      ],
+      "distractors": [
+        "open",
+        "yet",
+        "did"
+      ],
+      "item_ids": [
+        "gr-u01-l02",
+        "it-u01-l02-k1"
+      ]
+    },
+    {
+      "id": "u01-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "I haven't found a flat ___.",
+      "answers": [
+        "yet"
+      ],
+      "distractors": [
+        "already",
+        "just"
+      ],
+      "why_es": "\"Yet\" va al final en negativas y preguntas: todavía.",
+      "item_ids": [
+        "gr-u01-l02"
+      ]
+    },
+    {
+      "id": "u01-l02-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Hey, you're new in the building, right?",
+          "options": [
+            {
+              "text": "Yes, I moved in last week.",
+              "ok": true,
+              "reply": "Welcome! I'm Lía, flat four. I blow around a lot."
+            },
+            {
+              "text": "Yes, I have moved in last week.",
+              "ok": false,
+              "reply": "With 'last week' use the simple past: I moved in."
+            }
+          ]
+        },
+        {
+          "say": "Have you found a good supermarket yet?",
+          "options": [
+            {
+              "text": "Not yet. Is there one nearby?",
+              "ok": true,
+              "reply": "There's one around the corner. Cheap and windy, like me."
+            },
+            {
+              "text": "No, I don't found it.",
+              "ok": false,
+              "reply": "Almost! Try: I haven't found one yet."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u01-l02",
+        "it-u01-l02-k2"
+      ]
+    },
+    {
+      "id": "u01-l02-ex06",
+      "type": "dictation",
+      "text": "Could you speak a little more slowly, please?",
+      "item_ids": [
+        "it-u01-l02-k3"
+      ]
+    },
+    {
+      "id": "u01-l02-ex07",
+      "type": "spot_error",
+      "sentence": "I have moved here two years ago.",
+      "wrong": [
+        1
+      ],
+      "fixed": "I moved here two years ago.",
+      "why_es": "Con un momento terminado (\"two years ago\") se usa pasado simple, no \"have\".",
+      "item_ids": [
+        "gr-u01-l02"
+      ]
+    },
+    {
+      "id": "u01-l02-ex08",
+      "type": "write",
+      "task_es": "Escríbele a un vecino nuevo: cuéntale algo que acabas de hacer y algo que todavía no has hecho. Usa \"just\" y \"yet\".",
+      "must": [
+        "just",
+        "yet"
+      ],
+      "answers": [
+        "I've just moved in, and I haven't unpacked my boxes yet.",
+        "I've just found a café nearby, but I haven't tried the bakery yet."
+      ],
+      "item_ids": [
+        "gr-u01-l02",
+        "it-u01-l02-k3"
+      ]
+    }
+  ]
+}

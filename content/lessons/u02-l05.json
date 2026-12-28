@@ -1,0 +1,185 @@
+{
+  "id": "u02-l05",
+  "unit_id": "u02",
+  "position": 5,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Negociar sin pelear",
+  "theme_es": "Trabajo y negocios",
+  "grammar_es": "suavizar: a bit, would you be open to, I see your point",
+  "can_do_es": "Estar en desacuerdo con educación y proponer un punto medio.",
+  "experiment_type": "misión real",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u02-l05",
+      "kind": "grammar",
+      "text_en": "suavizar: a bit, would you be open to, I see your point",
+      "meaning_es": "Estar en desacuerdo con educación y proponer un punto medio."
+    },
+    {
+      "id": "it-u02-l05-k1",
+      "kind": "chunk",
+      "text_en": "I see where you are coming from.",
+      "meaning_es": "Entiendo tu punto de vista."
+    },
+    {
+      "id": "it-u02-l05-k2",
+      "kind": "chunk",
+      "text_en": "Would you be open to that?",
+      "meaning_es": "¿Estarías dispuesto?"
+    },
+    {
+      "id": "it-u02-l05-k3",
+      "kind": "chunk",
+      "text_en": "That's a bit steep for us.",
+      "meaning_es": "Eso es un poco caro para nosotros."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u02-l05-ex01",
+      "type": "story",
+      "lines": [
+        "My supplier wants to raise prices by twenty percent.",
+        "I could shout. Instead I said: I see where you're coming from.",
+        "Would you be open to a smaller increase if I order more?",
+        "We met halfway. Tortillas and dignity intact."
+      ],
+      "glossary": {
+        "supplier": "proveedor",
+        "raise": "subir",
+        "where you're coming from": "tu punto de vista",
+        "met halfway": "quedamos a mitad de camino"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u02-l05-ex02",
+      "type": "listen",
+      "say": "Twenty percent. Final offer.",
+      "question_es": "Elige la mejor respuesta",
+      "answers": [
+        "I hear you, but that's a bit steep for us. Could we discuss it?"
+      ],
+      "distractors": [
+        "No. Too expensive. Bye.",
+        "Twenty percent is final offer."
+      ],
+      "why_es": "\"A bit steep\" y \"could we\" suavizan y dejan la puerta abierta.",
+      "item_ids": [
+        "gr-u02-l05"
+      ]
+    },
+    {
+      "id": "u02-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Entiendo tu punto, pero no estoy del todo de acuerdo.",
+      "answers": [
+        "I see your point but I do not entirely agree",
+        "I see your point but I don't entirely agree"
+      ],
+      "distractors": [
+        "am",
+        "agreed",
+        "yours"
+      ],
+      "item_ids": [
+        "gr-u02-l05",
+        "it-u02-l05-k1"
+      ]
+    },
+    {
+      "id": "u02-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "That might be ___ tricky, to be honest.",
+      "answers": [
+        "a bit"
+      ],
+      "distractors": [
+        "very much",
+        "so much"
+      ],
+      "why_es": "\"A bit\" suaviza un problema sin negarlo.",
+      "item_ids": [
+        "gr-u02-l05"
+      ]
+    },
+    {
+      "id": "u02-l05-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "I think we should open a second truck next month.",
+          "options": [
+            {
+              "text": "That's an interesting idea. Have we looked at the costs, though?",
+              "ok": true,
+              "reply": "Ay, you sound like my accountant. But fair."
+            },
+            {
+              "text": "Bad idea. No.",
+              "ok": false,
+              "reply": "Ouch, too direct for a meeting. Try softening it."
+            }
+          ]
+        },
+        {
+          "say": "So what do you suggest?",
+          "options": [
+            {
+              "text": "What if we tested it on weekends first?",
+              "ok": true,
+              "reply": "A pilot! You're hired. Unpaid, but hired."
+            },
+            {
+              "text": "You must test on weekends.",
+              "ok": false,
+              "reply": "Hmm, 'must' sounds bossy. Try: what if we...?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u02-l05",
+        "it-u02-l05-k2"
+      ]
+    },
+    {
+      "id": "u02-l05-ex06",
+      "type": "dictation",
+      "text": "Would you be willing to meet us halfway?",
+      "item_ids": [
+        "it-u02-l05-k2"
+      ]
+    },
+    {
+      "id": "u02-l05-ex07",
+      "type": "spot_error",
+      "sentence": "I am agree with most of your points.",
+      "wrong": [
+        1
+      ],
+      "fixed": "I agree with most of your points.",
+      "why_es": "\"Agree\" ya es verbo: I agree, no \"I am agree\".",
+      "item_ids": [
+        "gr-u02-l05"
+      ]
+    },
+    {
+      "id": "u02-l05-ex08",
+      "type": "write",
+      "task_es": "No estás de acuerdo con una propuesta en una reunión. Dilo con suavidad y propone algo.",
+      "must": [],
+      "answers": [
+        "I see your point, but that's a bit risky. What if we tried it for a month first?",
+        "That's an interesting idea. Would you be open to testing it with a small team?"
+      ],
+      "item_ids": [
+        "gr-u02-l05",
+        "it-u02-l05-k3"
+      ]
+    }
+  ]
+}

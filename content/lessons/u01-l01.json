@@ -1,0 +1,186 @@
+{
+  "id": "u01-l01",
+  "unit_id": "u01",
+  "position": 1,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Hábitos que sí funcionan",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "used to, tend to, presente simple y continuo",
+  "can_do_es": "Contar qué hacías antes y qué haces ahora.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u01-l01",
+      "kind": "grammar",
+      "text_en": "used to, tend to, presente simple y continuo",
+      "meaning_es": "Contar qué hacías antes y qué haces ahora."
+    },
+    {
+      "id": "it-u01-l01-k1",
+      "kind": "chunk",
+      "text_en": "I used to check my phone first thing.",
+      "meaning_es": "Antes revisaba el teléfono nada más despertar."
+    },
+    {
+      "id": "it-u01-l01-k2",
+      "kind": "chunk",
+      "text_en": "I tend to work better in the morning.",
+      "meaning_es": "Suelo trabajar mejor por la mañana."
+    },
+    {
+      "id": "it-u01-l01-k3",
+      "kind": "chunk",
+      "text_en": "I'm reading a book this week.",
+      "meaning_es": "Esta semana estoy leyendo un libro."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u01-l01-ex01",
+      "type": "story",
+      "lines": [
+        "I used to check my phone the second I woke up.",
+        "Now I leave it in the kitchen at night.",
+        "I tend to sleep better, and I'm reading a book this week.",
+        "Small experiment, big result. Science!"
+      ],
+      "glossary": {
+        "used to": "solía",
+        "tend to": "suelo, tiendo a",
+        "the second": "en cuanto",
+        "leave": "dejo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u01-l01-ex02",
+      "type": "listen",
+      "say": "So, what did I use to do every morning?",
+      "question_es": "¿Qué hacía Chispa cada mañana?",
+      "answers": [
+        "Check the phone right away"
+      ],
+      "distractors": [
+        "Read a book in the kitchen",
+        "Sleep until noon"
+      ],
+      "why_es": "\"I used to check my phone\" = antes revisaba el teléfono. Ya no lo hace.",
+      "item_ids": [
+        "gr-u01-l01"
+      ]
+    },
+    {
+      "id": "u01-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Solía correr antes del trabajo.",
+      "answers": [
+        "I used to run before work"
+      ],
+      "distractors": [
+        "use",
+        "running",
+        "after"
+      ],
+      "item_ids": [
+        "gr-u01-l01",
+        "it-u01-l01-k1"
+      ]
+    },
+    {
+      "id": "u01-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "These days I ___ to go to bed earlier.",
+      "answers": [
+        "tend"
+      ],
+      "distractors": [
+        "used",
+        "am tending"
+      ],
+      "why_es": "\"Tend to\" es lo que haces normalmente ahora. \"Used to\" es solo pasado.",
+      "item_ids": [
+        "gr-u01-l01"
+      ]
+    },
+    {
+      "id": "u01-l01-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Quick experiment: what's one habit you used to have?",
+          "options": [
+            {
+              "text": "I used to drink coffee at night.",
+              "ok": true,
+              "reply": "Ha! No wonder you couldn't sleep."
+            },
+            {
+              "text": "I use to drink coffee at night.",
+              "ok": false,
+              "reply": "Close! In the past it's 'used to', with a d."
+            }
+          ]
+        },
+        {
+          "say": "And what are you doing differently this week?",
+          "options": [
+            {
+              "text": "I'm going to bed before eleven.",
+              "ok": true,
+              "reply": "Love it. Report back in seven days."
+            },
+            {
+              "text": "I go to bed before eleven this week.",
+              "ok": false,
+              "reply": "Almost. For 'this week' we say: I'm going to bed..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u01-l01",
+        "it-u01-l01-k2"
+      ]
+    },
+    {
+      "id": "u01-l01-ex06",
+      "type": "dictation",
+      "text": "I tend to work better in the morning.",
+      "item_ids": [
+        "it-u01-l01-k2"
+      ]
+    },
+    {
+      "id": "u01-l01-ex07",
+      "type": "spot_error",
+      "sentence": "I used to lived in a small town.",
+      "wrong": [
+        3
+      ],
+      "fixed": "I used to live in a small town.",
+      "why_es": "Después de \"used to\" va el verbo base: live, no lived.",
+      "item_ids": [
+        "gr-u01-l01"
+      ]
+    },
+    {
+      "id": "u01-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta un hábito que tenías antes y uno que tienes ahora. Usa \"used to\" y \"tend to\".",
+      "must": [
+        "used to"
+      ],
+      "answers": [
+        "I used to stay up late, but now I tend to sleep before midnight.",
+        "I used to skip breakfast. These days I tend to eat something light."
+      ],
+      "item_ids": [
+        "gr-u01-l01",
+        "it-u01-l01-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "u02-l06",
+  "unit_id": "u02",
+  "position": 6,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Entrevista técnica",
+  "theme_es": "Tecnología y carrera",
+  "grammar_es": "estilo indirecto, preguntas indirectas, trade-offs",
+  "can_do_es": "Contar lo que te dijeron y defender una decisión técnica.",
+  "experiment_type": "misión real",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u02-l06",
+      "kind": "grammar",
+      "text_en": "estilo indirecto, preguntas indirectas, trade-offs",
+      "meaning_es": "Contar lo que te dijeron y defender una decisión técnica."
+    },
+    {
+      "id": "it-u02-l06-k1",
+      "kind": "chunk",
+      "text_en": "She asked why I had chosen it.",
+      "meaning_es": "Me preguntó por qué lo había elegido."
+    },
+    {
+      "id": "it-u02-l06-k2",
+      "kind": "chunk",
+      "text_en": "He told me the tests were failing.",
+      "meaning_es": "Me dijo que las pruebas fallaban."
+    },
+    {
+      "id": "it-u02-l06-k3",
+      "kind": "chunk",
+      "text_en": "We chose speed over flexibility.",
+      "meaning_es": "Elegimos velocidad sobre flexibilidad."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u02-l06-ex01",
+      "type": "story",
+      "lines": [
+        "The interviewer asked me why I had chosen that database.",
+        "I told her that it was fast, but harder to scale.",
+        "She said she appreciated the honesty.",
+        "Then she asked if I had any questions. I asked about the coffee machine."
+      ],
+      "glossary": {
+        "had chosen": "había elegido",
+        "scale": "escalar",
+        "appreciated": "valoró"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u02-l06-ex02",
+      "type": "listen",
+      "say": "Tell me about a trade-off you made recently.",
+      "question_es": "Elige la mejor respuesta",
+      "answers": [
+        "We chose speed over flexibility, because the deadline was tight."
+      ],
+      "distractors": [
+        "I made a trade with my friend.",
+        "Trade-offs are when you are trading."
+      ],
+      "why_es": "Un trade-off es renunciar a algo para ganar otra cosa.",
+      "item_ids": [
+        "gr-u02-l06"
+      ]
+    },
+    {
+      "id": "u02-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Me dijo que el proyecto se había retrasado.",
+      "answers": [
+        "She told me that the project had been delayed"
+      ],
+      "distractors": [
+        "said",
+        "has",
+        "delay"
+      ],
+      "item_ids": [
+        "gr-u02-l06",
+        "it-u02-l06-k1"
+      ]
+    },
+    {
+      "id": "u02-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "He asked me where I ___.",
+      "answers": [
+        "worked"
+      ],
+      "distractors": [
+        "do I work",
+        "did I work"
+      ],
+      "why_es": "En preguntas indirectas no se invierte el orden: where I worked.",
+      "item_ids": [
+        "gr-u02-l06"
+      ]
+    },
+    {
+      "id": "u02-l06-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Why do you want to leave your current job?",
+          "options": [
+            {
+              "text": "I've learned a lot there, but I'm looking for bigger technical challenges.",
+              "ok": true,
+              "reply": "Diplomatic and true. Excellent output."
+            },
+            {
+              "text": "Because my boss is terrible and boring.",
+              "ok": false,
+              "reply": "Honest, but risky. Frame it around growth."
+            }
+          ]
+        },
+        {
+          "say": "Do you have any questions for us?",
+          "options": [
+            {
+              "text": "Yes. How do you measure success in the first six months?",
+              "ok": true,
+              "reply": "Strong question. Interviewer impressed: 87 percent."
+            },
+            {
+              "text": "No. When is payday?",
+              "ok": false,
+              "reply": "Hmm. Ask something about the role first."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u02-l06",
+        "it-u02-l06-k2"
+      ]
+    },
+    {
+      "id": "u02-l06-ex06",
+      "type": "dictation",
+      "text": "She asked whether we could ship it by Friday.",
+      "item_ids": [
+        "it-u02-l06-k1"
+      ]
+    },
+    {
+      "id": "u02-l06-ex07",
+      "type": "spot_error",
+      "sentence": "He said me that the tests were failing.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "He told me that the tests were failing.",
+      "why_es": "\"Say\" no lleva persona detrás: he told me, o he said that.",
+      "item_ids": [
+        "gr-u02-l06"
+      ]
+    },
+    {
+      "id": "u02-l06-ex08",
+      "type": "write",
+      "task_es": "Cuenta qué te preguntaron en una entrevista y qué respondiste. Usa estilo indirecto.",
+      "must": [],
+      "answers": [
+        "They asked me why I wanted the job, and I told them I wanted bigger challenges.",
+        "The interviewer asked whether I had led a team, and I said I had led two projects."
+      ],
+      "item_ids": [
+        "gr-u02-l06",
+        "it-u02-l06-k3"
+      ]
+    }
+  ]
+}

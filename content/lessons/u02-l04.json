@@ -1,0 +1,185 @@
+{
+  "id": "u02-l04",
+  "unit_id": "u02",
+  "position": 4,
+  "cefr": "B2",
+  "character": "kiko",
+  "title_es": "Phrasal verbs sin estrés",
+  "theme_es": "Vida diaria",
+  "grammar_es": "bail on, catch up on, figure out, put off, work out",
+  "can_do_es": "Sonar natural con los phrasal verbs más usados.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u02-l04",
+      "kind": "grammar",
+      "text_en": "bail on, catch up on, figure out, put off, work out",
+      "meaning_es": "Sonar natural con los phrasal verbs más usados."
+    },
+    {
+      "id": "it-u02-l04-k1",
+      "kind": "chunk",
+      "text_en": "I have to bail.",
+      "meaning_es": "Tengo que cancelar."
+    },
+    {
+      "id": "it-u02-l04-k2",
+      "kind": "chunk",
+      "text_en": "Let's put it off.",
+      "meaning_es": "Dejémoslo para después."
+    },
+    {
+      "id": "it-u02-l04-k3",
+      "kind": "chunk",
+      "text_en": "Things usually work out.",
+      "meaning_es": "Las cosas suelen salir bien."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u02-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Last night I bailed on a party. Too tired.",
+        "Today I'm just chilling out and catching up on sleep.",
+        "Later I'll figure out what to cook. Probably nothing.",
+        "Don't stress. Things usually work out."
+      ],
+      "glossary": {
+        "bailed on": "cancelé a última hora",
+        "chilling out": "relajándome",
+        "catching up on": "poniéndome al día con",
+        "figure out": "resolver",
+        "work out": "salir bien"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u02-l04-ex02",
+      "type": "listen",
+      "say": "Dude, are we still on for tonight?",
+      "question_es": "Elige la mejor respuesta",
+      "answers": [
+        "Sorry, I have to bail. Can we push it to Friday?"
+      ],
+      "distractors": [
+        "Yes, we are still on the table.",
+        "I am bailing you."
+      ],
+      "why_es": "\"Are we still on?\" = ¿sigue en pie? \"Push it\" = moverlo.",
+      "item_ids": [
+        "gr-u02-l04"
+      ]
+    },
+    {
+      "id": "u02-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Necesito ponerme al día con mis correos.",
+      "answers": [
+        "I need to catch up on my emails"
+      ],
+      "distractors": [
+        "take",
+        "in",
+        "for"
+      ],
+      "item_ids": [
+        "gr-u02-l04",
+        "it-u02-l04-k1"
+      ]
+    },
+    {
+      "id": "u02-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "I can't ___ out how this app works.",
+      "answers": [
+        "figure"
+      ],
+      "distractors": [
+        "find",
+        "work"
+      ],
+      "why_es": "\"Figure out\" = entender o resolver algo.",
+      "item_ids": [
+        "gr-u02-l04"
+      ]
+    },
+    {
+      "id": "u02-l04-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "You look stressed, man. What's up?",
+          "options": [
+            {
+              "text": "Work is piling up, and I can't keep up.",
+              "ok": true,
+              "reply": "Oof. Breathe, coconut-style. One thing at a time."
+            },
+            {
+              "text": "Work is piling and I can't keep.",
+              "ok": false,
+              "reply": "So close. Phrasal verbs need their buddy: piling up, keep up."
+            }
+          ]
+        },
+        {
+          "say": "Wanna come over and chill?",
+          "options": [
+            {
+              "text": "I'm down. I'll swing by after six.",
+              "ok": true,
+              "reply": "Nice. Bring snacks."
+            },
+            {
+              "text": "I'll come over to chill out you.",
+              "ok": false,
+              "reply": "Haha, sounds weird. Just: I'll come over and chill."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u02-l04",
+        "it-u02-l04-k2"
+      ]
+    },
+    {
+      "id": "u02-l04-ex06",
+      "type": "dictation",
+      "text": "Let's put it off until next week.",
+      "item_ids": [
+        "it-u02-l04-k2"
+      ]
+    },
+    {
+      "id": "u02-l04-ex07",
+      "type": "spot_error",
+      "sentence": "I need to figure it out this problem.",
+      "wrong": [
+        4
+      ],
+      "fixed": "I need to figure out this problem.",
+      "why_es": "O \"figure it out\" o \"figure out this problem\". Las dos juntas, no.",
+      "item_ids": [
+        "gr-u02-l04"
+      ]
+    },
+    {
+      "id": "u02-l04-ex08",
+      "type": "write",
+      "task_es": "Cuenta tu fin de semana usando dos phrasal verbs (por ejemplo catch up on, put off, chill out, figure out).",
+      "must": [],
+      "answers": [
+        "I caught up on sleep and put off my chores until Sunday.",
+        "I chilled out on Saturday and figured out how to fix my bike."
+      ],
+      "item_ids": [
+        "gr-u02-l04",
+        "it-u02-l04-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "u02-l02",
+  "unit_id": "u02",
+  "position": 2,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Choque cultural",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "although, whereas, despite, get used to + -ing",
+  "can_do_es": "Comparar culturas y matizar con conectores.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u02-l02",
+      "kind": "grammar",
+      "text_en": "although, whereas, despite, get used to + -ing",
+      "meaning_es": "Comparar culturas y matizar con conectores."
+    },
+    {
+      "id": "it-u02-l02-k1",
+      "kind": "chunk",
+      "text_en": "I'm getting used to the rain.",
+      "meaning_es": "Me estoy acostumbrando a la lluvia."
+    },
+    {
+      "id": "it-u02-l02-k2",
+      "kind": "chunk",
+      "text_en": "Whereas my city is loud, this town is quiet.",
+      "meaning_es": "Mientras que mi ciudad es ruidosa, este pueblo es tranquilo."
+    },
+    {
+      "id": "it-u02-l02-k3",
+      "kind": "chunk",
+      "text_en": "Despite the food, I miss home.",
+      "meaning_es": "A pesar de la comida, extraño mi casa."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u02-l02-ex01",
+      "type": "story",
+      "lines": [
+        "In Spain, dinner starts at ten. In Ireland, people eat at six.",
+        "At first I found it strange, whereas now I barely notice.",
+        "I'm getting used to the rain, although I still miss the sun.",
+        "Even though I'm a leaf, I've learned to love autumn."
+      ],
+      "glossary": {
+        "whereas": "mientras que",
+        "barely": "apenas",
+        "getting used to": "acostumbrándome",
+        "even though": "aunque"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u02-l02-ex02",
+      "type": "listen",
+      "say": "Are you used to the time difference yet?",
+      "question_es": "Elige la mejor respuesta",
+      "answers": [
+        "Getting there. I still wake up at weird hours."
+      ],
+      "distractors": [
+        "Yes, I used to it.",
+        "I use to the time difference."
+      ],
+      "why_es": "\"Be/get used to\" = estar acostumbrado. \"Used to + verbo\" es otra cosa.",
+      "item_ids": [
+        "gr-u02-l02"
+      ]
+    },
+    {
+      "id": "u02-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Aunque hace frío, me encanta vivir aquí.",
+      "answers": [
+        "Although it is cold I love living here",
+        "Although it's cold I love living here"
+      ],
+      "distractors": [
+        "despite",
+        "live",
+        "but"
+      ],
+      "item_ids": [
+        "gr-u02-l02",
+        "it-u02-l02-k1"
+      ]
+    },
+    {
+      "id": "u02-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "It took me months to get used to ___ on the left.",
+      "answers": [
+        "driving"
+      ],
+      "distractors": [
+        "drive",
+        "drove"
+      ],
+      "why_es": "Después de \"get used to\" el verbo va con -ing.",
+      "item_ids": [
+        "gr-u02-l02"
+      ]
+    },
+    {
+      "id": "u02-l02-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "What surprised you most when you moved abroad?",
+          "options": [
+            {
+              "text": "People were more direct, which felt rude at first.",
+              "ok": true,
+              "reply": "Same! Now I find it kind of refreshing."
+            },
+            {
+              "text": "The people is more direct.",
+              "ok": false,
+              "reply": "Small fix: people are. 'People' is plural."
+            }
+          ]
+        },
+        {
+          "say": "Do you miss anything from home?",
+          "options": [
+            {
+              "text": "Despite the great food here, I miss my mom's cooking.",
+              "ok": true,
+              "reply": "Aw. Nothing beats home food."
+            },
+            {
+              "text": "Despite of the food, I miss home.",
+              "ok": false,
+              "reply": "Careful: 'despite' never takes 'of'."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u02-l02",
+        "it-u02-l02-k2"
+      ]
+    },
+    {
+      "id": "u02-l02-ex06",
+      "type": "dictation",
+      "text": "Whereas my city is loud, this town is incredibly quiet.",
+      "item_ids": [
+        "it-u02-l02-k2"
+      ]
+    },
+    {
+      "id": "u02-l02-ex07",
+      "type": "spot_error",
+      "sentence": "Despite of the rain, we went hiking.",
+      "wrong": [
+        1
+      ],
+      "fixed": "Despite the rain, we went hiking.",
+      "why_es": "\"Despite\" va solo. Con \"of\" es \"in spite of\".",
+      "item_ids": [
+        "gr-u02-l02"
+      ]
+    },
+    {
+      "id": "u02-l02-ex08",
+      "type": "write",
+      "task_es": "Compara algo de tu país con otro país que conozcas. Usa \"whereas\" o \"although\".",
+      "must": [],
+      "answers": [
+        "In Chile people have dinner late, whereas in Ireland they eat at six.",
+        "Although the weather here is cold, people are really warm."
+      ],
+      "item_ids": [
+        "gr-u02-l02",
+        "it-u02-l02-k3"
+      ]
+    }
+  ]
+}

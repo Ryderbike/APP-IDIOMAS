@@ -1,0 +1,187 @@
+{
+  "id": "u02-l03",
+  "unit_id": "u02",
+  "position": 3,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Sesgos e inversiones",
+  "theme_es": "Dinero y mente",
+  "grammar_es": "segundo y tercer condicional, I wish, if I were you",
+  "can_do_es": "Hablar de decisiones, arrepentimientos y consejos.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u02-l03",
+      "kind": "grammar",
+      "text_en": "segundo y tercer condicional, I wish, if I were you",
+      "meaning_es": "Hablar de decisiones, arrepentimientos y consejos."
+    },
+    {
+      "id": "it-u02-l03-k1",
+      "kind": "chunk",
+      "text_en": "If I were you, I'd diversify.",
+      "meaning_es": "Yo que tú, diversificaría."
+    },
+    {
+      "id": "it-u02-l03-k2",
+      "kind": "chunk",
+      "text_en": "I wish I had started earlier.",
+      "meaning_es": "Ojalá hubiera empezado antes."
+    },
+    {
+      "id": "it-u02-l03-k3",
+      "kind": "chunk",
+      "text_en": "If I had known, I'd have sold.",
+      "meaning_es": "Si lo hubiera sabido, habría vendido."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u02-l03-ex01",
+      "type": "story",
+      "lines": [
+        "If I had bought that stock in 2015, I'd be rich now.",
+        "That's hindsight bias talking. Nobody knew back then.",
+        "If I were smarter, I'd stop checking prices every hour.",
+        "I wish I didn't love charts this much."
+      ],
+      "glossary": {
+        "hindsight bias": "sesgo retrospectivo",
+        "back then": "en ese entonces",
+        "i wish": "ojalá"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u02-l03-ex02",
+      "type": "listen",
+      "say": "If you could go back ten years, what would you tell yourself?",
+      "question_es": "Elige la mejor respuesta",
+      "answers": [
+        "I'd tell myself to start saving earlier."
+      ],
+      "distractors": [
+        "I told myself to start saving.",
+        "I will tell myself to save."
+      ],
+      "why_es": "Situación imaginaria: would + verbo.",
+      "item_ids": [
+        "gr-u02-l03"
+      ]
+    },
+    {
+      "id": "u02-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Si lo hubiera sabido, habría vendido antes.",
+      "answers": [
+        "If I had known I would have sold earlier",
+        "If I had known I'd have sold earlier"
+      ],
+      "distractors": [
+        "knew",
+        "will",
+        "sell"
+      ],
+      "item_ids": [
+        "gr-u02-l03",
+        "it-u02-l03-k1"
+      ]
+    },
+    {
+      "id": "u02-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "If I ___ you, I would diversify a bit more.",
+      "answers": [
+        "were"
+      ],
+      "distractors": [
+        "am",
+        "had been"
+      ],
+      "why_es": "\"If I were you\" es la frase fija para dar consejos.",
+      "item_ids": [
+        "gr-u02-l03"
+      ]
+    },
+    {
+      "id": "u02-l03-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Your friend lost money on a crypto hype. What do you say?",
+          "options": [
+            {
+              "text": "If I were you, I'd only invest what I can afford to lose.",
+              "ok": true,
+              "reply": "Wise. Writing that on the lab wall."
+            },
+            {
+              "text": "If I was you, I will invest less.",
+              "ok": false,
+              "reply": "Mix-up! Use: If I were you, I'd..."
+            }
+          ]
+        },
+        {
+          "say": "Do you regret any money decision?",
+          "options": [
+            {
+              "text": "I wish I had started investing in my twenties.",
+              "ok": true,
+              "reply": "Classic. Good news: today is still early."
+            },
+            {
+              "text": "I wish I started before.",
+              "ok": false,
+              "reply": "For past regrets: I wish I had started."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u02-l03",
+        "it-u02-l03-k2"
+      ]
+    },
+    {
+      "id": "u02-l03-ex06",
+      "type": "dictation",
+      "text": "If I had listened, I wouldn't have panicked.",
+      "item_ids": [
+        "it-u02-l03-k3"
+      ]
+    },
+    {
+      "id": "u02-l03-ex07",
+      "type": "spot_error",
+      "sentence": "If she would have studied, she would have passed.",
+      "wrong": [
+        2
+      ],
+      "fixed": "If she had studied, she would have passed.",
+      "why_es": "En la parte del \"if\" va had + participio, nunca would.",
+      "item_ids": [
+        "gr-u02-l03"
+      ]
+    },
+    {
+      "id": "u02-l03-ex08",
+      "type": "write",
+      "task_es": "Da un consejo sobre dinero a un amigo y cuenta algo que te hubiera gustado hacer distinto. Usa \"If I were you\" y \"I wish\".",
+      "must": [
+        "if i were you",
+        "i wish"
+      ],
+      "answers": [
+        "If I were you, I'd start with an index fund. I wish I had started earlier.",
+        "If I were you, I'd build a cushion first. I wish I had saved more last year."
+      ],
+      "item_ids": [
+        "gr-u02-l03",
+        "it-u02-l03-k3"
+      ]
+    }
+  ]
+}

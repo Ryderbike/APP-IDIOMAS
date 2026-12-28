@@ -1,0 +1,186 @@
+{
+  "id": "u02-l01",
+  "unit_id": "u02",
+  "position": 1,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Postmortem",
+  "theme_es": "Cuando algo falla",
+  "grammar_es": "past perfect, by the time, had been + -ing",
+  "can_do_es": "Contar un problema en orden y explicar qué cambiarías.",
+  "experiment_type": "cazar el error",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u02-l01",
+      "kind": "grammar",
+      "text_en": "past perfect, by the time, had been + -ing",
+      "meaning_es": "Contar un problema en orden y explicar qué cambiarías."
+    },
+    {
+      "id": "it-u02-l01-k1",
+      "kind": "chunk",
+      "text_en": "By the time I arrived, they had restarted it.",
+      "meaning_es": "Para cuando llegué, ya lo habían reiniciado."
+    },
+    {
+      "id": "it-u02-l01-k2",
+      "kind": "chunk",
+      "text_en": "Nobody had noticed.",
+      "meaning_es": "Nadie se había dado cuenta."
+    },
+    {
+      "id": "it-u02-l01-k3",
+      "kind": "chunk",
+      "text_en": "I'd add an alert.",
+      "meaning_es": "Pondría una alerta."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u02-l01-ex01",
+      "type": "story",
+      "lines": [
+        "At three in the morning, the server crashed.",
+        "By the time I arrived, the team had already restarted it twice.",
+        "Nobody had noticed that the disk was full.",
+        "Lesson learned: check the boring things first."
+      ],
+      "glossary": {
+        "by the time": "para cuando",
+        "had already restarted": "ya habían reiniciado",
+        "noticed": "notado",
+        "lesson learned": "lección aprendida"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u02-l01-ex02",
+      "type": "listen",
+      "say": "So, why did the server really crash?",
+      "question_es": "¿Por qué se cayó el servidor?",
+      "answers": [
+        "Because the disk was full."
+      ],
+      "distractors": [
+        "Because the team restarted it.",
+        "Because it was three a.m."
+      ],
+      "why_es": "\"Nobody had noticed that the disk was full\" es la causa.",
+      "item_ids": [
+        "gr-u02-l01"
+      ]
+    },
+    {
+      "id": "u02-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Cuando llegué, la reunión ya había empezado.",
+      "answers": [
+        "When I arrived the meeting had already started"
+      ],
+      "distractors": [
+        "has",
+        "was",
+        "start"
+      ],
+      "item_ids": [
+        "gr-u02-l01",
+        "it-u02-l01-k1"
+      ]
+    },
+    {
+      "id": "u02-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "We ___ the bug for weeks before someone found it.",
+      "answers": [
+        "had been ignoring"
+      ],
+      "distractors": [
+        "have ignored",
+        "ignore"
+      ],
+      "why_es": "Pasado perfecto continuo: algo que duraba antes de otro momento pasado.",
+      "item_ids": [
+        "gr-u02-l01"
+      ]
+    },
+    {
+      "id": "u02-l01-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Walk me through what happened yesterday.",
+          "options": [
+            {
+              "text": "We deployed at five, and by six the app had stopped responding.",
+              "ok": true,
+              "reply": "Clear timeline. Continue."
+            },
+            {
+              "text": "We deployed at five and the app has stopped at six.",
+              "ok": false,
+              "reply": "Timeline corrupted. Use 'had stopped' for the earlier past."
+            }
+          ]
+        },
+        {
+          "say": "What would you do differently?",
+          "options": [
+            {
+              "text": "I'd add an alert before the disk fills up.",
+              "ok": true,
+              "reply": "Excellent. Proactive humans are rare."
+            },
+            {
+              "text": "I'd added an alert.",
+              "ok": false,
+              "reply": "Hmm. Here: I would add an alert..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u02-l01",
+        "it-u02-l01-k2"
+      ]
+    },
+    {
+      "id": "u02-l01-ex06",
+      "type": "dictation",
+      "text": "By the time we noticed, it had already gone viral.",
+      "item_ids": [
+        "it-u02-l01-k2"
+      ]
+    },
+    {
+      "id": "u02-l01-ex07",
+      "type": "spot_error",
+      "sentence": "When I got home, my roommate already ate all the pizza.",
+      "wrong": [
+        7
+      ],
+      "fixed": "When I got home, my roommate had already eaten all the pizza.",
+      "why_es": "Pasó antes de llegar a casa: had + eaten.",
+      "item_ids": [
+        "gr-u02-l01"
+      ]
+    },
+    {
+      "id": "u02-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta un problema del trabajo o de la casa en orden. Usa \"by the time\" o \"had\".",
+      "must": [
+        "had"
+      ],
+      "answers": [
+        "By the time I noticed the leak, the water had already reached the kitchen.",
+        "When I logged in, someone had already deleted the file."
+      ],
+      "item_ids": [
+        "gr-u02-l01",
+        "it-u02-l01-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "u01-l05",
+  "unit_id": "u01",
+  "position": 5,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Cómo funciona",
+  "theme_es": "Ingeniería",
+  "grammar_es": "voz pasiva, first, then, finally",
+  "can_do_es": "Explicar un proceso paso a paso.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u01-l05",
+      "kind": "grammar",
+      "text_en": "voz pasiva, first, then, finally",
+      "meaning_es": "Explicar un proceso paso a paso."
+    },
+    {
+      "id": "it-u01-l05-k1",
+      "kind": "chunk",
+      "text_en": "The beans are roasted first.",
+      "meaning_es": "Primero se tuestan los granos."
+    },
+    {
+      "id": "it-u01-l05-k2",
+      "kind": "chunk",
+      "text_en": "The parts are checked before shipping.",
+      "meaning_es": "Las piezas se revisan antes de enviarlas."
+    },
+    {
+      "id": "it-u01-l05-k3",
+      "kind": "chunk",
+      "text_en": "I design systems that keep data safe.",
+      "meaning_es": "Diseño sistemas que protegen datos."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u01-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Let's be precise. This is how coffee is made in my lab.",
+        "First, the beans are roasted at two hundred degrees.",
+        "Then they are ground, and hot water is pushed through them.",
+        "Finally, the coffee is served. Calibrated. Delicious."
+      ],
+      "glossary": {
+        "roasted": "tostados",
+        "ground": "molidos",
+        "pushed through": "pasa a presión",
+        "calibrated": "calibrado"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u01-l05-ex02",
+      "type": "listen",
+      "say": "What happens right after the beans are roasted?",
+      "question_es": "¿Qué pasa después de tostar?",
+      "answers": [
+        "They are ground."
+      ],
+      "distractors": [
+        "They are served.",
+        "They are frozen."
+      ],
+      "why_es": "\"Then they are ground\" = después se muelen.",
+      "item_ids": [
+        "gr-u01-l05"
+      ]
+    },
+    {
+      "id": "u01-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "El agua se calienta a noventa grados.",
+      "answers": [
+        "The water is heated to ninety degrees"
+      ],
+      "distractors": [
+        "heats",
+        "was",
+        "by"
+      ],
+      "item_ids": [
+        "gr-u01-l05",
+        "it-u01-l05-k1"
+      ]
+    },
+    {
+      "id": "u01-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "Most phones ___ in huge factories.",
+      "answers": [
+        "are made"
+      ],
+      "distractors": [
+        "make",
+        "are making"
+      ],
+      "why_es": "Pasiva: importa el producto, no quién lo hace.",
+      "item_ids": [
+        "gr-u01-l05"
+      ]
+    },
+    {
+      "id": "u01-l05-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Explain your job in one sentence. Efficiently.",
+          "options": [
+            {
+              "text": "I design systems that keep data safe.",
+              "ok": true,
+              "reply": "Efficient. I approve with 98 percent confidence."
+            },
+            {
+              "text": "My job is that I am designing of systems.",
+              "ok": false,
+              "reply": "Inefficient. Try: I design systems that..."
+            }
+          ]
+        },
+        {
+          "say": "What's the first step of your process?",
+          "options": [
+            {
+              "text": "First, I find out what the client actually needs.",
+              "ok": true,
+              "reply": "Correct. Most humans skip that step."
+            },
+            {
+              "text": "First I am finding what is need the client.",
+              "ok": false,
+              "reply": "Error detected. Try: First, I find out what the client needs."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u01-l05",
+        "it-u01-l05-k2"
+      ]
+    },
+    {
+      "id": "u01-l05-ex06",
+      "type": "dictation",
+      "text": "The parts are checked before they are shipped.",
+      "item_ids": [
+        "it-u01-l05-k2"
+      ]
+    },
+    {
+      "id": "u01-l05-ex07",
+      "type": "spot_error",
+      "sentence": "The bridge was build in 1990.",
+      "wrong": [
+        3
+      ],
+      "fixed": "The bridge was built in 1990.",
+      "why_es": "Pasiva = be + participio. El participio de build es built.",
+      "item_ids": [
+        "gr-u01-l05"
+      ]
+    },
+    {
+      "id": "u01-l05-ex08",
+      "type": "write",
+      "task_es": "Explica en dos o tres pasos cómo se hace algo que conoces bien. Usa la voz pasiva y \"first\", \"then\".",
+      "must": [
+        "first",
+        "then"
+      ],
+      "answers": [
+        "First, the dough is mixed. Then it is left to rest, and finally it is baked.",
+        "First, the code is reviewed. Then it is tested and deployed."
+      ],
+      "item_ids": [
+        "gr-u01-l05",
+        "it-u01-l05-k3"
+      ]
+    }
+  ]
+}

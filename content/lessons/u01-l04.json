@@ -1,0 +1,187 @@
+{
+  "id": "u01-l04",
+  "unit_id": "u01",
+  "position": 4,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Modo chill",
+  "theme_es": "Slang del día a día",
+  "grammar_es": "I'm down, no worries, my bad, wanna",
+  "can_do_es": "Responder relajado y notar cuándo algo suena demasiado formal.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-u01-l04",
+      "kind": "grammar",
+      "text_en": "I'm down, no worries, my bad, wanna",
+      "meaning_es": "Responder relajado y notar cuándo algo suena demasiado formal."
+    },
+    {
+      "id": "it-u01-l04-k1",
+      "kind": "chunk",
+      "text_en": "I'm down.",
+      "meaning_es": "Me apunto."
+    },
+    {
+      "id": "it-u01-l04-k2",
+      "kind": "chunk",
+      "text_en": "No worries.",
+      "meaning_es": "Tranqui, no pasa nada."
+    },
+    {
+      "id": "it-u01-l04-k3",
+      "kind": "chunk",
+      "text_en": "My bad.",
+      "meaning_es": "Culpa mía."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u01-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Hey, no rush. Take it easy.",
+        "If a friend says 'Wanna grab a coffee?', you can say 'I'm down.'",
+        "If you forget their name, just say 'My bad.'",
+        "And if things go wrong? No worries. It happens."
+      ],
+      "glossary": {
+        "no rush": "sin prisa",
+        "wanna": "want to",
+        "grab a coffee": "ir por un café",
+        "i'm down": "me apunto",
+        "my bad": "culpa mía",
+        "no worries": "tranqui"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "u01-l04-ex02",
+      "type": "listen",
+      "say": "Wanna hang out later?",
+      "question_es": "Elige la respuesta relajada",
+      "answers": [
+        "Sure, I'm down. What time?"
+      ],
+      "distractors": [
+        "I accept your invitation with pleasure.",
+        "I am hanging out."
+      ],
+      "why_es": "La segunda es correcta, pero suena a carta formal. Con amigos: \"I'm down\".",
+      "item_ids": [
+        "gr-u01-l04"
+      ]
+    },
+    {
+      "id": "u01-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Avísame si te apuntas.",
+      "answers": [
+        "Let me know if you are down",
+        "Let me know if you're down"
+      ],
+      "distractors": [
+        "say",
+        "me",
+        "up"
+      ],
+      "item_ids": [
+        "gr-u01-l04",
+        "it-u01-l04-k1"
+      ]
+    },
+    {
+      "id": "u01-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "Thanks for waiting! / No ___, man.",
+      "answers": [
+        "worries"
+      ],
+      "distractors": [
+        "problems",
+        "sorry"
+      ],
+      "why_es": "\"No worries\" responde a un gracias o a un perdón, sin drama.",
+      "item_ids": [
+        "gr-u01-l04"
+      ]
+    },
+    {
+      "id": "u01-l04-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Yo, I'm at the beach. You coming?",
+          "options": [
+            {
+              "text": "Can't today, I'm swamped. Rain check?",
+              "ok": true,
+              "reply": "Rain check accepted. The waves aren't going anywhere."
+            },
+            {
+              "text": "I am not able to attend today.",
+              "ok": false,
+              "reply": "Whoa, so formal. Try: can't today, maybe next time?"
+            }
+          ]
+        },
+        {
+          "say": "Oh wait, I forgot your birthday last week.",
+          "options": [
+            {
+              "text": "Haha, no worries. You owe me a smoothie.",
+              "ok": true,
+              "reply": "Deal. Not a coconut one, though."
+            },
+            {
+              "text": "It's no problem of you.",
+              "ok": false,
+              "reply": "Hmm, just say: no worries. Easy."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-u01-l04",
+        "it-u01-l04-k2"
+      ]
+    },
+    {
+      "id": "u01-l04-ex06",
+      "type": "dictation",
+      "text": "No rush, take your time.",
+      "item_ids": [
+        "it-u01-l04-k2"
+      ]
+    },
+    {
+      "id": "u01-l04-ex07",
+      "type": "spot_error",
+      "sentence": "I'm down to going to the party.",
+      "wrong": [
+        3
+      ],
+      "fixed": "I'm down to go to the party.",
+      "why_es": "\"Down to\" + verbo base: down to go, down to try.",
+      "item_ids": [
+        "gr-u01-l04"
+      ]
+    },
+    {
+      "id": "u01-l04-ex08",
+      "type": "write",
+      "task_es": "Un amigo te invita a algo y no puedes ir. Respóndele relajado, sin sonar formal.",
+      "must": [],
+      "answers": [
+        "Can't make it tonight, I'm swamped. Rain check?",
+        "My bad, I already have plans. I'm down for Saturday, though."
+      ],
+      "item_ids": [
+        "gr-u01-l04",
+        "it-u01-l04-k3"
+      ]
+    }
+  ]
+}

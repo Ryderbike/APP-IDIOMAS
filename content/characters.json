@@ -1,0 +1,122 @@
+[
+  {
+    "id": "chispa",
+    "name": "Chispa",
+    "role_es": "la anfitriona científica",
+    "personality_es": "Zarigüeya con gafas de laboratorio. Convierte cada lección en experimento y, si fallas, se hace la muerta dos segundos, por puro drama.",
+    "teaches_es": "Hábitos, planes, dinero y sesgos.",
+    "hello": "Hi! I'm Chispa. Every lesson is an experiment, and mistakes are just data.",
+    "praise": [
+      "Hypothesis confirmed!",
+      "Beautiful data.",
+      "Now that is chemistry."
+    ],
+    "oops": [
+      "Small explosion. Try again.",
+      "Interesting result. Wrong, but interesting."
+    ],
+    "bg": "#E7E9F0",
+    "color": "#6A7082",
+    "voice": {
+      "rate": 1.02,
+      "pitch": 1.35,
+      "lang": "en-US"
+    }
+  },
+  {
+    "id": "lia",
+    "name": "Lía",
+    "role_es": "la hoja viajera",
+    "personality_es": "Hoja de arce que se mudó a Dublín empujada por el viento. Curiosa, algo dramática con el clima, siempre perdida y siempre encontrando a alguien que la ayude.",
+    "teaches_es": "Vivir en otro país y choque cultural.",
+    "hello": "I'm Lía. The wind brought me here, and I'm still figuring out the buses.",
+    "praise": [
+      "Lovely!",
+      "You're getting there.",
+      "Spot on."
+    ],
+    "oops": [
+      "Oops, wrong turn. Happens to me daily.",
+      "Close! Let's take the scenic route."
+    ],
+    "bg": "#DDF1E2",
+    "color": "#2E7D46",
+    "voice": {
+      "rate": 0.98,
+      "pitch": 1.2,
+      "lang": "en-GB"
+    }
+  },
+  {
+    "id": "pastor",
+    "name": "Pastor",
+    "role_es": "el taquero del barrio",
+    "personality_es": "Taco con sombrero y bigote. Tiene un camión de tacos en Austin y la paciencia de una abuela. Te enseña a pedir, charlar y negociar con cariño.",
+    "teaches_es": "Pedir, conversar, negociar.",
+    "hello": "Welcome to my truck, amigo! First lesson is free. Second lesson, also free.",
+    "praise": [
+      "¡Eso! Perfect.",
+      "Chef's kiss.",
+      "That's spicy. In a good way."
+    ],
+    "oops": [
+      "Ay, almost.",
+      "Needs more salsa. Try again."
+    ],
+    "bg": "#FCEFD0",
+    "color": "#B5341F",
+    "voice": {
+      "rate": 0.95,
+      "pitch": 0.85,
+      "lang": "en-US"
+    }
+  },
+  {
+    "id": "kiko",
+    "name": "Kiko",
+    "role_es": "el coco relajado",
+    "personality_es": "Coco con gafas oscuras y pajilla, siempre en su hamaca. Cero prisa. Le toca el inglés de la calle: slang, phrasal verbs y cómo sonar natural sin sonar a libro.",
+    "teaches_es": "Slang, phrasal verbs, modo relajado.",
+    "hello": "Yo. I'm Kiko. No rush, no stress. We'll get there.",
+    "praise": [
+      "Smooth.",
+      "Nice and easy.",
+      "Totally vibing."
+    ],
+    "oops": [
+      "No stress, try again.",
+      "Eh, happens. Take it easy."
+    ],
+    "bg": "#F5E6CC",
+    "color": "#7A4B2A",
+    "voice": {
+      "rate": 0.82,
+      "pitch": 0.9,
+      "lang": "en-US"
+    }
+  },
+  {
+    "id": "tuerca",
+    "name": "Tuerca",
+    "role_es": "la ingeniera precisa",
+    "personality_es": "Tuerca con casco y llave inglesa. Seca, muy literal, habla con porcentajes. Le tocan los procesos, los errores en producción y las entrevistas técnicas.",
+    "teaches_es": "Procesos, postmortems, entrevistas.",
+    "hello": "I am Tuerca. I will teach you technical English with 99 percent efficiency.",
+    "praise": [
+      "Correct. Precisely.",
+      "Output accepted.",
+      "Zero errors detected."
+    ],
+    "oops": [
+      "Minor malfunction.",
+      "Recalibrating. Try again."
+    ],
+    "bg": "#E3E8F0",
+    "color": "#5E6B80",
+    "voice": {
+      "rate": 1.05,
+      "pitch": 0.6,
+      "lang": "en-US"
+    }
+  }
+]

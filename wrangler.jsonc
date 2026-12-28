@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "puente",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-10-01",
+  // Si Cloudflare publica sin compilar antes, wrangler compila igual.
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./dist/client",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": { "enabled": true },
+  // La base D1 la crea Cloudflare sola en el primer deploy (sin ID aquí).
+  "d1_databases": [{ "binding": "DB", "database_name": "puente" }],
+  "vars": {
+    // Modelos de Gemini en orden de uso. Si Google cambia un nombre, se edita aquí sin tocar código.
+    "MODELS_SHORT": "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemma-4-26b-a4b-it,gemma-4-31b-it",
+    "MODELS_DEEP": "gemini-3.8-flash,gemini-3.6-flash,gemini-3-flash-preview"
+  }
+  // Secretos (Cloudflare › Workers › puente › Configuración › Variables y secretos):
+  //   GEMINI_API_KEY  clave gratis de Google AI Studio (sin ella, la corrección con IA queda apagada)
+  //   SETUP_CODE      opcional: clave extra para crear el código de seguridad la primera vez
+}
