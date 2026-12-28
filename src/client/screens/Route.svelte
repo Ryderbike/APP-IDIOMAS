@@ -58,10 +58,10 @@
     return k;
   };
   const ICON: Record<string, string> = {
-    episodio: I.book, 'adivinar la regla': I.flask, 'laboratorio de frases': I.blocks, 'conversación': I.chat, 'cazar el error': I.search, escribir: I.pen, 'constelación': I.star, 'misión real': I.trophy,
+    episodio: I.book, 'adivinar la regla': I.flask, 'taller de frases': I.blocks, 'conversación': I.chat, 'cazar el error': I.search, escribir: I.pen, 'constelación': I.star, 'misión real': I.trophy,
   };
   const TYPE: Record<string, string> = {
-    episodio: 'Historia', 'adivinar la regla': 'Descubre la regla', 'laboratorio de frases': 'Frases útiles', 'conversación': 'Conversación', 'cazar el error': 'Caza errores', escribir: 'Escritura', 'constelación': 'Repaso de la unidad', 'misión real': 'Misión real',
+    episodio: 'Historia', 'adivinar la regla': 'Descubre la regla', 'taller de frases': 'Frases útiles', 'conversación': 'Conversación', 'cazar el error': 'Caza errores', escribir: 'Escritura', 'constelación': 'Repaso de la unidad', 'misión real': 'Misión real',
   };
 
   // ---------- acciones ----------
