@@ -4,7 +4,6 @@
  * sin códigos ni nombres de modelos.
  */
 export const MSG = {
-  serverDown: 'La nube no responde bien ahora. Puedes seguir: guardo todo aquí y lo subo cuando vuelva.',
   offlineOpen: 'Estás sin conexión. Puedes seguir con la lección; las frases que escribas las reviso cuando vuelva la señal.',
   cutDuringCorrection: 'Se cortó la conexión justo ahora. Guardé tu frase y te la corrijo en cuanto vuelva.',
   serverDown: 'No logro llegar al servidor. Sigue con la lección; lo intento de nuevo en un rato.',
