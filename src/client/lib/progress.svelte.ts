@@ -4,6 +4,7 @@
  */
 import { DEFAULT_TZ, dateKey, localDay } from '../../shared/dates';
 import { ulid } from '../../shared/ids';
+import { dayStats, quests, SHOP, wallet, type OutfitId, type Quest, type ShopId } from '../../shared/rewards';
 import { daily, dueCards, lessons as lessonAgg, srsCards, streak, weeks } from '../../shared/stats';
 import type { FactAnswer, SettingChange, StudySession } from '../../shared/types';
 import { getAll, putMany, type LocalAnswer, type LocalSession, type LocalSetting } from './db';
@@ -14,7 +15,12 @@ export const DEFAULTS: Record<string, string> = {
   display_name: '',
   sound: '1',
   voice_speed: '1',
+  theme: 'auto',
+  outfit: 'lab',
+  speaking: '1',
 };
+/** Registros: cuenta cada fila, no la última. */
+const LOGS = new Set(['premio', 'compra']);
 
 class Progress {
   answers = $state<LocalAnswer[]>([]);
@@ -32,6 +38,7 @@ class Progress {
     const out = { ...DEFAULTS };
     const latest = new Map<string, SettingChange>();
     for (const s of this.settingRows) {
+      if (LOGS.has(s.key)) continue;
       const cur = latest.get(s.key);
       if (!cur || s.updated_at > cur.updated_at || (s.updated_at === cur.updated_at && s.change_id > cur.change_id)) latest.set(s.key, s);
     }
@@ -43,7 +50,13 @@ class Progress {
   today = $derived(localDay(this.now, this.tz));
   cards = $derived(srsCards(this.answers, this.tz));
   days = $derived(daily(this.answers, this.sessions, this.goal, this.tz));
-  streak = $derived(streak(this.days, this.today));
+  wallet = $derived(wallet(this.sessions, this.settingRows, this.tz));
+  streak = $derived(streak(this.days, this.today, this.wallet.freezeDays));
+  quests = $derived(quests(this.today, dayStats(this.answers, this.sessions, this.today, this.tz), this.goal));
+  /** Misiones listas para cobrar. */
+  claimable = $derived(this.quests.filter((q) => q.have >= q.need && !this.wallet.claimed.has(q.id)));
+  outfit = $derived((this.wallet.owned.has(this.settings.outfit) ? this.settings.outfit : 'lab') as OutfitId);
+  boosted = $derived(this.wallet.boostUntil > this.now);
   weeks = $derived(weeks(this.days));
   lessons = $derived(lessonAgg(this.answers, this.sessions));
   todayRow = $derived(this.days.get(dateKey(this.now, this.tz)));
@@ -76,13 +89,14 @@ class Progress {
     const now = new Date();
     const answerId = r.answerId ?? ulid(now.getTime());
     const n = r.itemIds.length;
+    const xp = r.xp * (this.wallet.boostUntil > now.getTime() ? 2 : 1);
     const rows: LocalAnswer[] = r.itemIds.map((item) => ({
       answer_id: answerId, item_id: item, exercise_id: r.exerciseId, lesson_id: r.lessonId, unit_id: r.unitId,
       session_id: r.sessionId, character_id: r.characterId, clip_id: '', version: this.version, user_id: this.userId,
       date_key: dateKey(now, this.tz), answered_at: now.toISOString(), answer_text: r.text.slice(0, 1000),
       is_correct: r.correct ? 1 : 0, grade: r.grade ?? (r.correct ? 2 : 0), hints_used: r.hints ?? 0,
       audio_replays: r.replays ?? 0, ms_share: Math.round(Math.min(r.ms, 3_600_000) / n),
-      xp_share: Math.round((r.xp / n) * 100) / 100, device_id: this.deviceId, _s: 0,
+      xp_share: Math.round((xp / n) * 100) / 100, device_id: this.deviceId, _s: 0,
     }));
     this.answers = [...this.answers, ...rows];
     this.now = Date.now();
@@ -99,6 +113,25 @@ class Progress {
 
   async setSetting(key: string, value: string) {
     if (this.settings[key] === value) return;
+    await this.log(key, value);
+  }
+
+  /** Cobra un premio una sola vez. Devuelve los voltios ganados. */
+  async claim(id: string, volts: number) {
+    if (this.wallet.claimed.has(id)) return 0;
+    await this.log('premio', `${id}:${volts}`);
+    return volts;
+  }
+  claimQuest = (q: Quest) => this.claim(q.id, q.volts);
+
+  async buy(id: ShopId) {
+    if (this.wallet.volts < SHOP[id].cost) return false;
+    await this.log('compra', id);
+    this.now = Date.now();
+    return true;
+  }
+
+  private async log(key: string, value: string) {
     const row: LocalSetting = { change_id: ulid(), key, value, updated_at: new Date().toISOString(), device_id: this.deviceId, _s: 0 };
     this.settingRows = [...this.settingRows, row];
     await this.save('settings', [row]);

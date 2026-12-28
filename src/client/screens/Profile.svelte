@@ -9,6 +9,7 @@
   import { app } from '../lib/app.svelte';
   import { I } from '../lib/art';
   import type { PendingReview } from '../lib/db';
+  import { canHear } from '../lib/hear';
   import { memoryOnly } from '../lib/db';
   import { MSG } from '../lib/messages';
   import { progress } from '../lib/progress.svelte';
@@ -152,13 +153,13 @@
   onMount(() => { void loadReviews(); void loadDevices(); void loadKey(); });
 </script>
 
-<h2 class="ttl">Perfil</h2>
+<div class="head"><h1>Perfil</h1></div>
 
-<h3 class="section-title">Ajustes</h3>
+<h2 class="section-title">Ajustes</h2>
 <div class="card settings">
   <label>Meta diaria
     <select value={progress.settings.daily_xp_goal} onchange={(e) => set('daily_xp_goal', e.currentTarget.value)}>
-      {#each ['10', '20', '30', '50', '80'] as g (g)}<option value={g}>{g} XP {g === '10' ? '(suave)' : g === '30' ? '(recomendada)' : g === '80' ? '(intensa)' : ''}</option>{/each}
+      {#each ['10', '20', '30', '50', '100', '150'] as g (g)}<option value={g}>{g} XP {g === '10' ? '(suave)' : g === '30' ? '(una sesión corta)' : g === '100' ? '(intensa)' : g === '150' ? '(modo examen)' : ''}</option>{/each}
     </select>
   </label>
   <label>Velocidad de las voces
@@ -171,6 +172,19 @@
       <option value="1">Activados</option><option value="0">Silencio</option>
     </select>
   </label>
+  <label>Apariencia
+    <select value={progress.settings.theme} onchange={(e) => set('theme', e.currentTarget.value)}>
+      <option value="auto">Igual que el aparato</option><option value="light">Clara</option><option value="dark">Oscura</option>
+    </select>
+  </label>
+  {#if canHear()}
+    <label>Ejercicios de hablar
+      <select value={progress.settings.speaking} onchange={(e) => set('speaking', e.currentTarget.value)}>
+        <option value="1">Activados</option><option value="0">Apagados</option>
+      </select>
+      <small class="muted">Usan el reconocimiento de voz de tu navegador. La app no guarda el audio.</small>
+    </label>
+  {/if}
   <label>Zona horaria (define cuándo empieza tu día)
     <select value={progress.tz} onchange={(e) => set('timezone', e.currentTarget.value)}>
       {#each tzList as tz (tz)}<option value={tz}>{tz.replace(/_/g, ' ')}</option>{/each}
@@ -179,7 +193,7 @@
   <p class="muted small">Los ajustes se copian a todos tus aparatos.</p>
 </div>
 
-<h3 class="section-title">Frases revisadas por la IA</h3>
+<h2 class="section-title">Frases revisadas por la IA</h2>
 {#if !reviews.length}
   <p class="muted">Aquí aparecen las frases que revisé más tarde (cuando no había conexión o se acabó la cuota del día).</p>
 {:else}
@@ -200,7 +214,7 @@
   {#if reviews.some((r) => !r.result)}<button class="mini" onclick={async () => { await processQueue(); await loadReviews(); }}>Revisar pendientes ahora</button>{/if}
 {/if}
 
-<h3 class="section-title">Corrección con IA</h3>
+<h2 class="section-title">Corrección con IA</h2>
 <form class="card settings" onsubmit={saveKey}>
   {#if keyInfo?.enabled}
     <p class="small ok">Activa, con la clave que termina en <b>{keyInfo.hint}</b>{keyInfo.source === 'cloudflare' ? ' (puesta en Cloudflare)' : ''}.</p>
@@ -217,7 +231,7 @@
   </div>
 </form>
 
-<h3 class="section-title">Tus aparatos</h3>
+<h2 class="section-title">Tus aparatos</h2>
 {#if devError}<p class="muted">{devError}</p>{/if}
 {#if devices}
   <ul class="list">
@@ -230,7 +244,7 @@
   </ul>
 {/if}
 
-<h3 class="section-title">Cambiar el código</h3>
+<h2 class="section-title">Cambiar el código</h2>
 <form class="card settings" onsubmit={changeCode}>
   <input type="text" autocomplete="username" value="puente" hidden readonly />
   <label>Código actual<input class="input" type="password" autocomplete="current-password" bind:value={cur} required /></label>
@@ -241,7 +255,7 @@
   <button class="btn" disabled={codeBusy || !cur || next.length < 8}>Cambiar código</button>
 </form>
 
-<h3 class="section-title">Copia de seguridad</h3>
+<h2 class="section-title">Copia de seguridad</h2>
 <div class="card settings">
   <p class="small">Tu progreso ya se guarda en la nube. Igual puedes bajar una copia en un archivo, por si acaso.</p>
   <div class="two">
@@ -250,12 +264,12 @@
   </div>
 </div>
 
-<h3 class="section-title">El elenco</h3>
+<h2 class="section-title">El elenco</h2>
 <div class="cast">
   {#each cast as c (c.id)}
     <article class="cc">
-      <div class="art" style="background:{c.bg}"><Character id={c.id} size={84} bind:el={faces[c.id]} /></div>
-      <h4>{c.name}</h4>
+      <div class="art"><Character id={c.id} size={128} bind:el={faces[c.id]} /></div>
+      <h3>{c.name}</h3>
       <p class="role">{c.role_es}</p>
       <p>{c.personality_es}</p>
       <p><b>Enseña:</b> {c.teaches_es}</p>
@@ -291,31 +305,31 @@
 <button class="btn ghost block out" onclick={() => app.logout()}>Cerrar sesión en este aparato</button>
 
 <style>
-  .ttl { font-size: 26px; margin-bottom: 4px; }
-  .cast { display: grid; gap: 12px; }
-  .cc { background: #fff; border: 1.5px solid var(--ink); border-radius: 6px; box-shadow: 0 3px 0 var(--ink); padding: 12px; display: grid; gap: 5px; }
-  .cc .art { height: 100px; display: grid; place-items: center; border-radius: 6px; }
-  .cc h4 { font: 700 20px var(--display); margin: 4px 0 0; }
-  .cc .role { font: 700 12px var(--hand); text-transform: uppercase; letter-spacing: 0.08em; color: var(--pen); margin: 0; }
-  .cc p { margin: 0; font-size: 14px; }
-  .cc .line { font-style: italic; color: var(--mute); min-height: 1.4em; }
-  .cc .mini { justify-self: start; }
-  .settings { display: grid; gap: 12px; }
-  .settings label { display: grid; gap: 4px; font-weight: 700; font-size: 14px; }
-  .settings label.row { display: flex; gap: 8px; align-items: center; font-weight: 400; }
-  select { font: 16px var(--body); border: 1.5px solid var(--ink); border-radius: 6px; padding: 9px; background: #fff; color: var(--ink); }
-  .small { font-size: 14px; margin: 0; }
+  .cast { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .cc { background: var(--surface); border: 2px solid var(--line); border-radius: var(--r); padding: 14px 16px 16px; display: grid; gap: 5px; align-content: start; }
+  .cc .art { display: grid; place-items: center; padding: 6px 0 4px; }
+  .cc h3 { font-size: 21px; }
+  .cc .role { font-weight: 700; color: var(--pri-ink); }
+  .cc p { margin: 0; font-size: 15px; line-height: 1.4; }
+  .cc .line { color: var(--mute); min-height: 1.4em; }
+  .cc .mini { justify-self: start; margin-top: 4px; }
+  .settings { display: grid; gap: 14px; }
+  .settings label { display: grid; gap: 5px; font-weight: 700; font-size: 15px; }
+  .settings label small { font-weight: 400; }
+  .settings label.row { display: flex; gap: 10px; align-items: center; font-weight: 400; }
+  .settings label.row input { width: 20px; height: 20px; accent-color: var(--pri); }
+  .settings a { color: var(--c1); font-weight: 700; }
+  :global([data-theme='dark']) .settings a { color: #8DB4FF; }
   .rv { display: grid; gap: 4px; }
   .rv p { margin: 0; font-size: 15px; }
-  .rv .mine { font-style: italic; }
-  .rv .ok b { color: var(--ok-ink); }
-  p.ok b { color: var(--ok-ink); }
+  .rv .mine { font-weight: 700; }
+  .rv .ok b, p.ok b { color: var(--ok-ink); }
   .rv .mini { justify-self: start; }
-  .dev { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-  .two { display: flex; gap: 8px; flex-wrap: wrap; }
-  .file { cursor: pointer; }
-  .tech { margin: 20px 0 14px; border: 1.5px dashed var(--rule-2); border-radius: 6px; padding: 10px 12px; }
-  .tech summary { font-weight: 700; cursor: pointer; }
-  .tech .list { margin: 8px 0; gap: 4px; }
-  .out { margin-top: 6px; }
+  .dev { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; }
+  .two { display: flex; gap: 10px; flex-wrap: wrap; }
+  .settings label.file { cursor: pointer; display: inline-flex; font: 800 16px var(--display); }
+  .tech { margin: 28px 0 18px; border-top: 2px solid var(--line); padding: 14px 2px; }
+  .tech summary { font-weight: 700; cursor: pointer; min-height: 32px; }
+  .tech .list { margin: 8px 0 12px; gap: 4px; }
+  @media (min-width: 600px) { .settings:first-of-type { grid-template-columns: 1fr 1fr; align-items: start; } .settings:first-of-type > p { grid-column: 1 / -1; } }
 </style>

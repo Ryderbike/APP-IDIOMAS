@@ -1,14 +1,14 @@
 {
   "name": "Triolingo",
   "short_name": "Triolingo",
-  "description": "Tu cuaderno de inglés B1 y B2, con Chispa y compañía.",
+  "description": "Tu ruta de inglés de B1 a B2, con Chispa y compañía.",
   "lang": "es",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#FFFDF6",
-  "theme_color": "#FFFDF6",
+  "orientation": "any",
+  "background_color": "#F2F5F8",
+  "theme_color": "#F2F5F8",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },

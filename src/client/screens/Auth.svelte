@@ -42,14 +42,14 @@
   }
 </script>
 
-<main class="page auth">
-  <div class="body">
+<main class="auth">
+  <div class="in">
     <div class="hero rise">
-      <Character id="chispa" size={110} bind:el />
+      <Character id="chispa" size={150} bind:el />
       <h1>{creating ? 'Hola. Crea tu código' : 'Entra a Triolingo'}</h1>
       <p class="lede">
         {#if creating}
-          Triolingo es solo tuyo. Elige un código de seguridad: con él entras desde el teléfono, el notebook o donde estudies, y tu progreso se junta solo.
+          Triolingo es solo tuyo. Con este código entras desde el teléfono o el PC, y tu progreso se junta solo.
         {:else}
           Escribe tu código de seguridad. Este aparato lo recordará, así que no te lo volveré a pedir.
         {/if}
@@ -85,12 +85,19 @@
 </main>
 
 <style>
-  .auth .body { display: grid; align-content: center; gap: 18px; padding: 24px 20px calc(env(safe-area-inset-bottom) + 24px); }
+  .auth { height: 100dvh; overflow: auto; display: grid; }
+  .in { margin: auto; width: min(100%, 460px); display: grid; gap: 22px; padding: 28px 20px calc(env(safe-area-inset-bottom) + 28px); }
   .hero { display: grid; justify-items: center; text-align: center; gap: 10px; }
-  h1 { font-size: 34px; }
-  .lede { margin: 0; max-width: 38ch; font-size: 17px; }
-  .form { display: grid; gap: 14px; padding: 18px; animation-delay: 0.1s; }
+  h1 { font-size: 32px; }
+  .lede { margin: 0; max-width: 40ch; font-size: 17px; color: var(--mute); }
+  .form { display: grid; gap: 14px; padding: 20px; animation-delay: 0.08s; }
+  .field { display: grid; gap: 6px; font-weight: 700; font-size: 15px; }
   .check { display: flex; gap: 10px; align-items: center; min-height: 40px; font-size: 15px; }
-  .check input { width: 20px; height: 20px; accent-color: var(--pen); }
+  .check input { width: 20px; height: 20px; accent-color: var(--pri); }
   .note { margin: 0; font-size: 14px; color: var(--mute); }
+  @media (min-width: 900px) and (min-height: 560px) {
+    .in { width: min(100%, 940px); grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .hero { justify-items: start; text-align: left; }
+    h1 { font-size: 42px; }
+  }
 </style>
