@@ -1,6 +1,7 @@
 <script lang="ts">
   import Character from '../components/Character.svelte';
   import { api } from '../lib/api';
+  import { act } from '../lib/cast';
   import { app, guessDeviceName } from '../lib/app.svelte';
   import { progress } from '../lib/progress.svelte';
   import { SND } from '../lib/sound';
@@ -32,8 +33,7 @@
       app.notify(creating ? 'Listo. Tu código quedó guardado. Úsalo para entrar desde cualquier aparato.' : '¡De vuelta! Bajando tu progreso…');
     } catch (err) {
       SND.bad();
-      el?.classList.add('sad');
-      setTimeout(() => el?.classList.remove('sad'), 1600);
+      act(el, 'bad');
       const e2 = err as { status?: number; message: string };
       error = e2.status === 0 ? 'No hay conexión. Para entrar la primera vez en este aparato hace falta internet.' : e2.message;
     } finally {
