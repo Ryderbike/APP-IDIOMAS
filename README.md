@@ -13,6 +13,7 @@ La app se llamaba Puente. Los nombres técnicos siguen siendo `puente` (Worker, 
 - **Ruta** por subniveles (B1.1, B1.2, B2.1, B2.2). Cada nivel tiene tres sesiones de unos 4 minutos (Descubre, Practica, Úsalo) que empiezan repasando algo anterior, y un reto dorado opcional con tres vidas. Hay una prueba para saltar a cada unidad y un control al final de cada subnivel (`src/shared/path.ts`).
 - **Práctica**: repaso del día, tus errores, oído, pronunciación, vocabulario y lista de palabras.
 - **Misiones diarias, cofres y tienda** con voltios, que solo se ganan estudiando: protector de racha y XP doble (`src/shared/rewards.ts`). Todo se calcula desde las respuestas, las sesiones y dos registros en `setting_log` (`premio` y `compra`).
+- **Logros** de constancia, memoria, habilidades y ruta (`src/shared/badges.ts`). Al ganar uno aparece un aviso con su sonido y se va solo; durante una sesión espera hasta el final. Cada escalón da voltios una sola vez, como `premio` con id `logro-…`.
 - **Hablar**: usa el reconocimiento de voz del navegador (Chrome, Edge, Safari). Donde no existe, esos ejercicios no aparecen. Se apaga en Perfil.
 - **Voces** del navegador, una por personaje, con el texto apareciendo palabra por palabra. **Sonidos** de agua y campanitas sintetizados (sin archivos).
 - **Repaso espaciado** (cielo de frases, modo noche): intervalos de 1, 3, 7, 16, 35 y 90 días.

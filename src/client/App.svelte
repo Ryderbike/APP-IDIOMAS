@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import BadgePop from './components/BadgePop.svelte';
   import Character from './components/Character.svelte';
   import Rail from './components/Rail.svelte';
   import Stats from './components/Stats.svelte';
@@ -105,6 +106,7 @@
 {/if}
 
 <Toast />
+<BadgePop />
 
 <style>
   .splash { height: var(--full); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; text-align: center; }

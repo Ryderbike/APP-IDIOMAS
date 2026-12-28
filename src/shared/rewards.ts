@@ -1,5 +1,5 @@
 /**
- * Voltios, misiones del día, cofres, tienda y logros. Todo se calcula desde lo que ya se guarda:
+ * Voltios, misiones del día, cofres y tienda (los logros están en badges.ts). Todo se calcula desde lo que ya se guarda:
  * respuestas, sesiones y dos registros en setting_log ("premio" y "compra"), así que se junta solo entre aparatos.
  */
 import { localDay } from './dates';
@@ -79,21 +79,3 @@ export function quests(day: string, s: DayStats, goal: number): Quest[] {
 export const MONTH_GOAL = 30;
 /** Misiones cobradas en un mes ("2026-12"). */
 export const monthQuests = (claimed: Set<string>, month: string) => [...claimed].filter((c) => c.startsWith(`mision-${month}`)).length;
-
-// ---------- logros ----------
-export interface Badge { id: string; title: string; text: string; have: number; need: number; tier: number; tiers: number }
-export function badges(v: { streak: number; xp: number; sessions: number; phrases: number; perfect: number; gold: number }): Badge[] {
-  const b = (id: string, title: string, text: (n: number) => string, have: number, steps: number[]): Badge => {
-    const tier = steps.filter((s) => have >= s).length;
-    const need = steps[Math.min(tier, steps.length - 1)];
-    return { id, title, text: text(need), have: Math.min(have, need), need, tier, tiers: steps.length };
-  };
-  return [
-    b('racha', 'Corriente continua', (n) => `Llega a ${n} días de racha`, v.streak, [3, 7, 14, 30, 100, 365]),
-    b('xp', 'Alto voltaje', (n) => `Junta ${n} XP`, v.xp, [250, 1000, 3000, 10000, 25000]),
-    b('sesiones', 'Constancia pura', (n) => `Termina ${n} sesiones`, v.sessions, [5, 25, 100, 250, 480]),
-    b('frases', 'Memoria de largo plazo', (n) => `Fija ${n} frases o palabras`, v.phrases, [10, 50, 150, 400, 900]),
-    b('perfecto', 'Sin margen de error', (n) => `Termina ${n} sesiones sin errores`, v.perfect, [1, 10, 40, 120]),
-    b('oro', 'Nivel dorado', (n) => `Supera ${n} ${n === 1 ? 'reto dorado' : 'retos dorados'}`, v.gold, [1, 5, 20, 80, 160]),
-  ];
-}

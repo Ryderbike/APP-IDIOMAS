@@ -36,6 +36,13 @@ export const I = {
   sky: s('<path d="m12 2.5 2.3 5.8 6.2.4-4.8 4 1.6 6L12 15.3l-5.3 3.4 1.6-6-4.8-4 6.2-.4z"/>'),
   cloud: s('<path d="M7 18.5h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.4 9.9 4.4 4.4 0 0 0 7 18.5z"/>'),
   cloudOff: s('<path d="M7 18.5h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.4 9.9 4.4 4.4 0 0 0 7 18.5zM3.5 3.5l17 17"/>'),
+  // Logros
+  clock: s('<circle cx="12" cy="12" r="9"/><path d="M12 6.8V12l3.6 2.4"/>', 2.8),
+  week: f('<path d="M7 1.8a1.3 1.3 0 0 1 1.3 1.3V4h7.4v-.9a1.3 1.3 0 0 1 2.6 0V4H19a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h.7v-.9A1.3 1.3 0 0 1 7 1.8zM4.6 10v8.7c0 .4.3.7.7.7h13.4c.4 0 .7-.3.7-.7V10zm12.3 1.6a1.2 1.2 0 0 1 .1 1.7l-4.8 5a1.2 1.2 0 0 1-1.8 0l-2.4-2.6a1.2 1.2 0 1 1 1.8-1.6l1.5 1.6 3.9-4a1.2 1.2 0 0 1 1.7-.1z" fill-rule="evenodd"/>'),
+  home: s('<path d="M8.5 4.5 4 9l4.5 4.5M4.5 9H14a5.5 5.5 0 0 1 0 11H8"/>', 3),
+  rules: s('<path d="M3.5 6.5 5 8l3-3.5M3.5 17 5 18.5 8 15M12 6.5h8.5M12 17h8.5"/>', 2.8),
+  ink: f('<path d="M12 1.5c4 5 7.5 8.7 7.5 13.2a7.5 7.5 0 0 1-15 0C4.5 10.2 8 6.5 12 1.5zM8 13.8a1.2 1.2 0 0 0-1.2 1.2 5 5 0 0 0 4.200 4.6 1.2 1.2 0 1 0 .4-2.4A2.6 2.6 0 0 1 9.2 15 1.2 1.2 0 0 0 8 13.8z" fill-rule="evenodd"/>'),
+  waves: s('<path d="M4 10v4M8 6.5v11M12 3v18M16 7.5v9M20 10.5v3"/>', 3),
   // Navegación
   n_ruta: f('<path d="M6.5 14.5a4 4 0 1 0 0 7.5H16a4.7 4.7 0 0 0 0-9.4H8.5a2 2 0 0 1 0-4h6.3a3.8 3.8 0 1 0 0-3H8.5a5 5 0 0 0 0 10H16a1.7 1.7 0 0 1 0 3.4h-5.7a4 4 0 0 0-3.8-4.5z"/>'),
   n_practica: f('<path d="M2 9.5A1.5 1.5 0 0 1 3.5 8H4V6.5A1.5 1.5 0 0 1 5.5 5h1A1.5 1.5 0 0 1 8 6.5v4h8v-4A1.5 1.5 0 0 1 17.5 5h1A1.5 1.5 0 0 1 20 6.5V8h.5A1.5 1.5 0 0 1 22 9.5v5a1.5 1.5 0 0 1-1.5 1.5H20v1.5a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5v-4H8v4A1.5 1.5 0 0 1 6.5 19h-1A1.5 1.5 0 0 1 4 17.5V16h-.5A1.5 1.5 0 0 1 2 14.5z"/>'),
@@ -51,7 +58,3 @@ export const chestSVG = (state: 'locked' | 'ready' | 'open') => {
   const lid = state === 'open' ? '<path d="M12 22 18 6a5 5 0 0 1 4.7-3h18.6A5 5 0 0 1 46 6l6 16z" fill="' + b + '"/><path d="M13 22h38v6H13z" fill="#3B2C12"/>' : `<path d="M10 27v-7A11 11 0 0 1 21 9h22a11 11 0 0 1 11 11v7z" fill="${a}"/>`;
   return `<svg viewBox="0 0 64 56" aria-hidden="true">${lid}<path d="M8 27h48v20a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5z" fill="${state === 'open' ? a : b}"/><path d="M8 27h48v5H8z" fill="${c}" opacity=".35"/><rect x="25" y="22" width="14" height="17" rx="4" fill="${c}"/><path d="M33.5 25 28.5 31.5h3l-1 4.5 5-6.5h-3z" fill="${a}"/></svg>`;
 };
-
-/** Medalla de logro con su escalón. */
-export const medalSVG = (icon: string, on: boolean) =>
-  `<span class="medal${on ? ' on' : ''}"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 55 16.5v31L32 61 9 47.5v-31z" fill="${on ? 'var(--volt)' : 'var(--node)'}" stroke="${on ? 'var(--volt-edge)' : 'var(--node-edge)'}" stroke-width="4" stroke-linejoin="round"/></svg>${icon}</span>`;

@@ -1,10 +1,10 @@
 <script lang="ts">
   /** Progreso: racha con calendario, tabla semanal (tú contra tus semanas, sin rivales) y números claros. */
   import { addDays, weekday, weekStart } from '../../shared/dates';
-  import { badges } from '../../shared/rewards';
   import { SESSIONS, sessionsDone } from '../../shared/path';
   import { app } from '../lib/app.svelte';
-  import { I, medalSVG } from '../lib/art';
+  import Badges from '../components/Badges.svelte';
+  import { I } from '../lib/art';
   import { MONTHS } from '../lib/format';
   import { progress } from '../lib/progress.svelte';
   import { SND } from '../lib/sound';
@@ -42,13 +42,6 @@
     const n = ids.reduce((t, id) => t + sessionsDone(progress.lessons, id), 0);
     return { s, n, of: ids.length * SESSIONS };
   }));
-  const medals = $derived.by(() => {
-    const wrong = new Set(progress.answers.filter((a) => !a.is_correct).map((a) => a.session_id));
-    return badges({
-      streak: progress.streak.best, xp: progress.totalXp, sessions: doneSessions.length, phrases: learned,
-      perfect: doneSessions.filter((s) => !wrong.has(s.session_id)).length, gold: [...progress.lessons.values()].filter((l) => l.status === 'completed' && l.lesson_id.endsWith('-oro')).length,
-    });
-  });
   const acc = $derived.by(() => {
     const recent = progress.answers.slice(-200);
     return recent.length ? Math.round((100 * recent.reduce((n, a) => n + a.is_correct, 0)) / recent.length) : 0;
@@ -119,15 +112,7 @@
   <div class="card"><b>{minutesTotal}</b><span>minutos practicando</span></div>
 </div>
 
-<h2 class="section-title">Logros</h2>
-<ul class="list">
-  {#each medals as m (m.id)}
-    <li class="card md">
-      {@html medalSVG({ racha: I.flame, xp: I.volt, sesiones: I.flask, frases: I.words, perfecto: I.target, oro: I.trophy }[m.id] ?? I.star, m.tier > 0)}
-      <div><b>{m.title}</b><p>{m.tier === m.tiers ? 'Completo.' : m.text}</p><div class="row num"><div class="meter" style="--c:var(--volt)"><i style="width:{(100 * m.have) / m.need}%"></i></div><small>{m.have}/{m.need}</small></div></div>
-    </li>
-  {/each}
-</ul>
+<Badges />
 
 <style>
   .streak { display: flex; gap: 14px; align-items: center; margin-bottom: 16px; background: var(--node); border-radius: 20px; padding: 18px 20px; }
@@ -171,16 +156,4 @@
   .nums b { display: block; font: 850 30px/1.1 var(--display); font-stretch: 112%; }
   .nums small { font-size: 17px; color: var(--mute); }
   .nums span { font-size: 14px; color: var(--mute); }
-  .md { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; }
-  .md b { font: 800 17px var(--display); }
-  .md p { margin: 1px 0 7px; font-size: 14px; color: var(--mute); }
-  .row { display: flex; align-items: center; gap: 10px; }
-  .row .meter { flex: 1; height: 10px; }
-  .row small { color: var(--mute); }
-  .md :global(.medal) { position: relative; display: grid; place-items: center; width: 64px; height: 64px; color: var(--node-ink); }
-  .md :global(.medal.on) { color: #5E3D00; }
-  .md :global(.medal > svg) { grid-area: 1 / 1; width: 64px; height: 64px; }
-  .md :global(.medal > svg + svg) { width: 30px; height: 30px; }
-  .md :global(.medal:not(.on) > svg + svg) { filter: grayscale(1); opacity: 0.6; }
-  .md :global(.medal.on > svg + svg path) { fill: #5E3D00; }
 </style>
