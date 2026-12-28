@@ -784,7 +784,7 @@
 {/if}
 
 <style>
-  .lesson { height: 100dvh; display: flex; flex-direction: column; background: var(--surface); }
+  .lesson { height: var(--full); display: flex; flex-direction: column; background: var(--surface); }
   .ltop { display: flex; align-items: center; gap: 12px; padding: calc(env(safe-area-inset-top) + 10px) 16px 8px 8px; width: 100%; max-width: 1040px; margin: 0 auto; }
   .x { background: none; border: 0; border-radius: 12px; width: 44px; height: 44px; display: grid; place-items: center; color: var(--mute); flex: none; }
   .x :global(svg) { width: 24px; height: 24px; }
