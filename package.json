@@ -7,7 +7,7 @@
     "build": "npm run content && vite build",
     "content": "node scripts/build-content.mjs",
     "preview": "npm run build && vite preview",
-    "check": "svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.worker.json --noEmit",
+    "check": "npm run content && svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.worker.json --noEmit",
     "test": "npm run content && vitest run",
     "deploy": "npm run build && wrangler deploy"
   },
