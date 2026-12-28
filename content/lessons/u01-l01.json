@@ -3,7 +3,6 @@
   "unit_id": "b1u1",
   "position": 2,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Hábitos que sí funcionan",
   "theme_es": "Autoconocimiento",
   "grammar_es": "used to, tend to, presente simple y continuo",
@@ -45,7 +44,7 @@
         "I used to check my phone the second I woke up.",
         "Now I leave it in the kitchen at night.",
         "I tend to sleep better, and I'm reading a book this week.",
-        "Small experiment, big result. Science!"
+        "Small change, big result. Magic!"
       ],
       "glossary": {
         "used to": "solía",
@@ -59,7 +58,7 @@
       "id": "u01-l01-ex02",
       "type": "listen",
       "say": "So, what did I use to do every morning?",
-      "question_es": "¿Qué hacía Chispa cada mañana?",
+      "question_es": "¿Qué hacía {name} cada mañana?",
       "answers": [
         "Check the phone right away"
       ],
@@ -110,7 +109,7 @@
       "type": "conversation",
       "turns": [
         {
-          "say": "Quick experiment: what's one habit you used to have?",
+          "say": "Quick question: what's one habit you used to have?",
           "options": [
             {
               "text": "I used to drink coffee at night.",

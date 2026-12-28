@@ -3,7 +3,6 @@
   "unit_id": "b1u4",
   "position": 7,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Pude, logré, no hubo manera",
   "theme_es": "Ingeniería",
   "grammar_es": "habilidad en pasado: could, was able to, managed to",
@@ -129,7 +128,6 @@
     {
       "id": "b1u4-l11-ex06",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Report. Did you repair the printer?",

@@ -3,7 +3,6 @@
   "unit_id": "b1u4",
   "position": 10,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Misión: tu primer standup",
   "theme_es": "Ingeniería",
   "grammar_es": "standup: yesterday, today, blockers",
@@ -45,7 +44,7 @@
         "Mission: the daily standup. Fifteen minutes. Everyone stands.",
         "Each person answers three questions.",
         "What did you do yesterday? What are you doing today? Is anything blocking you?",
-        "Kiko does his standup lying down. I have filed a complaint.",
+        "Leo does his standup lying down. I have filed a complaint.",
         "You are next. Keep it under one minute."
       ],
       "glossary": {
@@ -59,8 +58,8 @@
     {
       "id": "b1u4-l10-ex02",
       "type": "listen",
-      "say": "Kiko does his standup lying down. I have filed a complaint.",
-      "question_es": "¿Qué hace Kiko en el standup?",
+      "say": "Leo does his standup lying down. I have filed a complaint.",
+      "question_es": "¿Qué hace Leo en el standup?",
       "answers": [
         "He lies down"
       ],
@@ -68,7 +67,7 @@
         "He stands up",
         "He doesn't come"
       ],
-      "why_es": "\"Lying down\" = acostado. Tuerca no lo aprueba.",
+      "why_es": "\"Lying down\" = acostado. {name} no lo aprueba.",
       "item_ids": [
         "gr-b1u4-l10"
       ]
@@ -76,7 +75,6 @@
     {
       "id": "b1u4-l10-ex03",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Good morning. Your turn. What did you do yesterday?",
@@ -129,7 +127,7 @@
             {
               "text": "Yes. I've just pushed a fix for the search bar.",
               "ok": true,
-              "reply": "Excellent timing. Meeting closed. Kiko, wake up."
+              "reply": "Excellent timing. Meeting closed. Leo, wake up."
             },
             {
               "text": "Yes. I just have pushed a fix.",

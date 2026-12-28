@@ -3,12 +3,11 @@
   "unit_id": "b1u2",
   "position": 4,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Buscar piso: anuncios y visitas",
   "theme_es": "Vivir fuera",
   "grammar_es": "vocabulario de vivienda; preguntas en pasado y presente",
   "can_do_es": "Entender un anuncio y preguntar por un piso.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -113,7 +112,6 @@
     {
       "id": "b1u2-l04-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "I'm the landlady. Any questions about the room?",

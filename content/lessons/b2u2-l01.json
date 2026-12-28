@@ -3,8 +3,7 @@
   "unit_id": "b2u2",
   "position": 1,
   "cefr": "B2",
-  "character": "tuerca",
-  "title_es": "Tuerca busca ingeniero",
+  "title_es": "Se busca ingeniero",
   "theme_es": "Carrera e ingeniería",
   "grammar_es": "present perfect simple y continuous (primer contacto); vocabulario de ofertas de trabajo",
   "can_do_es": "Entender una oferta de trabajo y lo que pide.",
@@ -43,10 +42,10 @@
       "type": "story",
       "lines": [
         "Announcement. Project Puente needs an engineer. I have been writing the job ad for three days.",
-        "Draft one was two words: \"Competent engineer.\" Chispa rejected it.",
+        "Draft one was two words: \"Competent engineer.\" Nora rejected it.",
         "Draft fourteen: We're looking for someone who can build reliable systems and explain them to humans.",
-        "Hands-on experience is a must. A sense of humor is a plus. Chispa added that.",
-        "Remote work is negotiable. Kiko applied in eleven minutes. From his hammock."
+        "Hands-on experience is a must. A sense of humor is a plus. Nora added that.",
+        "Remote work is negotiable. Leo applied in eleven minutes. From his bed."
       ],
       "glossary": {
         "announcement": "anuncio",
@@ -68,7 +67,7 @@
       ],
       "distractors": [
         "A sense of humor",
-        "Living near the lab"
+        "Living near the office"
       ],
       "why_es": "\"A must\" = imprescindible. \"A plus\" = suma, pero no es obligatorio.",
       "item_ids": [
@@ -112,7 +111,6 @@
     {
       "id": "b2u2-l01-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "You read the ad. Why are you interested?",

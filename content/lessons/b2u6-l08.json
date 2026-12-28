@@ -3,7 +3,6 @@
   "unit_id": "b2u6",
   "position": 8,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Escribir: un correo con tu propuesta",
   "theme_es": "Dinero y negociación",
   "grammar_es": "correo formal de propuesta: I'm writing to propose, In return, I would be happy to, I look forward to",
@@ -111,7 +110,6 @@
     {
       "id": "b2u6-l08-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "How do you open the email?",

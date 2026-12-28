@@ -3,12 +3,11 @@
   "unit_id": "b1u4",
   "position": 6,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Lo que he hecho esta semana",
   "theme_es": "Ingeniería",
   "grammar_es": "present perfect con for y since; this week, so far",
   "can_do_es": "Hablar de lo que llevas hecho y desde cuándo.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -45,7 +44,7 @@
         "Weekly summary. I have been in the workshop since Monday at six.",
         "I have known this prototype for three months. We are not friends.",
         "This week I have fixed four bugs and created two new ones. Normal ratio.",
-        "Chispa has visited twice. She has brought cake once.",
+        "My friend Nora has visited twice. She has brought cake once.",
         "So far, so good."
       ],
       "glossary": {
@@ -61,7 +60,7 @@
       "id": "b1u4-l06-ex02",
       "type": "listen",
       "say": "I have known this prototype for three months. We are not friends.",
-      "question_es": "¿Desde hace cuánto conoce Tuerca el prototipo?",
+      "question_es": "¿Desde hace cuánto conoce {name} el prototipo?",
       "answers": [
         "Three months"
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b1u4-l06-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "How long have you worked at your current job?",

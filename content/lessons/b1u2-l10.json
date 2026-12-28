@@ -3,7 +3,6 @@
   "unit_id": "b1u2",
   "position": 10,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Misión: cuenta tu primera semana fuera",
   "theme_es": "Vivir fuera",
   "grammar_es": "relato en pasado: simple, continuo, used to",
@@ -60,7 +59,7 @@
       "id": "b1u2-l10-ex02",
       "type": "listen",
       "say": "A good story has an order: on my first day, then, by the end of the week.",
-      "question_es": "¿Qué necesita un buen relato, según Lía?",
+      "question_es": "¿Qué necesita un buen relato, según {name}?",
       "answers": [
         "A clear order"
       ],
@@ -77,7 +76,6 @@
     {
       "id": "b1u2-l10-ex03",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "So, tell us. What happened on your first day?",

@@ -3,8 +3,7 @@
   "unit_id": "b1u5",
   "position": 1,
   "cefr": "B1",
-  "character": "kiko",
-  "title_es": "Kiko no tiene prisa",
+  "title_es": "Mi meta es una siesta",
   "theme_es": "Planes y tiempo libre",
   "grammar_es": "will, going to y presente continuo para el futuro (primer contacto)",
   "can_do_es": "Entender a alguien que cuenta sus planes.",
@@ -42,11 +41,11 @@
       "id": "b1u5-l01-ex01",
       "type": "story",
       "lines": [
-        "Yo. Welcome to the hammock. It's the official office of slow living.",
+        "Yo. Welcome to my garden. It's the official office of slow living.",
         "This weekend I'm meeting some friends at the beach. That's already planned.",
         "On Sunday I'm going to take it easy. That's my intention.",
         "Will I clean the house? Maybe I'll do it later. Probably not.",
-        "People ask: Kiko, don't you have goals? Sure. My goal is a nap."
+        "People ask: {name}, don't you have goals? Sure. My goal is a nap."
       ],
       "glossary": {
         "slow living": "vida sin prisa",
@@ -61,7 +60,7 @@
       "id": "b1u5-l01-ex02",
       "type": "listen",
       "say": "This weekend I'm meeting some friends at the beach. That's already planned.",
-      "question_es": "¿Qué hará Kiko este fin de semana?",
+      "question_es": "¿Qué hará {name} este fin de semana?",
       "answers": [
         "Meet friends at the beach"
       ],
@@ -113,7 +112,6 @@
     {
       "id": "b1u5-l01-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Hey. What are you doing this weekend?",

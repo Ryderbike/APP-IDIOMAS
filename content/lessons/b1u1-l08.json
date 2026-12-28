@@ -3,7 +3,6 @@
   "unit_id": "b1u1",
   "position": 8,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Cazar el error: el perfil de un compañero",
   "theme_es": "Autoconocimiento",
   "grammar_es": "repaso de presente simple, continuo y verbos de estado",
@@ -42,11 +41,11 @@
       "id": "b1u1-l08-ex01",
       "type": "story",
       "lines": [
-        "Tuerca wrote a profile of Kiko for the lab website.",
-        "Tuerca writes fast. Too fast. There are mistakes.",
-        "Kiko don't like long meetings. He is liking hammocks.",
+        "Rita wrote a profile of my cousin Leo for our website.",
+        "Rita writes fast. Too fast. There are mistakes.",
+        "Leo don't like long meetings. He is liking hammocks.",
         "Your mission: find the bugs before the website goes live.",
-        "Tuerca says the error rate is \"acceptable\". I disagree."
+        "Rita says the error rate is \"acceptable\". I disagree."
       ],
       "glossary": {
         "profile": "perfil",
@@ -60,8 +59,8 @@
     {
       "id": "b1u1-l08-ex02",
       "type": "listen",
-      "say": "Kiko don't like long meetings. He is liking hammocks.",
-      "question_es": "¿Qué no le gusta a Kiko?",
+      "say": "Leo don't like long meetings. He is liking hammocks.",
+      "question_es": "¿Qué no le gusta a Leo?",
       "answers": [
         "Long meetings"
       ],
@@ -69,7 +68,7 @@
         "Hammocks",
         "Websites"
       ],
-      "why_es": "A Kiko no le gustan las reuniones largas. Pero la frase tiene errores: doesn't like, he likes.",
+      "why_es": "A Leo no le gustan las reuniones largas. Pero la frase tiene errores: doesn't like, he likes.",
       "item_ids": [
         "gr-b1u1-l08",
         "it-b1u1-l08-k3"
@@ -95,7 +94,7 @@
     {
       "id": "b1u1-l08-ex04",
       "type": "fill_gap",
-      "sentence": "Kiko ___ like long meetings.",
+      "sentence": "Leo ___ like long meetings.",
       "answers": [
         "doesn't"
       ],
@@ -112,7 +111,6 @@
     {
       "id": "b1u1-l08-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "My profile text is 97 percent correct. Do you agree?",
@@ -133,12 +131,12 @@
           "say": "Which sentence should I fix first?",
           "options": [
             {
-              "text": "\"Kiko don't like meetings.\" It should be \"doesn't\".",
+              "text": "\"Leo don't like meetings.\" It should be \"doesn't\".",
               "ok": true,
               "reply": "Correct. Patch applied."
             },
             {
-              "text": "\"Kiko don't like meetings.\" It should be \"not like\".",
+              "text": "\"Leo don't like meetings.\" It should be \"not like\".",
               "ok": false,
               "reply": "Negative. With he, we use doesn't."
             }
@@ -161,11 +159,11 @@
     {
       "id": "b1u1-l08-ex07",
       "type": "spot_error",
-      "sentence": "Kiko work from his hammock most days.",
+      "sentence": "Leo work from his hammock most days.",
       "wrong": [
         1
       ],
-      "fixed": "Kiko works from his hammock most days.",
+      "fixed": "Leo works from his hammock most days.",
       "why_es": "Con he, she o it, el presente simple lleva -s: works.",
       "item_ids": [
         "gr-b1u1-l08",

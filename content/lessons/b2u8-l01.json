@@ -3,7 +3,6 @@
   "unit_id": "b2u8",
   "position": 1,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "El equipo se separa",
   "theme_es": "Vivir fuera y autoconocimiento",
   "grammar_es": "hedging y gerundio/infinitivo (primer contacto); despedidas",
@@ -43,9 +42,9 @@
       "type": "story",
       "lines": [
         "Puente is live, stable, and growing. And now the team is splitting up.",
-        "Lía got a job in Vancouver. She's going home, but a different home.",
-        "Tuerca is joining a bridge project in Norway. Real bridges. She seems almost emotional. Almost.",
-        "Pastor is opening a third truck. Kiko is... staying in the hammock. Some things never change.",
+        "Emma got a job in Vancouver. She's going home, but a different home.",
+        "Rita is joining a bridge project in Norway. Real bridges. She seems almost emotional. Almost.",
+        "Marco is opening a third truck. Leo is... staying in bed. Some things never change.",
         "I'll never forget working with all of you. Let's stay in touch. And you? What's your next chapter?"
       ],
       "glossary": {
@@ -59,8 +58,8 @@
     {
       "id": "b2u8-l01-ex02",
       "type": "listen",
-      "say": "Tuerca is joining a bridge project in Norway. Real bridges.",
-      "question_es": "¿Qué hará Tuerca?",
+      "say": "Rita is joining a bridge project in Norway. Real bridges.",
+      "question_es": "¿Qué hará Rita?",
       "answers": [
         "Work on a bridge project in Norway"
       ],
@@ -68,7 +67,7 @@
         "Open a taco truck",
         "Move to Vancouver"
       ],
-      "why_es": "Tuerca se va a construir puentes reales en Noruega.",
+      "why_es": "Rita se va a construir puentes reales en Noruega.",
       "item_ids": [
         "gr-b2u8-l01"
       ]
@@ -110,7 +109,6 @@
     {
       "id": "b2u8-l01-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "The team is splitting up. How do you feel?",

@@ -3,7 +3,6 @@
   "unit_id": "b2u7",
   "position": 10,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Misión: debate con matices sobre la IA",
   "theme_es": "Tecnología",
   "grammar_es": "todo lo de la unidad B2-7",
@@ -43,10 +42,10 @@
       "type": "story",
       "lines": [
         "Final mission of the unit. Debate: AI in your job. Friend or threat?",
-        "Kiko will play devil's advocate. Whatever you say, he'll argue the opposite.",
+        "My cousin Leo will play devil's advocate. Whatever you say, he'll argue the opposite.",
         "Use relative clauses, participle clauses, idioms, and debate phrases.",
         "Concede at least once. It shows strength, not weakness.",
-        "Chispa will ask the final question: where do you draw the line?"
+        "I will ask the final question: where do you draw the line?"
       ],
       "glossary": {
         "threat": "amenaza",
@@ -77,7 +76,6 @@
     {
       "id": "b2u7-l10-ex03",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Is AI a friend or a threat in your job?",
@@ -115,7 +113,7 @@
             {
               "text": "I take your point. Admittedly, some will. But cutting corners with AI is bound to backfire.",
               "ok": true,
-              "reply": "Idioms and probability. Chispa is impressed."
+              "reply": "Idioms and probability. I'm impressed."
             },
             {
               "text": "I take your point. Admittedly some will. But cut corners with AI bound to backfire.",
@@ -125,12 +123,12 @@
           ]
         },
         {
-          "say": "Chispa asks: where do you draw the line?",
+          "say": "Final question: where do you draw the line?",
           "options": [
             {
               "text": "I draw the line at decisions about people, like hiring or health, which should always involve a human.",
               "ok": true,
-              "reply": "Clear line. Debate won. Kiko goes back to the hammock."
+              "reply": "Clear line. Debate won. Leo goes back to bed."
             },
             {
               "text": "I draw the line in decisions about people, that should involve a human.",

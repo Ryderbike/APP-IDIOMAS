@@ -3,7 +3,6 @@
   "unit_id": "b2u6",
   "position": 9,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Constelación 14",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades B2-1 a B2-6",
@@ -131,7 +130,6 @@
     {
       "id": "b2u6-l09-ex07",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "So, we agree on price and dates?",

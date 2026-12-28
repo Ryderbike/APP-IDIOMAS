@@ -3,7 +3,6 @@
   "unit_id": "b1u1",
   "position": 1,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Llega el nuevo",
   "theme_es": "Autoconocimiento",
   "grammar_es": "presente simple y continuo",
@@ -21,8 +20,8 @@
     {
       "id": "it-b1u1-l01-k1",
       "kind": "chunk",
-      "text_en": "Welcome to the lab.",
-      "meaning_es": "Bienvenido al laboratorio."
+      "text_en": "Welcome to the workshop.",
+      "meaning_es": "Bienvenido al taller."
     },
     {
       "id": "it-b1u1-l01-k2",
@@ -42,16 +41,16 @@
       "id": "b1u1-l01-ex01",
       "type": "story",
       "lines": [
-        "Welcome to the lab! I'm Chispa, and I study humans.",
-        "Don't worry, I only run harmless experiments. Mostly.",
-        "Every morning I drink cold coffee and check my test tubes.",
+        "Welcome to the workshop! I'm {name}, and I go everywhere on three wheels.",
+        "Don't worry, I almost never crash. Almost.",
+        "Every morning I drink cold coffee and check my tires.",
         "Right now I'm working on a new project: you.",
-        "So tell me, what do you do when you're not here?"
+        "Hop on! So tell me, what do you do when you're not here?"
       ],
       "glossary": {
-        "harmless": "inofensivo",
-        "mostly": "casi siempre",
-        "test tubes": "tubos de ensayo",
+        "almost never": "casi nunca",
+        "crash": "chocar",
+        "tires": "neumáticos",
         "right now": "ahora mismo"
       },
       "item_ids": []
@@ -60,13 +59,13 @@
       "id": "b1u1-l01-ex02",
       "type": "listen",
       "say": "Right now I'm working on a new project: you.",
-      "question_es": "¿En qué está trabajando Chispa ahora?",
+      "question_es": "¿En qué está trabajando {name} ahora?",
       "answers": [
         "On a project about the new person"
       ],
       "distractors": [
         "On a cold coffee machine",
-        "On a project about test tubes"
+        "On a project about old tires"
       ],
       "why_es": "\"Right now I'm working on…\" = lo que hace en este momento: estudiarte a ti.",
       "item_ids": [
@@ -95,7 +94,7 @@
     {
       "id": "b1u1-l01-ex04",
       "type": "fill_gap",
-      "sentence": "Every morning Chispa ___ cold coffee.",
+      "sentence": "Every morning {name} ___ cold coffee.",
       "answers": [
         "drinks"
       ],
@@ -118,7 +117,7 @@
             {
               "text": "I'm an engineer. I design small machines.",
               "ok": true,
-              "reply": "An engineer! My test tubes are very excited."
+              "reply": "An engineer! My tricycle needs you."
             },
             {
               "text": "I'm design small machines.",
@@ -133,7 +132,7 @@
             {
               "text": "I'm learning English and changing some habits.",
               "ok": true,
-              "reply": "Perfect. You're my favorite experiment already."
+              "reply": "Perfect. You're my favorite project already."
             },
             {
               "text": "I learn English these days.",
@@ -150,7 +149,7 @@
     {
       "id": "b1u1-l01-ex06",
       "type": "dictation",
-      "text": "Welcome to the lab, I'm working on a new project.",
+      "text": "Welcome to the workshop, I'm working on a new project.",
       "item_ids": [
         "it-b1u1-l01-k1"
       ]
@@ -158,12 +157,12 @@
     {
       "id": "b1u1-l01-ex07",
       "type": "spot_error",
-      "sentence": "Every morning she check her test tubes.",
+      "sentence": "Every morning {he} check {his} tires.",
       "wrong": [
         3
       ],
-      "fixed": "Every morning she checks her test tubes.",
-      "why_es": "Con she, he o it, el presente simple lleva -s: checks.",
+      "fixed": "Every morning {he} checks {his} tires.",
+      "why_es": "Con he, she o it, el presente simple lleva -s: checks.",
       "item_ids": [
         "gr-b1u1-l01"
       ]
@@ -171,7 +170,7 @@
     {
       "id": "b1u1-l01-ex08",
       "type": "write",
-      "task_es": "Preséntate a Chispa: di a qué te dedicas y en qué estás trabajando estos días.",
+      "task_es": "Preséntate a {name}: di a qué te dedicas y en qué estás trabajando estos días.",
       "must": [
         "I'm"
       ],

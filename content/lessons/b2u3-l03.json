@@ -3,7 +3,6 @@
   "unit_id": "b2u3",
   "position": 3,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Preguntas y órdenes en estilo indirecto",
   "theme_es": "Vivir fuera",
   "grammar_es": "reported questions (asked if/whether, asked where…) y órdenes (told me to, asked me not to)",
@@ -45,7 +44,7 @@
         "At my first job interview in Dublin, the manager asked me a hundred questions.",
         "She asked me where I was from. She asked if I had worked in a café before.",
         "Notice: no question order. Not \"where was I from\". Just: where I was from.",
-        "Then she told me to come back on Monday. And she asked me not to bring the wind.",
+        "Then she told me to come back on Monday. And she asked me not to bring the tricycle.",
         "Questions with yes or no: if or whether. Orders: told me to, asked me not to."
       ],
       "glossary": {
@@ -111,7 +110,6 @@
     {
       "id": "b2u3-l03-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "The landlord asked: \"Do you have pets?\" How do you report it?",

@@ -3,8 +3,7 @@
   "unit_id": "b2u7",
   "position": 1,
   "cefr": "B2",
-  "character": "kiko",
-  "title_es": "Kiko deja que una IA le planee el día",
+  "title_es": "La IA que planeó mi día",
   "theme_es": "Tecnología",
   "grammar_es": "relativas explicativas y participle clauses (primer contacto); vocabulario de IA",
   "can_do_es": "Entender un relato sobre usar IA en la vida diaria.",
@@ -42,8 +41,8 @@
       "id": "b2u7-l01-ex01",
       "type": "story",
       "lines": [
-        "Experiment, Kiko style. I let an AI plan my whole day.",
-        "It woke me up at seven, which was a crime against hammocks.",
+        "Today I tried something new. I let an AI plan my whole day.",
+        "It woke me up at seven, which was a crime against sleep.",
         "Having checked my calendar, it scheduled three meetings, a run and a salad. A salad!",
         "To be fair, it was surprisingly useful. I finished everything before five.",
         "But it doesn't know me that well. It didn't schedule a single nap. Unacceptable."
@@ -60,16 +59,16 @@
     {
       "id": "b2u7-l01-ex02",
       "type": "listen",
-      "say": "It woke me up at seven, which was a crime against hammocks.",
-      "question_es": "¿Qué opina Kiko de despertarse a las siete?",
+      "say": "It woke me up at seven, which was a crime against sleep.",
+      "question_es": "¿Qué opina {name} de despertarse a las siete?",
       "answers": [
-        "He hated it"
+        "{He} hated it"
       ],
       "distractors": [
-        "He loved it",
-        "He didn't notice"
+        "{He} loved it",
+        "{He} didn't notice"
       ],
-      "why_es": "\"A crime against hammocks\": para Kiko, horrible.",
+      "why_es": "\"A crime against sleep\": para {name}, horrible.",
       "item_ids": [
         "gr-b2u7-l01"
       ]
@@ -110,7 +109,6 @@
     {
       "id": "b2u7-l01-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Would you let an AI plan your day?",

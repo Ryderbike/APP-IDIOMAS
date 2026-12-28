@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 3,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Condicionales mixtos",
   "theme_es": "Ingeniería",
   "grammar_es": "condicionales mixtos: pasado → presente (if I had…, I would be…) y presente → pasado (if I were…, I would have…)",
@@ -42,11 +41,11 @@
       "id": "b2u5-l03-ex01",
       "type": "story",
       "lines": [
-        "Advanced experiment. Mixing times. Handle with care.",
+        "Advanced level. Mixing times. Handle with care.",
         "Past cause, present result: if we had done a load test, the site would be working now.",
-        "Present cause, past result: if I weren't so stubborn, I would have listened to Chispa last week.",
+        "Present cause, past result: if I weren't so stubborn, I would have listened to Nora last week.",
         "Mixed conditionals connect two times in one sentence.",
-        "Emotional note: we wouldn't be this strong if we hadn't failed. Chispa made me add that."
+        "Emotional note: we wouldn't be this strong if we hadn't failed. Nora made me add that."
       ],
       "glossary": {
         "handle with care": "manejar con cuidado",
@@ -59,14 +58,14 @@
     {
       "id": "b2u5-l03-ex02",
       "type": "listen",
-      "say": "If I weren't so stubborn, I would have listened to Chispa last week.",
+      "say": "If I weren't so stubborn, I would have listened to Nora last week.",
       "question_es": "¿Cuál es la causa en esta frase?",
       "answers": [
-        "Tuerca is stubborn, in general"
+        "{name} is stubborn, in general"
       ],
       "distractors": [
-        "Tuerca was stubborn only once",
-        "Chispa didn't speak"
+        "{name} was stubborn only once",
+        "Nora didn't speak"
       ],
       "why_es": "Causa en el presente (es terca), resultado en el pasado (no escuchó).",
       "item_ids": [
@@ -111,7 +110,6 @@
     {
       "id": "b2u5-l03-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Connect your past to your present. One decision that changed your life.",

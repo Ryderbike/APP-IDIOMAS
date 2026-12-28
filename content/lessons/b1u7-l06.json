@@ -3,12 +3,11 @@
   "unit_id": "b1u7",
   "position": 6,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Instrucciones paso a paso",
   "theme_es": "Tecnología",
   "grammar_es": "imperativos, secuencia y pasiva en instrucciones; make sure",
   "can_do_es": "Dar instrucciones claras para usar algo.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -112,7 +111,6 @@
     {
       "id": "b1u7-l06-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Explain to a new intern how to start the coffee machine.",

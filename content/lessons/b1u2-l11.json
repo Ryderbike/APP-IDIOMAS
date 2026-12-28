@@ -3,7 +3,6 @@
   "unit_id": "b1u2",
   "position": 7,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "A, the o nada",
   "theme_es": "Vivir fuera",
   "grammar_es": "artículos: a/an la primera vez, the cuando ya se sabe cuál, sin artículo para hablar en general",
@@ -46,13 +45,13 @@
         "First time I mention it: a flat. Now you know which one: the flat.",
         "People here love talking about the weather. Not \"the people\". People in general.",
         "I also bought an umbrella. The umbrella lasted eleven minutes.",
-        "Life is hard for a leaf. But life is never boring."
+        "Life is hard on three wheels. But life is never boring."
       ],
       "glossary": {
         "bright": "luminoso",
         "mention": "menciono",
         "lasted": "duró",
-        "leaf": "hoja"
+        "wheels": "ruedas"
       },
       "item_ids": []
     },
@@ -60,13 +59,13 @@
       "id": "b1u2-l11-ex02",
       "type": "listen",
       "say": "I also bought an umbrella. The umbrella lasted eleven minutes.",
-      "question_es": "¿Qué pasó con el paraguas de Lía?",
+      "question_es": "¿Qué pasó con el paraguas de {name}?",
       "answers": [
         "It broke almost immediately"
       ],
       "distractors": [
-        "She lost it on the bus",
-        "She bought eleven of them"
+        "{He} lost it on the bus",
+        "{He} bought eleven of them"
       ],
       "why_es": "Primero \"an umbrella\" y luego \"the umbrella\": ya sabemos cuál. Duró once minutos.",
       "item_ids": [
@@ -127,7 +126,6 @@
     {
       "id": "b1u2-l11-ex06",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "So, did you find somewhere to live?",

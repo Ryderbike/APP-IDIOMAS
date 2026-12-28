@@ -3,7 +3,6 @@
   "unit_id": "b1u6",
   "position": 10,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Misión: explica tu presupuesto",
   "theme_es": "Inversiones básicas",
   "grammar_es": "todo lo de la unidad 6",
@@ -43,10 +42,10 @@
       "type": "story",
       "lines": [
         "Final mission: the Money Talk.",
-        "Pastor will listen to your budget and ask hard questions.",
+        "My friend Marco will listen to your budget and ask hard questions.",
         "Tell him your income, your biggest expenses, and your goal.",
         "Explain your plan and your plan B.",
-        "If you convince Pastor, you get a free taco. If you don't, you also get a free taco. He's soft."
+        "If you convince Marco, you get a free taco. If you don't, you also get a free taco. He's soft."
       ],
       "glossary": {
         "money talk": "charla de dinero",
@@ -59,8 +58,8 @@
     {
       "id": "b1u6-l10-ex02",
       "type": "listen",
-      "say": "If you convince Pastor, you get a free taco. If you don't, you also get a free taco.",
-      "question_es": "¿Qué pasa si no convences a Pastor?",
+      "say": "If you convince Marco, you get a free taco. If you don't, you also get a free taco.",
+      "question_es": "¿Qué pasa si no convences a Marco?",
       "answers": [
         "You also get a free taco"
       ],
@@ -68,7 +67,7 @@
         "You pay double",
         "You do the mission again"
       ],
-      "why_es": "Pastor es blando: taco gratis igual.",
+      "why_es": "Marco es blando: taco gratis igual.",
       "item_ids": [
         "gr-b1u6-l10"
       ]
@@ -76,7 +75,6 @@
     {
       "id": "b1u6-l10-ex03",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Okay, amigo. Let me see your budget. Where does your money go?",
@@ -129,7 +127,7 @@
             {
               "text": "Yes, my plan is realistic, because I've already tested it for three months.",
               "ok": true,
-              "reply": "Tested! Chispa would be proud. Taco time."
+              "reply": "Tested! I'm proud of you. Taco time."
             },
             {
               "text": "Yes, my plan is realist.",

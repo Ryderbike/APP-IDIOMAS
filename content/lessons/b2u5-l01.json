@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 1,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Puente se cae el día del lanzamiento",
   "theme_es": "Ingeniería",
   "grammar_es": "condicional 3 y modales en pasado (primer contacto)",
@@ -46,7 +45,7 @@
         "Ten fifteen: two thousand users. Ten twenty: twenty thousand. A famous blogger had shared the link.",
         "Ten twenty-one: the database collapsed. The site went down for three hours.",
         "We hadn't expected so much traffic. If we had run a load test, we would have noticed.",
-        "Kiko said: \"So... success?\" Technically, yes. Emotionally, no."
+        "Leo said: \"So... success?\" Technically, yes. Emotionally, no."
       ],
       "glossary": {
         "goes live": "se publica",
@@ -67,7 +66,7 @@
       ],
       "distractors": [
         "The team bought ads",
-        "Kiko invited his friends"
+        "Leo invited his friends"
       ],
       "why_es": "Un bloguero famoso había compartido el enlace.",
       "item_ids": [
@@ -111,7 +110,6 @@
     {
       "id": "b2u5-l01-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Three hours offline. What is your first reaction?",

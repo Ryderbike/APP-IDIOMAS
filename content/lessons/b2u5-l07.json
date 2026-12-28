@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 7,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "La reunión sin culpables",
   "theme_es": "Ingeniería",
   "grammar_es": "lenguaje sin culpa: what happened was, the process allowed, we didn't catch; condicionales y modales en pasado",
@@ -43,10 +42,10 @@
       "type": "story",
       "lines": [
         "Blameless postmortem. Rule number one: this isn't about blaming anyone.",
-        "Bad: Pastor deleted the index. Good: the index was deleted, and our process didn't catch it.",
+        "Bad: Marco deleted the index. Good: the index was deleted, and our process didn't catch it.",
         "Humans make mistakes. Good systems catch them.",
         "Questions we ask: what happened, why did the process allow it, what could we do differently next time?",
-        "Pastor brought tacos. That is not a bribe. It's emotional support."
+        "Marco brought tacos. That is not a bribe. It's emotional support."
       ],
       "glossary": {
         "blameless": "sin culpables",
@@ -109,10 +108,9 @@
     {
       "id": "b2u5-l07-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
-          "say": "Pastor says: \"It was my fault. I deleted the index.\" How do you respond?",
+          "say": "Marco says: \"It was my fault. I deleted the index.\" How do you respond?",
           "options": [
             {
               "text": "This isn't about blaming anyone. The process allowed it to happen, so let's fix the process.",

@@ -3,12 +3,11 @@
   "unit_id": "b1u6",
   "position": 6,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Riesgo: qué puede salir mal",
   "theme_es": "Inversiones básicas",
   "grammar_es": "might, could, may para posibilidades; what if",
   "can_do_es": "Hablar de riesgos y planes B.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,7 +41,7 @@
       "id": "b1u6-l06-ex01",
       "type": "story",
       "lines": [
-        "Chispa made a list called \"Things that could go wrong\". It's long.",
+        "Nora made a list called \"Things that could go wrong\". It's long.",
         "The new truck might break down. The street might close for repairs.",
         "People on the east side may not like spicy food. Impossible, but possible.",
         "What if it doesn't work? Then we need a plan B.",
@@ -60,13 +59,13 @@
       "id": "b1u6-l06-ex02",
       "type": "listen",
       "say": "The new truck might break down. The street might close for repairs.",
-      "question_es": "¿Qué riesgos menciona Pastor?",
+      "question_es": "¿Qué riesgos menciona {name}?",
       "answers": [
         "The truck could break down and the street could close"
       ],
       "distractors": [
         "The bank could close",
-        "Chispa might leave"
+        "Nora might leave"
       ],
       "why_es": "Might = podría. Son posibilidades, no certezas.",
       "item_ids": [
@@ -111,7 +110,6 @@
     {
       "id": "b1u6-l06-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "What could go wrong with my second truck?",

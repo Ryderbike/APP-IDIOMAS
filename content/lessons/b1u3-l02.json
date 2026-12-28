@@ -3,7 +3,6 @@
   "unit_id": "b1u3",
   "position": 2,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Some, any, much, many, a few, a little",
   "theme_es": "Dinero y compras",
   "grammar_es": "cuantificadores con contables e incontables",
@@ -42,11 +41,11 @@
       "id": "b1u3-l02-ex01",
       "type": "story",
       "lines": [
-        "Chispa came to the truck with a clipboard. She wants data.",
+        "Nora came to the truck with a clipboard. She wants data.",
         "Can you count it? Tortillas, lemons, onions. Many, a few.",
         "Can't you count it? Salt, rice, money. Much, a little.",
         "Some for positive sentences, any for questions and negatives.",
-        "Chispa says I'm a living experiment. I say I'm hungry."
+        "Nora says I should count everything. I say I'm hungry."
       ],
       "glossary": {
         "clipboard": "carpeta con pinza",
@@ -113,7 +112,6 @@
     {
       "id": "b1u3-l02-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "I'm making salsa. Do we have any lemons?",

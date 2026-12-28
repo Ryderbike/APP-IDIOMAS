@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 7,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Se está revisando, se había avisado",
   "theme_es": "Ingeniería",
   "grammar_es": "pasiva en todos los tiempos: is being done, has been done, had been done, should be done",
@@ -45,7 +44,7 @@
         "Status report. The server has been restarted. The coffee has not.",
         "The issue is being investigated right now. By me. I haven't slept.",
         "We found that the alert had been ignored for two days.",
-        "New rule: every change should be tested first. Every change. Yes, Kiko, also yours.",
+        "New rule: every change should be tested first. Every change. Yes, Leo, also yours.",
         "The passive says what happened to the system. It does not say who cried."
       ],
       "glossary": {
@@ -128,7 +127,6 @@
     {
       "id": "b2u5-l11-ex06",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "What's the status of the payment bug?",

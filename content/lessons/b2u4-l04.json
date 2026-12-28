@@ -3,12 +3,11 @@
   "unit_id": "b2u4",
   "position": 4,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Acciones, bonos y fondos indexados",
   "theme_es": "Inversiones",
   "grammar_es": "vocabulario: stocks, bonds, index funds, shares, returns, fees; it's worth + -ing",
   "can_do_es": "Explicar las inversiones básicas con tus palabras.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,7 +41,7 @@
       "id": "b2u4-l04-ex01",
       "type": "story",
       "lines": [
-        "Chispa gave me a class. Now I give it to you. With taco examples.",
+        "Nora gave me a class. Now I give it to you. With taco examples.",
         "A stock, or share, is a small piece of a company. Like one taco from the whole truck.",
         "A bond is a loan you give to a company or government. They pay you interest. Safer, but smaller returns.",
         "An index fund tracks the whole market. You buy a little of everything. The full menu.",
@@ -61,7 +60,7 @@
       "id": "b2u4-l04-ex02",
       "type": "listen",
       "say": "An index fund tracks the whole market. You buy a little of everything.",
-      "question_es": "¿Qué es un fondo indexado, según Pastor?",
+      "question_es": "¿Qué es un fondo indexado, según {name}?",
       "answers": [
         "A fund that buys a little of the whole market"
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b2u4-l04-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Explain stocks to me like I'm your grandma.",

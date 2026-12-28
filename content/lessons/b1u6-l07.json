@@ -3,8 +3,7 @@
   "unit_id": "b1u6",
   "position": 7,
   "cefr": "B1",
-  "character": "chispa",
-  "title_es": "Chispa revisa las cuentas",
+  "title_es": "Revisar las cuentas",
   "theme_es": "Inversiones básicas",
   "grammar_es": "condicional 1, unless, might y vocabulario de presupuesto en conversación",
   "can_do_es": "Revisar cuentas con alguien y proponer cambios.",
@@ -42,10 +41,10 @@
       "id": "b1u6-l07-ex01",
       "type": "story",
       "lines": [
-        "I opened Pastor's spreadsheet. I almost fainted. Again.",
+        "I opened my friend Marco's spreadsheet. I almost fainted. Again.",
         "Row twelve says \"stuff\": nine hundred dollars. Stuff.",
         "The numbers don't add up. There's a hole of two hundred dollars.",
-        "Pastor says the hole is \"seasonal\". I say holes are not seasons.",
+        "Marco says the hole is \"seasonal\". I say holes are not seasons.",
         "We're going to go through it line by line. Bring coffee."
       ],
       "glossary": {
@@ -111,10 +110,9 @@
     {
       "id": "b1u6-l07-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
-          "say": "Pastor's numbers don't add up. Where do we start?",
+          "say": "Marco's numbers don't add up. Where do we start?",
           "options": [
             {
               "text": "Let's go through it line by line. First, what is \"stuff\"?",
@@ -134,7 +132,7 @@
             {
               "text": "He shouldn't buy it unless he has six months of savings.",
               "ok": true,
-              "reply": "Wise. Pastor is crying, but wise."
+              "reply": "Wise. Marco is crying, but wise."
             },
             {
               "text": "He shouldn't buy it unless he will have savings.",
@@ -144,7 +142,7 @@
           ]
         },
         {
-          "say": "Final advice for Pastor?",
+          "say": "Final advice for Marco?",
           "options": [
             {
               "text": "If he tracks every expense, he'll find the money.",

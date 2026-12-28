@@ -3,7 +3,6 @@
   "unit_id": "b1u2",
   "position": 9,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Constelación 2",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades 1 y 2",
@@ -42,7 +41,7 @@
       "id": "b1u2-l09-ex01",
       "type": "listen",
       "say": "Back home, we used to eat late. Here, dinner is at six!",
-      "question_es": "¿Qué le sorprende a Lía?",
+      "question_es": "¿Qué le sorprende a {name}?",
       "answers": [
         "People eat dinner early"
       ],

@@ -3,7 +3,6 @@
   "unit_id": "b2u1",
   "position": 10,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Misión: cuenta tu historia con un giro",
   "theme_es": "Autoconocimiento",
   "grammar_es": "todo lo de la unidad: tiempos del pasado, emociones, conectores narrativos",
@@ -42,11 +41,11 @@
       "id": "b2u1-l10-ex01",
       "type": "story",
       "lines": [
-        "Mission: the storytelling night. The whole lab is listening.",
+        "Mission: the storytelling night. Everyone is listening.",
         "Tell a real story from your life. One with a twist.",
         "Use the tools: hook, scene, background, twist, lesson.",
         "Emotions with nuance, please. No \"good\" or \"bad\".",
-        "Lía brought tea. Kiko brought popcorn. Tuerca brought a stopwatch. Of course."
+        "Emma brought tea. Leo brought popcorn. Rita brought a stopwatch. Of course."
       ],
       "glossary": {
         "storytelling": "contar historias",
@@ -76,10 +75,9 @@
     {
       "id": "b2u1-l10-ex03",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
-          "say": "The lab is ready. Start with your hook.",
+          "say": "Everyone is ready. Start with your hook.",
           "options": [
             {
               "text": "You won't believe what happened on my first day at university.",

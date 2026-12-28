@@ -3,7 +3,6 @@
   "unit_id": "b2u7",
   "position": 7,
   "cefr": "B2",
-  "character": "kiko",
   "title_es": "Como, como si, parece que",
   "theme_es": "Tecnología",
   "grammar_es": "like, as, as if, such as; look like / look as if",
@@ -46,7 +45,7 @@
         "It works as a secretary, but it behaves like my mother.",
         "Tools such as this one save time. Time that I invest in napping.",
         "Now the screen is black. It looks as if it's going to sleep. Finally, it sounds like me.",
-        "As is the real job. Like is only a comparison. I'm like a cat, but I work as a coconut."
+        "As is the real job. Like is only a comparison. I sleep like a cat, but I work as a teacher."
       ],
       "glossary": {
         "booked": "reservó",
@@ -65,7 +64,7 @@
         "It does the job of a secretary"
       ],
       "distractors": [
-        "It is Kiko's mother",
+        "It is {name}'s mother",
         "It only looks like a secretary"
       ],
       "why_es": "As indica la función real; like, solo un parecido.",
@@ -127,7 +126,6 @@
     {
       "id": "b2u7-l11-ex06",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "What do you think of robots at work?",

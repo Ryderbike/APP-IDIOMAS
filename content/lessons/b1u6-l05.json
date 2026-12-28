@@ -3,12 +3,11 @@
   "unit_id": "b1u6",
   "position": 5,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Ahorro e interés compuesto en palabras simples",
   "theme_es": "Inversiones básicas",
   "grammar_es": "explicar con condicional 0: if you..., it...; números y porcentajes",
   "can_do_es": "Explicar el interés compuesto de forma simple.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,7 +41,7 @@
       "id": "b1u6-l05-ex01",
       "type": "story",
       "lines": [
-        "Compound interest is my favorite chemical reaction.",
+        "Compound interest is my favorite kind of magic.",
         "If you save money, it earns interest. If you leave the interest there, it earns interest too.",
         "It's like a snowball rolling down a hill. It grows over time.",
         "Small amounts, many years: big result.",
@@ -61,13 +60,13 @@
       "id": "b1u6-l05-ex02",
       "type": "listen",
       "say": "It's like a snowball rolling down a hill. It grows over time.",
-      "question_es": "¿Con qué compara Chispa el interés compuesto?",
+      "question_es": "¿Con qué compara {name} el interés compuesto?",
       "answers": [
         "A snowball"
       ],
       "distractors": [
-        "A chemical bomb",
-        "A hammock"
+        "A magic trick",
+        "A tricycle"
       ],
       "why_es": "Una bola de nieve que crece al rodar.",
       "item_ids": [
@@ -113,15 +112,14 @@
     {
       "id": "b1u6-l05-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
-          "say": "Explain compound interest to Kiko. He's listening. Kind of.",
+          "say": "Explain compound interest to Leo. He's listening. Kind of.",
           "options": [
             {
               "text": "If you save money, it earns interest, and then that interest earns more interest.",
               "ok": true,
-              "reply": "Kiko says: \"So money makes babies?\" Yes, Kiko."
+              "reply": "Leo says: \"So money makes babies?\" Yes, Leo."
             },
             {
               "text": "If you will save money, it earn interest.",
@@ -136,7 +134,7 @@
             {
               "text": "Because the earlier you start, the bigger the snowball.",
               "ok": true,
-              "reply": "Perfect metaphor. You're a scientist now."
+              "reply": "Perfect metaphor. You're a teacher now."
             },
             {
               "text": "Because more early you start, more big the snowball.",

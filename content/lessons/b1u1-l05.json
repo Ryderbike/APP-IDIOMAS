@@ -3,12 +3,11 @@
   "unit_id": "b1u1",
   "position": 5,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Cómo eres: adjetivos de personalidad",
   "theme_es": "Autoconocimiento",
   "grammar_es": "adjetivos de personalidad, be + adjetivo, a bit / quite / really",
   "can_do_es": "Describir tu forma de ser y la de otros con matices.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,14 +41,13 @@
       "id": "b1u1-l05-ex01",
       "type": "story",
       "lines": [
-        "Let's measure personalities. No needles, I promise.",
-        "Tuerca is reliable and very direct. Sometimes too direct.",
-        "Kiko is really easygoing. Nothing stresses him.",
+        "Let's measure personalities. No exam, I promise.",
+        "My friend Rita is reliable and very direct. Sometimes too direct.",
+        "My cousin Leo is really easygoing. Nothing stresses him.",
         "Me? I'm curious, a bit chaotic, and quite brave.",
-        "And I can be a bit dramatic when an experiment fails."
+        "And I can be a bit dramatic when a wheel falls off."
       ],
       "glossary": {
-        "needles": "agujas",
         "reliable": "confiable",
         "easygoing": "relajado, tranquilo",
         "brave": "valiente",
@@ -60,8 +58,8 @@
     {
       "id": "b1u1-l05-ex02",
       "type": "listen",
-      "say": "Kiko is really easygoing. Nothing stresses him.",
-      "question_es": "¿Cómo es Kiko?",
+      "say": "My cousin Leo is really easygoing. Nothing stresses him.",
+      "question_es": "¿Cómo es Leo?",
       "answers": [
         "Relaxed and calm"
       ],
@@ -133,7 +131,7 @@
             {
               "text": "They say I'm quite shy at first, but funny later.",
               "ok": true,
-              "reply": "Slow start, strong finish. Like a good experiment."
+              "reply": "Slow start, strong finish. Like my tricycle."
             },
             {
               "text": "They say I'm shy at first, but fun later.",

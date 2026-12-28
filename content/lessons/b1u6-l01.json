@@ -3,8 +3,7 @@
   "unit_id": "b1u6",
   "position": 1,
   "cefr": "B1",
-  "character": "pastor",
-  "title_es": "Pastor quiere un segundo truck",
+  "title_es": "Un segundo truck",
   "theme_es": "Inversiones básicas",
   "grammar_es": "condicional 0 y 1 (primer contacto); vocabulario de dinero",
   "can_do_es": "Entender a alguien que piensa en voz alta sobre una inversión.",
@@ -46,7 +45,7 @@
         "If I buy it, I'll need a loan. Banks love me. Kind of.",
         "If business is good, I'll pay it back in two years.",
         "If business is bad, I'll cry inside the new truck.",
-        "Chispa says: first, the numbers. Can we afford it? I hate when she's right."
+        "Nora says: first, the numbers. Can we afford it? I hate when she's right."
       ],
       "glossary": {
         "east side": "lado este",
@@ -61,7 +60,7 @@
       "id": "b1u6-l01-ex02",
       "type": "listen",
       "say": "If business is good, I'll pay it back in two years.",
-      "question_es": "¿En cuánto tiempo pagaría Pastor el préstamo si va bien?",
+      "question_es": "¿En cuánto tiempo pagaría {name} el préstamo si va bien?",
       "answers": [
         "Two years"
       ],
@@ -112,7 +111,6 @@
     {
       "id": "b1u6-l01-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "What do you think? Second truck, yes or no?",
@@ -120,7 +118,7 @@
             {
               "text": "It's a big risk. If sales drop, you'll have problems with the loan.",
               "ok": true,
-              "reply": "Ay. You sound like Chispa."
+              "reply": "Ay. You sound like Nora."
             },
             {
               "text": "It's a big risk. If sales will drop, you have problems.",

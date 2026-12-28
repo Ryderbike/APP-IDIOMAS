@@ -3,12 +3,11 @@
   "unit_id": "b1u4",
   "position": 5,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Pasos de un proceso",
   "theme_es": "Ingeniería",
   "grammar_es": "secuencia: first, next, after that, once, finally; imperativos",
   "can_do_es": "Explicar un proceso paso a paso.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -67,7 +66,7 @@
       ],
       "distractors": [
         "Remove the old fuse",
-        "Call Tuerca"
+        "Call {name}"
       ],
       "why_es": "\"First, turn off the power.\" Lo primero, siempre.",
       "item_ids": [
@@ -113,7 +112,6 @@
     {
       "id": "b1u4-l05-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Explain how to make coffee with a machine. Step one?",

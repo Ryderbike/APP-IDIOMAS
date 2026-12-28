@@ -3,7 +3,6 @@
   "unit_id": "b1u7",
   "position": 7,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Tiene que ser la batería",
   "theme_es": "Tecnología",
   "grammar_es": "deducción en presente: must be, might be, can't be",
@@ -60,7 +59,7 @@
       "id": "b1u7-l11-ex02",
       "type": "listen",
       "say": "The lights are on, so it can't be the power supply.",
-      "question_es": "¿Qué descarta Tuerca?",
+      "question_es": "¿Qué descarta {name}?",
       "answers": [
         "The power supply"
       ],
@@ -109,7 +108,7 @@
     {
       "id": "b1u7-l11-ex05",
       "type": "fill_gap",
-      "sentence": "That ___ Kiko. He never gets up before ten.",
+      "sentence": "That ___ Leo. He never gets up before ten.",
       "answers": [
         "can't be"
       ],
@@ -125,7 +124,6 @@
     {
       "id": "b1u7-l11-ex06",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "My phone is hot and very slow. Diagnosis?",
@@ -133,7 +131,7 @@
             {
               "text": "It might be an app. Close them all first.",
               "ok": true,
-              "reply": "Reasonable hypothesis. Testing now."
+              "reply": "Reasonable idea. Testing now."
             },
             {
               "text": "It might is an app. Close them all first.",

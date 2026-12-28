@@ -3,7 +3,6 @@
   "unit_id": "b1u1",
   "position": 7,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "¿Verdad que sí?",
   "theme_es": "Autoconocimiento",
   "grammar_es": "question tags (isn't it?, don't you?) y so do I / neither do I",
@@ -44,14 +43,14 @@
       "lines": [
         "You're new here, aren't you? Relax, nobody bites.",
         "You like quiet mornings, don't you? So do I. Loud mornings should be illegal.",
-        "You don't like meetings? Neither do I. That's why I live in a hammock.",
+        "You don't like meetings? Neither do I. That's why I work on a tricycle.",
         "See the trick? Positive sentence, negative tag. Negative sentence, positive tag.",
         "It isn't difficult, is it?"
       ],
       "glossary": {
         "bites": "muerde",
         "loud": "ruidoso",
-        "hammock": "hamaca",
+        "tricycle": "triciclo",
         "trick": "truco"
       },
       "item_ids": []
@@ -60,13 +59,13 @@
       "id": "b1u1-l11-ex02",
       "type": "listen",
       "say": "You don't like meetings? Neither do I.",
-      "question_es": "¿Qué piensa Kiko de las reuniones?",
+      "question_es": "¿Qué piensa {name} de las reuniones?",
       "answers": [
-        "He doesn't like them"
+        "{He} doesn't like them"
       ],
       "distractors": [
-        "He likes them",
-        "He has never been to one"
+        "{He} likes them",
+        "{He} has never been to one"
       ],
       "why_es": "\"Neither do I\" responde a una frase negativa: a él tampoco le gustan.",
       "item_ids": [
@@ -128,7 +127,6 @@
     {
       "id": "b1u1-l11-ex06",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "You work in tech, don't you?",
@@ -136,7 +134,7 @@
             {
               "text": "Yes, I do. And you like the beach, don't you?",
               "ok": true,
-              "reply": "Obviously. I'm a coconut."
+              "reply": "Obviously. Sun, sand and three wheels."
             },
             {
               "text": "Yes, I do. And you like the beach, aren't you?",
@@ -197,7 +195,7 @@
         "you?"
       ],
       "answers": [
-        "You're from Mexico, aren't you? And you work with Tuerca, don't you?",
+        "You're from Mexico, aren't you? And you work with Rita, don't you?",
         "You like coffee, don't you? You aren't a morning person, are you?"
       ],
       "item_ids": [

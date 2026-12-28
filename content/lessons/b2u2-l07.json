@@ -3,8 +3,7 @@
   "unit_id": "b2u2",
   "position": 7,
   "cefr": "B2",
-  "character": "tuerca",
-  "title_es": "La entrevista con Tuerca",
+  "title_es": "La entrevista",
   "theme_es": "Carrera e ingeniería",
   "grammar_es": "todo lo de la unidad en una entrevista con varias preguntas",
   "can_do_es": "Mantener una entrevista técnica y conductual completa.",
@@ -42,11 +41,11 @@
       "id": "b2u2-l07-ex01",
       "type": "story",
       "lines": [
-        "Interview simulation. I am the interviewer. I am very serious. Kiko is the second interviewer. He is very not serious.",
+        "Interview simulation. I am the interviewer. I am very serious. Leo is the second interviewer. He is very not serious.",
         "Question one: tell me about yourself. Two minutes maximum.",
         "Question two: a project you are proud of.",
         "Question three: do you have any questions for us?",
-        "Always say yes. A good question shows interest. \"When is lunch?\" is not a good question, Kiko."
+        "Always say yes. A good question shows interest. \"When is lunch?\" is not a good question, Leo."
       ],
       "glossary": {
         "simulation": "simulación",
@@ -111,7 +110,6 @@
     {
       "id": "b2u2-l07-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Welcome. Tell me about yourself.",
@@ -164,7 +162,7 @@
             {
               "text": "Yes. What does success look like in this role after six months?",
               "ok": true,
-              "reply": "Strong question. Kiko is taking notes. Kind of."
+              "reply": "Strong question. Leo is taking notes. Kind of."
             },
             {
               "text": "No, everything is clear.",

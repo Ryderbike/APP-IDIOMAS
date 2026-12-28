@@ -3,7 +3,6 @@
   "unit_id": "b2u4",
   "position": 7,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Un poco más, muchísimo más",
   "theme_es": "Inversiones",
   "grammar_es": "modificar comparaciones: far, much, slightly, by far, nowhere near as… as, twice as… as",
@@ -127,7 +126,6 @@
     {
       "id": "b2u4-l11-ex06",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Which truck should I buy, the new one or the used one?",

@@ -167,7 +167,7 @@ function matchFor(c: PathCourse, l: Lesson) {
 
 const real = (l: Lesson, type: Exercise['type']) => l.exercises.filter((e) => e.type === type);
 const present = (list: (Exercise | null | undefined | false)[]) => list.filter((e): e is Exercise => !!e);
-const from = (l: Lesson, e: Exercise): Exercise => ({ ...e, lesson_id: l.id, character: e.character ?? l.character });
+const from = (l: Lesson, e: Exercise): Exercise => ({ ...e, lesson_id: l.id });
 
 export type ReviewItem = Item & { lesson_id: string; /** Escalón del repaso espaciado (0 a 5): cuanto más alto, más difícil el ejercicio. */ step?: number };
 export interface SessionCtx { course: PathCourse; /** Ítems que toca repasar hoy, los más urgentes primero (ver reviewQueue). Los primeros abren cada sesión. */ review?: ReviewItem[] }

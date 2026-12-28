@@ -3,7 +3,6 @@
   "unit_id": "b2u6",
   "position": 7,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Negociación con ramas",
   "theme_es": "Dinero y negociación",
   "grammar_es": "negociar: I'm afraid that's not possible, What if we…?, Would you be willing to…?, conditional offers",
@@ -112,7 +111,6 @@
     {
       "id": "b2u6-l07-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "I'm the landlord. The rent for the shop is three thousand a month.",

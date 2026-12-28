@@ -3,7 +3,6 @@
   "unit_id": "b1u8",
   "position": 7,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Preguntar con tacto y decir para qué",
   "theme_es": "Decisiones",
   "grammar_es": "preguntas indirectas (Could you tell me where…?) y propósito (to, so that)",
@@ -46,7 +45,7 @@
         "Could you tell me where the office is? Not \"where is the office\". The order changes!",
         "Do you know if it's open today? No question word, so I use if.",
         "I'm asking all this to make a better choice. And I take notes so that I don't forget.",
-        "Polite questions get longer answers. That's science."
+        "Polite questions get longer answers. That's a fact."
       ],
       "glossary": {
         "politely": "con educación",
@@ -60,7 +59,7 @@
       "id": "b1u8-l11-ex02",
       "type": "listen",
       "say": "I take notes so that I don't forget.",
-      "question_es": "¿Para qué toma notas Chispa?",
+      "question_es": "¿Para qué toma notas {name}?",
       "answers": [
         "To remember things"
       ],
@@ -128,7 +127,6 @@
     {
       "id": "b1u8-l11-ex06",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Good morning, visa office. How can I help?",

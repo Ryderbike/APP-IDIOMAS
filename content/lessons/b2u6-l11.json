@@ -3,7 +3,6 @@
   "unit_id": "b2u6",
   "position": 7,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Make, do, take, reach",
   "theme_es": "Colocaciones",
   "grammar_es": "colocaciones frecuentes: make a decision, do business, take responsibility, reach an agreement, raise a concern",
@@ -60,13 +59,13 @@
       "id": "b2u6-l11-ex02",
       "type": "listen",
       "say": "Then I raised a concern about the budget.",
-      "question_es": "¿Qué hizo Lía en la reunión?",
+      "question_es": "¿Qué hizo {name} en la reunión?",
       "answers": [
-        "She said she was worried about money"
+        "{He} said {he} was worried about money"
       ],
       "distractors": [
-        "She asked for more salary",
-        "She approved the budget"
+        "{He} asked for more salary",
+        "{He} approved the budget"
       ],
       "why_es": "Raise a concern = plantear una preocupación.",
       "item_ids": [
@@ -126,7 +125,6 @@
     {
       "id": "b2u6-l11-ex06",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Before we continue, is there anything you'd like to say?",

@@ -3,7 +3,6 @@
   "unit_id": "b2u4",
   "position": 10,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Misión: defiende una inversión en 2 minutos",
   "theme_es": "Inversiones",
   "grammar_es": "todo lo de la unidad B2-4",
@@ -45,7 +44,7 @@
         "Mission: the pitch. You have two minutes to defend an investment.",
         "It can be an index fund, a business, a course, or yourself. Education is an investment too.",
         "Structure: what it is, why it's likely to grow, the risks, and your final view.",
-        "Pastor and Chispa will ask hard questions. Pastor will also offer you a taco.",
+        "Nora and I will ask hard questions. I will also offer you a taco.",
         "Use: let me make the case for... the upside is... all things considered..."
       ],
       "glossary": {
@@ -60,7 +59,7 @@
       "id": "b2u4-l10-ex02",
       "type": "listen",
       "say": "Education is an investment too.",
-      "question_es": "¿Qué dice Pastor sobre la educación?",
+      "question_es": "¿Qué dice {name} sobre la educación?",
       "answers": [
         "It's also an investment"
       ],
@@ -76,7 +75,6 @@
     {
       "id": "b2u4-l10-ex03",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Two minutes. Go! What are you defending?",
