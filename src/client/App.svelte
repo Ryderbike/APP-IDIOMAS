@@ -106,17 +106,17 @@
 <Toast />
 
 <style>
-  .splash { height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; text-align: center; }
+  .splash { height: var(--full); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; text-align: center; }
   .splash p { max-width: 34ch; font-size: 18px; margin: 0; color: var(--mute); }
 
   /* Teléfono: barra de datos arriba y pestañas abajo. */
-  .shell { height: 100dvh; display: flex; flex-direction: column-reverse; }
+  .shell { height: var(--full); display: flex; flex-direction: column-reverse; }
   .view { flex: 1; display: flex; flex-direction: column; min-height: 0; }
   .top { padding: calc(env(safe-area-inset-top) + 8px) 12px 8px; background: var(--surface); border-bottom: 2px solid var(--line); z-index: 6; }
   .scroll { flex: 1; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--edge) transparent; }
   .main { padding: 16px 16px 40px; max-width: 632px; margin: 0 auto; width: 100%; }
   .rail, .logo, .sync { display: none; }
-  nav { display: flex; background: var(--surface); border-top: 2px solid var(--line); padding: 4px 4px calc(env(safe-area-inset-bottom) + 4px); }
+  nav { display: flex; background: var(--surface); border-top: 2px solid var(--line); padding: 4px 4px max(4px, env(safe-area-inset-bottom) - 12px); }
   nav button { flex: 1; background: none; border: 0; border-radius: 12px; min-height: 54px; display: grid; justify-items: center; align-content: center; gap: 3px; color: var(--node-ink); font: 700 12px var(--body); transition: color 0.15s, background 0.15s; }
   nav button .lb { color: var(--mute); }
   nav button[aria-current='page'], nav button[aria-current='page'] .lb { color: var(--pri-ink); }
@@ -152,6 +152,6 @@
     .sync.off { color: var(--volt-ink); }
     .top { display: none; }
     .cols { display: grid; grid-template-columns: minmax(0, 632px) 348px; justify-content: center; gap: 12px; }
-    .rail { display: block; position: sticky; top: 0; align-self: start; max-height: 100dvh; overflow: auto; scrollbar-width: none; padding: 24px 4px 24px; }
+    .rail { display: block; position: sticky; top: 0; align-self: start; max-height: var(--full); overflow: auto; scrollbar-width: none; padding: 24px 4px 24px; }
   }
 </style>

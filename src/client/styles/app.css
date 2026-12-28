@@ -34,9 +34,17 @@
   :root { --spr: linear(0,0.009,0.035 2.1%,0.141,0.281 6.7%,0.723 12.9%,0.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,0.991,0.977 51%,0.974 53.8%,0.975 57.1%,0.997 69.8%,1.003 76.9%,1); }
 }
 * { box-sizing: border-box; min-width: 0; }
-html, body { margin: 0; height: 100%; }
+/*
+ * Alto de la pantalla. En el navegador, lo que se ve. Instalada en el iPhone, 100dvh queda corto justo por el alto de la
+ * barra de estado y deja un hueco abajo; con la raíz en 100vh, iOS estira la app hasta el borde.
+ */
+:root { --full: 100dvh; }
+@media (display-mode: standalone), (display-mode: fullscreen) { :root { --full: 100vh; } }
+/* El fondo de la raíz es el de la barra de abajo: si iOS dejara una franja, se vería como parte de ella. */
+html { background: var(--surface); }
+html, body { margin: 0; height: var(--full); }
 body { background: var(--bg); color: var(--ink); font: 16px/1.5 var(--body); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; overflow: hidden; }
-#app { height: 100dvh; }
+#app { height: var(--full); }
 button { font: inherit; color: inherit; cursor: pointer; }
 button:disabled { cursor: default; }
 svg { display: block; }

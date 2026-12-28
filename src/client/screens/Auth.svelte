@@ -85,7 +85,7 @@
 </main>
 
 <style>
-  .auth { height: 100dvh; overflow: auto; display: grid; }
+  .auth { height: var(--full); overflow: auto; display: grid; }
   .in { margin: auto; width: min(100%, 460px); display: grid; gap: 22px; padding: 28px 20px calc(env(safe-area-inset-bottom) + 28px); }
   .hero { display: grid; justify-items: center; text-align: center; gap: 10px; }
   h1 { font-size: 32px; }
