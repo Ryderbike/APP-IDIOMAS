@@ -26,6 +26,8 @@ export function guessDeviceName() {
 class App {
   phase = $state<Phase>('cargando');
   errorText = $state('');
+  /** Causa técnica, en chico, para saber qué pasó si alguien manda una captura. */
+  errorDetail = $state('');
   status = $state<Status | null>(null);
   course = $state.raw<LoadedCourse | null>(null);
   tab = $state<Tab>('ruta');
@@ -57,15 +59,18 @@ class App {
       this.applySettings();
 
       let status: Status | null = null;
+      let down = '';
       try {
         status = await api.get<Status>('/api/status', 6_000);
       } catch (e) {
-        if (!(e instanceof ApiError) || e.status !== 0) throw e;
+        if (!(e instanceof ApiError)) throw e;
+        if (e.status) down = `servidor ${e.status}`;
       }
       this.status = status;
       if (!status) {
-        // Sin conexión: si este aparato ya entró antes, se sigue estudiando con lo guardado.
-        if (progress.userId) { this.enter(); this.notify(MSG.offlineOpen, 'warn', 'offline'); return; }
+        // Sin conexión o con el servidor fallando: si este aparato ya entró antes, se sigue estudiando con lo guardado.
+        if (progress.userId) { this.enter(); this.notify(down ? MSG.serverDown : MSG.offlineOpen, 'warn', 'offline'); return; }
+        if (down) { this.fail('El servidor no respondió bien. Espera un momento y vuelve a intentar.', down); return; }
         this.fail('La primera vez necesitas internet para entrar. Después Triolingo funciona sin conexión.');
         return;
       }
@@ -79,12 +84,13 @@ class App {
       await this.signedIn(status.userId!);
     } catch (e) {
       console.error(e);
-      this.fail('Algo falló al abrir Triolingo. Vuelve a intentar.');
+      this.fail('Algo falló al abrir Triolingo. Vuelve a intentar.', String(e).slice(0, 160));
     }
   }
 
-  private fail(text: string) {
+  private fail(text: string, detail = '') {
     this.errorText = text;
+    this.errorDetail = detail;
     this.phase = 'error';
   }
 
