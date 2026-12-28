@@ -3,12 +3,11 @@
   "unit_id": "b2u6",
   "position": 6,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Discutir sin pelear: en el trabajo y en pareja",
   "theme_es": "Negociación y pareja",
   "grammar_es": "desacuerdo respetuoso: I see where you're coming from, I feel... when..., Can we find a middle ground?",
   "can_do_es": "Discutir un tema delicado con firmeza y cariño.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -43,10 +42,10 @@
       "type": "story",
       "lines": [
         "Negotiation isn't only about money. Couples negotiate every day. Who cooks, where to spend Christmas, how much to save.",
-        "Experiment: replace \"you always\" with \"I feel... when...\".",
+        "Try this: replace \"you always\" with \"I feel... when...\".",
         "Bad: you always change the plans! Good: I feel frustrated when plans change last minute.",
         "Then listen: I see where you're coming from. Then build: can we find a middle ground?",
-        "Result: fewer fights, more solutions. Also more tacos. Pastor is in every experiment."
+        "Result: fewer fights, more solutions. Also more tacos. There are always tacos."
       ],
       "glossary": {
         "couples": "parejas",
@@ -59,8 +58,8 @@
     {
       "id": "b2u6-l06-ex02",
       "type": "listen",
-      "say": "Experiment: replace \"you always\" with \"I feel... when...\".",
-      "question_es": "¿Qué cambia Chispa en la forma de quejarse?",
+      "say": "Try this: replace \"you always\" with \"I feel... when...\".",
+      "question_es": "¿Qué cambia {name} en la forma de quejarse?",
       "answers": [
         "Talking about your feelings instead of accusing"
       ],
@@ -110,7 +109,6 @@
     {
       "id": "b2u6-l06-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Your partner wants Christmas with her family. You want yours. What do you say?",

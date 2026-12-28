@@ -3,7 +3,6 @@
   "unit_id": "b1u8",
   "position": 10,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Misión: pide y da consejo sobre un cambio de vida",
   "theme_es": "Decisiones",
   "grammar_es": "todo B1: condicional 2, modales, pros y contras, gerundio e infinitivo",
@@ -43,8 +42,8 @@
       "type": "story",
       "lines": [
         "Last mission of B1. Season one ends here.",
-        "Two parts. First, you ask Lía for advice about a big change.",
-        "Then Lía asks you for advice. She's thinking about leaving Dublin. Plot twist!",
+        "Two parts. First, you ask me for advice about a big change.",
+        "Then I ask you for advice. I'm thinking about leaving Dublin. Plot twist!",
         "Use everything: if I were you, you should, on the one hand, I'd go for it.",
         "Season two starts soon. But first, help your friend."
       ],
@@ -59,16 +58,16 @@
     {
       "id": "b1u8-l10-ex02",
       "type": "listen",
-      "say": "Then Lía asks you for advice. She's thinking about leaving Dublin. Plot twist!",
+      "say": "Then I ask you for advice. I'm thinking about leaving Dublin. Plot twist!",
       "question_es": "¿Cuál es el giro de la historia?",
       "answers": [
-        "Lía is thinking about leaving Dublin"
+        "{name} is thinking about leaving Dublin"
       ],
       "distractors": [
-        "Lía is moving to Toronto with you",
-        "Chispa is closing the lab"
+        "{name} is moving to Toronto with you",
+        "{name} is selling the tricycle"
       ],
-      "why_es": "Lía también duda: piensa en irse de Dublín.",
+      "why_es": "{name} también duda: piensa en irse de Dublín.",
       "item_ids": [
         "gr-b1u8-l10",
         "it-b1u8-l10-k1"
@@ -77,7 +76,6 @@
     {
       "id": "b1u8-l10-ex03",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Okay, your turn first. What's on your mind?",
@@ -110,15 +108,15 @@
           ]
         },
         {
-          "say": "Now me. I've been thinking about leaving Dublin. I miss Canada. What would you do?",
+          "say": "Now me. I've been thinking about leaving Dublin. I miss home. What would you do?",
           "options": [
             {
-              "text": "If I were you, I'd visit Canada first and see how you feel.",
+              "text": "If I were you, I'd visit home first and see how you feel.",
               "ok": true,
-              "reply": "Smart. Test before deciding. Very Chispa."
+              "reply": "Smart. Test before deciding. Very wise."
             },
             {
-              "text": "If I was you, I will visit Canada first.",
+              "text": "If I was you, I will visit home first.",
               "ok": false,
               "reply": "Second conditional: If I were you, I'd visit..."
             }

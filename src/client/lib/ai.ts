@@ -15,7 +15,7 @@ export type Outcome =
 
 const TOTAL_MS = 20_000;
 
-/** Pide la corrección. A los 3 s llama a `onSlow` (Chispa pensando); a los 20 s se rinde y deja la frase en cola. */
+/** Pide la corrección. A los 3 s llama a `onSlow` (el personaje pensando); a los 20 s se rinde y deja la frase en cola. */
 export async function correctWrite(ex: WriteEx, text: string, answerId: string, depth: 'short' | 'deep', onSlow: () => void): Promise<Outcome> {
   const slow = setTimeout(onSlow, 3_000);
   const body = { task_es: ex.task_es, text, expected: ex.answers, must: ex.must, depth };

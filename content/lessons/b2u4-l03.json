@@ -3,7 +3,6 @@
   "unit_id": "b2u4",
   "position": 3,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Likely, bound to, the more… the more",
   "theme_es": "Inversiones",
   "grammar_es": "probabilidad: likely/unlikely to, bound to, may well; the more…, the more…",
@@ -42,9 +41,9 @@
       "id": "b2u4-l03-ex01",
       "type": "story",
       "lines": [
-        "Probability lab. Not everything is \"maybe\".",
+        "Probability time. Not everything is \"maybe\".",
         "Likely to: probable. Interest rates are likely to fall this year.",
-        "Unlikely to: improbable. Pastor's cousin is unlikely to become a millionaire.",
+        "Unlikely to: improbable. My cousin is unlikely to become a millionaire.",
         "Bound to: almost certain. Markets are bound to drop at some point. They always do.",
         "And my favorite formula: the more you learn, the less you panic."
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b2u4-l03-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Will the stock market go up next year?",

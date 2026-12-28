@@ -3,7 +3,6 @@
   "unit_id": "b2u2",
   "position": 8,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Escribir: tu resumen profesional",
   "theme_es": "Carrera e ingeniería",
   "grammar_es": "perfil profesional para LinkedIn o CV: present perfect, verbos de logro, adjetivos precisos",
@@ -111,7 +110,6 @@
     {
       "id": "b2u2-l08-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Read me your first line.",

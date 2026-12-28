@@ -1,0 +1,208 @@
+{
+  "id": "b1u8-l11",
+  "unit_id": "b1u8",
+  "position": 7,
+  "cefr": "B1",
+  "title_es": "Preguntar con tacto y decir para qué",
+  "theme_es": "Decisiones",
+  "grammar_es": "preguntas indirectas (Could you tell me where…?) y propósito (to, so that)",
+  "can_do_es": "Preguntar con cortesía y explicar para qué haces algo.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l11",
+      "kind": "grammar",
+      "text_en": "preguntas indirectas (Could you tell me where…?) y propósito (to, so that)",
+      "meaning_es": "Preguntar con cortesía y explicar para qué haces algo."
+    },
+    {
+      "id": "it-b1u8-l11-k1",
+      "kind": "chunk",
+      "text_en": "Could you tell me where the office is?",
+      "meaning_es": "¿Podría decirme dónde está la oficina?"
+    },
+    {
+      "id": "it-b1u8-l11-k2",
+      "kind": "chunk",
+      "text_en": "I'm saving money so that I can travel.",
+      "meaning_es": "Estoy ahorrando para poder viajar."
+    },
+    {
+      "id": "it-b1u8-l11-k3",
+      "kind": "chunk",
+      "text_en": "Do you know if it's open today?",
+      "meaning_es": "¿Sabe si está abierto hoy?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l11-ex01",
+      "type": "story",
+      "lines": [
+        "Big decision today. I need information, so I'm asking politely.",
+        "Could you tell me where the office is? Not \"where is the office\". The order changes!",
+        "Do you know if it's open today? No question word, so I use if.",
+        "I'm asking all this to make a better choice. And I take notes so that I don't forget.",
+        "Polite questions get longer answers. That's a fact."
+      ],
+      "glossary": {
+        "politely": "con educación",
+        "choice": "elección",
+        "take notes": "tomo notas",
+        "order": "orden"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l11-ex02",
+      "type": "listen",
+      "say": "I take notes so that I don't forget.",
+      "question_es": "¿Para qué toma notas {name}?",
+      "answers": [
+        "To remember things"
+      ],
+      "distractors": [
+        "To be polite",
+        "To get longer answers"
+      ],
+      "why_es": "So that + sujeto + verbo explica el propósito.",
+      "item_ids": [
+        "gr-b1u8-l11",
+        "it-b1u8-l11-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Podría decirme dónde está la oficina?",
+      "answers": [
+        "Could you tell me where the office is"
+      ],
+      "distractors": [
+        "does",
+        "are",
+        "say"
+      ],
+      "item_ids": [
+        "gr-b1u8-l11",
+        "it-b1u8-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "Do you know what time ___?",
+      "answers": [
+        "the bank opens"
+      ],
+      "distractors": [
+        "does the bank open",
+        "opens the bank"
+      ],
+      "why_es": "En una pregunta indirecta el orden es normal: sujeto + verbo.",
+      "item_ids": [
+        "gr-b1u8-l11",
+        "it-b1u8-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "I moved closer to work ___ save time.",
+      "answers": [
+        "to"
+      ],
+      "distractors": [
+        "for",
+        "so that"
+      ],
+      "why_es": "Propósito con el mismo sujeto: to + verbo, no for.",
+      "item_ids": [
+        "gr-b1u8-l11",
+        "it-b1u8-l11-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l11-ex06",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Good morning, visa office. How can I help?",
+          "options": [
+            {
+              "text": "Could you tell me what documents I need?",
+              "ok": true,
+              "reply": "Of course. Passport, photo and patience."
+            },
+            {
+              "text": "Could you tell me what documents do I need?",
+              "ok": false,
+              "reply": "No \"do\" in an indirect question: what documents I need."
+            }
+          ]
+        },
+        {
+          "say": "Why are you applying?",
+          "options": [
+            {
+              "text": "I'm applying so that I can study abroad.",
+              "ok": true,
+              "reply": "Wonderful reason. Next form, please."
+            },
+            {
+              "text": "I'm applying for can study abroad.",
+              "ok": false,
+              "reply": "Purpose: \"so that I can study\" or \"to study\"."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l11"
+      ]
+    },
+    {
+      "id": "b1u8-l11-ex07",
+      "type": "dictation",
+      "text": "Do you know if it's open today? Could you tell me where the office is?",
+      "item_ids": [
+        "it-b1u8-l11-k1",
+        "it-b1u8-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l11-ex08",
+      "type": "spot_error",
+      "sentence": "Can you tell me where is the station?",
+      "wrong": [
+        5
+      ],
+      "fixed": "Can you tell me where the station is?",
+      "why_es": "En la pregunta indirecta el verbo va después: where the station is.",
+      "item_ids": [
+        "gr-b1u8-l11",
+        "it-b1u8-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l11-ex09",
+      "type": "write",
+      "task_es": "Escribe a una escuela de idiomas: pregunta con cortesía dos cosas y di para qué quieres estudiar.",
+      "must": [
+        "Could you tell me"
+      ],
+      "answers": [
+        "Could you tell me how much the course costs? Do you know if there are evening classes? I want to study so that I can work abroad.",
+        "Could you tell me when the course starts? I need English to get a better job."
+      ],
+      "item_ids": [
+        "gr-b1u8-l11",
+        "it-b1u8-l11-k1",
+        "it-b1u8-l11-k2",
+        "it-b1u8-l11-k3"
+      ]
+    }
+  ]
+}

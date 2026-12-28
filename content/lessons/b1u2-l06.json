@@ -3,12 +3,11 @@
   "unit_id": "b1u2",
   "position": 6,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Papeles: banco, identificación y médico",
   "theme_es": "Vivir fuera",
   "grammar_es": "could I, I need to, I'd like to + trámites",
   "can_do_es": "Hacer trámites básicos con frases educadas.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -46,7 +45,7 @@
         "To open a bank account, I needed an address.",
         "To get an address, I needed a bank account. A perfect circle.",
         "A kind woman at the bank broke the circle with a letter from my job.",
-        "Then I registered with a doctor, and nobody asked for a single tree certificate."
+        "Then I registered with a doctor, and nobody asked about my tricycle."
       ],
       "glossary": {
         "paperwork": "papeleo",
@@ -61,13 +60,13 @@
       "id": "b1u2-l06-ex02",
       "type": "listen",
       "say": "To open a bank account, I needed an address. To get an address, I needed a bank account.",
-      "question_es": "¿Cuál era el problema de Lía?",
+      "question_es": "¿Cuál era el problema de {name}?",
       "answers": [
         "Each document needed the other one"
       ],
       "distractors": [
         "The bank was closed",
-        "She lost her passport"
+        "{He} lost {his} passport"
       ],
       "why_es": "Un círculo: el banco pedía dirección y para la dirección pedían cuenta.",
       "item_ids": [

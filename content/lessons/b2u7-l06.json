@@ -3,12 +3,11 @@
   "unit_id": "b2u7",
   "position": 6,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Leer un artículo de opinión",
   "theme_es": "Tecnología",
   "grammar_es": "leer opinión: argumentos, concesiones (admittedly, granted), conectores (moreover, nevertheless, on balance)",
   "can_do_es": "Entender la postura y los argumentos de un artículo de opinión.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -112,7 +111,6 @@
     {
       "id": "b2u7-l06-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "What is the writer's opinion?",

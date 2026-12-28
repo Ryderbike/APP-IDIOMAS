@@ -8,9 +8,11 @@ import { MSG } from './messages';
 import { progress } from './progress.svelte';
 import { setMuted } from './sound';
 import { startSync, syncNow, syncState, syncStuck } from './sync.svelte';
+import type { Play } from './play';
+import { applyTheme } from './theme';
 import { setSpeed } from './voice';
 
-export type Tab = 'ruta' | 'repaso' | 'progreso' | 'perfil';
+export type Tab = 'ruta' | 'practica' | 'misiones' | 'tienda' | 'progreso' | 'perfil';
 export type Phase = 'cargando' | 'error' | 'crear' | 'entrar' | 'app';
 
 /** Nombre del aparato para la lista de sesiones ("iPhone · Safari"). */
@@ -27,7 +29,10 @@ class App {
   status = $state<Status | null>(null);
   course = $state.raw<LoadedCourse | null>(null);
   tab = $state<Tab>('ruta');
-  lessonId = $state<string | null>(null);
+  /** Sesión abierta (lección, control, repaso…). */
+  play = $state.raw<Play | null>(null);
+  /** El botón atrás del teléfono pide salir de la sesión. */
+  askLeave = $state(false);
   online = $state(typeof navigator === 'undefined' ? true : navigator.onLine);
   toast = $state<{ text: string; kind: 'ok' | 'warn'; id: number } | null>(null);
   /** Avisos importantes (riesgo de perder datos): quedan fijos hasta que se atienden. */
@@ -116,20 +121,12 @@ class App {
   applySettings() {
     setMuted(progress.settings.sound === '0');
     setSpeed(Number(progress.settings.voice_speed) || 1);
+    applyTheme(progress.settings.theme);
   }
 
-  /** Pide al navegador no borrar los datos. Si no lo garantiza, avisa una sola vez. */
+  /** Pide al navegador no borrar los datos. Si se niega no se molesta con un aviso: todo está también en la nube. */
   private async askPersistence() {
-    try {
-      if (!navigator.storage?.persist) return;
-      if (await navigator.storage.persisted()) return;
-      const ok = await navigator.storage.persist();
-      if (!ok && !(await getMeta('warnedPersist'))) {
-        await setMeta('warnedPersist', true);
-        // Con la nube activa el riesgo es menor; igual se avisa una vez.
-        setTimeout(() => this.notify(MSG.mayLoseData, 'warn'), 4_000);
-      }
-    } catch { /* nada */ }
+    try { if (navigator.storage?.persist && !(await navigator.storage.persisted())) await navigator.storage.persist(); } catch { /* nada */ }
   }
 
   /** Aviso suave abajo. Un mismo aviso no se repite en la misma sesión (si se le da una clave). */
@@ -143,11 +140,32 @@ class App {
     setTimeout(() => { if (this.toast?.id === id) this.toast = null; }, Math.max(3_000, text.length * 55));
   }
 
-  go(tab: Tab) {
+  go(tab: Tab, push = true) {
+    if (tab === this.tab) return;
+    if (push) history.pushState({ tab }, '');
     const doc = document as Document & { startViewTransition?: (cb: () => void) => unknown };
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (doc.startViewTransition && !reduce) doc.startViewTransition(() => { this.tab = tab; });
     else this.tab = tab;
+  }
+
+  start(play: Play) {
+    history.pushState({ tab: this.tab, play: true }, '');
+    this.askLeave = false;
+    this.play = play;
+  }
+  close() {
+    this.play = null;
+    this.askLeave = false;
+    history.replaceState({ tab: this.tab }, '');
+    this.applyUpdateIfReady();
+  }
+  /** Botón atrás del navegador o del teléfono. */
+  onBack(state: { tab?: Tab } | null) {
+    if (this.play) {
+      history.pushState({ tab: this.tab, play: true }, '');
+      this.askLeave = true;
+    } else this.go(state?.tab ?? 'ruta', false);
   }
 
   /** Al terminar una lección, si había una versión nueva esperando, se instala ahora. */
@@ -169,6 +187,7 @@ if (typeof window !== 'undefined') {
   window.addEventListener('puente:signed-out', () => {
     if (app.phase === 'app') { syncState.signedIn = false; app.banner = 'signedOut'; }
   });
+  window.addEventListener('popstate', (e) => app.onBack(e.state));
   window.addEventListener('online', () => (app.online = true));
   window.addEventListener('offline', () => (app.online = false));
 }

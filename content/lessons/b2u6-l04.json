@@ -3,7 +3,6 @@
   "unit_id": "b2u6",
   "position": 4,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Have something done, it is said that",
   "theme_es": "Dinero y negociación",
   "grammar_es": "causativa (have/get something done) y pasiva de reporte (it is said that, he is believed to)",
@@ -44,7 +43,7 @@
       "lines": [
         "Two structures for professionals.",
         "One: have something done. You don't do it; someone does it for you. We had the contract reviewed by a lawyer. I did not review it. I am not a lawyer. Yet.",
-        "Informal: get. Pastor is getting his truck painted. Orange. Again.",
+        "Informal: get. Marco is getting his truck painted. Orange. Again.",
         "Two: it is said that. Distance from the information. It is said that Mr. Haldane never smiles.",
         "Also: he is believed to own three islands. Unconfirmed. Probably false."
       ],
@@ -66,8 +65,8 @@
         "A lawyer"
       ],
       "distractors": [
-        "Tuerca",
-        "Pastor"
+        "{name}",
+        "Marco"
       ],
       "why_es": "\"Had the contract reviewed\": otra persona lo hizo.",
       "item_ids": [
@@ -112,7 +111,6 @@
     {
       "id": "b2u6-l04-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Did you fix the office internet yourself?",

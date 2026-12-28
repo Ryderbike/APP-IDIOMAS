@@ -3,12 +3,11 @@
   "unit_id": "b2u1",
   "position": 4,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Emociones con matiz",
   "theme_es": "Autoconocimiento",
   "grammar_es": "adjetivos de emoción B2: relieved, overwhelmed, thrilled, ashamed, frustrated, grateful; -ed vs -ing",
   "can_do_es": "Describir emociones con precisión.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,7 +41,7 @@
       "id": "b2u1-l04-ex01",
       "type": "story",
       "lines": [
-        "Emotion lab. \"Good\" and \"bad\" are not enough data.",
+        "Emotion workshop. \"Good\" and \"bad\" are not enough.",
         "Overwhelmed: too much at once, like fifty browser tabs in your head.",
         "Relieved: the feeling when the exam is over and you didn't fail.",
         "Thrilled: very, very happy. Like me when the coffee machine works.",
@@ -112,7 +111,6 @@
     {
       "id": "b2u1-l04-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "How did you feel on your first day at your current job?",

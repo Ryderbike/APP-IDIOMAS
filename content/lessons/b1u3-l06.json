@@ -3,12 +3,11 @@
   "unit_id": "b1u3",
   "position": 6,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Reclamar sin pelear",
   "theme_es": "Dinero y compras",
   "grammar_es": "quejarse con educación: I'm afraid, there seems to be, I was wondering if",
   "can_do_es": "Reclamar con firmeza y amabilidad.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -69,7 +68,7 @@
         "The angry customer",
         "Both customers"
       ],
-      "why_es": "Pastor premió al cliente educado. Ser amable es estratégico.",
+      "why_es": "{name} premió al cliente educado. Ser amable es estratégico.",
       "item_ids": [
         "gr-b1u3-l06"
       ]
@@ -112,7 +111,6 @@
     {
       "id": "b1u3-l06-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "You ordered three tacos, but you got two. What do you say?",

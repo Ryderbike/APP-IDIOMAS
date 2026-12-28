@@ -3,7 +3,6 @@
   "unit_id": "b1u7",
   "position": 10,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Misión: explica cómo funciona algo que usas",
   "theme_es": "Tecnología",
   "grammar_es": "todo lo de la unidad 7",
@@ -46,7 +45,7 @@
         "An app, a machine, a car, a coffee maker. Your choice.",
         "Say what it is, what it's used for, and how it works.",
         "Use the passive: it is made, it is controlled, the data is stored.",
-        "Tuerca will ask questions. She asks many questions. Be ready."
+        "I will ask questions. I ask many questions. Be ready."
       ],
       "glossary": {
         "every day": "cada día",
@@ -76,7 +75,6 @@
     {
       "id": "b1u7-l10-ex03",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Mission start. What are you going to explain?",
@@ -129,7 +127,7 @@
             {
               "text": "Because it learns what you like. That's what makes it useful.",
               "ok": true,
-              "reply": "Recommendation algorithms. Kiko's favorite feature."
+              "reply": "Recommendation algorithms. My cousin's favorite feature."
             },
             {
               "text": "Because it learns what do you like.",

@@ -9,6 +9,7 @@ import type { FactAnswer, StudySession } from './types';
 export const INTERVALS = [1, 3, 7, 16, 35, 90] as const;
 
 export const XP = {
+  match: 10, meaning: 8, tap_hear: 12, speak: 12, read: 12,
   listen: 10, fill_gap: 10, spot_error: 10, word_bank: 12, dictation: 12, conversation: 5, write: 15,
   review_ok: 3, review_miss: 1, perfect_bonus: 15,
 } as const;
@@ -98,26 +99,40 @@ export function daily(answers: FactAnswer[], sessions: StudySession[], goal: num
   return out;
 }
 
-/** Racha: días seguidos con la meta cumplida. Si hoy aún no se cumple, cuenta hasta ayer. */
-export function streak(days: Map<number, DailyRow>, today: string): { current: number; best: number; todayMet: boolean } {
-  const met = (day: string) => days.get(Number(day.replaceAll('-', '')))?.goal_met === 1;
-  const todayMet = met(today);
-  let current = 0;
-  for (let d = todayMet ? today : addDays(today, -1); met(d); d = addDays(d, -1)) current++;
-  // Mejor racha histórica.
-  const sorted = [...days.values()].filter((r) => r.goal_met).map((r) => r.day).sort();
-  let best = 0, run = 0, prev = '';
-  for (const d of sorted) {
-    run = prev && diffDays(prev, d) === 1 ? run + 1 : 1;
-    best = Math.max(best, run);
-    prev = d;
+export interface Streak { current: number; best: number; todayMet: boolean; /** Días salvados con un protector. */ frozen: Set<string>; /** Protectores sin usar. */ freezes: number }
+
+/**
+ * Racha: días seguidos con la meta cumplida. Si hoy aún no se cumple, cuenta hasta ayer.
+ * Un protector comprado antes (freezeDays: día de cada compra) salva un día perdido: la racha no suma, pero no se corta.
+ */
+export function streak(days: Map<number, DailyRow>, today: string, freezeDays: string[] = []): Streak {
+  const met = new Set([...days.values()].filter((r) => r.goal_met).map((r) => r.day));
+  const frozen = new Set<string>();
+  const bought = [...freezeDays].sort();
+  const todayMet = met.has(today);
+  const start = [...met].sort()[0];
+  let run = 0, best = 0, stock = 0, b = 0;
+  for (let d = start; d && d <= today; d = addDays(d, 1)) {
+    while (b < bought.length && bought[b] <= d) { stock++; b++; }
+    if (met.has(d)) { run++; best = Math.max(best, run); }
+    else if (d === today) break;
+    else if (run && stock) { stock--; frozen.add(d); }
+    else run = 0;
   }
-  return { current, best: Math.max(best, current), todayMet };
+  // Compras de antes del primer día con meta.
+  stock += bought.length - b;
+  return { current: run, best, todayMet, frozen, freezes: stock };
 }
 
 /** Lecciones empezadas y terminadas, con la mejor precisión. */
 export function lessons(answers: FactAnswer[], sessions: StudySession[]): Map<string, LessonRow> {
   const out = new Map<string, LessonRow>();
+  const bySession = new Map<string, { n: number; ok: number }>();
+  for (const a of answers) {
+    const r = bySession.get(a.session_id) ?? { n: 0, ok: 0 };
+    r.n++; r.ok += a.is_correct;
+    bySession.set(a.session_id, r);
+  }
   for (const s of sessions) {
     if (s.kind !== 'lesson' || !s.lesson_id) continue;
     const r = out.get(s.lesson_id) ?? { lesson_id: s.lesson_id, status: 'started' as const, best_accuracy: 0, times_completed: 0, last_done_at: '' };
@@ -125,8 +140,8 @@ export function lessons(answers: FactAnswer[], sessions: StudySession[]): Map<st
       r.status = 'completed';
       r.times_completed++;
       if (s.ended_at > r.last_done_at) r.last_done_at = s.ended_at;
-      const rows = answers.filter((a) => a.session_id === s.session_id);
-      if (rows.length) r.best_accuracy = Math.max(r.best_accuracy, rows.reduce((n, a) => n + a.is_correct, 0) / rows.length);
+      const rows = bySession.get(s.session_id);
+      if (rows) r.best_accuracy = Math.max(r.best_accuracy, rows.ok / rows.n);
     }
     out.set(s.lesson_id, r);
   }

@@ -3,8 +3,7 @@
   "unit_id": "b1u4",
   "position": 7,
   "cefr": "B1",
-  "character": "tuerca",
-  "title_es": "Tuerca pide un informe",
+  "title_es": "El informe de las cuatro",
   "theme_es": "Ingeniería",
   "grammar_es": "present perfect, yet, already y pasado simple en una conversación de trabajo",
   "can_do_es": "Dar novedades de tu trabajo cuando te las piden.",
@@ -42,7 +41,7 @@
       "id": "b1u4-l07-ex01",
       "type": "story",
       "lines": [
-        "Tuerca has a habit. Every day at four, she asks for a report.",
+        "My boss Rita has a habit. Every day at four, she asks for a report.",
         "Not a long report. Three lines. Maximum efficiency.",
         "Line one: what have you finished?",
         "Line two: what haven't you finished yet, and why?",
@@ -60,7 +59,7 @@
       "id": "b1u4-l07-ex02",
       "type": "listen",
       "say": "Line two: what haven't you finished yet, and why?",
-      "question_es": "¿Qué pide Tuerca en la línea dos?",
+      "question_es": "¿Qué pide Rita en la línea dos?",
       "answers": [
         "What is not finished and why"
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b1u4-l07-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "It is four o'clock. Update.",
@@ -189,7 +187,7 @@
     {
       "id": "b1u4-l07-ex08",
       "type": "write",
-      "task_es": "Escribe tu informe de tres líneas de hoy, al estilo Tuerca: qué terminaste, qué falta y para cuándo estará.",
+      "task_es": "Escribe tu informe de tres líneas de hoy, al estilo de Rita: qué terminaste, qué falta y para cuándo estará.",
       "must": [
         "I've",
         "yet"

@@ -3,12 +3,11 @@
   "unit_id": "b1u7",
   "position": 4,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Partes de un aparato",
   "theme_es": "Tecnología",
   "grammar_es": "vocabulario: screen, battery, charger, button, port, camera; it has / there's",
   "can_do_es": "Describir las partes de un aparato y qué hacen.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,8 +41,8 @@
       "id": "b1u7-l04-ex01",
       "type": "story",
       "lines": [
-        "Anatomy of a phone. Lesson by Tuerca.",
-        "The screen shows information. The battery stores energy. It lasts all day if you are not Kiko.",
+        "Anatomy of a phone. Lesson by {name}.",
+        "The screen shows information. The battery stores energy. It lasts all day if you are not Leo.",
         "The charging port is at the bottom. The camera is at the back.",
         "The power button is on the side. Press and hold it to restart.",
         "Do not hold it for ten minutes. That is not restarting. That is meditation."
@@ -112,7 +111,6 @@
     {
       "id": "b1u7-l04-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Your laptop won't turn on. What do you check first?",

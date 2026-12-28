@@ -3,7 +3,6 @@
   "unit_id": "b2u8",
   "position": 2,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Seem, appear, tend to: suavizar lo que dices",
   "theme_es": "Autoconocimiento y trabajo",
   "grammar_es": "hedging: seem/appear to, tend to, it seems that, there appears to be, might, arguably, to some extent",
@@ -42,11 +41,11 @@
       "id": "b2u8-l02-ex01",
       "type": "story",
       "lines": [
-        "Final grammar experiment. The art of not sounding too sure.",
+        "Final grammar lesson. The art of not sounding too sure.",
         "Strong: this plan is wrong. Soft: this plan seems to have a few gaps.",
         "Strong: users hate it. Soft: users tend to find it confusing.",
         "Formal: there appears to be a mistake in the report.",
-        "Why? Because science is about evidence, not certainty. And because people listen more when you don't attack them."
+        "Why? Because good arguments need evidence, not certainty. And because people listen more when you don't attack them."
       ],
       "glossary": {
         "gaps": "vacíos, huecos",
@@ -112,7 +111,6 @@
     {
       "id": "b2u8-l02-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Your colleague's report is wrong. How do you say it gently?",

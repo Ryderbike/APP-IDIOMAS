@@ -3,12 +3,11 @@
   "unit_id": "b2u1",
   "position": 6,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Lecturas: personas que cambiaron de rumbo",
   "theme_es": "Vivir fuera y autoconocimiento",
   "grammar_es": "leer relatos reales: past perfect, used to, conectores narrativos",
   "can_do_es": "Entender relatos de personas que cambiaron de vida.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -113,7 +112,6 @@
     {
       "id": "b2u1-l06-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Which story did you like the most?",

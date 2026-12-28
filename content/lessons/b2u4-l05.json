@@ -3,12 +3,11 @@
   "unit_id": "b2u4",
   "position": 5,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Inflación y diversificación con ejemplos",
   "theme_es": "Inversiones",
   "grammar_es": "explicar causas y efectos: as a result, which means that, due to; comparativos de grado",
   "can_do_es": "Explicar la inflación y por qué diversificar.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,7 +41,7 @@
       "id": "b2u4-l05-ex01",
       "type": "story",
       "lines": [
-        "Inflation experiment. Day one: a taco costs three dollars. A year later: three dollars and thirty cents.",
+        "Inflation in one example. Day one: a taco costs three dollars. A year later: three dollars and thirty cents.",
         "Your money didn't change, but it buys less. Which means that inflation eats away at your savings.",
         "Cash under the mattress loses value every year. A sad, quiet leak.",
         "Diversification is the shield. Some stocks, some bonds, maybe some property.",
@@ -110,7 +109,6 @@
     {
       "id": "b2u4-l05-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Why is saving in cash not enough?",
@@ -133,7 +131,7 @@
             {
               "text": "Diversification. If one investment goes down, another may go up.",
               "ok": true,
-              "reply": "Shield up. Scientist approved."
+              "reply": "Shield up. Wallet approved."
             },
             {
               "text": "Diversify. If one investment will go down, other may go up.",

@@ -3,7 +3,6 @@
   "unit_id": "b1u8",
   "position": 1,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "¿Te quedas o te vas?",
   "theme_es": "Autoconocimiento y vivir fuera",
   "grammar_es": "condicional 2 (primer contacto); should",
@@ -42,11 +41,11 @@
       "id": "b1u8-l01-ex01",
       "type": "story",
       "lines": [
-        "Big news in the lab. You got a job offer abroad. In Toronto.",
-        "Lía says: if I were you, I'd take it. Moving changed my life.",
-        "Tuerca says: you should compare salary, cost of living and taxes. With a spreadsheet.",
-        "Kiko says: if I moved, I'd miss my hammock. But you don't have a hammock.",
-        "And you? You can't make up your mind. Totally normal. Let's run the experiment."
+        "Big news. You got a job offer abroad. In Toronto.",
+        "I say: if I were you, I'd take it. Moving changed my life.",
+        "My friend Rita says: you should compare salary, cost of living and taxes. With a spreadsheet.",
+        "Leo says: if I moved, I'd miss my bed. But they have beds in Toronto.",
+        "And you? You can't make up your mind. Totally normal. Let's think it through."
       ],
       "glossary": {
         "job offer": "oferta de trabajo",
@@ -60,16 +59,16 @@
     {
       "id": "b1u8-l01-ex02",
       "type": "listen",
-      "say": "Tuerca says: you should compare salary, cost of living and taxes. With a spreadsheet.",
-      "question_es": "¿Qué aconseja Tuerca?",
+      "say": "My friend Rita says: you should compare salary, cost of living and taxes. With a spreadsheet.",
+      "question_es": "¿Qué aconseja Rita?",
       "answers": [
         "Compare numbers in a spreadsheet"
       ],
       "distractors": [
         "Take the job immediately",
-        "Buy a hammock"
+        "Buy a bed"
       ],
-      "why_es": "Tuerca quiere datos: sueldo, costo de vida e impuestos.",
+      "why_es": "Rita quiere datos: sueldo, costo de vida e impuestos.",
       "item_ids": [
         "gr-b1u8-l01"
       ]
@@ -111,7 +110,6 @@
     {
       "id": "b1u8-l01-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "So, Toronto! Are you excited?",

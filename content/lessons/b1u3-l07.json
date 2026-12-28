@@ -3,7 +3,6 @@
   "unit_id": "b1u3",
   "position": 7,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Regatear en el mercado",
   "theme_es": "Dinero y compras",
   "grammar_es": "ofrecer y contraofertar: how about, would you take, that's my final offer",
@@ -69,7 +68,7 @@
         "Thirty dollars",
         "Fifty dollars"
       ],
-      "why_es": "Empezó en 50, Pastor ofreció 30 y quedaron en 40.",
+      "why_es": "Empezó en 50, {name} ofreció 30 y quedaron en 40.",
       "item_ids": [
         "gr-b1u3-l07",
         "it-b1u3-l07-k1"

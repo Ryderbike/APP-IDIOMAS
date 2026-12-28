@@ -3,7 +3,6 @@
   "unit_id": "b1u3",
   "position": 8,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Cazar el error: una reseña con fallos",
   "theme_es": "Dinero y compras",
   "grammar_es": "repaso: cuantificadores, comparativos, contables",
@@ -43,7 +42,7 @@
       "type": "story",
       "lines": [
         "Someone wrote a review of my truck. Five stars. I cried.",
-        "But the review has mistakes, and Chispa can't sleep.",
+        "But the review has mistakes, and Nora can't sleep.",
         "\"The tacos are more better than in Mexico.\" Too kind, and incorrect.",
         "\"There is much people on Friday.\" True, but incorrect.",
         "Help me fix it before I frame it."
@@ -111,7 +110,6 @@
     {
       "id": "b1u3-l08-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "\"There is much people on Friday.\" How do we fix it?",

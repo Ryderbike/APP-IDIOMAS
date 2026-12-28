@@ -3,7 +3,6 @@
   "unit_id": "b2u2",
   "position": 2,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "I've worked o I've been working",
   "theme_es": "Carrera e ingeniería",
   "grammar_es": "present perfect simple (resultado, cantidad) vs continuous (duración, proceso)",
@@ -42,11 +41,11 @@
       "id": "b2u2-l02-ex01",
       "type": "story",
       "lines": [
-        "Experiment. Two sentences, same verb.",
+        "Quick test. Two sentences, same verb.",
         "One: I have written three reports. Result. A number. Finished things.",
         "Two: I have been writing reports all morning. Process. Duration. Maybe not finished.",
         "Rule: how many, simple. How long, continuous.",
-        "Exception: state verbs. I have known Chispa for years. Never \"have been knowing\". Never."
+        "Exception: state verbs. I have known Nora for years. Never \"have been knowing\". Never."
       ],
       "glossary": {
         "result": "resultado",
@@ -109,7 +108,6 @@
     {
       "id": "b2u2-l02-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "How long have you been working in your field?",

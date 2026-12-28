@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 2,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "If I had known…: el condicional 3",
   "theme_es": "Ingeniería",
   "grammar_es": "condicional 3: if + past perfect, would/could/might have + participio",
@@ -42,7 +41,7 @@
       "id": "b2u5-l02-ex01",
       "type": "story",
       "lines": [
-        "Experiment: rewriting the past. It does not change anything, but it teaches a lot.",
+        "Today: rewriting the past. It does not change anything, but it teaches a lot.",
         "Real past: I didn't check the logs. The bug stayed hidden.",
         "Imagined past: if I had checked the logs, I would have found the bug.",
         "Softer: I could have found it. Or: I might have found it. Less certain.",
@@ -112,7 +111,6 @@
     {
       "id": "b2u5-l02-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "You missed the deadline. What would have helped?",

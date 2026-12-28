@@ -3,12 +3,11 @@
   "unit_id": "b2u7",
   "position": 4,
   "cefr": "B2",
-  "character": "kiko",
   "title_es": "Phrasal verbs sin estrés",
   "theme_es": "Vida diaria",
   "grammar_es": "bail on, catch up on, figure out, put off, work out",
   "can_do_es": "Sonar natural con los phrasal verbs más usados.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -116,7 +115,7 @@
             {
               "text": "Work is piling up, and I can't keep up.",
               "ok": true,
-              "reply": "Oof. Breathe, coconut-style. One thing at a time."
+              "reply": "Oof. Breathe. One thing at a time."
             },
             {
               "text": "Work is piling and I can't keep.",

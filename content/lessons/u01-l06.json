@@ -3,12 +3,11 @@
   "unit_id": "b1u6",
   "position": 2,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Planes y ahorro",
   "theme_es": "Inversiones",
   "grammar_es": "going to, will, might, primer condicional",
   "can_do_es": "Hablar de planes con dinero y de lo que pasará si...",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -44,13 +43,12 @@
       "lines": [
         "Here's my plan: I'm going to save ten percent of everything I earn.",
         "If I keep doing it, I'll have a nice cushion in a year.",
-        "Will I buy shiny lab gear? I might. Maybe. Probably.",
-        "Okay, scientists also need discipline."
+        "Will I buy a shiny new tricycle? I might. Maybe. Probably.",
+        "Okay, even a {fruit} needs discipline."
       ],
       "glossary": {
         "earn": "gano",
         "cushion": "colchón de ahorro",
-        "gear": "equipo",
         "might": "puede que"
       },
       "item_ids": []
@@ -116,7 +114,7 @@
             {
               "text": "I'm going to put half of it in an index fund.",
               "ok": true,
-              "reply": "Boring and smart. My favorite kind of experiment."
+              "reply": "Boring and smart. My favorite kind of plan."
             },
             {
               "text": "I will to invest it.",

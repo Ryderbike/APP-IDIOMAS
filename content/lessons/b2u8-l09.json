@@ -3,7 +3,6 @@
   "unit_id": "b2u8",
   "position": 9,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Constelación 16",
   "theme_es": "Repaso",
   "grammar_es": "repaso de todo B2",
@@ -42,13 +41,13 @@
       "id": "b2u8-l09-ex01",
       "type": "listen",
       "say": "I've come a long way, but there's always room for improvement.",
-      "question_es": "¿Qué dice Chispa sobre su progreso?",
+      "question_es": "¿Qué dice {name} sobre su progreso?",
       "answers": [
-        "She has improved a lot and can still improve"
+        "{He} has improved a lot and can still improve"
       ],
       "distractors": [
-        "She has nothing left to learn",
-        "She hasn't improved"
+        "{He} has nothing left to learn",
+        "{He} hasn't improved"
       ],
       "why_es": "Mucho avance, y siempre hay margen.",
       "item_ids": [
@@ -147,7 +146,6 @@
     {
       "id": "b2u8-l09-ex08",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Final night review! How do you feel about your English now?",

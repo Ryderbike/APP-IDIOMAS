@@ -3,8 +3,7 @@
   "unit_id": "b1u2",
   "position": 7,
   "cefr": "B1",
-  "character": "lia",
-  "title_es": "El casero de Lía",
+  "title_es": "El casero de {name}",
   "theme_es": "Vivir fuera",
   "grammar_es": "pasado simple y continuo en una queja; could you",
   "can_do_es": "Explicar un problema en casa y pedir una solución.",
@@ -43,7 +42,7 @@
       "type": "story",
       "lines": [
         "Last night, while I was sleeping, the heating stopped working.",
-        "I woke up at three. My leaves were shaking.",
+        "I woke up at three. My arms were shaking.",
         "This morning I called the landlord, Mr. Byrne.",
         "He says it's \"a bit chilly, sure, but grand\".",
         "Grand means fine in Ireland. It was not grand."
@@ -111,10 +110,9 @@
     {
       "id": "b1u2-l07-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
-          "say": "You're Lía. Call Mr. Byrne about the heating. He answers: \"Hello?\"",
+          "say": "You're {name}. Call Mr. Byrne about the heating. He answers: \"Hello?\"",
           "options": [
             {
               "text": "Hi, Mr. Byrne. The heating stopped working last night.",

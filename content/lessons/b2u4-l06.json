@@ -3,12 +3,11 @@
   "unit_id": "b2u4",
   "position": 6,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Leer una noticia financiera",
   "theme_es": "Inversiones",
   "grammar_es": "leer titulares y noticias: pasiva periodística, verbos como surge, plunge, rally, ease",
   "can_do_es": "Entender una noticia financiera corta.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -46,7 +45,7 @@
         "Headline: \"Tech shares surge after strong earnings.\" Surge means go up fast.",
         "Headline: \"Markets plunge on recession fears.\" Plunge means fall fast. Scary word.",
         "Headline: \"Inflation expected to ease next year.\" Ease means go down a little. Calm word.",
-        "Chispa says: read the news, but don't trade on the news. Emotions are expensive."
+        "Nora says: read the news, but don't trade on the news. Emotions are expensive."
       ],
       "glossary": {
         "headline": "titular",
@@ -111,7 +110,6 @@
     {
       "id": "b2u4-l06-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Headline: \"Oil prices plunge as demand weakens.\" What happened?",
@@ -134,7 +132,7 @@
             {
               "text": "No. Markets plunge and recover. It's better not to trade on emotions.",
               "ok": true,
-              "reply": "Chispa will be proud. I'll be calm. Trying."
+              "reply": "Nora will be proud. I'll be calm. Trying."
             },
             {
               "text": "No. It's better not trading on emotions.",

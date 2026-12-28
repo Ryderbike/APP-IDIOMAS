@@ -1,5 +1,5 @@
 /* Service worker de Triolingo: la app y las lecciones funcionan sin internet. Basado en el de App pololos. */
-const VERSION = 'puente-v1';
+const VERSION = 'puente-v3';
 const SHELL = ['/', '/content/course.json', '/manifest.webmanifest', '/icon.svg', '/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {

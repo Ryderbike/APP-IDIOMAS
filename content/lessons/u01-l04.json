@@ -3,12 +3,11 @@
   "unit_id": "b1u5",
   "position": 5,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Modo chill",
   "theme_es": "Slang del día a día",
   "grammar_es": "I'm down, no worries, my bad, wanna",
   "can_do_es": "Responder relajado y notar cuándo algo suena demasiado formal.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -84,7 +83,7 @@
       ],
       "distractors": [
         "say",
-        "me",
+        "us",
         "up"
       ],
       "item_ids": [
@@ -133,7 +132,7 @@
             {
               "text": "Haha, no worries. You owe me a smoothie.",
               "ok": true,
-              "reply": "Deal. Not a coconut one, though."
+              "reply": "Deal. Not a cold one, though."
             },
             {
               "text": "It's no problem of you.",

@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 10,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Misión: presenta el postmortem",
   "theme_es": "Ingeniería",
   "grammar_es": "todo lo de la unidad B2-5",
@@ -42,11 +41,11 @@
       "id": "b2u5-l10-ex01",
       "type": "story",
       "lines": [
-        "Mission: present the postmortem to the whole Puente team. Chispa, Pastor, Kiko, Lía, and me.",
+        "Mission: present the postmortem to the whole Puente team. Nora, Marco, Leo, Emma, and me.",
         "Three minutes. Summary, timeline, root cause, what we should have done, and going forward.",
         "No blame. Use the passive. Use past modals. Use one mixed conditional.",
-        "Kiko will ask an unexpected question. Lía will ask about the users.",
-        "If you finish under three minutes, Pastor will clap. He claps for everything."
+        "Leo will ask an unexpected question. Emma will ask about the users.",
+        "If you finish under three minutes, Marco will clap. He claps for everything."
       ],
       "glossary": {
         "whole": "todo",
@@ -58,8 +57,8 @@
     {
       "id": "b2u5-l10-ex02",
       "type": "listen",
-      "say": "Kiko will ask an unexpected question. Lía will ask about the users.",
-      "question_es": "¿Sobre qué preguntará Lía?",
+      "say": "Leo will ask an unexpected question. Emma will ask about the users.",
+      "question_es": "¿Sobre qué preguntará Emma?",
       "answers": [
         "The users"
       ],
@@ -67,7 +66,7 @@
         "The budget",
         "The servers"
       ],
-      "why_es": "Lía preguntará por los usuarios.",
+      "why_es": "Emma preguntará por los usuarios.",
       "item_ids": [
         "gr-b2u5-l10"
       ]
@@ -75,7 +74,6 @@
     {
       "id": "b2u5-l10-ex03",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Go. Start your presentation.",
@@ -93,7 +91,7 @@
           ]
         },
         {
-          "say": "Lía asks: \"How were the users affected?\"",
+          "say": "Emma asks: \"How were the users affected?\"",
           "options": [
             {
               "text": "About twenty thousand users couldn't log in. They were sent an apology and a free month.",
@@ -108,15 +106,15 @@
           ]
         },
         {
-          "say": "Kiko asks: \"So whose fault was it?\"",
+          "say": "Leo asks: \"So whose fault was it?\"",
           "options": [
             {
               "text": "It wasn't anyone's fault. The process allowed it. In hindsight, we should have run load tests.",
               "ok": true,
-              "reply": "Kiko accepts. Kiko goes back to sleep."
+              "reply": "Leo accepts. Leo goes back to sleep."
             },
             {
-              "text": "It was Pastor's fault, he deleted the index.",
+              "text": "It was Marco's fault, he deleted the index.",
               "ok": false,
               "reply": "Blameless rule! Focus on the process."
             }
@@ -128,7 +126,7 @@
             {
               "text": "Going forward, we will review every database change, and if we had done that before, we'd be fine now.",
               "ok": true,
-              "reply": "Mixed conditional included. Presentation complete. Pastor is clapping."
+              "reply": "Mixed conditional included. Presentation complete. Marco is clapping."
             },
             {
               "text": "Going forward we review changes, if we did that before we are fine now.",

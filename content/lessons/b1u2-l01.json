@@ -3,8 +3,7 @@
   "unit_id": "b1u2",
   "position": 1,
   "cefr": "B1",
-  "character": "lia",
-  "title_es": "El vuelo de Lía",
+  "title_es": "El vuelo de {name}",
   "theme_es": "Vivir fuera",
   "grammar_es": "pasado simple y continuo",
   "can_do_es": "Entender un relato corto de un viaje.",
@@ -42,14 +41,13 @@
       "id": "b1u2-l01-ex01",
       "type": "story",
       "lines": [
-        "I left Canada on a windy Tuesday. Literally. The wind carried me.",
+        "I left home on a windy Tuesday, with one suitcase and one tricycle.",
         "The plane landed late, and everyone looked tired.",
         "While I was waiting for my bag, it started to rain. Inside the airport. A leak.",
         "A man in a green jacket helped me find the bus.",
         "That was my first hour in Dublin. Wet, but welcome."
       ],
       "glossary": {
-        "literally": "literalmente",
         "landed": "aterrizó",
         "leak": "gotera",
         "jacket": "chaqueta",
@@ -61,9 +59,9 @@
       "id": "b1u2-l01-ex02",
       "type": "listen",
       "say": "While I was waiting for my bag, it started to rain.",
-      "question_es": "¿Qué estaba haciendo Lía cuando empezó a llover?",
+      "question_es": "¿Qué estaba haciendo {name} cuando empezó a llover?",
       "answers": [
-        "Waiting for her bag"
+        "Waiting for {his} bag"
       ],
       "distractors": [
         "Taking the bus",
@@ -113,7 +111,7 @@
       "type": "conversation",
       "turns": [
         {
-          "say": "Hi! I'm Lía. I just arrived. How was your last trip?",
+          "say": "Hi! I'm {name}. I just arrived. How was your last trip?",
           "options": [
             {
               "text": "It was long. My flight was delayed two hours.",

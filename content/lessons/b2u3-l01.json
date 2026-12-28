@@ -3,8 +3,7 @@
   "unit_id": "b2u3",
   "position": 1,
   "cefr": "B2",
-  "character": "lia",
-  "title_es": "Lía no entendió la broma",
+  "title_es": "La broma que no entendí",
   "theme_es": "Vivir fuera y parejas entre culturas",
   "grammar_es": "estilo indirecto (primer contacto): said that, told me that",
   "can_do_es": "Entender un malentendido cultural contado por otra persona.",
@@ -42,14 +41,13 @@
       "id": "b2u3-l01-ex01",
       "type": "story",
       "lines": [
-        "My boyfriend Cian is Irish. Last week I met his family for the first time.",
+        "My friend Cian is Irish. Last week I met his family for the first time.",
         "His uncle looked at my vegan cake and said it was \"a disaster\". I almost cried.",
         "Later Cian told me his uncle was joking. In Ireland, teasing means they like you.",
         "I had taken it literally. Something got lost in translation.",
         "The uncle had three slices. So I suppose it was a very delicious disaster."
       ],
       "glossary": {
-        "boyfriend": "novio",
         "teasing": "tomar el pelo",
         "literally": "literalmente",
         "slices": "porciones",
@@ -63,7 +61,7 @@
       "say": "Later Cian told me his uncle was joking. In Ireland, teasing means they like you.",
       "question_es": "¿Qué significaba el comentario del tío?",
       "answers": [
-        "He liked her, he was teasing"
+        "He was being friendly, just teasing"
       ],
       "distractors": [
         "He really hated the cake",
@@ -111,7 +109,6 @@
     {
       "id": "b2u3-l01-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Have you ever taken a joke literally?",

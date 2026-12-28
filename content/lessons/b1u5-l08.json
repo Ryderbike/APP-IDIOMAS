@@ -3,7 +3,6 @@
   "unit_id": "b1u5",
   "position": 8,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Cazar el error: un chat de grupo",
   "theme_es": "Planes y slang",
   "grammar_es": "repaso: futuros, phrasal verbs, tono en chat",
@@ -42,10 +41,10 @@
       "id": "b1u5-l08-ex01",
       "type": "story",
       "lines": [
-        "The lab has a group chat. It is chaos.",
-        "Chispa wrote: \"I will go to the cinema tomorrow, tickets are booked.\" Hmm.",
-        "Lía wrote: \"Count me on!\" Cute, but no.",
-        "Pastor wrote: \"I sort out the food.\" Missing something.",
+        "My friends have a group chat. It is chaos.",
+        "Nora wrote: \"I will go to the cinema tomorrow, tickets are booked.\" Hmm.",
+        "Emma wrote: \"Count me on!\" Cute, but no.",
+        "Marco wrote: \"I sort out the food.\" Missing something.",
         "Help me fix the chat. I'm too relaxed to do it myself."
       ],
       "glossary": {
@@ -60,7 +59,7 @@
     {
       "id": "b1u5-l08-ex02",
       "type": "listen",
-      "say": "Lía wrote: \"Count me on!\" Cute, but no.",
+      "say": "Emma wrote: \"Count me on!\" Cute, but no.",
       "question_es": "¿Cómo se dice correctamente?",
       "answers": [
         "Count me in"
@@ -113,10 +112,9 @@
     {
       "id": "b1u5-l08-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
-          "say": "Chispa wrote: \"I will go to the cinema tomorrow, tickets are booked.\" Fix?",
+          "say": "Nora wrote: \"I will go to the cinema tomorrow, tickets are booked.\" Fix?",
           "options": [
             {
               "text": "\"I'm going to the cinema tomorrow\", because it's already arranged.",
@@ -131,7 +129,7 @@
           ]
         },
         {
-          "say": "Pastor wrote: \"I sort out the food.\" Fix?",
+          "say": "Marco wrote: \"I sort out the food.\" Fix?",
           "options": [
             {
               "text": "\"I'll sort out the food.\" He's offering right now.",

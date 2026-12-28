@@ -3,7 +3,6 @@
   "unit_id": "b1u1",
   "position": 9,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Constelación 1",
   "theme_es": "Repaso",
   "grammar_es": "repaso de la unidad 1",
@@ -42,13 +41,13 @@
       "id": "b1u1-l09-ex01",
       "type": "listen",
       "say": "It depends on the day. Some days I'm a genius, some days I lose my glasses.",
-      "question_es": "¿Qué dice Chispa de sí misma?",
+      "question_es": "¿Cómo se describe {name}?",
       "answers": [
-        "She changes a lot from day to day"
+        "{He} changes a lot from day to day"
       ],
       "distractors": [
-        "She is always a genius",
-        "She never loses her glasses"
+        "{He} is always a genius",
+        "{He} never loses {his} glasses"
       ],
       "why_es": "\"It depends on the day\" = depende del día.",
       "item_ids": [
@@ -92,7 +91,7 @@
     {
       "id": "b1u1-l09-ex04",
       "type": "fill_gap",
-      "sentence": "Kiko ___ in his hammock right now. Don't wake him.",
+      "sentence": "Leo ___ in his hammock right now. Don't wake him.",
       "answers": [
         "is sleeping"
       ],
@@ -108,12 +107,12 @@
     {
       "id": "b1u1-l09-ex05",
       "type": "spot_error",
-      "sentence": "Tuerca rarely is wrong about numbers.",
+      "sentence": "Rita rarely is wrong about numbers.",
       "wrong": [
         1,
         2
       ],
-      "fixed": "Tuerca is rarely wrong about numbers.",
+      "fixed": "Rita is rarely wrong about numbers.",
       "why_es": "Con be, el adverbio va después: is rarely.",
       "item_ids": [
         "gr-b1u1-l09"
@@ -137,7 +136,7 @@
             {
               "text": "It depends on the day, but usually a morning person.",
               "ok": true,
-              "reply": "Usually. Good hedge. Very scientific."
+              "reply": "Usually. Good hedge. Very natural."
             },
             {
               "text": "It depend of the day.",
@@ -152,7 +151,7 @@
             {
               "text": "I'm going to bed earlier and I'm reading more.",
               "ok": true,
-              "reply": "Two experiments at once. Ambitious."
+              "reply": "Two projects at once. Ambitious."
             },
             {
               "text": "I go to bed earlier these days and I read more.",

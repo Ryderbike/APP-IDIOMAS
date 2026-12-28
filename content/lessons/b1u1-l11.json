@@ -1,0 +1,207 @@
+{
+  "id": "b1u1-l11",
+  "unit_id": "b1u1",
+  "position": 7,
+  "cefr": "B1",
+  "title_es": "¿Verdad que sí?",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "question tags (isn't it?, don't you?) y so do I / neither do I",
+  "can_do_es": "Confirmar lo que crees y mostrar que te pasa lo mismo.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l11",
+      "kind": "grammar",
+      "text_en": "question tags (isn't it?, don't you?) y so do I / neither do I",
+      "meaning_es": "Confirmar lo que crees y mostrar que te pasa lo mismo."
+    },
+    {
+      "id": "it-b1u1-l11-k1",
+      "kind": "chunk",
+      "text_en": "You're new here, aren't you?",
+      "meaning_es": "Eres nuevo aquí, ¿verdad?"
+    },
+    {
+      "id": "it-b1u1-l11-k2",
+      "kind": "chunk",
+      "text_en": "So do I.",
+      "meaning_es": "Yo también."
+    },
+    {
+      "id": "it-b1u1-l11-k3",
+      "kind": "chunk",
+      "text_en": "Neither do I.",
+      "meaning_es": "Yo tampoco."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l11-ex01",
+      "type": "story",
+      "lines": [
+        "You're new here, aren't you? Relax, nobody bites.",
+        "You like quiet mornings, don't you? So do I. Loud mornings should be illegal.",
+        "You don't like meetings? Neither do I. That's why I work on a tricycle.",
+        "See the trick? Positive sentence, negative tag. Negative sentence, positive tag.",
+        "It isn't difficult, is it?"
+      ],
+      "glossary": {
+        "bites": "muerde",
+        "loud": "ruidoso",
+        "tricycle": "triciclo",
+        "trick": "truco"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l11-ex02",
+      "type": "listen",
+      "say": "You don't like meetings? Neither do I.",
+      "question_es": "¿Qué piensa {name} de las reuniones?",
+      "answers": [
+        "{He} doesn't like them"
+      ],
+      "distractors": [
+        "{He} likes them",
+        "{He} has never been to one"
+      ],
+      "why_es": "\"Neither do I\" responde a una frase negativa: a él tampoco le gustan.",
+      "item_ids": [
+        "gr-b1u1-l11",
+        "it-b1u1-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Eres nuevo aquí, ¿verdad?",
+      "answers": [
+        "You're new here aren't you",
+        "You are new here aren't you"
+      ],
+      "distractors": [
+        "isn't",
+        "do",
+        "not"
+      ],
+      "item_ids": [
+        "gr-b1u1-l11",
+        "it-b1u1-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "She works with you, ___?",
+      "answers": [
+        "doesn't she"
+      ],
+      "distractors": [
+        "isn't she",
+        "does she"
+      ],
+      "why_es": "Frase afirmativa en presente simple: la coletilla va en negativo con does.",
+      "item_ids": [
+        "gr-b1u1-l11"
+      ]
+    },
+    {
+      "id": "b1u1-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "I love this song. — ___ I.",
+      "answers": [
+        "So do"
+      ],
+      "distractors": [
+        "So am",
+        "Neither do"
+      ],
+      "why_es": "Love es presente simple y afirmativo: So do I.",
+      "item_ids": [
+        "gr-b1u1-l11",
+        "it-b1u1-l11-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l11-ex06",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "You work in tech, don't you?",
+          "options": [
+            {
+              "text": "Yes, I do. And you like the beach, don't you?",
+              "ok": true,
+              "reply": "Obviously. Sun, sand and three wheels."
+            },
+            {
+              "text": "Yes, I do. And you like the beach, aren't you?",
+              "ok": false,
+              "reply": "Almost. With \"like\" we need \"don't you?\""
+            }
+          ]
+        },
+        {
+          "say": "I can't work before ten. It's impossible.",
+          "options": [
+            {
+              "text": "Neither can I. My brain needs coffee.",
+              "ok": true,
+              "reply": "See? We're the same species."
+            },
+            {
+              "text": "Me too can't. My brain needs coffee.",
+              "ok": false,
+              "reply": "For a negative with \"can't\", say \"Neither can I\"."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l11"
+      ]
+    },
+    {
+      "id": "b1u1-l11-ex07",
+      "type": "dictation",
+      "text": "You're new here, aren't you? You don't like meetings. Neither do I.",
+      "item_ids": [
+        "it-b1u1-l11-k1",
+        "it-b1u1-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l11-ex08",
+      "type": "spot_error",
+      "sentence": "You live near the office, isn't it?",
+      "wrong": [
+        5,
+        6
+      ],
+      "fixed": "You live near the office, don't you?",
+      "why_es": "La coletilla copia al auxiliar: you live → don't you?",
+      "item_ids": [
+        "gr-b1u1-l11",
+        "it-b1u1-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l11-ex09",
+      "type": "write",
+      "task_es": "Acabas de conocer a un compañero. Comenta dos cosas que crees saber de él y confírmalas con una coletilla.",
+      "must": [
+        "you?"
+      ],
+      "answers": [
+        "You're from Mexico, aren't you? And you work with Rita, don't you?",
+        "You like coffee, don't you? You aren't a morning person, are you?"
+      ],
+      "item_ids": [
+        "gr-b1u1-l11",
+        "it-b1u1-l11-k1"
+      ]
+    }
+  ]
+}

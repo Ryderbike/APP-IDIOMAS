@@ -3,12 +3,11 @@
   "unit_id": "b2u2",
   "position": 4,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Verbos de logro",
   "theme_es": "Carrera e ingeniería",
   "grammar_es": "verbos de acción para CV y entrevistas: led, built, reduced, launched, improved, managed; by + porcentaje",
   "can_do_es": "Contar tus logros con verbos fuertes y números.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -111,7 +110,6 @@
     {
       "id": "b2u2-l04-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Tell me about your biggest achievement.",

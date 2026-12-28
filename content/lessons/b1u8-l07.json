@@ -3,8 +3,7 @@
   "unit_id": "b1u8",
   "position": 7,
   "cefr": "B1",
-  "character": "lia",
-  "title_es": "El elenco opina sobre tu decisión",
+  "title_es": "Todos opinan sobre tu decisión",
   "theme_es": "Decisiones",
   "grammar_es": "dar y pedir opinión: in my opinion, I see your point, I'd go for",
   "can_do_es": "Pedir varias opiniones y responder con educación.",
@@ -43,10 +42,10 @@
       "type": "story",
       "lines": [
         "Group meeting. Topic: your decision. Everyone has an opinion. Of course.",
-        "Lía: I'd go for it. You'll never know if you don't try.",
-        "Pastor: think about the money. And about my tacos, which you'll miss.",
-        "Tuerca: risk level, medium. Reward level, high. Proceed.",
-        "Kiko: whatever you do, sleep on it first."
+        "Me: I'd go for it. You'll never know if you don't try.",
+        "Marco: think about the money. And about the tacos, which you'll miss.",
+        "Rita: risk level, medium. Reward level, high. Proceed.",
+        "Leo: whatever you do, sleep on it first."
       ],
       "glossary": {
         "opinion": "opinión",
@@ -59,14 +58,14 @@
     {
       "id": "b1u8-l07-ex02",
       "type": "listen",
-      "say": "Kiko: whatever you do, sleep on it first.",
-      "question_es": "¿Qué aconseja Kiko?",
+      "say": "Leo: whatever you do, sleep on it first.",
+      "question_es": "¿Qué aconseja Leo?",
       "answers": [
         "Wait a night before deciding"
       ],
       "distractors": [
         "Decide right now",
-        "Ask Pastor about money"
+        "Ask Marco about money"
       ],
       "why_es": "\"Sleep on it\" = consultarlo con la almohada.",
       "item_ids": [
@@ -110,7 +109,6 @@
     {
       "id": "b1u8-l07-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "So, Toronto. What's your gut feeling?",
@@ -128,7 +126,7 @@
           ]
         },
         {
-          "say": "Pastor thinks it's too risky. What do you say?",
+          "say": "Marco thinks it's too risky. What do you say?",
           "options": [
             {
               "text": "I see his point, but I think the experience is worth it.",
@@ -148,7 +146,7 @@
             {
               "text": "I'll sleep on it and decide tomorrow.",
               "ok": true,
-              "reply": "Kiko would be so proud."
+              "reply": "My cousin would be so proud."
             },
             {
               "text": "I'll sleep in it and decide tomorrow.",

@@ -3,8 +3,7 @@
   "unit_id": "b2u4",
   "position": 7,
   "cefr": "B2",
-  "character": "chispa",
-  "title_es": "Chispa y Pastor discuten el riesgo",
+  "title_es": "Una discusión sobre el riesgo",
   "theme_es": "Inversiones",
   "grammar_es": "debatir: I see your point, but; that's a fair point; I'm not convinced; probabilidad y futuro",
   "can_do_es": "Participar en una discusión sobre riesgo con argumentos.",
@@ -42,11 +41,11 @@
       "id": "b2u4-l07-ex01",
       "type": "story",
       "lines": [
-        "A friendly argument at the lab. Pastor wants to put everything in one hot tech stock.",
-        "Chispa: what's the worst-case scenario?",
-        "Pastor: it goes down a little.",
-        "Chispa: or it goes down ninety percent. It's happened before.",
-        "Pastor: that's a fair point. But I'm not entirely convinced. Your turn. Help them."
+        "A friendly argument. My friend Marco wants to put everything in one hot tech stock.",
+        "Me: what's the worst-case scenario?",
+        "Marco: it goes down a little.",
+        "Me: or it goes down ninety percent. It's happened before.",
+        "Marco: that's a fair point. But I'm not entirely convinced. Your turn. Help us."
       ],
       "glossary": {
         "friendly": "amistoso",
@@ -59,14 +58,14 @@
     {
       "id": "b2u4-l07-ex02",
       "type": "listen",
-      "say": "Chispa: or it goes down ninety percent. It's happened before.",
-      "question_es": "¿Qué teme Chispa?",
+      "say": "Me: or it goes down ninety percent. It's happened before.",
+      "question_es": "¿Qué teme {name}?",
       "answers": [
         "The stock could lose almost all its value"
       ],
       "distractors": [
         "The stock will surge",
-        "Pastor will lose his truck"
+        "Marco will sell the truck"
       ],
       "why_es": "Su peor escenario: perder el 90 %.",
       "item_ids": [
@@ -111,7 +110,6 @@
     {
       "id": "b2u4-l07-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "This stock is going to the moon! I'll put all my savings in it.",
@@ -149,7 +147,7 @@
             {
               "text": "The rest in an index fund. The more you diversify, the less you risk.",
               "ok": true,
-              "reply": "You and Chispa. Same brain. Okay."
+              "reply": "You and me. Same brain. Okay."
             },
             {
               "text": "The rest in an index fund. More you diversify, less you risk.",

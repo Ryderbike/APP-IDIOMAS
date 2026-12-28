@@ -3,7 +3,6 @@
   "unit_id": "b2u7",
   "position": 9,
   "cefr": "B2",
-  "character": "kiko",
   "title_es": "Constelación 15",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades B2-1 a B2-7",
@@ -130,7 +129,6 @@
     {
       "id": "b2u7-l09-ex07",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Will AI take our jobs?",
@@ -138,7 +136,7 @@
             {
               "text": "Only time will tell. It's a double-edged sword.",
               "ok": true,
-              "reply": "Wise coconut energy."
+              "reply": "Wise {fruit} energy."
             },
             {
               "text": "Only the time will tell. It's a double edge sword.",
@@ -153,7 +151,7 @@
             {
               "text": "It's easier said than done. I take your point, though.",
               "ok": true,
-              "reply": "Fair. I say it from a hammock with no phone."
+              "reply": "Fair. I say it from a tricycle with no phone."
             },
             {
               "text": "Is easier say than done.",

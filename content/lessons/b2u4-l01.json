@@ -3,8 +3,7 @@
   "unit_id": "b2u4",
   "position": 1,
   "cefr": "B2",
-  "character": "pastor",
-  "title_es": "Pastor quiere invertir las ganancias",
+  "title_es": "Invertir las ganancias",
   "theme_es": "Inversiones",
   "grammar_es": "future continuous y future perfect (primer contacto); vocabulario de inversión",
   "can_do_es": "Entender a alguien que piensa en invertir a largo plazo.",
@@ -45,7 +44,7 @@
         "Good news, amigos. Both trucks made a profit this year. A real profit.",
         "By March, I'll have paid off the loan. Then the money is free. Well, free-ish.",
         "My cousin says: buy crypto. My neighbor says: buy gold. My mother says: buy more tortillas.",
-        "Chispa says: don't put all your eggs in one basket. Also: don't trust your cousin.",
+        "Nora says: don't put all your eggs in one basket. Also: don't trust your cousin.",
         "In ten years, I'll be living on a beach. Or I'll be working in a truck. Depends on this decision."
       ],
       "glossary": {
@@ -61,7 +60,7 @@
       "id": "b2u4-l01-ex02",
       "type": "listen",
       "say": "By March, I'll have paid off the loan.",
-      "question_es": "¿Qué habrá hecho Pastor para marzo?",
+      "question_es": "¿Qué habrá hecho {name} para marzo?",
       "answers": [
         "Paid off the loan"
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b2u4-l01-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "So, what should I do with the profit?",

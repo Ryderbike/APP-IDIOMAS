@@ -1,0 +1,208 @@
+{
+  "id": "b2u7-l11",
+  "unit_id": "b2u7",
+  "position": 7,
+  "cefr": "B2",
+  "title_es": "Como, como si, parece que",
+  "theme_es": "Tecnología",
+  "grammar_es": "like, as, as if, such as; look like / look as if",
+  "can_do_es": "Comparar, dar ejemplos y describir impresiones sin confundir like y as.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l11",
+      "kind": "grammar",
+      "text_en": "like, as, as if, such as; look like / look as if",
+      "meaning_es": "Comparar, dar ejemplos y describir impresiones sin confundir like y as."
+    },
+    {
+      "id": "it-b2u7-l11-k1",
+      "kind": "chunk",
+      "text_en": "It sounds like a good idea.",
+      "meaning_es": "Suena a buena idea."
+    },
+    {
+      "id": "it-b2u7-l11-k2",
+      "kind": "chunk",
+      "text_en": "She works as a designer.",
+      "meaning_es": "Trabaja de diseñadora."
+    },
+    {
+      "id": "it-b2u7-l11-k3",
+      "kind": "chunk",
+      "text_en": "He talks as if he knew everything.",
+      "meaning_es": "Habla como si lo supiera todo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l11-ex01",
+      "type": "story",
+      "lines": [
+        "My AI assistant talks as if it knew everything. It once booked me a gym. Me.",
+        "It works as a secretary, but it behaves like my mother.",
+        "Tools such as this one save time. Time that I invest in napping.",
+        "Now the screen is black. It looks as if it's going to sleep. Finally, it sounds like me.",
+        "As is the real job. Like is only a comparison. I sleep like a cat, but I work as a teacher."
+      ],
+      "glossary": {
+        "booked": "reservó",
+        "behaves": "se comporta",
+        "napping": "dormir la siesta",
+        "such as": "como, por ejemplo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l11-ex02",
+      "type": "listen",
+      "say": "It works as a secretary, but it behaves like my mother.",
+      "question_es": "¿Cuál es la función real del asistente?",
+      "answers": [
+        "It does the job of a secretary"
+      ],
+      "distractors": [
+        "It is {name}'s mother",
+        "It only looks like a secretary"
+      ],
+      "why_es": "As indica la función real; like, solo un parecido.",
+      "item_ids": [
+        "gr-b2u7-l11",
+        "it-b2u7-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Suena a buena idea.",
+      "answers": [
+        "It sounds like a good idea"
+      ],
+      "distractors": [
+        "as",
+        "how",
+        "looks"
+      ],
+      "item_ids": [
+        "gr-b2u7-l11",
+        "it-b2u7-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "She used her phone ___ a torch.",
+      "answers": [
+        "as"
+      ],
+      "distractors": [
+        "like",
+        "such as"
+      ],
+      "why_es": "El móvil cumple de verdad la función de linterna: as.",
+      "item_ids": [
+        "gr-b2u7-l11",
+        "it-b2u7-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "Some jobs, ___ nursing, are hard to automate.",
+      "answers": [
+        "such as"
+      ],
+      "distractors": [
+        "as if",
+        "as like"
+      ],
+      "why_es": "Para dar ejemplos: such as.",
+      "item_ids": [
+        "gr-b2u7-l11"
+      ]
+    },
+    {
+      "id": "b2u7-l11-ex06",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "What do you think of robots at work?",
+          "options": [
+            {
+              "text": "Machines such as these can help us, but they don't think like us.",
+              "ok": true,
+              "reply": "Deep. I need to lie down."
+            },
+            {
+              "text": "Machines as these can help, but they don't think as if us.",
+              "ok": false,
+              "reply": "Examples: such as. Comparison: like us."
+            }
+          ]
+        },
+        {
+          "say": "The boss says the change will be easy.",
+          "options": [
+            {
+              "text": "He talks as if it were simple, but it isn't.",
+              "ok": true,
+              "reply": "Bosses. They float above reality."
+            },
+            {
+              "text": "He talks like if it was simple, but it isn't.",
+              "ok": false,
+              "reply": "Say \"as if\", not \"like if\"."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l11"
+      ]
+    },
+    {
+      "id": "b2u7-l11-ex07",
+      "type": "dictation",
+      "text": "He talks as if he knew everything, but it sounds like a good idea.",
+      "item_ids": [
+        "it-b2u7-l11-k1",
+        "it-b2u7-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u7-l11-ex08",
+      "type": "spot_error",
+      "sentence": "She works like a nurse in a public hospital.",
+      "wrong": [
+        2
+      ],
+      "fixed": "She works as a nurse in a public hospital.",
+      "why_es": "Es su trabajo real: as a nurse. Like significaría que solo se parece.",
+      "item_ids": [
+        "gr-b2u7-l11",
+        "it-b2u7-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l11-ex09",
+      "type": "write",
+      "task_es": "Describe una app o aparato: para qué lo usas, a qué se parece y un ejemplo de algo parecido.",
+      "must": [
+        "as",
+        "like"
+      ],
+      "answers": [
+        "I use my tablet as a notebook. It feels like real paper, and tools such as this one help me study.",
+        "My watch works as a trainer. It talks to me as if it were my coach, and it looks like a toy."
+      ],
+      "item_ids": [
+        "gr-b2u7-l11",
+        "it-b2u7-l11-k1",
+        "it-b2u7-l11-k2",
+        "it-b2u7-l11-k3"
+      ]
+    }
+  ]
+}

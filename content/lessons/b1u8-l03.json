@@ -3,7 +3,6 @@
   "unit_id": "b1u8",
   "position": 3,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Should, had better, must, have to",
   "theme_es": "Autoconocimiento y trabajo",
   "grammar_es": "consejo, obligación y prohibición: should, had better, must, have to, don't have to, mustn't",
@@ -111,7 +110,6 @@
     {
       "id": "b1u8-l03-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "I am thinking of working on Saturday. Opinion?",

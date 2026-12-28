@@ -3,12 +3,11 @@
   "unit_id": "b2u8",
   "position": 6,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Historias de gente que empezó de cero en otro país",
   "theme_es": "Vivir fuera",
   "grammar_es": "leer relatos reales: past perfect, used to, hedging, conectores",
   "can_do_es": "Entender relatos de personas que empezaron de cero fuera de su país.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -110,7 +109,6 @@
     {
       "id": "b2u8-l06-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Which story inspired you the most?",

@@ -3,7 +3,6 @@
   "unit_id": "b2u6",
   "position": 3,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "What I need is…: oraciones cleft",
   "theme_es": "Dinero y negociación",
   "grammar_es": "cleft sentences: What I need is…, It was… that…, The thing is…",
@@ -42,7 +41,7 @@
       "id": "b2u6-l03-ex01",
       "type": "story",
       "lines": [
-        "Chispa taught me a trick to sound strong in negotiations.",
+        "Nora taught me a trick to sound strong in negotiations.",
         "Normal: I need a partner. Strong: what I need is a partner.",
         "Normal: the price worried me. Strong: it was the price that worried me, not the contract.",
         "And for bad news: the thing is, we can't pay that much.",
@@ -111,7 +110,6 @@
     {
       "id": "b2u6-l03-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "The supplier wants to raise prices by twenty percent. What do you say?",

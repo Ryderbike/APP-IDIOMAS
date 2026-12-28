@@ -1,0 +1,208 @@
+{
+  "id": "b1u5-l11",
+  "unit_id": "b1u5",
+  "position": 7,
+  "cefr": "B1",
+  "title_es": "Los dos, ninguno, prefiero",
+  "theme_es": "Relaciones",
+  "grammar_es": "both, either, neither y would rather",
+  "can_do_es": "Elegir entre dos opciones y decir qué prefieres.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l11",
+      "kind": "grammar",
+      "text_en": "both, either, neither y would rather",
+      "meaning_es": "Elegir entre dos opciones y decir qué prefieres."
+    },
+    {
+      "id": "it-b1u5-l11-k1",
+      "kind": "chunk",
+      "text_en": "I'd rather stay in tonight.",
+      "meaning_es": "Prefiero quedarme en casa esta noche."
+    },
+    {
+      "id": "it-b1u5-l11-k2",
+      "kind": "chunk",
+      "text_en": "Both options sound good.",
+      "meaning_es": "Las dos opciones suenan bien."
+    },
+    {
+      "id": "it-b1u5-l11-k3",
+      "kind": "chunk",
+      "text_en": "Either day works for me.",
+      "meaning_es": "Cualquiera de los dos días me va bien."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l11-ex01",
+      "type": "story",
+      "lines": [
+        "Emma wants to go hiking. Marco wants to go dancing. Both options sound tiring.",
+        "I'd rather stay in and watch the clouds. Clouds are free.",
+        "Saturday or Sunday? Either day works for me. I'm very flexible, like jelly.",
+        "Neither of them believes me. They think I'll fall asleep.",
+        "They're right. I'd rather not talk about it."
+      ],
+      "glossary": {
+        "hiking": "de caminata",
+        "tiring": "cansado",
+        "jelly": "gelatina",
+        "fall asleep": "quedarme dormido"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l11-ex02",
+      "type": "listen",
+      "say": "Saturday or Sunday? Either day works for me.",
+      "question_es": "¿Qué día prefiere {name}?",
+      "answers": [
+        "{He} doesn't mind, both are fine"
+      ],
+      "distractors": [
+        "Only Saturday",
+        "Neither day is good"
+      ],
+      "why_es": "Either day = cualquiera de los dos.",
+      "item_ids": [
+        "gr-b1u5-l11",
+        "it-b1u5-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Prefiero quedarme en casa esta noche.",
+      "answers": [
+        "I'd rather stay in tonight",
+        "I would rather stay in tonight"
+      ],
+      "distractors": [
+        "prefer",
+        "to",
+        "staying"
+      ],
+      "item_ids": [
+        "gr-b1u5-l11",
+        "it-b1u5-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "I tried two restaurants, but ___ of them was open.",
+      "answers": [
+        "neither"
+      ],
+      "distractors": [
+        "both",
+        "either"
+      ],
+      "why_es": "Ninguno de los dos: neither, con el verbo en afirmativo.",
+      "item_ids": [
+        "gr-b1u5-l11"
+      ]
+    },
+    {
+      "id": "b1u5-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "I'd rather ___ at home than go out in the rain.",
+      "answers": [
+        "stay"
+      ],
+      "distractors": [
+        "to stay",
+        "staying"
+      ],
+      "why_es": "Would rather + verbo sin to.",
+      "item_ids": [
+        "gr-b1u5-l11",
+        "it-b1u5-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l11-ex06",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Cinema or beach? You choose, my friend.",
+          "options": [
+            {
+              "text": "I'd rather go to the beach. It's sunny.",
+              "ok": true,
+              "reply": "Correct answer. There was only one."
+            },
+            {
+              "text": "I'd rather to go to the beach.",
+              "ok": false,
+              "reply": "No \"to\" after \"rather\": I'd rather go."
+            }
+          ]
+        },
+        {
+          "say": "Morning or afternoon?",
+          "options": [
+            {
+              "text": "Either is fine with me.",
+              "ok": true,
+              "reply": "Afternoon, then. Mornings are a myth."
+            },
+            {
+              "text": "Both is fine with me.",
+              "ok": false,
+              "reply": "\"Both are fine\", or \"Either is fine\"."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l11"
+      ]
+    },
+    {
+      "id": "b1u5-l11-ex07",
+      "type": "dictation",
+      "text": "Both options sound good, but I'd rather stay in tonight.",
+      "item_ids": [
+        "it-b1u5-l11-k1",
+        "it-b1u5-l11-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l11-ex08",
+      "type": "spot_error",
+      "sentence": "I would rather to eat at home than go out.",
+      "wrong": [
+        3
+      ],
+      "fixed": "I would rather eat at home than go out.",
+      "why_es": "Después de would rather va el verbo sin to.",
+      "item_ids": [
+        "gr-b1u5-l11",
+        "it-b1u5-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l11-ex09",
+      "type": "write",
+      "task_es": "Un amigo te propone dos planes. Di qué te parecen los dos y cuál prefieres.",
+      "must": [
+        "rather"
+      ],
+      "answers": [
+        "Both plans sound great, but I'd rather go to the concert because I love live music.",
+        "I'd rather have dinner at home. Either day works for me."
+      ],
+      "item_ids": [
+        "gr-b1u5-l11",
+        "it-b1u5-l11-k1",
+        "it-b1u5-l11-k2",
+        "it-b1u5-l11-k3"
+      ]
+    }
+  ]
+}
