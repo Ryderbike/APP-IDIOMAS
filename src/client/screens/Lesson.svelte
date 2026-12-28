@@ -606,7 +606,7 @@
         <p class="muted">{progress.streak.current === 1 ? 'Así empieza. Vuelve mañana y ya son dos.' : 'Meta cumplida. Mañana seguimos.'}</p>
       </div>
     {:else if finished}
-      <div class="done">
+      <div class="done" class:won={passed}>
         {#if passed}<div class="sparks" aria-hidden="true">{#each Array(14) as _, k (k)}<i style="--a:{k * 25.7}deg;--d:{90 + (k % 3) * 34}px;--h:var(--{['volt', 'c0', 'c1', 'c2'][k % 4]})"></i>{/each}</div>{/if}
         <Character size={170} bind:el={face} />
         <h1>{#if !passed}{exam ? `${Math.round(score * 100)}%: ${score >= run.exam! - 0.15 ? 'te faltó poco' : 'todavía no'}` : 'Se acabaron las vidas'}{:else if exam}{play.kind === 'salto' ? 'Salto logrado' : 'Control aprobado'}{:else if play.kind === 'oro'}Nivel dorado{:else if run.last}Nivel completo{:else if miss === 0}Sin un solo error{:else}Sesión terminada{/if}</h1>
@@ -630,7 +630,7 @@
         {#if ex._retry}<span class="tag re">Otra oportunidad</span>{:else if ex._review}<span class="tag">Repaso</span>{/if}
         {#if ex.type === 'story'}
           <h1>Escucha a {guide.name}</h1>
-          <div class="scene">
+          <div class="scene tall">
             <Character size={110} bind:el={face} />
             <div class="bub story" lang="en">
               {#each ex.lines as _, k (k)}<p bind:this={storyEls[k]}></p>{/each}
@@ -806,6 +806,10 @@
   .bub { position: relative; border: 2px solid var(--line); background: var(--surface); border-radius: 18px 18px 18px 5px; padding: 13px 16px; font-size: 18px; line-height: 1.45; flex: 1; margin-bottom: 18px; }
   .big-t { font-size: 20px; }
   .ctl { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  /* En historias largas acompaña la lectura en vez de quedarse al final. */
+  .scene.tall { align-items: flex-start; }
+  .scene.tall > :global(.ch) { position: sticky; top: 8px; }
+  .bub.story { border-radius: 5px 18px 18px 18px; }
   .story p { margin: 0 0 9px; font-size: 19px; line-height: 1.5; min-height: 1.5em; }
   .tr { margin: 6px 0 0; font-size: 16px; color: var(--mute); }
   .read { background: var(--bg); border-radius: 18px; padding: 18px 20px; margin-bottom: 20px; font-size: 18px; line-height: 1.6; }
@@ -892,6 +896,8 @@
 
   .in.mid { margin: auto; }
   .done { display: grid; justify-items: center; text-align: center; gap: 8px; position: relative; }
+  /* Aire para el mortal del final, que sube casi medio personaje. */
+  .done.won { padding-top: 72px; }
   .done h1 { font-size: 32px; margin: 8px 0 0; }
   .done p { margin: 0; max-width: 44ch; }
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; max-width: 480px; margin: 18px 0 8px; }
@@ -907,7 +913,7 @@
   .rev h2 { font-size: 20px; margin-bottom: 4px; }
   .rev div { padding: 12px 0; border-top: 2px solid var(--line); display: grid; gap: 2px; }
   .rev small { color: var(--mute); font-size: 15px; } .rev p { font-size: 15px; color: var(--mute); max-width: none; }
-  .sparks { position: absolute; top: 85px; left: 50%; }
+  .sparks { position: absolute; top: 157px; left: 50%; }
   .sparks i { position: absolute; width: 9px; height: 18px; margin: -9px -4px; border-radius: 4px; background: var(--h); opacity: 0; animation: spark 0.9s 0.1s var(--out); transform: rotate(var(--a)) translateY(calc(-1 * var(--d))); }
   @keyframes spark { 0% { opacity: 1; transform: rotate(var(--a)) translateY(-30px) scale(0.4); } 60% { opacity: 1; } 100% { opacity: 0; transform: rotate(var(--a)) translateY(calc(-1 * var(--d))) scaleY(0.4); } }
   .flame { width: 150px; height: 150px; animation: light 0.9s var(--spr) both; }

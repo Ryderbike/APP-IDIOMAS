@@ -57,7 +57,7 @@
 {:else}
   <div class="shell">
     <nav aria-label="Secciones">
-      <span class="logo" aria-label="Triolingo"><span class="mark">{@html I.volt}</span><b>triolingo</b></span>
+      <span class="logo" aria-label="Triolingo"><img class="mark" src="/icon.svg" alt="" /><b>triolingo</b></span>
       {#each TABS as [k, label, icon] (k)}
         <button class="t-{k}" aria-current={app.tab === k ? 'page' : undefined} onclick={() => goTab(k)} title={label}>
           <span class="ic">{@html icon}{#if badge(k)}<i class="badge num">{badge(k) > 99 ? '99+' : badge(k)}</i>{/if}</span><span class="lb">{label}</span>
@@ -137,8 +137,7 @@
     nav button[aria-current='page'] { background: var(--pri-soft); }
     .logo { display: grid; justify-items: center; margin-bottom: 12px; }
     .logo b { display: none; }
-    .mark { width: 44px; height: 44px; display: grid; place-items: center; background: var(--c0); border-radius: 13px; box-shadow: 0 3px 0 var(--c0e); }
-    .mark :global(svg) { width: 27px; height: 27px; }
+    .mark { width: 44px; height: 44px; border-radius: 13px; box-shadow: 0 3px 0 var(--c0e); }
     .main { padding: 24px 24px 60px; }
   }
   /* PC: menú con nombres, ruta al centro y tu día a la derecha. */
