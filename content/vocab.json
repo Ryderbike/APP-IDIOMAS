@@ -1,0 +1,1954 @@
+{
+ "b1u1": [
+  {
+   "en": "habit",
+   "es": "hábito",
+   "example": "Reading before bed is a good habit."
+  },
+  {
+   "en": "improve",
+   "es": "mejorar",
+   "example": "I want to improve my pronunciation."
+  },
+  {
+   "en": "goal",
+   "es": "meta",
+   "example": "My goal is to speak without fear."
+  },
+  {
+   "en": "focus",
+   "es": "concentrarse",
+   "example": "I can't focus with all this noise."
+  },
+  {
+   "en": "shy",
+   "es": "tímido",
+   "example": "He's shy at first, but very funny later."
+  },
+  {
+   "en": "reliable",
+   "es": "de confianza",
+   "example": "She's reliable: she always arrives on time."
+  },
+  {
+   "en": "stubborn",
+   "es": "terco",
+   "example": "My brother is stubborn and never changes his mind."
+  },
+  {
+   "en": "curious",
+   "es": "curioso",
+   "example": "Children are curious about everything."
+  },
+  {
+   "en": "skill",
+   "es": "habilidad",
+   "example": "Cooking is a useful skill."
+  },
+  {
+   "en": "mood",
+   "es": "estado de ánimo",
+   "example": "Music puts me in a good mood."
+  },
+  {
+   "en": "healthy",
+   "es": "saludable",
+   "example": "I try to eat something healthy every day."
+  },
+  {
+   "en": "worry",
+   "es": "preocuparse",
+   "example": "Don't worry, we have plenty of time."
+  },
+  {
+   "en": "avoid",
+   "es": "evitar",
+   "example": "I avoid coffee after five."
+  },
+  {
+   "en": "feeling",
+   "es": "sentimiento",
+   "example": "It's a strange feeling, but I like it."
+  },
+  {
+   "en": "background",
+   "es": "trayectoria",
+   "example": "Tell me about your background in design."
+  },
+  {
+   "en": "strength",
+   "es": "fortaleza",
+   "example": "Patience is my greatest strength."
+  },
+  {
+   "en": "weakness",
+   "es": "debilidad",
+   "example": "My weakness is chocolate."
+  },
+  {
+   "en": "become",
+   "es": "convertirse en",
+   "example": "She wants to become a doctor."
+  },
+  {
+   "en": "notice",
+   "es": "darse cuenta de",
+   "example": "Did you notice my new haircut?"
+  },
+  {
+   "en": "exercise",
+   "es": "hacer ejercicio",
+   "example": "I exercise three times a week."
+  },
+  {
+   "en": "tired",
+   "es": "cansado",
+   "example": "I'm too tired to cook tonight."
+  },
+  {
+   "en": "interest",
+   "es": "interés",
+   "example": "We share an interest in old films."
+  },
+  {
+   "en": "behaviour",
+   "es": "comportamiento",
+   "example": "His behaviour was very strange yesterday."
+  },
+  {
+   "en": "wake up",
+   "es": "despertarse",
+   "example": "I wake up at six without an alarm."
+  }
+ ],
+ "b1u2": [
+  {
+   "en": "journey",
+   "es": "trayecto",
+   "example": "The journey takes about two hours."
+  },
+  {
+   "en": "luggage",
+   "es": "equipaje",
+   "example": "My luggage arrived a day later."
+  },
+  {
+   "en": "delay",
+   "es": "retraso",
+   "example": "There was a long delay at the airport."
+  },
+  {
+   "en": "landlord",
+   "es": "casero",
+   "example": "The landlord fixed the heating."
+  },
+  {
+   "en": "neighbour",
+   "es": "vecino",
+   "example": "Our neighbour plays the drums at night."
+  },
+  {
+   "en": "rent",
+   "es": "alquiler",
+   "example": "The rent is due on the first of the month."
+  },
+  {
+   "en": "furniture",
+   "es": "muebles",
+   "example": "The flat has no furniture."
+  },
+  {
+   "en": "appointment",
+   "es": "cita",
+   "example": "I have an appointment with the doctor at ten."
+  },
+  {
+   "en": "fill in",
+   "es": "rellenar",
+   "example": "Please fill in this form."
+  },
+  {
+   "en": "queue",
+   "es": "cola",
+   "example": "There's always a queue at the bank."
+  },
+  {
+   "en": "abroad",
+   "es": "en el extranjero",
+   "example": "She lived abroad for three years."
+  },
+  {
+   "en": "homesick",
+   "es": "con nostalgia de casa",
+   "example": "I felt homesick during the first month."
+  },
+  {
+   "en": "weather",
+   "es": "clima",
+   "example": "The weather changes every ten minutes here."
+  },
+  {
+   "en": "crowded",
+   "es": "abarrotado",
+   "example": "The bus is always crowded in the morning."
+  },
+  {
+   "en": "get lost",
+   "es": "perderse",
+   "example": "It's easy to get lost in the old town."
+  },
+  {
+   "en": "customs",
+   "es": "aduana",
+   "example": "They opened my bag at customs."
+  },
+  {
+   "en": "local",
+   "es": "del lugar",
+   "example": "Ask a local person for directions."
+  },
+  {
+   "en": "sore throat",
+   "es": "dolor de garganta",
+   "example": "I have a sore throat and a cough."
+  },
+  {
+   "en": "prescription",
+   "es": "receta médica",
+   "example": "You need a prescription for this medicine."
+  },
+  {
+   "en": "health insurance",
+   "es": "seguro médico",
+   "example": "Does your health insurance cover the dentist?"
+  },
+  {
+   "en": "settle in",
+   "es": "instalarse",
+   "example": "It took me weeks to settle in."
+  },
+  {
+   "en": "suburb",
+   "es": "barrio de las afueras",
+   "example": "They live in a quiet suburb."
+  },
+  {
+   "en": "passenger",
+   "es": "pasajero",
+   "example": "Every passenger must wear a seat belt."
+  },
+  {
+   "en": "arrive",
+   "es": "llegar",
+   "example": "What time does your train arrive?"
+  }
+ ],
+ "b1u3": [
+  {
+   "en": "order",
+   "es": "pedir",
+   "example": "Are you ready to order?"
+  },
+  {
+   "en": "bill",
+   "es": "cuenta",
+   "example": "Could we have the bill, please?"
+  },
+  {
+   "en": "tasty",
+   "es": "sabroso",
+   "example": "This soup is really tasty."
+  },
+  {
+   "en": "raw",
+   "es": "crudo",
+   "example": "I don't eat raw fish."
+  },
+  {
+   "en": "fresh",
+   "es": "fresco",
+   "example": "They use fresh vegetables every day."
+  },
+  {
+   "en": "recipe",
+   "es": "receta de cocina",
+   "example": "This is my grandmother's recipe."
+  },
+  {
+   "en": "ingredient",
+   "es": "ingrediente",
+   "example": "The secret ingredient is lime."
+  },
+  {
+   "en": "customer",
+   "es": "cliente",
+   "example": "The customer asked for more salsa."
+  },
+  {
+   "en": "complain",
+   "es": "quejarse",
+   "example": "I'd like to complain about the service."
+  },
+  {
+   "en": "refund",
+   "es": "reembolso",
+   "example": "They gave me a full refund."
+  },
+  {
+   "en": "discount",
+   "es": "descuento",
+   "example": "Is there a discount for students?"
+  },
+  {
+   "en": "bargain",
+   "es": "ganga",
+   "example": "This jacket was a real bargain."
+  },
+  {
+   "en": "quality",
+   "es": "calidad",
+   "example": "The quality is better than the price."
+  },
+  {
+   "en": "portion",
+   "es": "porción",
+   "example": "One portion is enough for two people."
+  },
+  {
+   "en": "allergic",
+   "es": "alérgico",
+   "example": "I'm allergic to nuts."
+  },
+  {
+   "en": "spicy",
+   "es": "picante",
+   "example": "Is this sauce very spicy?"
+  },
+  {
+   "en": "waste",
+   "es": "desperdiciar",
+   "example": "We shouldn't waste so much food."
+  },
+  {
+   "en": "choose",
+   "es": "elegir",
+   "example": "It's hard to choose only one dessert."
+  },
+  {
+   "en": "available",
+   "es": "disponible",
+   "example": "Is this dish available without cheese?"
+  },
+  {
+   "en": "delivery",
+   "es": "entrega a domicilio",
+   "example": "The delivery was faster than expected."
+  },
+  {
+   "en": "receipt",
+   "es": "comprobante de compra",
+   "example": "Keep the receipt in case it breaks."
+  },
+  {
+   "en": "share",
+   "es": "compartir",
+   "example": "Let's share a dessert."
+  },
+  {
+   "en": "frozen",
+   "es": "congelado",
+   "example": "I always keep frozen peas at home."
+  },
+  {
+   "en": "leftovers",
+   "es": "sobras",
+   "example": "We ate the leftovers for lunch."
+  }
+ ],
+ "b1u4": [
+  {
+   "en": "tool",
+   "es": "herramienta",
+   "example": "A hammer is a simple tool."
+  },
+  {
+   "en": "repair",
+   "es": "reparar",
+   "example": "Can you repair my bike?"
+  },
+  {
+   "en": "broken",
+   "es": "roto",
+   "example": "The printer is broken again."
+  },
+  {
+   "en": "task",
+   "es": "tarea",
+   "example": "This task will take an hour."
+  },
+  {
+   "en": "deadline",
+   "es": "fecha límite",
+   "example": "The deadline is next Friday."
+  },
+  {
+   "en": "team",
+   "es": "equipo",
+   "example": "Our team has five people."
+  },
+  {
+   "en": "schedule",
+   "es": "calendario de trabajo",
+   "example": "The schedule is too tight."
+  },
+  {
+   "en": "meeting",
+   "es": "reunión",
+   "example": "The meeting starts at nine."
+  },
+  {
+   "en": "measure",
+   "es": "medir",
+   "example": "First, measure the table."
+  },
+  {
+   "en": "replace",
+   "es": "reemplazar",
+   "example": "We need to replace the battery."
+  },
+  {
+   "en": "progress",
+   "es": "avance",
+   "example": "We've made a lot of progress this week."
+  },
+  {
+   "en": "issue",
+   "es": "problema",
+   "example": "There's an issue with the login page."
+  },
+  {
+   "en": "engine",
+   "es": "motor",
+   "example": "The engine makes a strange noise."
+  },
+  {
+   "en": "safety",
+   "es": "seguridad",
+   "example": "Wear a helmet for your own safety."
+  },
+  {
+   "en": "wood",
+   "es": "madera",
+   "example": "The door is made of wood."
+  },
+  {
+   "en": "sharp",
+   "es": "afilado",
+   "example": "Be careful, that knife is sharp."
+  },
+  {
+   "en": "success",
+   "es": "éxito",
+   "example": "The first test was a success."
+  },
+  {
+   "en": "failure",
+   "es": "fracaso",
+   "example": "Every failure teaches you something."
+  },
+  {
+   "en": "colleague",
+   "es": "colega",
+   "example": "My colleague helped me with the report."
+  },
+  {
+   "en": "employee",
+   "es": "empleado",
+   "example": "Every employee has a locker."
+  },
+  {
+   "en": "experience",
+   "es": "experiencia",
+   "example": "She has a lot of experience with robots."
+  },
+  {
+   "en": "in charge of",
+   "es": "a cargo de",
+   "example": "Who is in charge of the project?"
+  },
+  {
+   "en": "behind schedule",
+   "es": "con retraso",
+   "example": "We're two days behind schedule."
+  },
+  {
+   "en": "waste time",
+   "es": "perder el tiempo",
+   "example": "Let's not waste time on small details."
+  }
+ ],
+ "b1u5": [
+  {
+   "en": "invite",
+   "es": "invitar",
+   "example": "Let's invite the new neighbours."
+  },
+  {
+   "en": "join",
+   "es": "unirse a",
+   "example": "Do you want to join us for dinner?"
+  },
+  {
+   "en": "cancel",
+   "es": "cancelar",
+   "example": "We had to cancel the trip."
+  },
+  {
+   "en": "suggest",
+   "es": "sugerir",
+   "example": "Can you suggest a quiet place?"
+  },
+  {
+   "en": "prefer",
+   "es": "preferir",
+   "example": "I prefer small parties."
+  },
+  {
+   "en": "relationship",
+   "es": "relación",
+   "example": "They have a very healthy relationship."
+  },
+  {
+   "en": "trust",
+   "es": "confiar en",
+   "example": "You can trust me with a secret."
+  },
+  {
+   "en": "argue",
+   "es": "discutir",
+   "example": "They never argue about money."
+  },
+  {
+   "en": "apologize",
+   "es": "disculparse",
+   "example": "I want to apologize for last night."
+  },
+  {
+   "en": "forgive",
+   "es": "perdonar",
+   "example": "It isn't easy to forgive a lie."
+  },
+  {
+   "en": "get along",
+   "es": "llevarse bien",
+   "example": "I get along with her parents."
+  },
+  {
+   "en": "break up",
+   "es": "terminar una relación",
+   "example": "They decided to break up in May."
+  },
+  {
+   "en": "close friend",
+   "es": "amigo íntimo",
+   "example": "Marta is a close friend of mine."
+  },
+  {
+   "en": "crowd",
+   "es": "multitud",
+   "example": "I don't like being in a crowd."
+  },
+  {
+   "en": "fun",
+   "es": "divertido",
+   "example": "The karaoke night was really fun."
+  },
+  {
+   "en": "bored",
+   "es": "aburrido",
+   "example": "I'm bored. Let's do something."
+  },
+  {
+   "en": "surprise",
+   "es": "sorpresa",
+   "example": "The party was a complete surprise."
+  },
+  {
+   "en": "celebrate",
+   "es": "celebrar",
+   "example": "How do you celebrate your birthday?"
+  },
+  {
+   "en": "gift",
+   "es": "regalo",
+   "example": "She made the gift herself."
+  },
+  {
+   "en": "guest",
+   "es": "invitado",
+   "example": "Our guest is sleeping on the sofa."
+  },
+  {
+   "en": "busy",
+   "es": "ocupado",
+   "example": "I'm busy until Thursday."
+  },
+  {
+   "en": "free time",
+   "es": "tiempo libre",
+   "example": "What do you do in your free time?"
+  },
+  {
+   "en": "honest",
+   "es": "sincero",
+   "example": "Be honest: do you like my hat?"
+  },
+  {
+   "en": "support",
+   "es": "apoyar",
+   "example": "Good friends support each other."
+  }
+ ],
+ "b1u6": [
+  {
+   "en": "afford",
+   "es": "permitirse",
+   "example": "I can't afford a new car."
+  },
+  {
+   "en": "save",
+   "es": "ahorrar",
+   "example": "I save a little money every month."
+  },
+  {
+   "en": "owe",
+   "es": "deber",
+   "example": "I owe my sister fifty dollars."
+  },
+  {
+   "en": "lend",
+   "es": "prestar",
+   "example": "Can you lend me ten euros?"
+  },
+  {
+   "en": "borrow",
+   "es": "pedir prestado",
+   "example": "I need to borrow some money."
+  },
+  {
+   "en": "loan",
+   "es": "préstamo",
+   "example": "They got a loan from the bank."
+  },
+  {
+   "en": "debt",
+   "es": "deuda",
+   "example": "He finally paid his credit card debt."
+  },
+  {
+   "en": "income",
+   "es": "ingresos",
+   "example": "Her income doubled in two years."
+  },
+  {
+   "en": "expense",
+   "es": "gasto",
+   "example": "Food is our biggest expense."
+  },
+  {
+   "en": "tax",
+   "es": "impuesto",
+   "example": "You pay less tax if you earn less."
+  },
+  {
+   "en": "earn",
+   "es": "ganar un sueldo",
+   "example": "How much do teachers earn here?"
+  },
+  {
+   "en": "interest rate",
+   "es": "tasa de interés",
+   "example": "The interest rate went up again."
+  },
+  {
+   "en": "account",
+   "es": "cuenta bancaria",
+   "example": "I opened a savings account."
+  },
+  {
+   "en": "cash",
+   "es": "efectivo",
+   "example": "Do you take cash or only cards?"
+  },
+  {
+   "en": "worth",
+   "es": "que vale",
+   "example": "The house is worth a fortune."
+  },
+  {
+   "en": "increase",
+   "es": "aumentar",
+   "example": "Prices will increase next year."
+  },
+  {
+   "en": "reduce",
+   "es": "reducir",
+   "example": "We need to reduce our costs."
+  },
+  {
+   "en": "budget",
+   "es": "presupuesto",
+   "example": "We made a budget for the wedding."
+  },
+  {
+   "en": "emergency",
+   "es": "emergencia",
+   "example": "Keep some money for an emergency."
+  },
+  {
+   "en": "risk",
+   "es": "riesgo",
+   "example": "There is always some risk."
+  },
+  {
+   "en": "profit",
+   "es": "ganancia",
+   "example": "The shop made a small profit."
+  },
+  {
+   "en": "lose",
+   "es": "perder",
+   "example": "Nobody likes to lose money."
+  },
+  {
+   "en": "average",
+   "es": "promedio",
+   "example": "On average, we spend sixty dollars a week."
+  },
+  {
+   "en": "retire",
+   "es": "jubilarse",
+   "example": "My father wants to retire at sixty."
+  }
+ ],
+ "b1u7": [
+  {
+   "en": "device",
+   "es": "aparato",
+   "example": "This device measures your heart rate."
+  },
+  {
+   "en": "screen",
+   "es": "pantalla",
+   "example": "The screen went black."
+  },
+  {
+   "en": "charge",
+   "es": "cargar",
+   "example": "Remember to charge your phone."
+  },
+  {
+   "en": "password",
+   "es": "contraseña",
+   "example": "I forgot my password again."
+  },
+  {
+   "en": "download",
+   "es": "descargar",
+   "example": "You can download the app for free."
+  },
+  {
+   "en": "connect",
+   "es": "conectar",
+   "example": "First, connect the cable."
+  },
+  {
+   "en": "switch off",
+   "es": "apagar",
+   "example": "Please switch off the lights."
+  },
+  {
+   "en": "plug in",
+   "es": "enchufar",
+   "example": "Don't forget to plug in the lamp."
+  },
+  {
+   "en": "privacy",
+   "es": "privacidad",
+   "example": "I care about my privacy online."
+  },
+  {
+   "en": "invent",
+   "es": "inventar",
+   "example": "Who was the first person to invent a clock?"
+  },
+  {
+   "en": "develop",
+   "es": "desarrollar",
+   "example": "They want to develop a new vaccine."
+  },
+  {
+   "en": "machine",
+   "es": "máquina",
+   "example": "The coffee machine is my best friend."
+  },
+  {
+   "en": "software",
+   "es": "programa informático",
+   "example": "The software needs an update."
+  },
+  {
+   "en": "button",
+   "es": "botón",
+   "example": "Press the green button."
+  },
+  {
+   "en": "heat",
+   "es": "calor",
+   "example": "The heat can damage the battery."
+  },
+  {
+   "en": "light",
+   "es": "luz",
+   "example": "A red light means there's a problem."
+  },
+  {
+   "en": "environment",
+   "es": "medio ambiente",
+   "example": "Plastic is bad for the environment."
+  },
+  {
+   "en": "recycle",
+   "es": "reciclar",
+   "example": "We recycle glass and paper."
+  },
+  {
+   "en": "pollution",
+   "es": "contaminación",
+   "example": "Air pollution is worse in winter."
+  },
+  {
+   "en": "electricity",
+   "es": "electricidad",
+   "example": "The storm cut off the electricity."
+  },
+  {
+   "en": "instructions",
+   "es": "instrucciones",
+   "example": "Nobody ever reads the instructions."
+  },
+  {
+   "en": "useful",
+   "es": "útil",
+   "example": "That's a very useful feature."
+  },
+  {
+   "en": "damage",
+   "es": "dañar",
+   "example": "Water can damage your phone."
+  },
+  {
+   "en": "research",
+   "es": "investigación",
+   "example": "New research explains how we sleep."
+  }
+ ],
+ "b1u8": [
+  {
+   "en": "decision",
+   "es": "decisión",
+   "example": "It was the best decision of my life."
+  },
+  {
+   "en": "advice",
+   "es": "consejos",
+   "example": "Can you give me some advice?"
+  },
+  {
+   "en": "opportunity",
+   "es": "oportunidad",
+   "example": "This job is a great opportunity."
+  },
+  {
+   "en": "regret",
+   "es": "arrepentirse de",
+   "example": "You won't regret it."
+  },
+  {
+   "en": "advantage",
+   "es": "ventaja",
+   "example": "The main advantage is the location."
+  },
+  {
+   "en": "move",
+   "es": "mudarse",
+   "example": "We're going to move in spring."
+  },
+  {
+   "en": "career",
+   "es": "carrera profesional",
+   "example": "She changed her career at forty."
+  },
+  {
+   "en": "degree",
+   "es": "título universitario",
+   "example": "He has a degree in biology."
+  },
+  {
+   "en": "apply for",
+   "es": "postular a",
+   "example": "I'm going to apply for that job."
+  },
+  {
+   "en": "quit",
+   "es": "renunciar",
+   "example": "He wants to quit and travel."
+  },
+  {
+   "en": "challenge",
+   "es": "reto",
+   "example": "Living alone is a challenge."
+  },
+  {
+   "en": "choice",
+   "es": "elección",
+   "example": "You made the right choice."
+  },
+  {
+   "en": "depend",
+   "es": "depender",
+   "example": "Our plans depend on the weather."
+  },
+  {
+   "en": "opinion",
+   "es": "opinión",
+   "example": "In my opinion, you should go."
+  },
+  {
+   "en": "agree",
+   "es": "estar de acuerdo",
+   "example": "I agree with your sister."
+  },
+  {
+   "en": "fear",
+   "es": "miedo",
+   "example": "Fear is normal before a big change."
+  },
+  {
+   "en": "confident",
+   "es": "seguro de sí mismo",
+   "example": "I feel more confident now."
+  },
+  {
+   "en": "future",
+   "es": "futuro",
+   "example": "Nobody can see the future."
+  },
+  {
+   "en": "training",
+   "es": "formación",
+   "example": "The company offers free training."
+  },
+  {
+   "en": "course",
+   "es": "curso",
+   "example": "The course lasts six weeks."
+  },
+  {
+   "en": "knowledge",
+   "es": "conocimientos",
+   "example": "You need basic knowledge of maths."
+  },
+  {
+   "en": "responsible",
+   "es": "responsable",
+   "example": "Who is responsible for this decision?"
+  },
+  {
+   "en": "independent",
+   "es": "independiente",
+   "example": "I want to be more independent."
+  },
+  {
+   "en": "manage",
+   "es": "arreglárselas",
+   "example": "Don't help me, I can manage."
+  }
+ ],
+ "b2u1": [
+  {
+   "en": "overcome",
+   "es": "superar",
+   "example": "She had to overcome her fear of flying."
+  },
+  {
+   "en": "setback",
+   "es": "contratiempo",
+   "example": "The injury was a serious setback."
+  },
+  {
+   "en": "turning point",
+   "es": "punto de inflexión",
+   "example": "That trip was a turning point for me."
+  },
+  {
+   "en": "eventually",
+   "es": "al final",
+   "example": "We eventually found the right road."
+  },
+  {
+   "en": "suddenly",
+   "es": "de repente",
+   "example": "The lights suddenly went out."
+  },
+  {
+   "en": "reveal",
+   "es": "revelar",
+   "example": "The last page will reveal the truth."
+  },
+  {
+   "en": "struggle",
+   "es": "pasar dificultades",
+   "example": "Many families struggle to pay the rent."
+  },
+  {
+   "en": "relieved",
+   "es": "aliviado",
+   "example": "I was relieved to hear his voice."
+  },
+  {
+   "en": "embarrassed",
+   "es": "avergonzado",
+   "example": "I was so embarrassed that I left."
+  },
+  {
+   "en": "astonished",
+   "es": "asombrado",
+   "example": "We were astonished by the result."
+  },
+  {
+   "en": "heartbroken",
+   "es": "con el corazón roto",
+   "example": "He was heartbroken when she left."
+  },
+  {
+   "en": "courage",
+   "es": "valentía",
+   "example": "It takes courage to start again."
+  },
+  {
+   "en": "injury",
+   "es": "lesión",
+   "example": "He retired because of a knee injury."
+  },
+  {
+   "en": "witness",
+   "es": "testigo",
+   "example": "The only witness was a cat."
+  },
+  {
+   "en": "escape",
+   "es": "escapar",
+   "example": "They managed to escape through the window."
+  },
+  {
+   "en": "coincidence",
+   "es": "coincidencia",
+   "example": "Meeting her there was pure coincidence."
+  },
+  {
+   "en": "recall",
+   "es": "recordar",
+   "example": "I can't recall his name."
+  },
+  {
+   "en": "threaten",
+   "es": "amenazar",
+   "example": "Rising seas threaten the village."
+  },
+  {
+   "en": "cope with",
+   "es": "sobrellevar",
+   "example": "How do you cope with stress?"
+  },
+  {
+   "en": "give up",
+   "es": "rendirse",
+   "example": "Don't give up so easily."
+  },
+  {
+   "en": "childhood",
+   "es": "infancia",
+   "example": "I had a happy childhood."
+  },
+  {
+   "en": "upbringing",
+   "es": "crianza",
+   "example": "A strict upbringing shaped her character."
+  },
+  {
+   "en": "outcome",
+   "es": "desenlace",
+   "example": "Nobody expected that outcome."
+  },
+  {
+   "en": "moving",
+   "es": "conmovedor",
+   "example": "Her speech was deeply moving."
+  }
+ ],
+ "b2u2": [
+  {
+   "en": "achievement",
+   "es": "logro",
+   "example": "Finishing the race was a huge achievement."
+  },
+  {
+   "en": "hire",
+   "es": "contratar",
+   "example": "They plan to hire ten engineers."
+  },
+  {
+   "en": "candidate",
+   "es": "candidato",
+   "example": "The best candidate asked good questions."
+  },
+  {
+   "en": "résumé",
+   "es": "currículum",
+   "example": "Your résumé should fit on one page."
+  },
+  {
+   "en": "demanding",
+   "es": "exigente",
+   "example": "It's a demanding job, but I love it."
+  },
+  {
+   "en": "promote",
+   "es": "ascender",
+   "example": "They're going to promote her to manager."
+  },
+  {
+   "en": "salary",
+   "es": "sueldo",
+   "example": "The salary is negotiable."
+  },
+  {
+   "en": "requirement",
+   "es": "requisito",
+   "example": "A driving licence is a requirement."
+  },
+  {
+   "en": "supervise",
+   "es": "supervisar",
+   "example": "I supervise a team of eight."
+  },
+  {
+   "en": "approach",
+   "es": "enfoque",
+   "example": "We need a different approach."
+  },
+  {
+   "en": "motivated",
+   "es": "motivado",
+   "example": "I work better when I feel motivated."
+  },
+  {
+   "en": "flexible",
+   "es": "flexible",
+   "example": "The hours are flexible."
+  },
+  {
+   "en": "expertise",
+   "es": "pericia",
+   "example": "Her expertise is in data security."
+  },
+  {
+   "en": "workload",
+   "es": "carga de trabajo",
+   "example": "My workload has doubled this month."
+  },
+  {
+   "en": "feedback",
+   "es": "comentarios sobre tu trabajo",
+   "example": "I always ask for feedback."
+  },
+  {
+   "en": "prioritize",
+   "es": "priorizar",
+   "example": "You have to prioritize the urgent cases."
+  },
+  {
+   "en": "resign",
+   "es": "dimitir",
+   "example": "He decided to resign in June."
+  },
+  {
+   "en": "notice period",
+   "es": "plazo de preaviso",
+   "example": "My notice period is four weeks."
+  },
+  {
+   "en": "self-taught",
+   "es": "autodidacta",
+   "example": "She's a self-taught programmer."
+  },
+  {
+   "en": "gap",
+   "es": "vacío",
+   "example": "There's a gap of two years in your history."
+  },
+  {
+   "en": "handle",
+   "es": "encargarse de",
+   "example": "Can you handle difficult clients?"
+  },
+  {
+   "en": "proven",
+   "es": "demostrado",
+   "example": "He has a proven record in sales."
+  },
+  {
+   "en": "involve",
+   "es": "implicar",
+   "example": "Does the job involve travelling?"
+  },
+  {
+   "en": "insight",
+   "es": "visión reveladora",
+   "example": "The data gave us a new insight."
+  }
+ ],
+ "b2u3": [
+  {
+   "en": "claim",
+   "es": "afirmar",
+   "example": "Some people claim they never dream."
+  },
+  {
+   "en": "admit",
+   "es": "admitir",
+   "example": "I admit that I was wrong."
+  },
+  {
+   "en": "deny",
+   "es": "negar",
+   "example": "Did he deny the accusation?"
+  },
+  {
+   "en": "warn",
+   "es": "advertir",
+   "example": "They tried to warn us about the storm."
+  },
+  {
+   "en": "refuse",
+   "es": "negarse a",
+   "example": "I refuse to answer that question."
+  },
+  {
+   "en": "convince",
+   "es": "convencer",
+   "example": "You'll never convince my father."
+  },
+  {
+   "en": "misunderstanding",
+   "es": "malentendido",
+   "example": "It was just a misunderstanding."
+  },
+  {
+   "en": "sarcastic",
+   "es": "sarcástico",
+   "example": "I couldn't tell if she was being sarcastic."
+  },
+  {
+   "en": "rude",
+   "es": "grosero",
+   "example": "It's rude to look at your phone at dinner."
+  },
+  {
+   "en": "offend",
+   "es": "ofender",
+   "example": "I didn't mean to offend you."
+  },
+  {
+   "en": "rumour",
+   "es": "rumor",
+   "example": "The rumour spread very quickly."
+  },
+  {
+   "en": "gossip",
+   "es": "chismes",
+   "example": "I don't listen to office gossip."
+  },
+  {
+   "en": "point out",
+   "es": "señalar",
+   "example": "I'd like to point out a small mistake."
+  },
+  {
+   "en": "clarify",
+   "es": "aclarar",
+   "example": "Could you clarify the second point?"
+  },
+  {
+   "en": "imply",
+   "es": "insinuar",
+   "example": "Are you trying to imply that I'm lazy?"
+  },
+  {
+   "en": "assume",
+   "es": "dar por hecho",
+   "example": "Never assume that people agree with you."
+  },
+  {
+   "en": "reassure",
+   "es": "tranquilizar",
+   "example": "I called to reassure my parents."
+  },
+  {
+   "en": "interrupt",
+   "es": "interrumpir",
+   "example": "Sorry to interrupt, but we're late."
+  },
+  {
+   "en": "mention",
+   "es": "mencionar",
+   "example": "Did she mention my name?"
+  },
+  {
+   "en": "according to",
+   "es": "según",
+   "example": "According to the news, it'll snow."
+  },
+  {
+   "en": "source",
+   "es": "fuente",
+   "example": "What's the source of this information?"
+  },
+  {
+   "en": "headline",
+   "es": "titular",
+   "example": "The headline was completely false."
+  },
+  {
+   "en": "broadcast",
+   "es": "transmitir",
+   "example": "They'll broadcast the final live."
+  },
+  {
+   "en": "reliable source",
+   "es": "fuente fiable",
+   "example": "Always look for a reliable source."
+  }
+ ],
+ "b2u4": [
+  {
+   "en": "invest",
+   "es": "invertir",
+   "example": "I'd like to invest in green energy."
+  },
+  {
+   "en": "share",
+   "es": "acción de una empresa",
+   "example": "Each share costs forty dollars."
+  },
+  {
+   "en": "growth",
+   "es": "crecimiento",
+   "example": "The company had steady growth."
+  },
+  {
+   "en": "decline",
+   "es": "disminuir",
+   "example": "Sales will decline in winter."
+  },
+  {
+   "en": "forecast",
+   "es": "pronóstico",
+   "example": "The forecast for next year is positive."
+  },
+  {
+   "en": "steady",
+   "es": "constante",
+   "example": "She has a steady income."
+  },
+  {
+   "en": "sharply",
+   "es": "bruscamente",
+   "example": "Prices fell sharply in March."
+  },
+  {
+   "en": "unlikely",
+   "es": "poco probable",
+   "example": "It's unlikely that prices will drop."
+  },
+  {
+   "en": "wealthy",
+   "es": "adinerado",
+   "example": "He comes from a wealthy family."
+  },
+  {
+   "en": "recession",
+   "es": "recesión",
+   "example": "Many shops closed during the recession."
+  },
+  {
+   "en": "currency",
+   "es": "moneda",
+   "example": "The local currency lost value."
+  },
+  {
+   "en": "exchange rate",
+   "es": "tipo de cambio",
+   "example": "The exchange rate changes daily."
+  },
+  {
+   "en": "loss",
+   "es": "pérdida",
+   "example": "The company reported a loss."
+  },
+  {
+   "en": "asset",
+   "es": "activo",
+   "example": "Their most valuable asset is the land."
+  },
+  {
+   "en": "long-term",
+   "es": "a largo plazo",
+   "example": "This is a long-term investment."
+  },
+  {
+   "en": "withdraw",
+   "es": "retirar",
+   "example": "You can withdraw money at any time."
+  },
+  {
+   "en": "consumer",
+   "es": "consumidor",
+   "example": "The consumer pays the final price."
+  },
+  {
+   "en": "demand",
+   "es": "demanda",
+   "example": "There is a high demand for housing."
+  },
+  {
+   "en": "supply",
+   "es": "oferta del mercado",
+   "example": "When supply is low, prices rise."
+  },
+  {
+   "en": "broker",
+   "es": "corredor de bolsa",
+   "example": "My broker charges a small fee."
+  },
+  {
+   "en": "mortgage",
+   "es": "hipoteca",
+   "example": "Our mortgage ends in ten years."
+  },
+  {
+   "en": "savings",
+   "es": "ahorros",
+   "example": "She spent all her savings on the trip."
+  },
+  {
+   "en": "volatile",
+   "es": "volátil",
+   "example": "Crypto is extremely volatile."
+  },
+  {
+   "en": "bubble",
+   "es": "burbuja",
+   "example": "Everyone knew it was a bubble."
+  }
+ ],
+ "b2u5": [
+  {
+   "en": "cause",
+   "es": "causar",
+   "example": "One small bug can cause a big problem."
+  },
+  {
+   "en": "prevent",
+   "es": "prevenir",
+   "example": "How can we prevent this next time?"
+  },
+  {
+   "en": "avoidable",
+   "es": "evitable",
+   "example": "The accident was avoidable."
+  },
+  {
+   "en": "mistake",
+   "es": "equivocación",
+   "example": "It was an honest mistake."
+  },
+  {
+   "en": "blame",
+   "es": "culpar",
+   "example": "Don't blame the new guy."
+  },
+  {
+   "en": "investigate",
+   "es": "investigar",
+   "example": "We need to investigate the cause."
+  },
+  {
+   "en": "evidence",
+   "es": "pruebas",
+   "example": "There is no evidence of an attack."
+  },
+  {
+   "en": "consequence",
+   "es": "consecuencia",
+   "example": "Every decision has a consequence."
+  },
+  {
+   "en": "affect",
+   "es": "afectar",
+   "example": "The change didn't affect our users."
+  },
+  {
+   "en": "fault",
+   "es": "culpa",
+   "example": "It wasn't your fault."
+  },
+  {
+   "en": "backup",
+   "es": "copia de respaldo",
+   "example": "Luckily, we had a backup."
+  },
+  {
+   "en": "warning",
+   "es": "aviso",
+   "example": "The system sent a warning at dawn."
+  },
+  {
+   "en": "reaction",
+   "es": "reacción",
+   "example": "The first reaction was panic."
+  },
+  {
+   "en": "estimate",
+   "es": "estimación",
+   "example": "That was only a rough estimate."
+  },
+  {
+   "en": "thorough",
+   "es": "minucioso",
+   "example": "They did a thorough review."
+  },
+  {
+   "en": "flaw",
+   "es": "defecto",
+   "example": "We found a flaw in the design."
+  },
+  {
+   "en": "crash",
+   "es": "dejar de funcionar de golpe",
+   "example": "Old apps crash all the time."
+  },
+  {
+   "en": "restore",
+   "es": "restaurar",
+   "example": "It took an hour to restore the service."
+  },
+  {
+   "en": "overlook",
+   "es": "pasar por alto",
+   "example": "It's easy to overlook small details."
+  },
+  {
+   "en": "lesson",
+   "es": "lección",
+   "example": "We all learned a lesson."
+  },
+  {
+   "en": "under pressure",
+   "es": "bajo presión",
+   "example": "She works well under pressure."
+  },
+  {
+   "en": "accurate",
+   "es": "exacto",
+   "example": "The report was short but accurate."
+  },
+  {
+   "en": "guideline",
+   "es": "directriz",
+   "example": "This guideline is easy to follow."
+  },
+  {
+   "en": "responsibility",
+   "es": "responsabilidad",
+   "example": "I take full responsibility."
+  }
+ ],
+ "b2u6": [
+  {
+   "en": "negotiate",
+   "es": "negociar",
+   "example": "We're ready to negotiate the price."
+  },
+  {
+   "en": "agreement",
+   "es": "acuerdo",
+   "example": "They signed the agreement yesterday."
+  },
+  {
+   "en": "compromise",
+   "es": "solución intermedia",
+   "example": "We finally reached a compromise."
+  },
+  {
+   "en": "proposal",
+   "es": "propuesta",
+   "example": "Your proposal is interesting."
+  },
+  {
+   "en": "reject",
+   "es": "rechazar",
+   "example": "They might reject our offer."
+  },
+  {
+   "en": "accept",
+   "es": "aceptar",
+   "example": "I'm happy to accept your terms."
+  },
+  {
+   "en": "willing",
+   "es": "dispuesto",
+   "example": "Are you willing to wait a month?"
+  },
+  {
+   "en": "terms",
+   "es": "condiciones",
+   "example": "Read the terms before you sign."
+  },
+  {
+   "en": "contract",
+   "es": "contrato",
+   "example": "The contract lasts one year."
+  },
+  {
+   "en": "stake",
+   "es": "participación",
+   "example": "The investor wants a ten per cent stake."
+  },
+  {
+   "en": "fair",
+   "es": "justo",
+   "example": "That sounds like a fair price."
+  },
+  {
+   "en": "reasonable",
+   "es": "razonable",
+   "example": "Forty dollars is a reasonable offer."
+  },
+  {
+   "en": "insist",
+   "es": "insistir",
+   "example": "If you insist, I'll pay."
+  },
+  {
+   "en": "persuade",
+   "es": "persuadir",
+   "example": "I tried to persuade her to stay."
+  },
+  {
+   "en": "disagree",
+   "es": "discrepar",
+   "example": "We disagree about almost everything."
+  },
+  {
+   "en": "conflict",
+   "es": "conflicto",
+   "example": "They solved the conflict in one afternoon."
+  },
+  {
+   "en": "common ground",
+   "es": "puntos en común",
+   "example": "Let's look for common ground first."
+  },
+  {
+   "en": "benefit",
+   "es": "beneficio",
+   "example": "Free lunch is a nice benefit."
+  },
+  {
+   "en": "drawback",
+   "es": "inconveniente",
+   "example": "The only drawback is the noise."
+  },
+  {
+   "en": "pay rise",
+   "es": "aumento de sueldo",
+   "example": "I asked my boss for a pay rise."
+  },
+  {
+   "en": "bluff",
+   "es": "farol",
+   "example": "I think his offer is a bluff."
+  },
+  {
+   "en": "win-win",
+   "es": "en que ganan todos",
+   "example": "It was a win-win deal."
+  },
+  {
+   "en": "back down",
+   "es": "ceder",
+   "example": "Neither side wants to back down."
+  },
+  {
+   "en": "walk away",
+   "es": "retirarse del trato",
+   "example": "Be prepared to walk away."
+  }
+ ],
+ "b2u7": [
+  {
+   "en": "trustworthy",
+   "es": "digno de confianza",
+   "example": "Is this website trustworthy?"
+  },
+  {
+   "en": "automate",
+   "es": "automatizar",
+   "example": "We can automate boring tasks."
+  },
+  {
+   "en": "threat",
+   "es": "amenaza",
+   "example": "Is this technology a threat?"
+  },
+  {
+   "en": "ethical",
+   "es": "ético",
+   "example": "It raises an ethical question."
+  },
+  {
+   "en": "bias",
+   "es": "sesgo",
+   "example": "The system showed a clear bias."
+  },
+  {
+   "en": "data",
+   "es": "datos",
+   "example": "Who owns your personal data?"
+  },
+  {
+   "en": "surveillance",
+   "es": "vigilancia",
+   "example": "The city is full of surveillance cameras."
+  },
+  {
+   "en": "replacement",
+   "es": "sustituto",
+   "example": "AI is not a replacement for teachers."
+  },
+  {
+   "en": "breakthrough",
+   "es": "avance decisivo",
+   "example": "It was a breakthrough in medicine."
+  },
+  {
+   "en": "widespread",
+   "es": "generalizado",
+   "example": "The use of phones is widespread."
+  },
+  {
+   "en": "regulate",
+   "es": "regular",
+   "example": "Governments want to regulate the industry."
+  },
+  {
+   "en": "impact",
+   "es": "impacto",
+   "example": "Social media has a huge impact on teenagers."
+  },
+  {
+   "en": "rely on",
+   "es": "depender de",
+   "example": "We rely on the internet for everything."
+  },
+  {
+   "en": "addictive",
+   "es": "adictivo",
+   "example": "Short videos are very addictive."
+  },
+  {
+   "en": "misleading",
+   "es": "engañoso",
+   "example": "The advert was misleading."
+  },
+  {
+   "en": "climate change",
+   "es": "cambio climático",
+   "example": "Climate change affects every country."
+  },
+  {
+   "en": "renewable",
+   "es": "renovable",
+   "example": "Solar power is a renewable source."
+  },
+  {
+   "en": "society",
+   "es": "sociedad",
+   "example": "How will society change?"
+  },
+  {
+   "en": "generation",
+   "es": "generación",
+   "example": "My generation grew up without phones."
+  },
+  {
+   "en": "outdated",
+   "es": "anticuado",
+   "example": "This law is completely outdated."
+  },
+  {
+   "en": "launch",
+   "es": "lanzar",
+   "example": "They'll launch the new model in May."
+  },
+  {
+   "en": "drawbacks",
+   "es": "desventajas",
+   "example": "The benefits outweigh the drawbacks."
+  },
+  {
+   "en": "argument",
+   "es": "argumento",
+   "example": "That's a weak argument."
+  },
+  {
+   "en": "controversial",
+   "es": "polémico",
+   "example": "It's a controversial topic."
+  }
+ ],
+ "b2u8": [
+  {
+   "en": "ambition",
+   "es": "ambición",
+   "example": "Her ambition is to run her own school."
+  },
+  {
+   "en": "determined",
+   "es": "decidido",
+   "example": "I'm determined to finish this."
+  },
+  {
+   "en": "pursue",
+   "es": "perseguir",
+   "example": "He left home to pursue his dream."
+  },
+  {
+   "en": "fulfil",
+   "es": "cumplir",
+   "example": "I want to fulfil my promise."
+  },
+  {
+   "en": "commitment",
+   "es": "compromiso",
+   "example": "Learning a language takes commitment."
+  },
+  {
+   "en": "milestone",
+   "es": "hito",
+   "example": "Our tenth customer was a real milestone."
+  },
+  {
+   "en": "grateful",
+   "es": "agradecido",
+   "example": "I'm grateful for your help."
+  },
+  {
+   "en": "farewell",
+   "es": "despedida",
+   "example": "They organised a farewell dinner."
+  },
+  {
+   "en": "audience",
+   "es": "público",
+   "example": "The audience laughed at the right moment."
+  },
+  {
+   "en": "speech",
+   "es": "discurso",
+   "example": "Keep your speech under three minutes."
+  },
+  {
+   "en": "inspire",
+   "es": "inspirar",
+   "example": "Good teachers inspire their students."
+  },
+  {
+   "en": "growth mindset",
+   "es": "mentalidad de crecimiento",
+   "example": "A growth mindset helps you learn faster."
+  },
+  {
+   "en": "enthusiasm",
+   "es": "entusiasmo",
+   "example": "Her enthusiasm is contagious."
+  },
+  {
+   "en": "suitable",
+   "es": "adecuado",
+   "example": "Is this dress suitable for an interview?"
+  },
+  {
+   "en": "apparently",
+   "es": "al parecer",
+   "example": "Apparently, the flight was cancelled."
+  },
+  {
+   "en": "tend",
+   "es": "tender",
+   "example": "I tend to forget names."
+  },
+  {
+   "en": "somewhat",
+   "es": "algo, un tanto",
+   "example": "The film was somewhat boring."
+  },
+  {
+   "en": "thoughtful",
+   "es": "considerado",
+   "example": "It was such a thoughtful gift."
+  },
+  {
+   "en": "enquire",
+   "es": "consultar formalmente",
+   "example": "I am writing to enquire about the course."
+  },
+  {
+   "en": "regarding",
+   "es": "con respecto a",
+   "example": "I have a question regarding the salary."
+  },
+  {
+   "en": "look forward to",
+   "es": "esperar con ganas",
+   "example": "I look forward to seeing you."
+  },
+  {
+   "en": "keep in touch",
+   "es": "mantenerse en contacto",
+   "example": "Let's keep in touch after the course."
+  },
+  {
+   "en": "settle down",
+   "es": "sentar cabeza",
+   "example": "One day I'd like to settle down."
+  },
+  {
+   "en": "worthwhile",
+   "es": "que vale la pena",
+   "example": "It was hard work, but worthwhile."
+  }
+ ]
+}

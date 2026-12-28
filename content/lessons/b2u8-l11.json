@@ -1,0 +1,210 @@
+{
+  "id": "b2u8-l11",
+  "unit_id": "b2u8",
+  "position": 7,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Yo mismo, el uno al otro",
+  "theme_es": "Metas",
+  "grammar_es": "reflexivos y recíprocos: myself, by myself, each other; push yourself, teach yourself",
+  "can_do_es": "Hablar de lo que lograste por tu cuenta y de lo que hicieron juntos.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l11",
+      "kind": "grammar",
+      "text_en": "reflexivos y recíprocos: myself, by myself, each other; push yourself, teach yourself",
+      "meaning_es": "Hablar de lo que lograste por tu cuenta y de lo que hicieron juntos."
+    },
+    {
+      "id": "it-b2u8-l11-k1",
+      "kind": "chunk",
+      "text_en": "I taught myself to cook.",
+      "meaning_es": "Aprendí a cocinar por mi cuenta."
+    },
+    {
+      "id": "it-b2u8-l11-k2",
+      "kind": "chunk",
+      "text_en": "I did it all by myself.",
+      "meaning_es": "Lo hice todo yo solo."
+    },
+    {
+      "id": "it-b2u8-l11-k3",
+      "kind": "chunk",
+      "text_en": "We helped each other.",
+      "meaning_es": "Nos ayudamos mutuamente."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l11-ex01",
+      "type": "story",
+      "lines": [
+        "When I arrived, I did everything by myself. I even cut my own hair. Big mistake.",
+        "I taught myself to cook and I burned myself twice.",
+        "Then I met the others. We helped each other, and life became lighter.",
+        "Careful: we looked at ourselves means a mirror. We looked at each other means a friendship.",
+        "Be proud of yourself. But don't do it all alone."
+      ],
+      "glossary": {
+        "burned": "quemé",
+        "mirror": "espejo",
+        "lighter": "más ligera",
+        "proud": "orgulloso"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l11-ex02",
+      "type": "listen",
+      "say": "Then I met the others. We helped each other.",
+      "question_es": "¿Quién ayudó a quién?",
+      "answers": [
+        "Everyone helped one another"
+      ],
+      "distractors": [
+        "Each person helped only themselves",
+        "Lía helped everybody alone"
+      ],
+      "why_es": "Each other = el uno al otro, de forma mutua.",
+      "item_ids": [
+        "gr-b2u8-l11",
+        "it-b2u8-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Aprendí a cocinar por mi cuenta.",
+      "answers": [
+        "I taught myself to cook"
+      ],
+      "distractors": [
+        "me",
+        "learned",
+        "cooking"
+      ],
+      "item_ids": [
+        "gr-b2u8-l11",
+        "it-b2u8-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "My sister and I call ___ every Sunday.",
+      "answers": [
+        "each other"
+      ],
+      "distractors": [
+        "ourselves",
+        "us"
+      ],
+      "why_es": "Ella me llama y yo la llamo: each other.",
+      "item_ids": [
+        "gr-b2u8-l11",
+        "it-b2u8-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "Did you paint the whole house ___ yourself?",
+      "answers": [
+        "by"
+      ],
+      "distractors": [
+        "for",
+        "with"
+      ],
+      "why_es": "By yourself = sin ayuda.",
+      "item_ids": [
+        "gr-b2u8-l11",
+        "it-b2u8-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l11-ex06",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "You've changed so much! How did you learn to code?",
+          "options": [
+            {
+              "text": "I taught myself with free courses.",
+              "ok": true,
+              "reply": "By yourself? You should be proud."
+            },
+            {
+              "text": "I taught me with free courses.",
+              "ok": false,
+              "reply": "Use the reflexive: I taught myself."
+            }
+          ]
+        },
+        {
+          "say": "And how did you two become friends?",
+          "options": [
+            {
+              "text": "We helped each other during the first winter.",
+              "ok": true,
+              "reply": "Winter makes the best friends."
+            },
+            {
+              "text": "We helped ourselves during the first winter.",
+              "ok": false,
+              "reply": "Mutual help: each other."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l11"
+      ]
+    },
+    {
+      "id": "b2u8-l11-ex07",
+      "type": "dictation",
+      "text": "I did it all by myself, but later we helped each other.",
+      "item_ids": [
+        "it-b2u8-l11-k2",
+        "it-b2u8-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l11-ex08",
+      "type": "spot_error",
+      "sentence": "They met in 2020 and they love themselves very much.",
+      "wrong": [
+        7
+      ],
+      "fixed": "They met in 2020 and they love each other very much.",
+      "why_es": "Amor mutuo: each other. Themselves sería que cada uno se quiere a sí mismo.",
+      "item_ids": [
+        "gr-b2u8-l11",
+        "it-b2u8-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l11-ex09",
+      "type": "write",
+      "task_es": "Cuenta algo que aprendiste por tu cuenta y algo que lograste gracias a otra persona.",
+      "must": [
+        "myself"
+      ],
+      "answers": [
+        "I taught myself to play the guitar with videos. Later I met Ana, and we helped each other to write songs.",
+        "I moved to a new city by myself. My neighbour and I supported each other during the first year."
+      ],
+      "item_ids": [
+        "gr-b2u8-l11",
+        "it-b2u8-l11-k1",
+        "it-b2u8-l11-k2",
+        "it-b2u8-l11-k3"
+      ]
+    }
+  ]
+}

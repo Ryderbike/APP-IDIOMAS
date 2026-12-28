@@ -1,0 +1,209 @@
+{
+  "id": "b2u5-l11",
+  "unit_id": "b2u5",
+  "position": 7,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Se está revisando, se había avisado",
+  "theme_es": "Ingeniería",
+  "grammar_es": "pasiva en todos los tiempos: is being done, has been done, had been done, should be done",
+  "can_do_es": "Informar de un proceso sin señalar a nadie, en cualquier tiempo.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l11",
+      "kind": "grammar",
+      "text_en": "pasiva en todos los tiempos: is being done, has been done, had been done, should be done",
+      "meaning_es": "Informar de un proceso sin señalar a nadie, en cualquier tiempo."
+    },
+    {
+      "id": "it-b2u5-l11-k1",
+      "kind": "chunk",
+      "text_en": "The issue is being investigated.",
+      "meaning_es": "Se está investigando el problema."
+    },
+    {
+      "id": "it-b2u5-l11-k2",
+      "kind": "chunk",
+      "text_en": "The alert had been ignored.",
+      "meaning_es": "La alerta se había ignorado."
+    },
+    {
+      "id": "it-b2u5-l11-k3",
+      "kind": "chunk",
+      "text_en": "This should be tested first.",
+      "meaning_es": "Esto debería probarse primero."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l11-ex01",
+      "type": "story",
+      "lines": [
+        "Status report. The server has been restarted. The coffee has not.",
+        "The issue is being investigated right now. By me. I haven't slept.",
+        "We found that the alert had been ignored for two days.",
+        "New rule: every change should be tested first. Every change. Yes, Kiko, also yours.",
+        "The passive says what happened to the system. It does not say who cried."
+      ],
+      "glossary": {
+        "restarted": "reiniciado",
+        "right now": "ahora mismo",
+        "ignored": "ignorada",
+        "status report": "informe de estado"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l11-ex02",
+      "type": "listen",
+      "say": "We found that the alert had been ignored for two days.",
+      "question_es": "¿Qué descubrió el equipo?",
+      "answers": [
+        "Nobody had reacted to a warning"
+      ],
+      "distractors": [
+        "The alert came two days late",
+        "The alert was turned off"
+      ],
+      "why_es": "Had been ignored: antes de que lo descubrieran, nadie había hecho caso.",
+      "item_ids": [
+        "gr-b2u5-l11",
+        "it-b2u5-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Se está investigando el problema.",
+      "answers": [
+        "The issue is being investigated"
+      ],
+      "distractors": [
+        "been",
+        "investigating",
+        "has"
+      ],
+      "item_ids": [
+        "gr-b2u5-l11",
+        "it-b2u5-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "Please wait. Your account ___ right now.",
+      "answers": [
+        "is being checked"
+      ],
+      "distractors": [
+        "is been checked",
+        "is checking"
+      ],
+      "why_es": "Pasiva en curso: is being + participio.",
+      "item_ids": [
+        "gr-b2u5-l11",
+        "it-b2u5-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "By the time we arrived, the data ___.",
+      "answers": [
+        "had been deleted"
+      ],
+      "distractors": [
+        "has been deleted",
+        "had deleted"
+      ],
+      "why_es": "Pasado anterior a otro pasado, en pasiva: had been + participio.",
+      "item_ids": [
+        "gr-b2u5-l11",
+        "it-b2u5-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l11-ex06",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "What's the status of the payment bug?",
+          "options": [
+            {
+              "text": "It's been fixed, and the patch is being tested.",
+              "ok": true,
+              "reply": "Precise. I'll update the board."
+            },
+            {
+              "text": "It's been fixed, and the patch is been tested.",
+              "ok": false,
+              "reply": "In progress: is being tested."
+            }
+          ]
+        },
+        {
+          "say": "How do we avoid this next time?",
+          "options": [
+            {
+              "text": "Every change should be reviewed by two people.",
+              "ok": true,
+              "reply": "Two people. Four eyes. Zero sandwiches."
+            },
+            {
+              "text": "Every change should reviewed by two people.",
+              "ok": false,
+              "reply": "Modal passive: should be reviewed."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l11"
+      ]
+    },
+    {
+      "id": "b2u5-l11-ex07",
+      "type": "dictation",
+      "text": "The alert had been ignored. This should be tested first.",
+      "item_ids": [
+        "it-b2u5-l11-k2",
+        "it-b2u5-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l11-ex08",
+      "type": "spot_error",
+      "sentence": "The new version is been tested this week.",
+      "wrong": [
+        4
+      ],
+      "fixed": "The new version is being tested this week.",
+      "why_es": "En curso ahora: is being tested. Been va con has/have/had.",
+      "item_ids": [
+        "gr-b2u5-l11",
+        "it-b2u5-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l11-ex09",
+      "type": "write",
+      "task_es": "Escribe un informe de estado: algo ya hecho, algo en curso y algo que debería hacerse.",
+      "must": [
+        "being"
+      ],
+      "answers": [
+        "The server has been repaired and the data is being checked. The backup process should be reviewed next week.",
+        "The bug has been found. A solution is being tested, and customers should be informed today."
+      ],
+      "item_ids": [
+        "gr-b2u5-l11",
+        "it-b2u5-l11-k1",
+        "it-b2u5-l11-k3"
+      ]
+    }
+  ]
+}

@@ -14,7 +14,26 @@ const fail = (where, msg) => errors.push(`${where}: ${msg}`);
 
 const course = read('course.json');
 const characters = read('characters.json');
+const vocab = read('vocab.json');
+const controls = read('controls.json');
 const lessons = readdirSync(join(root, 'content/lessons')).filter((f) => f.endsWith('.json')).sort().map((f) => read(`lessons/${f}`));
+
+// Vocabulario: 24 palabras por unidad, repartidas de tres en tres entre sus lecciones (no en el repaso ni en la misión).
+const PER_LESSON = 3;
+const slug = (s) => s.normalize('NFD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+for (const u of course.units) {
+  const own = u.lessons.map((id) => lessons.find((l) => l.id === id)).filter(Boolean);
+  // El número de la lección es su lugar en la unidad: se pueden insertar lecciones sin renumerar archivos.
+  own.forEach((l, i) => { l.position = i + 1; });
+  const hosts = own.filter((l) => !['constelación', 'misión real'].includes(l.experiment_type));
+  const words = vocab[u.id] ?? [];
+  if (words.length > hosts.length * PER_LESSON) fail(`vocabulario ${u.id}`, 'hay más palabras que lecciones donde ponerlas');
+  words.forEach((w, i) => {
+    const count = w.example.toLowerCase().split(new RegExp(`(?<![\\w-])${w.en.toLowerCase()}(?![\\w-])`)).length - 1;
+    if (count !== 1) fail(`vocabulario ${u.id} › ${w.en}`, 'el ejemplo debe contener la palabra una sola vez');
+    hosts[Math.floor(i / PER_LESSON)]?.items.push({ id: `w-${u.id}-${slug(w.en)}`, kind: 'word', text_en: w.en, meaning_es: w.es, example_en: w.example });
+  });
+}
 
 const ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
 const charIds = new Set(characters.map((c) => c.id));
@@ -74,11 +93,27 @@ for (const l of lessons) {
 }
 for (const l of lessons) if (!course.units.some((u) => u.lessons.includes(l.id))) fail(`lección ${l.id}`, 'no está en ninguna unidad');
 
+const allItems = new Set(lessons.flatMap((l) => l.items.map((i) => i.id)));
+for (const c of controls) {
+  unique(c.id, `control ${c.id}`);
+  for (const ex of c.exercises) {
+    const w = `${c.id} › ${ex.id}`;
+    unique(ex.id, w);
+    if (!ex.item_ids.length) fail(w, 'no evalúa ningún ítem');
+    for (const i of ex.item_ids) if (!allItems.has(i)) fail(w, `ítem inexistente ${i}`);
+    nonEmpty(ex.answers, w, 'answers');
+    if (ex.type !== 'write') nonEmpty(ex.distractors, w, 'distractors');
+    if (ex.type === 'read' && !ex.text) fail(w, 'falta la lectura');
+    if (ex.type === 'fill_gap' && !ex.sentence.includes('___')) fail(w, 'la frase no tiene ___');
+    if (!['read', 'listen', 'fill_gap', 'write'].includes(ex.type)) fail(w, `tipo no permitido en un control: ${ex.type}`);
+  }
+}
+
 if (errors.length) {
   console.error(`El contenido tiene ${errors.length} problema(s):\n- ` + errors.join('\n- '));
   process.exit(1);
 }
-const out = { ...course, lessons, characters };
+const out = { ...course, lessons, characters, controls };
 mkdirSync(join(root, 'public/content'), { recursive: true });
 writeFileSync(join(root, 'public/content/course.json'), JSON.stringify(out));
 console.log(`Contenido ${course.version}: ${course.units.length} unidades, ${lessons.length} lecciones, ${lessons.reduce((n, l) => n + l.exercises.length, 0)} ejercicios. OK.`);

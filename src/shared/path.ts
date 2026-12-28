@@ -6,9 +6,10 @@
  * Progreso: una sesión terminada se guarda con lesson_id "<lección>-s1", "-s2" o "-s3". Una lección completa de la
  * versión anterior (lesson_id sin sufijo) cuenta como las tres.
  */
-import type { LessonRow } from './stats';
+import { diffDays } from './dates';
+import { INTERVALS, type LessonRow, type SrsCard } from './stats';
 import { norm } from './text';
-import type { Course, Exercise, Item, Lesson, StoryEx, Unit } from './types';
+import type { Control, Course, Exercise, Item, Lesson, Unit } from './types';
 
 export const SESSIONS = 3;
 export const SESSION_NAMES = ['Descubre', 'Practica', 'Úsalo'] as const;
@@ -82,13 +83,8 @@ export function pathNodes(secs: Section[], rows: Rows): Map<string, PathNode> {
 }
 
 // ---------- palabras y frases ----------
-const slug = (s: string) => s.normalize('NFD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
-
-/** Palabras del glosario de la historia, como ítems que se pueden repasar. */
-export function lessonWords(l: Lesson): Item[] {
-  const story = l.exercises.find((e): e is StoryEx => e.type === 'story');
-  return Object.entries(story?.glossary ?? {}).map(([en, es]) => ({ id: `vo-${l.id}-${slug(en)}`, kind: 'word', text_en: en, meaning_es: es }));
-}
+/** Vocabulario de la lección (content/vocab.json). El glosario de la historia es solo ayuda para leer: no se repasa. */
+export const lessonWords = (l: Lesson) => l.items.filter((i) => i.kind === 'word');
 export const chunksOf = (l: Lesson) => l.items.filter((i) => i.kind === 'chunk');
 
 export type Rng = () => number;
@@ -107,17 +103,17 @@ export function seeded(seed: string): Rng {
 const bare = (s: string) => s.replace(/^[¡¿"“]+|[.!?"”]+$/g, '');
 
 // ---------- ejercicios que salen de los ítems ----------
-export interface PathCourse { units: Unit[]; lessonById: Map<string, Lesson>; itemById: Map<string, Item & { lesson_id: string }> }
+export interface PathCourse { units: Unit[]; lessonById: Map<string, Lesson>; itemById: Map<string, Item & { lesson_id: string }>; controls?: Control[] }
 
 const unitLessons = (c: PathCourse, l: Lesson) =>
   (c.units.find((u) => u.id === l.unit_id)?.lessons ?? [l.id]).map((id) => c.lessonById.get(id)).filter((x): x is Lesson => !!x);
 
 /** Fichas de más para armar una frase: palabras de otras frases de la unidad que no estén en la respuesta. */
 function extraTiles(c: PathCourse, l: Lesson, text: string, n: number): string[] {
-  const used = new Set(norm(text).split(' '));
+  const used = new Set([...norm(text).split(' '), ...text.toLowerCase().replace(/[^a-z' ]/g, '').split(' ')]);
   const seen = new Set<string>();
   const words = unitLessons(c, l).flatMap((x) => chunksOf(x)).flatMap((i) => i.text_en.split(' '))
-    .map((w) => w.toLowerCase().replace(/[^a-z']/g, '')).filter((w) => w.length > 1 && !used.has(norm(w)) && !seen.has(w) && seen.add(w));
+    .map((w) => w.toLowerCase().replace(/[^a-z']/g, '')).filter((w) => w.length > 1 && !used.has(w) && !used.has(norm(w)) && !seen.has(w) && seen.add(w));
   return shuffled(words, seeded(l.id + text)).slice(0, n);
 }
 
@@ -142,6 +138,19 @@ function bank(c: PathCourse, l: Lesson, it: Item): Exercise {
 }
 const tapHear = (c: PathCourse, l: Lesson, it: Item): Exercise =>
   ({ id: `x-hear-${it.id}`.slice(0, 64), type: 'tap_hear', text: bare(it.text_en), answers: [bare(it.text_en)], meaning_es: it.meaning_es, distractors: extraTiles(c, l, it.text_en, 3), item_ids: [it.id] });
+/** Hueco en la frase de ejemplo de una palabra. La pista en español evita que sirvan dos respuestas. */
+function wordGap(c: PathCourse, l: Lesson, it: Item): Exercise {
+  const ex = it.example_en ?? it.text_en;
+  const at = ex.toLowerCase().search(new RegExp(`(?<![\\w-])${it.text_en.toLowerCase()}(?![\\w-])`));
+  const word = ex.slice(at, at + it.text_en.length);
+  const cap = (w: string) => (word[0] !== it.text_en[0] ? w[0].toUpperCase() + w.slice(1) : w);
+  const pool = unitLessons(c, l).flatMap(lessonWords).filter((i) => i.id !== it.id).map((i) => cap(i.text_en));
+  return {
+    id: `x-gap-${it.id}`.slice(0, 64), type: 'fill_gap', sentence: ex.slice(0, at) + '___' + ex.slice(at + word.length), hint_es: it.meaning_es,
+    answers: [word], distractors: shuffled(pool, seeded(it.id + 'gap')).slice(0, 2), why_es: `“${it.text_en}” = ${it.meaning_es}.`, item_ids: [it.id],
+  };
+}
+const write = (it: Item): Exercise => ({ id: `x-dict-${it.id}`.slice(0, 64), type: 'dictation', text: it.text_en, item_ids: [it.id] });
 const speakEx = (it: Item): Exercise => ({ id: `x-say-${it.id}`.slice(0, 64), type: 'speak', text: it.text_en, meaning_es: it.meaning_es, item_ids: [it.id] });
 
 function matchEx(id: string, items: Item[]): Exercise | null {
@@ -160,7 +169,36 @@ const real = (l: Lesson, type: Exercise['type']) => l.exercises.filter((e) => e.
 const present = (list: (Exercise | null | undefined | false)[]) => list.filter((e): e is Exercise => !!e);
 const from = (l: Lesson, e: Exercise): Exercise => ({ ...e, lesson_id: l.id, character: e.character ?? l.character });
 
-export interface SessionCtx { course: PathCourse; /** Ítems que toca repasar hoy: uno abre las sesiones 2 y 3. */ review?: (Item & { lesson_id: string })[] }
+export type ReviewItem = Item & { lesson_id: string; /** Escalón del repaso espaciado (0 a 5): cuanto más alto, más difícil el ejercicio. */ step?: number };
+export interface SessionCtx { course: PathCourse; /** Ítems que toca repasar hoy, los más urgentes primero (ver reviewQueue). Los primeros abren cada sesión. */ review?: ReviewItem[] }
+
+/**
+ * Lo que toca repasar hoy, lo más urgente primero: cuenta el atraso en proporción a su intervalo (dos días tarde
+ * importan mucho en algo de ayer y poco en algo de hace tres meses) y lo que ya se olvidó antes.
+ */
+export function reviewQueue(cards: Iterable<SrsCard>, itemById: PathCourse['itemById'], today: string): ReviewItem[] {
+  const out: { it: ReviewItem; w: number }[] = [];
+  for (const c of cards) {
+    const it = itemById.get(c.item_id);
+    const late = diffDays(c.due_on, today);
+    if (it && late >= 0) out.push({ it: { ...it, step: c.step }, w: (late + 1) / INTERVALS[c.step] + Math.min(c.lapses, 4) * 0.5 });
+  }
+  return out.sort((a, b) => b.w - a.w || (a.it.id < b.it.id ? -1 : 1)).map((x) => x.it);
+}
+
+/** Ejercicio de repaso para un ítem. Sube de reconocer a producir según lo bien que se sabe. */
+function reviewEx(c: PathCourse, it: ReviewItem): Exercise | null {
+  const l = c.lessonById.get(it.lesson_id);
+  if (!l) return null;
+  const s = it.step ?? 0;
+  if (it.kind === 'grammar') {
+    const own = l.exercises.filter((e) => ['fill_gap', 'spot_error', 'word_bank'].includes(e.type) && e.item_ids.includes(it.id));
+    // Se guarda solo la regla: sus frases tienen su propio turno.
+    return own.length ? from(l, { ...own[s % own.length], item_ids: [it.id] }) : null;
+  }
+  if (it.kind === 'word') return from(l, s === 0 ? meaning(c, l, it, 'en_es') : s === 1 || !it.example_en ? meaning(c, l, it, 'es_en') : wordGap(c, l, it));
+  return from(l, s === 0 ? meaning(c, l, it, 'es_en') : s === 1 ? tapHear(c, l, it) : s === 2 ? bank(c, l, it) : write(it));
+}
 
 /** Los ejercicios de la sesión n (1, 2 o 3) de un nivel. */
 export function buildSession(l: Lesson, n: number, ctx: SessionCtx): Exercise[] {
@@ -171,13 +209,14 @@ export function buildSession(l: Lesson, n: number, ctx: SessionCtx): Exercise[] 
   // La frase que ya se arma en la lección no se vuelve a armar igual.
   const fresh = ch.filter((i) => first?.type !== 'word_bank' || !first.answers.some((a) => norm(a) === norm(i.text_en)));
   const gaps = real(l, 'fill_gap');
+  const words = lessonWords(l);
   const a = at(0), b = at(1), z = at(2);
-  if (n === 1) return present([...real(l, 'story'), ...real(l, 'listen'), a && meaning(c, l, a, 'en_es'), matchFor(c, l), first, gaps[0]]);
-  const due = (ctx.review ?? []).filter((i) => i.lesson_id !== l.id)[n - 2];
-  const dl = due && c.lessonById.get(due.lesson_id);
-  const warm = due && dl && { ...from(dl, due.kind === 'chunk' && n === 3 ? bank(c, dl, due) : meaning(c, dl, due, 'es_en')), _review: true };
-  if (n === 2) return present([warm, b && tapHear(c, l, b), fresh[0] && bank(c, l, fresh[0]), gaps[1], ...real(l, 'spot_error'), a && speakEx(a), ...real(l, 'dictation')]);
-  return present([warm, z && meaning(c, l, z, 'es_en'), ...real(l, 'conversation'), fresh[1] && bank(c, l, fresh[1]), z && speakEx(z), ...real(l, 'write')]);
+  // Repaso de otras lecciones: recordar algo de antes rinde más que repetir lo de hoy.
+  const own = new Set(l.items.map((i) => i.id));
+  const warm = present((ctx.review ?? []).filter((i) => !own.has(i.id)).slice(0, n === 1 ? 1 : 2).map((i) => reviewEx(c, i))).map((e) => ({ ...e, _review: true }));
+  if (n === 1) return present([...warm, ...real(l, 'story'), ...real(l, 'listen'), a && meaning(c, l, a, 'en_es'), matchFor(c, l), first, gaps[0]]);
+  if (n === 2) return present([...warm, b && tapHear(c, l, b), words[0] && wordGap(c, l, words[0]), gaps[1], fresh[0] && bank(c, l, fresh[0]), ...real(l, 'spot_error'), a && speakEx(a), ...real(l, 'dictation')]);
+  return present([...warm, z && meaning(c, l, z, 'es_en'), ...words.slice(1).map((w) => wordGap(c, l, w)), ...real(l, 'conversation'), z && speakEx(z), ...real(l, 'write')]);
 }
 
 /** Reto dorado de un nivel ya terminado: lo más difícil, sin ayudas y con tres vidas. */
@@ -199,8 +238,22 @@ function test(ls: Lesson[], n: number, rng: Rng): Exercise[] {
 }
 const lessonsOf = (units: Unit[], c: PathCourse) => units.flatMap((u) => u.lessons).map((id) => c.lessonById.get(id)).filter((x): x is Lesson => !!x);
 
-/** Control al final de un subnivel: 20 preguntas de todas sus unidades. */
-export const buildControl = (s: Section, ctx: SessionCtx, rng: Rng = Math.random) => test(lessonsOf(s.units, ctx.course), 20, rng);
+/**
+ * Control al final de un subnivel: lectura, escucha, uso y escritura con textos inéditos (content/controls.json),
+ * más unas preguntas al azar de sus unidades para que repetirlo no sea aprendérselo.
+ */
+export function buildControl(s: Section, ctx: SessionCtx, rng: Rng = Math.random): Exercise[] {
+  const c = ctx.course;
+  const ls = lessonsOf(s.units, c);
+  const own = c.controls?.find((x) => x.section_id === s.id);
+  if (!own) return test(ls, 20, rng);
+  const fixed = own.exercises.map((e) => {
+    const l = c.lessonById.get(c.itemById.get(e.item_ids[0])?.lesson_id ?? '');
+    return l ? from(l, e) : e;
+  });
+  // La escritura va al final.
+  return [...fixed.filter((e) => e.type !== 'write'), ...test(ls, 4, rng), ...fixed.filter((e) => e.type === 'write')];
+}
 /** Prueba para saltar directo a una unidad: 12 preguntas de lo que se salta. */
 export function buildJump(unitId: string, fromUnitId: string | null, ctx: SessionCtx, rng: Rng = Math.random) {
   const us = ctx.course.units;
@@ -210,24 +263,33 @@ export function buildJump(unitId: string, fromUnitId: string | null, ctx: Sessio
 }
 
 // ---------- práctica ----------
-/** Repaso mixto de lo que toca hoy. */
-export function buildReview(ctx: SessionCtx, n = 10): Exercise[] {
+/**
+ * Repaso mixto de lo que toca hoy: frases, palabras y reglas mezcladas. Las palabras más nuevas van juntas en un
+ * ejercicio de parejas, así una sesión corta repasa más.
+ */
+export function buildReview(ctx: SessionCtx, n = 12): Exercise[] {
   const c = ctx.course;
-  return (ctx.review ?? []).slice(0, n).flatMap((it, k) => {
-    const l = c.lessonById.get(it.lesson_id);
-    if (!l) return [];
-    if (it.kind === 'grammar') { const e = l.exercises.filter((x) => (x.type === 'fill_gap' || x.type === 'spot_error') && x.item_ids.includes(it.id)); return e.length ? [from(l, e[k % e.length])] : []; }
-    return [from(l, it.kind === 'chunk' ? [bank(c, l, it), tapHear(c, l, it), meaning(c, l, it, 'es_en')][k % 3] : meaning(c, l, it, k % 2 ? 'es_en' : 'en_es'))];
-  });
+  const all = ctx.review ?? [];
+  const easy = all.filter((i) => i.kind === 'word' && (i.step ?? 0) < 1).slice(0, 5);
+  const m = matchEx('repaso', easy);
+  const used = new Set(m?.item_ids);
+  const lm = m && c.lessonById.get(easy[0].lesson_id);
+  const rest = present(all.filter((i) => !used.has(i.id)).slice(0, n * 2).map((i) => reviewEx(c, i))).slice(0, m ? n - 1 : n);
+  // Mezclar tipos: dos reglas o dos palabras seguidas se responden por inercia.
+  const kinds = new Map<string, Exercise[]>();
+  for (const e of rest) { const k = c.itemById.get(e.item_ids[0])?.kind ?? ''; kinds.set(k, [...(kinds.get(k) ?? []), e]); }
+  const mixed: Exercise[] = [];
+  while (mixed.length < rest.length) for (const list of kinds.values()) { const e = list.shift(); if (e) mixed.push(e); }
+  return present([m && lm && from(lm, m), ...mixed]);
 }
 /** Encuentra un ejercicio por id dentro de su lección, sea escrito o armado aquí. */
 export function findExercise(c: PathCourse, lessonId: string, exerciseId: string): Exercise | undefined {
   const l = c.lessonById.get(lessonId);
   if (!l) return;
-  const own = l.exercises.find((e) => e.id === exerciseId);
+  const own = l.exercises.find((e) => e.id === exerciseId) ?? c.controls?.flatMap((x) => x.exercises).find((e) => e.id === exerciseId);
   if (own) return from(l, own);
   for (const it of [...chunksOf(l), ...lessonWords(l)]) {
-    for (const e of [meaning(c, l, it, 'en_es'), meaning(c, l, it, 'es_en'), bank(c, l, it), tapHear(c, l, it), speakEx(it)]) if (e.id === exerciseId) return from(l, e);
+    for (const e of [meaning(c, l, it, 'en_es'), meaning(c, l, it, 'es_en'), bank(c, l, it), tapHear(c, l, it), speakEx(it), write(it), ...(it.example_en ? [wordGap(c, l, it)] : [])]) if (e.id === exerciseId) return from(l, e);
   }
 }
 export type PracticeKind = 'escucha' | 'habla' | 'palabras';

@@ -1,0 +1,208 @@
+{
+  "id": "b2u6-l11",
+  "unit_id": "b2u6",
+  "position": 7,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Make, do, take, reach",
+  "theme_es": "Colocaciones",
+  "grammar_es": "colocaciones frecuentes: make a decision, do business, take responsibility, reach an agreement, raise a concern",
+  "can_do_es": "Combinar verbos y sustantivos como lo hace un nativo.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l11",
+      "kind": "grammar",
+      "text_en": "colocaciones frecuentes: make a decision, do business, take responsibility, reach an agreement, raise a concern",
+      "meaning_es": "Combinar verbos y sustantivos como lo hace un nativo."
+    },
+    {
+      "id": "it-b2u6-l11-k1",
+      "kind": "chunk",
+      "text_en": "We finally reached an agreement.",
+      "meaning_es": "Por fin llegamos a un acuerdo."
+    },
+    {
+      "id": "it-b2u6-l11-k2",
+      "kind": "chunk",
+      "text_en": "I'd like to raise a concern.",
+      "meaning_es": "Quisiera plantear una preocupación."
+    },
+    {
+      "id": "it-b2u6-l11-k3",
+      "kind": "chunk",
+      "text_en": "Let's make a decision today.",
+      "meaning_es": "Tomemos una decisión hoy."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l11-ex01",
+      "type": "story",
+      "lines": [
+        "In my first meeting here I said: let's take a decision. Half the room smiled.",
+        "In Dublin you'll hear both, but make a decision is by far the most common.",
+        "Then I raised a concern about the budget. Raise! Like a hand, or a small storm.",
+        "We took a break, did some research and finally reached an agreement.",
+        "Words have best friends. Learn them together and you'll never travel alone."
+      ],
+      "glossary": {
+        "budget": "presupuesto",
+        "storm": "tormenta",
+        "research": "investigación",
+        "smiled": "sonrió"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u6-l11-ex02",
+      "type": "listen",
+      "say": "Then I raised a concern about the budget.",
+      "question_es": "¿Qué hizo Lía en la reunión?",
+      "answers": [
+        "She said she was worried about money"
+      ],
+      "distractors": [
+        "She asked for more salary",
+        "She approved the budget"
+      ],
+      "why_es": "Raise a concern = plantear una preocupación.",
+      "item_ids": [
+        "gr-b2u6-l11",
+        "it-b2u6-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Por fin llegamos a un acuerdo.",
+      "answers": [
+        "We finally reached an agreement"
+      ],
+      "distractors": [
+        "arrived",
+        "to",
+        "made"
+      ],
+      "item_ids": [
+        "gr-b2u6-l11",
+        "it-b2u6-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "Before we sign, we should ___ some research.",
+      "answers": [
+        "do"
+      ],
+      "distractors": [
+        "make",
+        "take"
+      ],
+      "why_es": "Research va con do.",
+      "item_ids": [
+        "gr-b2u6-l11"
+      ]
+    },
+    {
+      "id": "b2u6-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "The manager ___ responsibility for the delay.",
+      "answers": [
+        "took"
+      ],
+      "distractors": [
+        "made",
+        "did"
+      ],
+      "why_es": "Take responsibility = asumir la responsabilidad.",
+      "item_ids": [
+        "gr-b2u6-l11"
+      ]
+    },
+    {
+      "id": "b2u6-l11-ex06",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Before we continue, is there anything you'd like to say?",
+          "options": [
+            {
+              "text": "Yes, I'd like to raise a concern about the deadline.",
+              "ok": true,
+              "reply": "Thank you. Better now than later."
+            },
+            {
+              "text": "Yes, I'd like to rise a concern about the deadline.",
+              "ok": false,
+              "reply": "RAISE a concern. \"Rise\" is what the sun does."
+            }
+          ]
+        },
+        {
+          "say": "Fair. Can we move it by one week?",
+          "options": [
+            {
+              "text": "That works. I think we've reached an agreement.",
+              "ok": true,
+              "reply": "Spot on. Tea?"
+            },
+            {
+              "text": "That works. I think we've arrived to an agreement.",
+              "ok": false,
+              "reply": "We REACH an agreement."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l11"
+      ]
+    },
+    {
+      "id": "b2u6-l11-ex07",
+      "type": "dictation",
+      "text": "I'd like to raise a concern before we make a decision.",
+      "item_ids": [
+        "it-b2u6-l11-k2",
+        "it-b2u6-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u6-l11-ex08",
+      "type": "spot_error",
+      "sentence": "We did a decision after a long discussion.",
+      "wrong": [
+        1
+      ],
+      "fixed": "We made a decision after a long discussion.",
+      "why_es": "Decision va con make.",
+      "item_ids": [
+        "gr-b2u6-l11",
+        "it-b2u6-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u6-l11-ex09",
+      "type": "write",
+      "task_es": "Resume una negociación, real o inventada, con al menos tres colocaciones de la lección.",
+      "must": [
+        "agreement"
+      ],
+      "answers": [
+        "Our client raised a concern about the price. We took a break, did some research and finally reached an agreement.",
+        "We had to make a decision quickly. My boss took responsibility for the risk, and we reached an agreement on Friday."
+      ],
+      "item_ids": [
+        "gr-b2u6-l11",
+        "it-b2u6-l11-k1",
+        "it-b2u6-l11-k2",
+        "it-b2u6-l11-k3"
+      ]
+    }
+  ]
+}

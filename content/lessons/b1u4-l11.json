@@ -1,0 +1,211 @@
+{
+  "id": "b1u4-l11",
+  "unit_id": "b1u4",
+  "position": 7,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Pude, logré, no hubo manera",
+  "theme_es": "Ingeniería",
+  "grammar_es": "habilidad en pasado: could, was able to, managed to",
+  "can_do_es": "Contar qué sabías hacer y qué lograste en una ocasión concreta.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l11",
+      "kind": "grammar",
+      "text_en": "habilidad en pasado: could, was able to, managed to",
+      "meaning_es": "Contar qué sabías hacer y qué lograste en una ocasión concreta."
+    },
+    {
+      "id": "it-b1u4-l11-k1",
+      "kind": "chunk",
+      "text_en": "I managed to fix it.",
+      "meaning_es": "Logré arreglarlo."
+    },
+    {
+      "id": "it-b1u4-l11-k2",
+      "kind": "chunk",
+      "text_en": "I couldn't find the problem.",
+      "meaning_es": "No pude encontrar el problema."
+    },
+    {
+      "id": "it-b1u4-l11-k3",
+      "kind": "chunk",
+      "text_en": "When I was six, I could read plans.",
+      "meaning_es": "Cuando tenía seis años, sabía leer planos."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l11-ex01",
+      "type": "story",
+      "lines": [
+        "When I was six, I could read plans. My childhood was very organized.",
+        "Yesterday the machine stopped. For three hours, I couldn't find the problem.",
+        "Then I managed to open the back panel. Inside, there was a sandwich.",
+        "I was able to remove it. The machine works. The sandwich doesn't.",
+        "Note: for one difficult success in the past, use managed to or was able to. Not could."
+      ],
+      "glossary": {
+        "childhood": "infancia",
+        "plans": "planos",
+        "back panel": "panel trasero",
+        "remove": "quitar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l11-ex02",
+      "type": "listen",
+      "say": "Then I managed to open the back panel. Inside, there was a sandwich.",
+      "question_es": "¿Por qué fallaba la máquina?",
+      "answers": [
+        "There was food inside it"
+      ],
+      "distractors": [
+        "The panel was missing",
+        "The plans were wrong"
+      ],
+      "why_es": "Dentro había un sándwich. \"Managed to open\" = logró abrir.",
+      "item_ids": [
+        "gr-b1u4-l11",
+        "it-b1u4-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "No pude encontrar el problema.",
+      "answers": [
+        "I couldn't find the problem",
+        "I could not find the problem"
+      ],
+      "distractors": [
+        "can't",
+        "found",
+        "to"
+      ],
+      "item_ids": [
+        "gr-b1u4-l11",
+        "it-b1u4-l11-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "The door was stuck, but in the end we ___ open it.",
+      "answers": [
+        "managed to"
+      ],
+      "distractors": [
+        "could",
+        "can"
+      ],
+      "why_es": "Un logro puntual y difícil: managed to.",
+      "item_ids": [
+        "gr-b1u4-l11",
+        "it-b1u4-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "My grandfather ___ repair any radio.",
+      "answers": [
+        "could"
+      ],
+      "distractors": [
+        "managed",
+        "was able"
+      ],
+      "why_es": "Habilidad general en el pasado: could.",
+      "item_ids": [
+        "gr-b1u4-l11",
+        "it-b1u4-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l11-ex06",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Report. Did you repair the printer?",
+          "options": [
+            {
+              "text": "Yes, I managed to repair it this morning.",
+              "ok": true,
+              "reply": "Efficient. I am almost smiling."
+            },
+            {
+              "text": "Yes, I managed repairing it this morning.",
+              "ok": false,
+              "reply": "\"Managed\" needs \"to\": managed to repair."
+            }
+          ]
+        },
+        {
+          "say": "And the scanner?",
+          "options": [
+            {
+              "text": "I couldn't repair it. A part is missing.",
+              "ok": true,
+              "reply": "Clear and honest. Order the part."
+            },
+            {
+              "text": "I didn't could repair it. A part is missing.",
+              "ok": false,
+              "reply": "\"Could\" makes its own negative: couldn't."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l11"
+      ]
+    },
+    {
+      "id": "b1u4-l11-ex07",
+      "type": "dictation",
+      "text": "I couldn't find the problem, but in the end I managed to fix it.",
+      "item_ids": [
+        "it-b1u4-l11-k1",
+        "it-b1u4-l11-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l11-ex08",
+      "type": "spot_error",
+      "sentence": "After two hours, I could to fix the bike.",
+      "wrong": [
+        4,
+        5
+      ],
+      "fixed": "After two hours, I managed to fix the bike.",
+      "why_es": "Logro puntual: managed to fix. Además, could nunca lleva to.",
+      "item_ids": [
+        "gr-b1u4-l11",
+        "it-b1u4-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l11-ex09",
+      "type": "write",
+      "task_es": "Cuenta un problema que te costó resolver: qué no podías hacer y qué lograste al final.",
+      "must": [
+        "managed to"
+      ],
+      "answers": [
+        "My laptop stopped working and I couldn't turn it on. After an hour, I managed to fix it.",
+        "I couldn't understand the instructions, but I managed to build the shelf in the end."
+      ],
+      "item_ids": [
+        "gr-b1u4-l11",
+        "it-b1u4-l11-k1",
+        "it-b1u4-l11-k2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b1u3-l11",
+  "unit_id": "b1u3",
+  "position": 7,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Demasiado, suficiente, tan",
+  "theme_es": "Comida",
+  "grammar_es": "too, enough, so y such",
+  "can_do_es": "Decir que algo se pasa, que alcanza o que te impresiona.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l11",
+      "kind": "grammar",
+      "text_en": "too, enough, so y such",
+      "meaning_es": "Decir que algo se pasa, que alcanza o que te impresiona."
+    },
+    {
+      "id": "it-b1u3-l11-k1",
+      "kind": "chunk",
+      "text_en": "This salsa is too spicy for me.",
+      "meaning_es": "Esta salsa es demasiado picante para mí."
+    },
+    {
+      "id": "it-b1u3-l11-k2",
+      "kind": "chunk",
+      "text_en": "We don't have enough chairs.",
+      "meaning_es": "No tenemos suficientes sillas."
+    },
+    {
+      "id": "it-b1u3-l11-k3",
+      "kind": "chunk",
+      "text_en": "It was such a good meal.",
+      "meaning_es": "Fue una comida buenísima."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l11-ex01",
+      "type": "story",
+      "lines": [
+        "Saturday was so busy that I forgot my own name.",
+        "We had enough tacos, but we didn't have enough chairs. People ate standing up.",
+        "One man said: this salsa is too spicy. I said: no, amigo, you are not brave enough.",
+        "Then he smiled and said: it was such a good meal!",
+        "Careful: enough goes before the noun, but after the adjective. Like salsa: position matters."
+      ],
+      "glossary": {
+        "standing up": "de pie",
+        "brave": "valiente",
+        "noun": "sustantivo",
+        "matters": "importa"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l11-ex02",
+      "type": "listen",
+      "say": "We had enough tacos, but we didn't have enough chairs.",
+      "question_es": "¿Qué faltó el sábado?",
+      "answers": [
+        "Chairs"
+      ],
+      "distractors": [
+        "Tacos",
+        "Customers"
+      ],
+      "why_es": "\"Not enough chairs\" = faltaban sillas. Tacos sí alcanzaron.",
+      "item_ids": [
+        "gr-b1u3-l11",
+        "it-b1u3-l11-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Esta salsa es demasiado picante para mí.",
+      "answers": [
+        "This salsa is too spicy for me"
+      ],
+      "distractors": [
+        "enough",
+        "so",
+        "to"
+      ],
+      "item_ids": [
+        "gr-b1u3-l11",
+        "it-b1u3-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "The soup isn't ___ for the baby. Wait a minute.",
+      "answers": [
+        "cool enough"
+      ],
+      "distractors": [
+        "enough cool",
+        "too cool"
+      ],
+      "why_es": "Enough va después del adjetivo: cool enough.",
+      "item_ids": [
+        "gr-b1u3-l11"
+      ]
+    },
+    {
+      "id": "b1u3-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "It was ___ a long queue that we went home.",
+      "answers": [
+        "such"
+      ],
+      "distractors": [
+        "so",
+        "too"
+      ],
+      "why_es": "Such + a + adjetivo + sustantivo: such a long queue.",
+      "item_ids": [
+        "gr-b1u3-l11",
+        "it-b1u3-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u3-l11-ex06",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "How was the food, my friend?",
+          "options": [
+            {
+              "text": "It was so good that I want to order again!",
+              "ok": true,
+              "reply": "Ay, my heart. Coming right up."
+            },
+            {
+              "text": "It was such good that I want to order again!",
+              "ok": false,
+              "reply": "Without a noun, use \"so\": so good."
+            }
+          ]
+        },
+        {
+          "say": "And the table? Is it okay?",
+          "options": [
+            {
+              "text": "It's a bit small. There isn't enough space for four.",
+              "ok": true,
+              "reply": "True. I'll bring you a bigger one."
+            },
+            {
+              "text": "It's a bit small. There isn't space enough of four.",
+              "ok": false,
+              "reply": "Before the noun: enough space for four."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l11"
+      ]
+    },
+    {
+      "id": "b1u3-l11-ex07",
+      "type": "dictation",
+      "text": "We don't have enough chairs, but it was such a good meal.",
+      "item_ids": [
+        "it-b1u3-l11-k2",
+        "it-b1u3-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u3-l11-ex08",
+      "type": "spot_error",
+      "sentence": "This table is not enough big for six people.",
+      "wrong": [
+        4,
+        5
+      ],
+      "fixed": "This table is not big enough for six people.",
+      "why_es": "Con adjetivos, enough va detrás: big enough.",
+      "item_ids": [
+        "gr-b1u3-l11"
+      ]
+    },
+    {
+      "id": "b1u3-l11-ex09",
+      "type": "write",
+      "task_es": "Escribe una reseña corta de un restaurante: algo que se pasó, algo que faltó y algo que te encantó.",
+      "must": [
+        "too",
+        "enough"
+      ],
+      "answers": [
+        "The music was too loud and there weren't enough waiters, but it was such a good meal that I'll come back.",
+        "The food was so tasty! The portions weren't big enough, though, and it was too expensive."
+      ],
+      "item_ids": [
+        "gr-b1u3-l11",
+        "it-b1u3-l11-k1",
+        "it-b1u3-l11-k2",
+        "it-b1u3-l11-k3"
+      ]
+    }
+  ]
+}

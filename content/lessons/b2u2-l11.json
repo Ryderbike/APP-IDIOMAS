@@ -1,0 +1,207 @@
+{
+  "id": "b2u2-l11",
+  "unit_id": "b2u2",
+  "position": 7,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Una raíz, cuatro palabras",
+  "theme_es": "Trabajo",
+  "grammar_es": "formación de palabras: -tion, -ment, -ity, -able, un-, ir-, -ly",
+  "can_do_es": "Convertir verbos en sustantivos, adjetivos y adverbios para sonar más preciso.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l11",
+      "kind": "grammar",
+      "text_en": "formación de palabras: -tion, -ment, -ity, -able, un-, ir-, -ly",
+      "meaning_es": "Convertir verbos en sustantivos, adjetivos y adverbios para sonar más preciso."
+    },
+    {
+      "id": "it-b2u2-l11-k1",
+      "kind": "chunk",
+      "text_en": "My main responsibility was quality control.",
+      "meaning_es": "Mi principal responsabilidad era el control de calidad."
+    },
+    {
+      "id": "it-b2u2-l11-k2",
+      "kind": "chunk",
+      "text_en": "We saw a significant improvement.",
+      "meaning_es": "Vimos una mejora importante."
+    },
+    {
+      "id": "it-b2u2-l11-k3",
+      "kind": "chunk",
+      "text_en": "She's extremely reliable.",
+      "meaning_es": "Es sumamente fiable."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l11-ex01",
+      "type": "story",
+      "lines": [
+        "A word is a machine. Change one part and you get a new function.",
+        "Improve is a verb. Improvement is a noun. We saw a significant improvement. Good.",
+        "Rely, reliable, reliably, unreliable. Four tools, one root.",
+        "One candidate wrote: I have many responsible. He meant: many responsibilities.",
+        "He was unsuccessful. Successfully unsuccessful."
+      ],
+      "glossary": {
+        "root": "raíz",
+        "noun": "sustantivo",
+        "reliable": "fiable",
+        "meant": "quería decir"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l11-ex02",
+      "type": "listen",
+      "say": "One candidate wrote: I have many responsible. He meant: many responsibilities.",
+      "question_es": "¿Qué error cometió el candidato?",
+      "answers": [
+        "He used an adjective instead of a noun"
+      ],
+      "distractors": [
+        "He forgot to list his duties",
+        "He spelled his name wrong"
+      ],
+      "why_es": "Responsible es adjetivo; el sustantivo es responsibility.",
+      "item_ids": [
+        "gr-b2u2-l11",
+        "it-b2u2-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Vimos una mejora importante.",
+      "answers": [
+        "We saw a significant improvement"
+      ],
+      "distractors": [
+        "improve",
+        "improving",
+        "significantly"
+      ],
+      "item_ids": [
+        "gr-b2u2-l11",
+        "it-b2u2-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "Her ___ of the project saved us three months.",
+      "answers": [
+        "management"
+      ],
+      "distractors": [
+        "manager",
+        "manageable"
+      ],
+      "why_es": "Después de her necesitas el sustantivo de la acción: management.",
+      "item_ids": [
+        "gr-b2u2-l11"
+      ]
+    },
+    {
+      "id": "b2u2-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "The results were ___ better than last year.",
+      "answers": [
+        "significantly"
+      ],
+      "distractors": [
+        "significant",
+        "significance"
+      ],
+      "why_es": "Modifica a better, un adjetivo: necesitas adverbio.",
+      "item_ids": [
+        "gr-b2u2-l11"
+      ]
+    },
+    {
+      "id": "b2u2-l11-ex06",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "What was your main achievement?",
+          "options": [
+            {
+              "text": "I led the development of a new payment system.",
+              "ok": true,
+              "reply": "Noun, verb, result. Solid engineering."
+            },
+            {
+              "text": "I led the develop of a new payment system.",
+              "ok": false,
+              "reply": "You need the noun: the development."
+            }
+          ]
+        },
+        {
+          "say": "How would your colleagues describe you?",
+          "options": [
+            {
+              "text": "They'd say I'm reliable and well organized.",
+              "ok": true,
+              "reply": "Excellent. I like organized humans."
+            },
+            {
+              "text": "They'd say I'm rely and organization.",
+              "ok": false,
+              "reply": "Use adjectives: reliable, organized."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l11"
+      ]
+    },
+    {
+      "id": "b2u2-l11-ex07",
+      "type": "dictation",
+      "text": "She's extremely reliable, and we saw a significant improvement.",
+      "item_ids": [
+        "it-b2u2-l11-k2",
+        "it-b2u2-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u2-l11-ex08",
+      "type": "spot_error",
+      "sentence": "The company offers excellent employ conditions for engineers.",
+      "wrong": [
+        4
+      ],
+      "fixed": "The company offers excellent employment conditions for engineers.",
+      "why_es": "Aquí va el sustantivo que acompaña a conditions: employment.",
+      "item_ids": [
+        "gr-b2u2-l11"
+      ]
+    },
+    {
+      "id": "b2u2-l11-ex09",
+      "type": "write",
+      "task_es": "Describe tu puesto actual o ideal con una responsabilidad, una mejora que lograste y un adjetivo sobre ti.",
+      "must": [
+        "responsib"
+      ],
+      "answers": [
+        "My main responsibility is customer support. Last year I led an improvement in response times, and my team says I'm reliable.",
+        "I have several responsibilities, including the management of a small team. I'm organized and adaptable."
+      ],
+      "item_ids": [
+        "gr-b2u2-l11",
+        "it-b2u2-l11-k1",
+        "it-b2u2-l11-k2",
+        "it-b2u2-l11-k3"
+      ]
+    }
+  ]
+}
