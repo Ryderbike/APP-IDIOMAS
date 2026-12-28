@@ -61,7 +61,7 @@ class App {
       if (!status) {
         // Sin conexión: si este aparato ya entró antes, se sigue estudiando con lo guardado.
         if (progress.userId) { this.enter(); this.notify(MSG.offlineOpen, 'warn', 'offline'); return; }
-        this.fail('La primera vez necesitas internet para entrar. Después Puente funciona sin conexión.');
+        this.fail('La primera vez necesitas internet para entrar. Después Triolingo funciona sin conexión.');
         return;
       }
       if (status.needsSetup) { this.phase = 'crear'; return; }
@@ -74,7 +74,7 @@ class App {
       await this.signedIn(status.userId!);
     } catch (e) {
       console.error(e);
-      this.fail('Algo falló al abrir Puente. Vuelve a intentar.');
+      this.fail('Algo falló al abrir Triolingo. Vuelve a intentar.');
     }
   }
 

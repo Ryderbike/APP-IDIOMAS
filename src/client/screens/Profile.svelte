@@ -114,7 +114,7 @@
     const blob = new Blob([JSON.stringify(progress.backup())], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `puente-copia-${progress.today}.json`;
+    a.download = `triolingo-copia-${progress.today}.json`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5_000);
     if (app.banner === 'saveFailed') app.banner = '';

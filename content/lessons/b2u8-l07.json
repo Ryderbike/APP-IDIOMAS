@@ -188,7 +188,7 @@
     {
       "id": "b2u8-l07-ex08",
       "type": "write",
-      "task_es": "Escribe un mensaje de despedida para uno de los personajes de Puente: qué aprendiste, un recuerdo y un deseo para su futuro.",
+      "task_es": "Escribe un mensaje de despedida para uno de los personajes de Triolingo: qué aprendiste, un recuerdo y un deseo para su futuro.",
       "must": [
         "I'll always remember",
         "pleasure"

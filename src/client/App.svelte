@@ -59,7 +59,7 @@
 {:else}
   <main class="page" class:night>
     <header class="top">
-      <span class="logo">Puente</span>
+      <span class="logo">Triolingo</span>
       <span class="sync" title={syncState.signedIn ? (progress.pending ? 'Guardando en la nube…' : 'Todo guardado en la nube') : 'Sin guardar en la nube'}>
         {@html syncState.signedIn && app.online ? I.cloud : I.cloudOff}
         {#if progress.pending}<i class="dot"></i>{/if}

@@ -46,10 +46,10 @@
   <div class="body">
     <div class="hero rise">
       <Character id="chispa" size={110} bind:el />
-      <h1>{creating ? 'Hola. Crea tu código' : 'Entra a Puente'}</h1>
+      <h1>{creating ? 'Hola. Crea tu código' : 'Entra a Triolingo'}</h1>
       <p class="lede">
         {#if creating}
-          Puente es solo tuyo. Elige un código de seguridad: con él entras desde el teléfono, el notebook o donde estudies, y tu progreso se junta solo.
+          Triolingo es solo tuyo. Elige un código de seguridad: con él entras desde el teléfono, el notebook o donde estudies, y tu progreso se junta solo.
         {:else}
           Escribe tu código de seguridad. Este aparato lo recordará, así que no te lo volveré a pedir.
         {/if}
