@@ -20,11 +20,11 @@
   import { medals } from '../lib/badges.svelte';
   import { getMeta, setMeta } from '../lib/db';
   import { clock } from '../lib/format';
-  import { hear, SPEAK_PASS, speakScore, stopHearing, wordHits } from '../lib/hear';
+  import { finishHearing, hear, type HearError, isIOS, SPEAK_PASS, speakScore, stopHearing, wordHits } from '../lib/hear';
   import { MSG } from '../lib/messages';
   import { HEAR_TYPES, pause, prepare, type Play } from '../lib/play';
   import { progress } from '../lib/progress.svelte';
-  import { SND } from '../lib/sound';
+  import { isMuted, SND } from '../lib/sound';
   import { nudge } from '../lib/sync.svelte';
   import { isSlow, setSlow, speak, stopVoice } from '../lib/voice';
 
@@ -93,7 +93,9 @@
   let rightCol = $state<{ id: string; t: string; st: '' | 'on' | 'ok' | 'no' }[]>([]);
   let missed = new Set<string>();
   // speak
-  let mic = $state<'idle' | 'on' | 'done'>('idle');
+  let mic = $state<'idle' | 'wait' | 'on' | 'done'>('idle');
+  let micNote = $state('');
+  let deaf = 0;
   let heard = $state('');
   let tries = $state(0);
   // conversation
@@ -127,6 +129,7 @@
     glossTip = null;
     replays = 0;
     mic = 'idle';
+    micNote = '';
     heard = '';
     tries = 0;
     stepStart = Date.now();
@@ -197,12 +200,13 @@
   }
 
   /** "Ahora no puedo": saca esos ejercicios de esta sesión y de las que siguen por 15 minutos. */
-  function cannot(what: 'hear' | 'speak') {
+  function cannot(what: 'hear' | 'speak', why = '') {
     SND.tap();
     pause(what);
     const drop = (t: Exercise['type']) => (what === 'speak' ? t === 'speak' : HEAR_TYPES.includes(t));
     queue = [...queue.slice(0, i), ...queue.slice(i).filter((e) => !drop(e.type))];
-    app.notify(what === 'speak' ? 'Sin ejercicios de hablar por 15 minutos.' : 'Sin ejercicios de escuchar por 15 minutos.');
+    if (why) app.notify(why, 'warn');
+    else app.notify(what === 'speak' ? 'Sin ejercicios de hablar por 15 minutos.' : 'Sin ejercicios de escuchar por 15 minutos.');
     void step();
   }
 
@@ -255,24 +259,41 @@
   async function record() {
     const e = ex;
     if (!e || e.type !== 'speak' || checking) return;
-    if (mic === 'on') { stopHearing(); return; }
+    if (mic === 'on' || mic === 'wait') { finishHearing(); return; }
     stopVoice();
     SND.drop();
     heard = '';
-    mic = 'on';
-    const r = await hear(guide.voice.lang, (t) => (heard = t));
+    micNote = '';
+    canCheck = false;
+    mic = 'wait';
+    const r = await hear(guide.voice.lang, (t) => (heard = t), { cue: isIOS() ? 'Your turn.' : undefined, muted: isMuted(), onOpen: () => (mic = 'on') });
     if (ex !== e || checking) return;
     mic = 'done';
     if ('error' in r) {
       mic = 'idle';
-      if (r.error === 'denied') { app.notify('El navegador no me deja usar el micrófono. Quité los ejercicios de hablar por ahora.', 'warn'); cannot('speak'); }
-      else app.notify(r.error === 'silence' ? 'No alcancé a oír nada. Prueba más cerca del micrófono.' : 'El reconocimiento de voz falló. Prueba otra vez o sáltalo.', 'warn');
+      if (r.error === 'denied') cannot('speak', 'El navegador no me deja usar el micrófono. Quité los ejercicios de hablar por 15 minutos.');
+      else if (r.error === 'blocked') cannot('speak', isIOS()
+        ? 'Tu aparato tiene apagado el reconocimiento de voz. Revisa Ajustes › General › Teclado › Dictado. Mientras tanto quité los ejercicios de hablar.'
+        : 'Este navegador tiene apagado el reconocimiento de voz. Quité los ejercicios de hablar por 15 minutos.');
+      else micNote = micHelp(r.error);
       return;
     }
+    deaf = 0;
     heard = r.text;
     tries++;
     canCheck = true;
     if (speakScore(wordHits(heard, e.text)) >= SPEAK_PASS) void check();
+  }
+
+  /** Qué pasó con el micrófono y qué hacer. Queda escrito bajo el botón hasta el próximo intento. */
+  function micHelp(error: HearError) {
+    if (error === 'stopped') return '';
+    if (error === 'silence') return 'No alcancé a oír nada. Toca otra vez y habla más cerca del micrófono.';
+    if (error === 'failed') return 'El reconocimiento de voz falló. Prueba otra vez.';
+    if (++deaf < 2) return 'El micrófono se abrió, pero no me llegó tu voz. Toca y prueba otra vez.';
+    return isIOS()
+      ? 'Sigue sin llegarme tu voz. Es una falla conocida del iPhone. Espera un minuto, o cierra la app por completo al terminar y vuelve a abrirla. Para seguir ahora, toca “Ahora no puedo hablar”.'
+      : 'Sigue sin llegarme tu voz. Revisa qué micrófono usa el navegador. Para seguir ahora, toca “Ahora no puedo hablar”.';
   }
 
   // ---------- comprobar ----------
@@ -702,10 +723,11 @@
               {#if heard}<div lang="en">{#each ex.text.split(' ') as w, k (k)}<span class="sw" class:hit={hits[k]}>{w}</span>{' '}{/each}</div>
               {:else}<div bind:this={sayEl} lang="en"></div>{/if}
               <p class="tr">{ex.meaning_es}</p>
-              <div class="ctl"><button class="mini" disabled={mic === 'on'} onclick={() => { SND.tap(); heard = ''; void tick().then(say); }}>{@html I.play}Oír</button></div>
+              <div class="ctl"><button class="mini" disabled={mic === 'on' || mic === 'wait'} onclick={() => { SND.tap(); heard = ''; void tick().then(say); }}>{@html I.play}Oír</button></div>
             </div>
           </div>
-          <button class="micb" class:live={mic === 'on'} disabled={checking} onclick={record}>{@html I.mic}<span>{mic === 'on' ? 'Te escucho…' : tries ? 'Otra vez' : 'Toca y habla'}</span></button>
+          <button class="micb" class:live={mic === 'on'} disabled={checking} onclick={record}>{@html I.mic}<span>{mic === 'on' ? 'Te escucho…' : mic === 'wait' ? 'Prepárate…' : tries ? 'Otra vez' : 'Toca y habla'}</span></button>
+          <p class="small micn" role="status">{micNote || (mic === 'on' ? 'Toca el botón cuando termines.' : '')}</p>
         {:else if ex.type === 'spot_error'}
           <h1>Toca la palabra que está mal</h1>
           <div class="scene"><Character size={110} bind:el={face} />
@@ -862,6 +884,7 @@
   .micb :global(svg) { width: 32px; height: 32px; }
   .micb.live { background: var(--bad); box-shadow: 0 5px 0 var(--bad-edge); animation: live 1.1s ease-in-out infinite; }
   .micb:disabled { opacity: 0.5; }
+  .micn { margin-top: 14px; text-align: center; }
   @keyframes live { 50% { filter: brightness(1.18); } }
   .gl { position: absolute; z-index: 5; background: #17202C; color: #fff; font-size: 15px; padding: 7px 12px; border-radius: 11px; pointer-events: none; animation: pop 0.2s var(--out); box-shadow: 0 0 0 1px #ffffff2b; max-width: 240px; }
   textarea { font-size: 19px; }

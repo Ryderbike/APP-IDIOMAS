@@ -11,5 +11,5 @@
     "noEmit": true,
     "verbatimModuleSyntax": true
   },
-  "include": ["src/client", "src/shared"]
+  "include": ["src/client", "src/shared", "test/hear.test.ts"]
 }
