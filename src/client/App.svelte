@@ -48,6 +48,7 @@
   <div class="splash">
     <Character size={130} mood="sad" />
     <p>{app.errorText}</p>
+    {#if app.errorDetail}<small class="muted">{app.errorDetail}</small>{/if}
     <button class="btn" onclick={() => { app.phase = 'cargando'; void app.boot(); }}>Reintentar</button>
   </div>
 {:else if app.phase === 'crear' || app.phase === 'entrar'}

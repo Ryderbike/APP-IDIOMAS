@@ -1,8 +1,8 @@
 /* Service worker de Triolingo: la app y las lecciones funcionan sin internet. Basado en el de App pololos. */
-const VERSION = 'puente-v4';
+const VERSION = 'puente-v5';
+const SHELL = ['/', '/content/course.json', '/manifest.webmanifest', '/icon.svg', '/apple-touch-icon.png'];
 // Las voces pesan más y no cambian: van aparte y sobreviven a las actualizaciones de la app.
 const AUDIO = 'puente-voces-v1';
-const SHELL = ['/', '/content/course.json', '/manifest.webmanifest', '/icon.svg', '/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)));
@@ -39,13 +39,15 @@ self.addEventListener('fetch', (event) => {
 
   // Voces: el nombre del archivo depende de la frase; una vez bajada, sirve sin internet.
   if (url.pathname.startsWith('/audio/') && url.pathname.endsWith('.mp3')) {
-    event.respondWith(caches.open(AUDIO).then(async (c) => {
-      const hit = await c.match(req);
+    // Si el teléfono no deja usar el almacén o está lleno, la voz igual suena desde internet.
+    event.respondWith((async () => {
+      const box = await caches.open(AUDIO).catch(() => null);
+      const hit = await box?.match(req).catch(() => null);
       if (hit) return hit;
       const res = await fetch(req);
-      if (res.ok && (res.headers.get('content-type') || '').startsWith('audio')) await c.put(req, res.clone());
+      if (box && res.ok && (res.headers.get('content-type') || '').startsWith('audio')) event.waitUntil(box.put(req, res.clone()).catch(() => {}));
       return res;
-    }));
+    })());
     return;
   }
 
