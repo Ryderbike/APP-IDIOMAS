@@ -43,10 +43,10 @@
 </script>
 
 {#if app.phase === 'cargando'}
-  <div class="splash" role="status"><Character size={130} /><p>Preparando tu ruta…</p></div>
+  <div class="splash" role="status"><Character size={130} mood="ride" /><p>Preparando tu ruta…</p></div>
 {:else if app.phase === 'error'}
   <div class="splash">
-    <Character size={130} cls="sad" />
+    <Character size={130} mood="sad" />
     <p>{app.errorText}</p>
     <button class="btn" onclick={() => { app.phase = 'cargando'; void app.boot(); }}>Reintentar</button>
   </div>

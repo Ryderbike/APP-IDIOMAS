@@ -3,6 +3,7 @@
   import { onMount } from 'svelte';
   import { cleanAnswer, cleanSession, cleanSetting } from '../../shared/validate';
   import Character from '../components/Character.svelte';
+  import { act } from '../lib/cast';
   import { forgetReview, listReviews, processQueue } from '../lib/ai';
   import { api, type Device } from '../lib/api';
   import { app } from '../lib/app.svelte';
@@ -14,7 +15,7 @@
   import { progress } from '../lib/progress.svelte';
   import { SND } from '../lib/sound';
   import { syncNow, syncState } from '../lib/sync.svelte';
-  import { react, setSpeed, speak } from '../lib/voice';
+  import { setSpeed, speak } from '../lib/voice';
 
   const course = app.course!;
 
@@ -24,7 +25,7 @@
   let line = $state<HTMLParagraphElement | null>(null);
   function hello() {
     SND.tap();
-    react(face, 'happy');
+    act(face, 'hi');
     void speak(line, `“${guide.hello}”`, guide, { face });
   }
 

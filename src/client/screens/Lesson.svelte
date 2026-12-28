@@ -12,6 +12,7 @@
   import { matches, missingWords, norm, offlineWriteCheck } from '../../shared/text';
   import type { Exercise, MatchEx, WriteEx } from '../../shared/types';
   import Character from '../components/Character.svelte';
+  import { act } from '../lib/cast';
   import Modal from '../components/Modal.svelte';
   import { correctWrite, enqueue, type Outcome } from '../lib/ai';
   import { app } from '../lib/app.svelte';
@@ -24,7 +25,7 @@
   import { progress } from '../lib/progress.svelte';
   import { SND } from '../lib/sound';
   import { nudge } from '../lib/sync.svelte';
-  import { isSlow, react, setSlow, speak, stopVoice } from '../lib/voice';
+  import { isSlow, setSlow, speak, stopVoice } from '../lib/voice';
 
   let { play }: { play: Play } = $props();
 
@@ -360,7 +361,7 @@
 
   function showSheet(s: NonNullable<typeof sheet>, speakAnswer = true) {
     sheet = s;
-    if (s.ok) { if (combo >= 3) SND.combo(combo); else SND.ok(); react(face, 'happy'); } else { SND.bad(); react(face, 'sad'); }
+    if (s.ok) { if (combo >= 3) SND.combo(combo); else SND.ok(); act(face, 'ok'); } else { SND.bad(); act(face, 'bad'); }
     void tick().then(async () => {
       const title = document.getElementById('sheet-title');
       await speak(title, pick(s.ok ? guide.praise : guide.oops), guide, { silent: true });
@@ -456,7 +457,7 @@
       turnOpts = [];
       chat = [...chat, { me: true, text: o.text, id: ++chatId }];
       const f = await bubble(o.reply);
-      react(f, 'happy');
+      act(f, 'ok');
       turn++;
       if (turn < e.turns.length) void npcTurn();
       else { canCheck = true; SND.drop(); }
@@ -465,7 +466,7 @@
       o.no = true;
       turnOpts = [...turnOpts];
       const f = await bubble(o.reply, true);
-      react(f, 'sad');
+      act(f, 'bad');
     }
   }
 
@@ -492,7 +493,7 @@
     nudge();
     if (passed) SND.done(); else SND.bad();
     await tick();
-    react(face, passed ? 'happy' : 'sad');
+    act(face, passed ? 'win' : 'bad');
     void speak(null, !passed ? 'Not this time. Now we know what to practice.' : miss === 0 ? 'Perfect run. Not a single mistake.' : 'Done! Mistakes became data. Great work.', guide, { face });
   }
   /** Al cerrar el resumen: si hoy se encendió la racha, se celebra; si no, de vuelta a la app. */
@@ -693,7 +694,7 @@
         {:else if ex.type === 'speak'}
           <h1>Dilo en voz alta</h1>
           <div class="scene">
-            <Character size={110} bind:el={face} />
+            <Character size={110} mood={mic === 'on' ? 'listen' : 'idle'} bind:el={face} />
             <div class="bub big-t">
               {#if heard}<div lang="en">{#each ex.text.split(' ') as w, k (k)}<span class="sw" class:hit={hits[k]}>{w}</span>{' '}{/each}</div>
               {:else}<div bind:this={sayEl} lang="en"></div>{/if}
@@ -724,7 +725,7 @@
           </div>
         {:else if ex.type === 'write'}
           <h1>{ex.task_es}</h1>
-          <div class="scene"><Character size={90} cls={thinking ? 'think' : ''} bind:el={face} /><div class="bub">{thinking ? MSG.thinking : 'Escribe como te salga. Después lo pulimos.'}</div></div>
+          <div class="scene"><Character size={90} mood={thinking ? 'think' : 'idle'} bind:el={face} /><div class="bub">{thinking ? MSG.thinking : 'Escribe como te salga. Después lo pulimos.'}</div></div>
           {#if privacyNote}<p class="privacy">{MSG.privacyOnce}</p>{/if}
           {#if ex.must.length}
             <p class="must">Usa: {#each ex.must as m (m)}<span lang="en" class:have={!writeHasMust(ex).includes(m)}>{m}</span>{/each}</p>

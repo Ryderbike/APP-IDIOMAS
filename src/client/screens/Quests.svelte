@@ -27,7 +27,7 @@
     <div class="row"><div class="meter" style="--c:var(--volt)"><i style="width:{Math.min(100, (100 * n) / MONTH_GOAL)}%"></i></div><b class="num">{n}/{MONTH_GOAL}</b></div>
     {#if n >= MONTH_GOAL}<button class="btn gold" disabled={progress.wallet.claimed.has(prize)} onclick={claim}>{progress.wallet.claimed.has(prize) ? 'Cobrado' : 'Cobrar 100 voltios'}</button>{/if}
   </div>
-  <Character size={124} cls={progress.claimable.length ? 'happy' : ''} />
+  <Character size={124} mood={progress.claimable.length ? 'ride' : 'idle'} />
 </section>
 
 <div class="ttl"><h2>Misiones de hoy</h2><span class="muted small num">Quedan {left} h</span></div>

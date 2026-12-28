@@ -119,7 +119,7 @@
     {/each}
   </div>
 {:else}
-  <div class="empty"><Character size={120} /><button class="btn" onclick={() => app.go('ruta')}>Ir a la ruta</button></div>
+  <div class="empty"><Character size={120} mood="sleep" /><button class="btn" onclick={() => app.go('ruta')}>Ir a la ruta</button></div>
 {/if}
 
 {#if current && item}

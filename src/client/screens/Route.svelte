@@ -179,7 +179,7 @@
       {/each}
       {#each [4, 10] as k (k)}
         {#if k < st.length - 1}
-          {#if k !== 10 || st.length > 12}<div class="mate" class:off={locked} style="top:{py(k)}px;--x:{px(k, flip) > 0 ? -104 : 104}px"><Character size={112} /></div>{/if}
+          {#if k !== 10 || st.length > 12}<div class="mate" class:off={locked} style="top:{py(k)}px;--x:{px(k, flip) > 0 ? -104 : 104}px"><Character size={112} mood={locked ? 'sleep' : 'ride'} /></div>{/if}
         {/if}
       {/each}
     </div>
