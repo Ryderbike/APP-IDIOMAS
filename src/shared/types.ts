@@ -14,7 +14,8 @@ export interface Character {
 
 export interface Item { id: string; kind: 'word' | 'chunk' | 'grammar'; text_en: string; meaning_es: string }
 
-interface ExBase { id: string; item_ids: string[]; character?: CharacterId }
+/** lesson_id solo viene en ejercicios que se mezclan desde otra lección (repaso, controles, errores). */
+interface ExBase { id: string; item_ids: string[]; character?: CharacterId; lesson_id?: string; /** Abre la sesión como repaso de algo anterior. */ _review?: boolean }
 export interface StoryEx extends ExBase { type: 'story'; lines: string[]; glossary: Record<string, string> }
 export interface ListenEx extends ExBase { type: 'listen'; say: string; question_es: string; answers: string[]; distractors: string[]; why_es: string }
 export interface WordBankEx extends ExBase { type: 'word_bank'; prompt_es: string; answers: string[]; distractors: string[]; why_es?: string }
@@ -25,7 +26,14 @@ export interface ConversationEx extends ExBase {
 export interface DictationEx extends ExBase { type: 'dictation'; text: string }
 export interface SpotErrorEx extends ExBase { type: 'spot_error'; sentence: string; wrong: number[]; fixed: string; why_es: string }
 export interface WriteEx extends ExBase { type: 'write'; task_es: string; must: string[]; answers: string[] }
-export type Exercise = StoryEx | ListenEx | WordBankEx | FillGapEx | ConversationEx | DictationEx | SpotErrorEx | WriteEx;
+// Los cuatro siguientes no se escriben en content/: src/shared/path.ts los arma con los ítems de cada lección.
+export interface MatchEx extends ExBase { type: 'match'; pairs: { item_id: string; en: string; es: string }[] }
+export interface MeaningEx extends ExBase { type: 'meaning'; dir: 'en_es' | 'es_en'; prompt: string; /** Solo si además se debe oír. */ say?: string; answers: string[]; distractors: string[]; why_es: string }
+export interface TapHearEx extends ExBase { type: 'tap_hear'; text: string; answers: string[]; meaning_es?: string; distractors: string[] }
+export interface SpeakEx extends ExBase { type: 'speak'; text: string; meaning_es: string }
+export interface ReadEx extends ExBase { type: 'read'; title: string; text: string; question_es: string; answers: string[]; distractors: string[]; why_es: string }
+export type Exercise = StoryEx | ListenEx | WordBankEx | FillGapEx | ConversationEx | DictationEx | SpotErrorEx | WriteEx
+  | MatchEx | MeaningEx | TapHearEx | SpeakEx | ReadEx;
 
 export interface Lesson {
   id: string; unit_id: string; position: number; cefr: 'B1' | 'B2'; character: CharacterId;
