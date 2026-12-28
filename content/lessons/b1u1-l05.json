@@ -1,0 +1,190 @@
+{
+  "id": "b1u1-l05",
+  "unit_id": "b1u1",
+  "position": 5,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Cómo eres: adjetivos de personalidad",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "adjetivos de personalidad, be + adjetivo, a bit / quite / really",
+  "can_do_es": "Describir tu forma de ser y la de otros con matices.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l05",
+      "kind": "grammar",
+      "text_en": "adjetivos de personalidad, be + adjetivo, a bit / quite / really",
+      "meaning_es": "Describir tu forma de ser y la de otros con matices."
+    },
+    {
+      "id": "it-b1u1-l05-k1",
+      "kind": "chunk",
+      "text_en": "I'm quite shy at first.",
+      "meaning_es": "Al principio soy bastante tímido."
+    },
+    {
+      "id": "it-b1u1-l05-k2",
+      "kind": "chunk",
+      "text_en": "She's really easygoing.",
+      "meaning_es": "Ella es muy relajada."
+    },
+    {
+      "id": "it-b1u1-l05-k3",
+      "kind": "chunk",
+      "text_en": "I can be a bit stubborn.",
+      "meaning_es": "Puedo ser un poco terco."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Let's measure personalities. No needles, I promise.",
+        "Tuerca is reliable and very direct. Sometimes too direct.",
+        "Kiko is really easygoing. Nothing stresses him.",
+        "Me? I'm curious, a bit chaotic, and quite brave.",
+        "And I can be a bit dramatic when an experiment fails."
+      ],
+      "glossary": {
+        "needles": "agujas",
+        "reliable": "confiable",
+        "easygoing": "relajado, tranquilo",
+        "brave": "valiente",
+        "chaotic": "caótico"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l05-ex02",
+      "type": "listen",
+      "say": "Kiko is really easygoing. Nothing stresses him.",
+      "question_es": "¿Cómo es Kiko?",
+      "answers": [
+        "Relaxed and calm"
+      ],
+      "distractors": [
+        "Shy and quiet",
+        "Direct and reliable"
+      ],
+      "why_es": "\"Easygoing\" describe a alguien tranquilo, al que nada estresa.",
+      "item_ids": [
+        "gr-b1u1-l05",
+        "it-b1u1-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Puedo ser un poco terco.",
+      "answers": [
+        "I can be a bit stubborn"
+      ],
+      "distractors": [
+        "little",
+        "am",
+        "stubbornly"
+      ],
+      "item_ids": [
+        "gr-b1u1-l05",
+        "it-b1u1-l05-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "My boss is ___ reliable. She never misses a deadline.",
+      "answers": [
+        "really"
+      ],
+      "distractors": [
+        "a bit",
+        "hardly"
+      ],
+      "why_es": "\"Really\" intensifica. \"A bit\" se usa más con rasgos negativos: a bit lazy.",
+      "item_ids": [
+        "gr-b1u1-l05"
+      ]
+    },
+    {
+      "id": "b1u1-l05-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Three words to describe you. Go!",
+          "options": [
+            {
+              "text": "I'm curious, patient and a bit stubborn.",
+              "ok": true,
+              "reply": "Patient and stubborn. A dangerous and useful mix."
+            },
+            {
+              "text": "I'm curious, patience and stubborn.",
+              "ok": false,
+              "reply": "Careful: patience is the noun. The adjective is patient."
+            }
+          ]
+        },
+        {
+          "say": "And what do your friends say about you?",
+          "options": [
+            {
+              "text": "They say I'm quite shy at first, but funny later.",
+              "ok": true,
+              "reply": "Slow start, strong finish. Like a good experiment."
+            },
+            {
+              "text": "They say I'm shy at first, but fun later.",
+              "ok": false,
+              "reply": "Careful: \"fun\" is a thing, \"funny\" makes people laugh."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l05",
+        "it-b1u1-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l05-ex06",
+      "type": "dictation",
+      "text": "She's really easygoing, but I can be a bit stubborn.",
+      "item_ids": [
+        "it-b1u1-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l05-ex07",
+      "type": "spot_error",
+      "sentence": "My brother is very easy going and never gets angry.",
+      "wrong": [
+        4,
+        5
+      ],
+      "fixed": "My brother is very easygoing and never gets angry.",
+      "why_es": "\"Easygoing\" es una sola palabra.",
+      "item_ids": [
+        "gr-b1u1-l05"
+      ]
+    },
+    {
+      "id": "b1u1-l05-ex08",
+      "type": "write",
+      "task_es": "Describe tu personalidad con tres adjetivos y da un ejemplo de cada uno.",
+      "must": [
+        "I'm"
+      ],
+      "answers": [
+        "I'm patient because I can wait for results. I'm a bit stubborn when I'm sure. I'm curious about how things work.",
+        "I'm quite organized, really calm, and a bit impatient in traffic."
+      ],
+      "item_ids": [
+        "gr-b1u1-l05",
+        "it-b1u1-l05-k3"
+      ]
+    }
+  ]
+}

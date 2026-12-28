@@ -1,0 +1,194 @@
+{
+  "id": "b2u8-l02",
+  "unit_id": "b2u8",
+  "position": 2,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Seem, appear, tend to: suavizar lo que dices",
+  "theme_es": "Autoconocimiento y trabajo",
+  "grammar_es": "hedging: seem/appear to, tend to, it seems that, there appears to be, might, arguably, to some extent",
+  "can_do_es": "Suavizar afirmaciones para sonar profesional y prudente.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l02",
+      "kind": "grammar",
+      "text_en": "hedging: seem/appear to, tend to, it seems that, there appears to be, might, arguably, to some extent",
+      "meaning_es": "Suavizar afirmaciones para sonar profesional y prudente."
+    },
+    {
+      "id": "it-b2u8-l02-k1",
+      "kind": "chunk",
+      "text_en": "There appears to be a problem.",
+      "meaning_es": "Parece que hay un problema."
+    },
+    {
+      "id": "it-b2u8-l02-k2",
+      "kind": "chunk",
+      "text_en": "People tend to overestimate their skills.",
+      "meaning_es": "La gente tiende a sobreestimar sus habilidades."
+    },
+    {
+      "id": "it-b2u8-l02-k3",
+      "kind": "chunk",
+      "text_en": "It seems to be working.",
+      "meaning_es": "Parece que está funcionando."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Final grammar experiment. The art of not sounding too sure.",
+        "Strong: this plan is wrong. Soft: this plan seems to have a few gaps.",
+        "Strong: users hate it. Soft: users tend to find it confusing.",
+        "Formal: there appears to be a mistake in the report.",
+        "Why? Because science is about evidence, not certainty. And because people listen more when you don't attack them."
+      ],
+      "glossary": {
+        "gaps": "vacíos, huecos",
+        "confusing": "confuso",
+        "evidence": "evidencia",
+        "certainty": "certeza",
+        "attack": "atacar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l02-ex02",
+      "type": "listen",
+      "say": "Strong: users hate it. Soft: users tend to find it confusing.",
+      "question_es": "¿Qué hace \"tend to\" en la frase?",
+      "answers": [
+        "It makes the statement softer and more general"
+      ],
+      "distractors": [
+        "It makes it stronger",
+        "It changes it to the past"
+      ],
+      "why_es": "Tend to = suelen; suaviza la afirmación.",
+      "item_ids": [
+        "gr-b2u8-l02"
+      ]
+    },
+    {
+      "id": "b2u8-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Parece que hay un problema.",
+      "answers": [
+        "There appears to be a problem",
+        "There seems to be a problem"
+      ],
+      "distractors": [
+        "appear",
+        "is",
+        "problems"
+      ],
+      "item_ids": [
+        "gr-b2u8-l02",
+        "it-b2u8-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "The new version ___ to be faster, but we need more tests.",
+      "answers": [
+        "seems"
+      ],
+      "distractors": [
+        "is seeming",
+        "seem"
+      ],
+      "why_es": "It/the version + seems to be.",
+      "item_ids": [
+        "gr-b2u8-l02",
+        "it-b2u8-l02-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l02-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Your colleague's report is wrong. How do you say it gently?",
+          "options": [
+            {
+              "text": "There appears to be a small mistake in the numbers on page three.",
+              "ok": true,
+              "reply": "Gentle and precise. Diplomacy level: high."
+            },
+            {
+              "text": "Your report is wrong, there is a mistake.",
+              "ok": false,
+              "reply": "Too direct. Try: There appears to be a small mistake..."
+            }
+          ]
+        },
+        {
+          "say": "Do people in your country work too much?",
+          "options": [
+            {
+              "text": "People tend to work long hours, although it seems to be changing.",
+              "ok": true,
+              "reply": "Nuanced. Very B2."
+            },
+            {
+              "text": "People tends to work long hours, it seems change.",
+              "ok": false,
+              "reply": "People tend (plural). And: it seems to be changing."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l02",
+        "it-b2u8-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l02-ex06",
+      "type": "dictation",
+      "text": "There appears to be a problem. It seems to be working.",
+      "item_ids": [
+        "it-b2u8-l02-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l02-ex07",
+      "type": "spot_error",
+      "sentence": "Customers are tending to prefer the cheaper option.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "Customers tend to prefer the cheaper option.",
+      "why_es": "Tend to va en presente simple: tend to prefer.",
+      "item_ids": [
+        "gr-b2u8-l02"
+      ]
+    },
+    {
+      "id": "b2u8-l02-ex08",
+      "type": "write",
+      "task_es": "Reescribe estas tres frases de forma más suave: \"This idea is bad.\" \"Young people don't read.\" \"The project is late.\"",
+      "must": [
+        "seems",
+        "tend to"
+      ],
+      "answers": [
+        "This idea seems to have some weak points. Young people tend to read less on paper. There appears to be a delay in the project.",
+        "The idea might need more work. Young people tend to read more online. The project seems to be a bit behind schedule."
+      ],
+      "item_ids": [
+        "gr-b2u8-l02",
+        "it-b2u8-l02-k1",
+        "it-b2u8-l02-k2"
+      ]
+    }
+  ]
+}

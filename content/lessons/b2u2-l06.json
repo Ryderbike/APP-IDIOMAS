@@ -1,0 +1,191 @@
+{
+  "id": "b2u2-l06",
+  "unit_id": "b2u2",
+  "position": 6,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Preguntas difíciles y cómo ganar tiempo",
+  "theme_es": "Carrera e ingeniería",
+  "grammar_es": "ganar tiempo y responder con honestidad: That's a good question, Let me think about that, To be honest",
+  "can_do_es": "Manejar preguntas incómodas sin bloquearte.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l06",
+      "kind": "grammar",
+      "text_en": "ganar tiempo y responder con honestidad: That's a good question, Let me think about that, To be honest",
+      "meaning_es": "Manejar preguntas incómodas sin bloquearte."
+    },
+    {
+      "id": "it-b2u2-l06-k1",
+      "kind": "chunk",
+      "text_en": "That's a great question.",
+      "meaning_es": "Es una muy buena pregunta."
+    },
+    {
+      "id": "it-b2u2-l06-k2",
+      "kind": "chunk",
+      "text_en": "Let me think about that for a second.",
+      "meaning_es": "Déjame pensarlo un segundo."
+    },
+    {
+      "id": "it-b2u2-l06-k3",
+      "kind": "chunk",
+      "text_en": "To be honest, it's an area I'm working on.",
+      "meaning_es": "Para ser honesto, es un área que estoy mejorando."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Dangerous questions. What is your biggest weakness? Why did you leave your last job?",
+        "Error: silence for twelve seconds. Or panic.",
+        "Strategy: buy time. That's a great question. Let me think about that for a second.",
+        "Then be honest, but frame it well: to be honest, public speaking is an area I'm working on. I've joined a course.",
+        "Weakness plus action. Never \"I'm a perfectionist\". Everyone says that. Nobody believes it."
+      ],
+      "glossary": {
+        "weakness": "debilidad",
+        "buy time": "ganar tiempo",
+        "frame": "presentar, enmarcar",
+        "perfectionist": "perfeccionista"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l06-ex02",
+      "type": "listen",
+      "say": "Never \"I'm a perfectionist\". Everyone says that. Nobody believes it.",
+      "question_es": "¿Por qué no decir \"I'm a perfectionist\"?",
+      "answers": [
+        "Because it's a cliché nobody believes"
+      ],
+      "distractors": [
+        "Because it's grammatically wrong",
+        "Because it's too honest"
+      ],
+      "why_es": "Es un cliché. Mejor una debilidad real + lo que haces para mejorar.",
+      "item_ids": [
+        "gr-b2u2-l06"
+      ]
+    },
+    {
+      "id": "b2u2-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Déjame pensarlo un segundo.",
+      "answers": [
+        "Let me think about that for a second",
+        "Let me think about it for a second"
+      ],
+      "distractors": [
+        "thinking",
+        "on",
+        "seconds"
+      ],
+      "item_ids": [
+        "gr-b2u2-l06",
+        "it-b2u2-l06-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "To be ___, I left because I wanted more responsibility.",
+      "answers": [
+        "honest"
+      ],
+      "distractors": [
+        "honesty",
+        "true"
+      ],
+      "why_es": "\"To be honest\" = para ser honesto.",
+      "item_ids": [
+        "gr-b2u2-l06"
+      ]
+    },
+    {
+      "id": "b2u2-l06-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "What is your biggest weakness?",
+          "options": [
+            {
+              "text": "That's a great question. To be honest, I sometimes take on too much, so I've started using a planning system.",
+              "ok": true,
+              "reply": "Weakness plus action. Credible."
+            },
+            {
+              "text": "I'm a perfectionist, I work too hard.",
+              "ok": false,
+              "reply": "Cliché detected. Try a real weakness and an action."
+            }
+          ]
+        },
+        {
+          "say": "Why do you want to leave your current job?",
+          "options": [
+            {
+              "text": "I've learned a lot there, but I'm looking for bigger technical challenges.",
+              "ok": true,
+              "reply": "Positive framing. Correct."
+            },
+            {
+              "text": "Because my boss is terrible and I hate it.",
+              "ok": false,
+              "reply": "Too negative. Focus on what you want next."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l06",
+        "it-b2u2-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l06-ex06",
+      "type": "dictation",
+      "text": "That's a great question. Let me think about that for a second.",
+      "item_ids": [
+        "it-b2u2-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l06-ex07",
+      "type": "spot_error",
+      "sentence": "To be honest, delegating is an area I'm working in.",
+      "wrong": [
+        8,
+        9
+      ],
+      "fixed": "To be honest, delegating is an area I'm working on.",
+      "why_es": "Work on something = trabajar en mejorarlo.",
+      "item_ids": [
+        "gr-b2u2-l06",
+        "it-b2u2-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u2-l06-ex08",
+      "type": "write",
+      "task_es": "Responde a \"What's your biggest weakness?\": gana tiempo, di una debilidad real y explica qué haces para mejorar.",
+      "must": [
+        "To be honest"
+      ],
+      "answers": [
+        "That's a great question. To be honest, I find it hard to say no to new tasks. I've started using a priority list and checking it with my manager every Monday. It's helping a lot.",
+        "Let me think about that for a second. To be honest, public speaking is an area I'm working on. I've been taking a course, and last month I gave my first presentation."
+      ],
+      "item_ids": [
+        "gr-b2u2-l06",
+        "it-b2u2-l06-k1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "b1u4-l01",
+  "unit_id": "b1u4",
+  "position": 1,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "El prototipo no arranca",
+  "theme_es": "Ingeniería",
+  "grammar_es": "present perfect para resultados presentes",
+  "can_do_es": "Entender un informe oral corto sobre un problema técnico.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l01",
+      "kind": "grammar",
+      "text_en": "present perfect para resultados presentes",
+      "meaning_es": "Entender un informe oral corto sobre un problema técnico."
+    },
+    {
+      "id": "it-b1u4-l01-k1",
+      "kind": "chunk",
+      "text_en": "The prototype won't start.",
+      "meaning_es": "El prototipo no arranca."
+    },
+    {
+      "id": "it-b1u4-l01-k2",
+      "kind": "chunk",
+      "text_en": "I've checked the battery twice.",
+      "meaning_es": "He revisado la batería dos veces."
+    },
+    {
+      "id": "it-b1u4-l01-k3",
+      "kind": "chunk",
+      "text_en": "Something has gone wrong.",
+      "meaning_es": "Algo ha salido mal."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Status report. The prototype won't start.",
+        "I have checked the battery twice. Voltage is normal.",
+        "I have replaced two cables. No change.",
+        "Kiko has offered to help. He has not stood up yet.",
+        "Conclusion: something has gone wrong, and I have not found it. Yet."
+      ],
+      "glossary": {
+        "status report": "informe de estado",
+        "voltage": "voltaje",
+        "replaced": "reemplazado",
+        "stood up": "levantado",
+        "yet": "todavía"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l01-ex02",
+      "type": "listen",
+      "say": "I have checked the battery twice. Voltage is normal.",
+      "question_es": "¿Qué ha revisado Tuerca?",
+      "answers": [
+        "The battery"
+      ],
+      "distractors": [
+        "The wheels",
+        "Kiko's hammock"
+      ],
+      "why_es": "\"I have checked the battery twice\" = ha revisado la batería dos veces.",
+      "item_ids": [
+        "gr-b1u4-l01",
+        "it-b1u4-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Algo ha salido mal.",
+      "answers": [
+        "Something has gone wrong",
+        "Something's gone wrong"
+      ],
+      "distractors": [
+        "went",
+        "wrongly",
+        "have"
+      ],
+      "item_ids": [
+        "gr-b1u4-l01",
+        "it-b1u4-l01-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "I ___ replaced two cables, but nothing changed.",
+      "answers": [
+        "have"
+      ],
+      "distractors": [
+        "has",
+        "am"
+      ],
+      "why_es": "Con I va have: I have replaced.",
+      "item_ids": [
+        "gr-b1u4-l01"
+      ]
+    },
+    {
+      "id": "b1u4-l01-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Report. What have you done this morning?",
+          "options": [
+            {
+              "text": "I've tested the motor and I've cleaned the filters.",
+              "ok": true,
+              "reply": "Efficient. Twelve percent above average."
+            },
+            {
+              "text": "I tested the motor this morning and cleaned filters.",
+              "ok": false,
+              "reply": "Acceptable, but for a result now: I've tested..."
+            }
+          ]
+        },
+        {
+          "say": "Have you found the problem?",
+          "options": [
+            {
+              "text": "Not yet. I've checked the cables, but they look fine.",
+              "ok": true,
+              "reply": "Logical. Continue."
+            },
+            {
+              "text": "No yet. I checked the cables but look fine.",
+              "ok": false,
+              "reply": "Correction: Not yet. They look fine."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l01",
+        "it-b1u4-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l01-ex06",
+      "type": "dictation",
+      "text": "I've checked the battery twice. The prototype won't start.",
+      "item_ids": [
+        "it-b1u4-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l01-ex07",
+      "type": "spot_error",
+      "sentence": "Kiko have fixed the light, so we can work now.",
+      "wrong": [
+        1
+      ],
+      "fixed": "Kiko has fixed the light, so we can work now.",
+      "why_es": "Con he, she o it va has.",
+      "item_ids": [
+        "gr-b1u4-l01"
+      ]
+    },
+    {
+      "id": "b1u4-l01-ex08",
+      "type": "write",
+      "task_es": "Escribe un informe corto (3 frases) sobre algo que no funciona en tu casa o trabajo y lo que ya has hecho.",
+      "must": [
+        "I've"
+      ],
+      "answers": [
+        "My laptop won't start. I've charged the battery and I've restarted it twice. Nothing has changed.",
+        "The printer has stopped working. I've checked the paper and the cables, but I haven't found the problem."
+      ],
+      "item_ids": [
+        "gr-b1u4-l01",
+        "it-b1u4-l01-k2"
+      ]
+    }
+  ]
+}

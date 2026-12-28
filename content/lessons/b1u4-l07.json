@@ -1,0 +1,207 @@
+{
+  "id": "b1u4-l07",
+  "unit_id": "b1u4",
+  "position": 7,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Tuerca pide un informe",
+  "theme_es": "Ingeniería",
+  "grammar_es": "present perfect, yet, already y pasado simple en una conversación de trabajo",
+  "can_do_es": "Dar novedades de tu trabajo cuando te las piden.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l07",
+      "kind": "grammar",
+      "text_en": "present perfect, yet, already y pasado simple en una conversación de trabajo",
+      "meaning_es": "Dar novedades de tu trabajo cuando te las piden."
+    },
+    {
+      "id": "it-b1u4-l07-k1",
+      "kind": "chunk",
+      "text_en": "Here's a quick update.",
+      "meaning_es": "Aquí va una actualización rápida."
+    },
+    {
+      "id": "it-b1u4-l07-k2",
+      "kind": "chunk",
+      "text_en": "I haven't heard back yet.",
+      "meaning_es": "Todavía no me han respondido."
+    },
+    {
+      "id": "it-b1u4-l07-k3",
+      "kind": "chunk",
+      "text_en": "It should be ready by Friday.",
+      "meaning_es": "Debería estar listo para el viernes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Tuerca has a habit. Every day at four, she asks for a report.",
+        "Not a long report. Three lines. Maximum efficiency.",
+        "Line one: what have you finished?",
+        "Line two: what haven't you finished yet, and why?",
+        "Line three: when will it be ready? No poetry, please."
+      ],
+      "glossary": {
+        "habit": "costumbre",
+        "maximum": "máxima",
+        "finished": "terminado",
+        "poetry": "poesía"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l07-ex02",
+      "type": "listen",
+      "say": "Line two: what haven't you finished yet, and why?",
+      "question_es": "¿Qué pide Tuerca en la línea dos?",
+      "answers": [
+        "What is not finished and why"
+      ],
+      "distractors": [
+        "What you finished today",
+        "When it will be ready"
+      ],
+      "why_es": "La línea dos es lo que todavía no has terminado y por qué.",
+      "item_ids": [
+        "gr-b1u4-l07",
+        "it-b1u4-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Debería estar listo para el viernes.",
+      "answers": [
+        "It should be ready by Friday"
+      ],
+      "distractors": [
+        "until",
+        "readiness",
+        "at"
+      ],
+      "item_ids": [
+        "gr-b1u4-l07",
+        "it-b1u4-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "I emailed the client, but I haven't heard back ___.",
+      "answers": [
+        "yet"
+      ],
+      "distractors": [
+        "already",
+        "still"
+      ],
+      "why_es": "En negativo, al final: yet.",
+      "item_ids": [
+        "gr-b1u4-l07",
+        "it-b1u4-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l07-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "It is four o'clock. Update.",
+          "options": [
+            {
+              "text": "Here's a quick update. I've finished the design.",
+              "ok": true,
+              "reply": "Good. Line one complete."
+            },
+            {
+              "text": "Here's quick update. I finished the design yesterday already.",
+              "ok": false,
+              "reply": "Keep it simple: I've finished the design."
+            }
+          ]
+        },
+        {
+          "say": "What haven't you finished?",
+          "options": [
+            {
+              "text": "I haven't tested it yet, because the parts haven't arrived.",
+              "ok": true,
+              "reply": "Valid reason. Logged."
+            },
+            {
+              "text": "I didn't test it already, the parts don't arrive.",
+              "ok": false,
+              "reply": "Try: I haven't tested it yet, because the parts haven't arrived."
+            }
+          ]
+        },
+        {
+          "say": "When will it be ready?",
+          "options": [
+            {
+              "text": "It should be ready by Friday.",
+              "ok": true,
+              "reply": "Friday. I have added it to my calendar in red."
+            },
+            {
+              "text": "It should be ready until Friday.",
+              "ok": false,
+              "reply": "For a deadline we use \"by\": by Friday."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l07",
+        "it-b1u4-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l07-ex06",
+      "type": "dictation",
+      "text": "Here's a quick update. I haven't heard back yet.",
+      "item_ids": [
+        "it-b1u4-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l07-ex07",
+      "type": "spot_error",
+      "sentence": "I already sent the invoice yesterday.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "I sent the invoice yesterday.",
+      "why_es": "Con yesterday va pasado simple. \"Already\" sobra aquí.",
+      "item_ids": [
+        "gr-b1u4-l07"
+      ]
+    },
+    {
+      "id": "b1u4-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe tu informe de tres líneas de hoy, al estilo Tuerca: qué terminaste, qué falta y para cuándo estará.",
+      "must": [
+        "I've",
+        "yet"
+      ],
+      "answers": [
+        "I've finished the budget. I haven't checked the numbers with my boss yet. It should be ready by Thursday.",
+        "I've answered all my emails. I haven't started the presentation yet because I'm waiting for data. It should be ready by Monday."
+      ],
+      "item_ids": [
+        "gr-b1u4-l07",
+        "it-b1u4-l07-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "b1u1-l10",
+  "unit_id": "b1u1",
+  "position": 10,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Misión: preséntate en la videollamada",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "presentarse: presente simple y continuo, verbos de estado, preguntas",
+  "can_do_es": "Presentarte en una videollamada de equipo y responder preguntas.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l10",
+      "kind": "grammar",
+      "text_en": "presentarse: presente simple y continuo, verbos de estado, preguntas",
+      "meaning_es": "Presentarte en una videollamada de equipo y responder preguntas."
+    },
+    {
+      "id": "it-b1u1-l10-k1",
+      "kind": "chunk",
+      "text_en": "Can everyone hear me okay?",
+      "meaning_es": "¿Me escuchan todos bien?"
+    },
+    {
+      "id": "it-b1u1-l10-k2",
+      "kind": "chunk",
+      "text_en": "A bit about me:",
+      "meaning_es": "Un poco sobre mí:"
+    },
+    {
+      "id": "it-b1u1-l10-k3",
+      "kind": "chunk",
+      "text_en": "Feel free to reach out.",
+      "meaning_es": "Escríbanme cuando quieran."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Mission time. The whole lab is on a video call.",
+        "Kiko has his camera on. He's in his hammock, of course.",
+        "Lía is calling from Dublin. It's raining there, of course.",
+        "You have one minute to introduce yourself.",
+        "Start with: can everyone hear me okay?"
+      ],
+      "glossary": {
+        "whole": "todo, entero",
+        "camera on": "cámara encendida",
+        "of course": "por supuesto",
+        "raining": "lloviendo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l10-ex02",
+      "type": "listen",
+      "say": "Lía is calling from Dublin. It's raining there, of course.",
+      "question_es": "¿Qué tiempo hace donde está Lía?",
+      "answers": [
+        "It's raining"
+      ],
+      "distractors": [
+        "It's sunny",
+        "It's snowing"
+      ],
+      "why_es": "\"It's raining\" = está lloviendo.",
+      "item_ids": [
+        "gr-b1u1-l10"
+      ]
+    },
+    {
+      "id": "b1u1-l10-ex03",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Hi! Welcome to the call. Are you ready?",
+          "options": [
+            {
+              "text": "Hi, everyone. Can everyone hear me okay?",
+              "ok": true,
+              "reply": "Loud and clear. Go ahead."
+            },
+            {
+              "text": "Hi, everyone. Everyone hear me okay?",
+              "ok": false,
+              "reply": "Ask it fully: Can everyone hear me okay?"
+            }
+          ]
+        },
+        {
+          "say": "Great. Tell us a bit about you.",
+          "options": [
+            {
+              "text": "A bit about me: I'm an analyst, and I'm learning English to work abroad.",
+              "ok": true,
+              "reply": "Work abroad! Lía is already packing a welcome umbrella."
+            },
+            {
+              "text": "A bit about me: I'm analyst and I learning English.",
+              "ok": false,
+              "reply": "Add the little words: I'm an analyst, and I'm learning..."
+            }
+          ]
+        },
+        {
+          "say": "What do you like doing when you're not working?",
+          "options": [
+            {
+              "text": "I like hiking and I'm into old movies.",
+              "ok": true,
+              "reply": "Old movies. Kiko approves from the hammock."
+            },
+            {
+              "text": "I'm liking hiking and old movies.",
+              "ok": false,
+              "reply": "\"Like\" is a state: I like hiking."
+            }
+          ]
+        },
+        {
+          "say": "Thanks! Anything else before we go?",
+          "options": [
+            {
+              "text": "Feel free to reach out if you need anything.",
+              "ok": true,
+              "reply": "Very professional. The lab applauds."
+            },
+            {
+              "text": "Feel free to reach me out.",
+              "ok": false,
+              "reply": "Almost: Feel free to reach out."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l10",
+        "it-b1u1-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Escríbanme cuando quieran.",
+      "answers": [
+        "Feel free to reach out"
+      ],
+      "distractors": [
+        "freely",
+        "reach me",
+        "outside"
+      ],
+      "item_ids": [
+        "gr-b1u1-l10",
+        "it-b1u1-l10-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "Hi, I'm Marta, and I ___ in the marketing team.",
+      "answers": [
+        "work"
+      ],
+      "distractors": [
+        "am work",
+        "works"
+      ],
+      "why_es": "Es tu trabajo estable: I work.",
+      "item_ids": [
+        "gr-b1u1-l10"
+      ]
+    },
+    {
+      "id": "b1u1-l10-ex06",
+      "type": "dictation",
+      "text": "Can everyone hear me okay? A bit about me.",
+      "item_ids": [
+        "it-b1u1-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l10-ex07",
+      "type": "spot_error",
+      "sentence": "I am coming from Chile, but I live in Spain now.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "I come from Chile, but I live in Spain now.",
+      "why_es": "Tu origen no es una acción en curso: I come from / I'm from.",
+      "item_ids": [
+        "gr-b1u1-l10"
+      ]
+    },
+    {
+      "id": "b1u1-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe tu presentación de un minuto para una videollamada nueva: quién eres, qué haces, en qué estás trabajando y algo personal.",
+      "must": [
+        "I'm",
+        "I work"
+      ],
+      "answers": [
+        "Hi everyone, can you hear me okay? I'm Pablo. I work as a software engineer, and right now I'm working on a payments app. I like running and I'm learning to cook. Feel free to reach out.",
+        "Hello! A bit about me: I'm from Santiago, I work in finance, and this month I'm learning English every day. I love old movies."
+      ],
+      "item_ids": [
+        "gr-b1u1-l10",
+        "it-b1u1-l10-k1",
+        "it-b1u1-l10-k2"
+      ]
+    }
+  ]
+}

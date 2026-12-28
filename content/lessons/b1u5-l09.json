@@ -1,0 +1,190 @@
+{
+  "id": "b1u5-l09",
+  "unit_id": "b1u5",
+  "position": 9,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "Constelación 5",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades 1 a 5",
+  "can_do_es": "Recordar lo de las unidades 1 a 5 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades 1 a 5",
+      "meaning_es": "Recordar lo de las unidades 1 a 5 sin mirar."
+    },
+    {
+      "id": "it-b1u5-l09-k1",
+      "kind": "chunk",
+      "text_en": "I'm up for it.",
+      "meaning_es": "Me apunto."
+    },
+    {
+      "id": "it-b1u5-l09-k2",
+      "kind": "chunk",
+      "text_en": "It's up to you.",
+      "meaning_es": "Tú decides."
+    },
+    {
+      "id": "it-b1u5-l09-k3",
+      "kind": "chunk",
+      "text_en": "Let's play it by ear.",
+      "meaning_es": "Vamos viendo sobre la marcha."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l09-ex01",
+      "type": "listen",
+      "say": "Let's play it by ear. We don't need a plan.",
+      "question_es": "¿Qué propone Kiko?",
+      "answers": [
+        "To decide as they go"
+      ],
+      "distractors": [
+        "To make a detailed plan",
+        "To play music"
+      ],
+      "why_es": "\"Play it by ear\" = ir viendo sobre la marcha.",
+      "item_ids": [
+        "gr-b1u5-l09",
+        "it-b1u5-l09-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Tú decides.",
+      "answers": [
+        "It's up to you",
+        "It is up to you"
+      ],
+      "distractors": [
+        "decide",
+        "for",
+        "yours"
+      ],
+      "item_ids": [
+        "gr-b1u5-l09",
+        "it-b1u5-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "We ___ a party on Saturday. Do you want to come?",
+      "answers": [
+        "'re having"
+      ],
+      "distractors": [
+        "will have",
+        "had"
+      ],
+      "why_es": "Plan ya organizado: presente continuo.",
+      "item_ids": [
+        "gr-b1u5-l09"
+      ]
+    },
+    {
+      "id": "b1u5-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "I've lived here ___ three years.",
+      "answers": [
+        "for"
+      ],
+      "distractors": [
+        "since",
+        "during"
+      ],
+      "why_es": "Duración: for.",
+      "item_ids": [
+        "gr-b1u5-l09"
+      ]
+    },
+    {
+      "id": "b1u5-l09-ex05",
+      "type": "spot_error",
+      "sentence": "He used to lives near the beach.",
+      "wrong": [
+        1,
+        2,
+        3
+      ],
+      "fixed": "He used to live near the beach.",
+      "why_es": "Después de used to va verbo base: live.",
+      "item_ids": [
+        "gr-b1u5-l09"
+      ]
+    },
+    {
+      "id": "b1u5-l09-ex06",
+      "type": "dictation",
+      "text": "I'm up for it. Let's play it by ear.",
+      "item_ids": [
+        "it-b1u5-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l09-ex07",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Big trip next month. Mountains or beach?",
+          "options": [
+            {
+              "text": "It's up to you, I'm up for anything.",
+              "ok": true,
+              "reply": "Easygoing. My kind of person."
+            },
+            {
+              "text": "Is up to you, I'm up to anything.",
+              "ok": false,
+              "reply": "Careful: \"up to anything\" sounds sneaky. Say: I'm up for anything."
+            }
+          ]
+        },
+        {
+          "say": "Mountains it is. Do you want a strict plan?",
+          "options": [
+            {
+              "text": "Nah, let's play it by ear.",
+              "ok": true,
+              "reply": "That's the spirit. Hammocks included."
+            },
+            {
+              "text": "No, let's play by the ear.",
+              "ok": false,
+              "reply": "Fixed phrase: play it by ear."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l09",
+        "it-b1u5-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe a un amigo sobre un viaje que vais a hacer: lo que ya está decidido y lo que dejáis abierto.",
+      "must": [
+        "going to"
+      ],
+      "answers": [
+        "We're leaving on Friday at six. We're going to stay in a cabin. For the rest, let's play it by ear.",
+        "We're flying to Cusco next month. I'm going to book the hostel tonight. The activities? It's up to you."
+      ],
+      "item_ids": [
+        "gr-b1u5-l09",
+        "it-b1u5-l09-k1"
+      ]
+    }
+  ]
+}

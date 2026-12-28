@@ -1,0 +1,220 @@
+{
+  "id": "b2u8-l10",
+  "unit_id": "b2u8",
+  "position": 10,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Misión: charla final de 3 minutos",
+  "theme_es": "Autoconocimiento y vivir fuera",
+  "grammar_es": "todo B2: narración, argumentación, hedging, registro, condicionales",
+  "can_do_es": "Dar una charla de 3 minutos sobre tu próximo capítulo.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l10",
+      "kind": "grammar",
+      "text_en": "todo B2: narración, argumentación, hedging, registro, condicionales",
+      "meaning_es": "Dar una charla de 3 minutos sobre tu próximo capítulo."
+    },
+    {
+      "id": "it-b2u8-l10-k1",
+      "kind": "chunk",
+      "text_en": "Today I'd like to talk about...",
+      "meaning_es": "Hoy me gustaría hablar de..."
+    },
+    {
+      "id": "it-b2u8-l10-k2",
+      "kind": "chunk",
+      "text_en": "This brings me to my next point.",
+      "meaning_es": "Esto me lleva a mi siguiente punto."
+    },
+    {
+      "id": "it-b2u8-l10-k3",
+      "kind": "chunk",
+      "text_en": "To sum up,",
+      "meaning_es": "Para resumir,"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l10-ex01",
+      "type": "story",
+      "lines": [
+        "The final mission. Season two ends with your talk.",
+        "Three minutes. Topic: my next chapter.",
+        "Structure: a hook, a short story from your past, where you are now, your goals, and a closing message.",
+        "Use everything: past perfect, conditionals, hedging, strong verbs, one idiom.",
+        "The whole cast is in the front row. Pastor brought tissues. Kiko is awake. That's how important this is."
+      ],
+      "glossary": {
+        "front row": "primera fila",
+        "tissues": "pañuelos",
+        "awake": "despierto",
+        "important": "importante"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l10-ex02",
+      "type": "listen",
+      "say": "The whole cast is in the front row. Pastor brought tissues. Kiko is awake.",
+      "question_es": "¿Qué demuestra que la charla es importante?",
+      "answers": [
+        "Even Kiko is awake"
+      ],
+      "distractors": [
+        "Tuerca brought a stopwatch",
+        "Lía is late"
+      ],
+      "why_es": "Si Kiko está despierto, es algo serio.",
+      "item_ids": [
+        "gr-b2u8-l10"
+      ]
+    },
+    {
+      "id": "b2u8-l10-ex03",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "The stage is yours. Start.",
+          "options": [
+            {
+              "text": "Today I'd like to talk about my next chapter, but first, a short story.",
+              "ok": true,
+              "reply": "Hook and promise. The audience leans in."
+            },
+            {
+              "text": "Today I like to talk about my next chapter.",
+              "ok": false,
+              "reply": "Polite intro: Today I'd like to talk about..."
+            }
+          ]
+        },
+        {
+          "say": "Tell us your story.",
+          "options": [
+            {
+              "text": "Two years ago, I had never had a meeting in English. I used to freeze every time someone called me.",
+              "ok": true,
+              "reply": "Past perfect and used to. The cast is nodding."
+            },
+            {
+              "text": "Two years ago, I never had a meeting in English and I was used to freeze.",
+              "ok": false,
+              "reply": "Try: I had never had a meeting in English. I used to freeze."
+            }
+          ]
+        },
+        {
+          "say": "Where are you now, and where are you going?",
+          "options": [
+            {
+              "text": "Now I lead calls with clients. This brings me to my next point: I'm aiming to work abroad, and by 2028, I'll have moved.",
+              "ok": true,
+              "reply": "Future perfect on stage. Tuerca approves."
+            },
+            {
+              "text": "This brings me to next point. By 2028, I'll move.",
+              "ok": false,
+              "reply": "This brings me to my next point. And: by 2028, I'll have moved."
+            }
+          ]
+        },
+        {
+          "say": "Close it.",
+          "options": [
+            {
+              "text": "To sum up, if I hadn't started this journey, I wouldn't be here now. Mistakes are just data. Thank you.",
+              "ok": true,
+              "reply": "Standing ovation. Chispa fakes a faint from joy. Season complete."
+            },
+            {
+              "text": "To sum up, if I didn't start this journey, I won't be here.",
+              "ok": false,
+              "reply": "Mixed conditional: If I hadn't started..., I wouldn't be here now."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l10",
+        "it-b2u8-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Esto me lleva a mi siguiente punto.",
+      "answers": [
+        "This brings me to my next point"
+      ],
+      "distractors": [
+        "bring",
+        "takes",
+        "points"
+      ],
+      "item_ids": [
+        "gr-b2u8-l10",
+        "it-b2u8-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "To ___ up, learning a language is a long-term game.",
+      "answers": [
+        "sum"
+      ],
+      "distractors": [
+        "summary",
+        "some"
+      ],
+      "why_es": "\"To sum up\" = para resumir.",
+      "item_ids": [
+        "gr-b2u8-l10",
+        "it-b2u8-l10-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l10-ex06",
+      "type": "dictation",
+      "text": "Today I'd like to talk about my next chapter. To sum up, mistakes are just data.",
+      "item_ids": [
+        "it-b2u8-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l10-ex07",
+      "type": "spot_error",
+      "sentence": "If I didn't start this course, I wouldn't be here today.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "If I hadn't started this course, I wouldn't be here today.",
+      "why_es": "Causa pasada, resultado presente: If I hadn't started.",
+      "item_ids": [
+        "gr-b2u8-l10"
+      ]
+    },
+    {
+      "id": "b2u8-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe el guion de tu charla de 3 minutos (220 a 300 palabras) sobre tu próximo capítulo: gancho, historia, presente, metas y cierre.",
+      "must": [
+        "Today I'd like to talk about",
+        "To sum up"
+      ],
+      "answers": [
+        "Today I'd like to talk about my next chapter, but first, a short story. Two years ago, I was sitting in a meeting with clients from Canada, and I didn't say a single word. I had prepared everything, but when they asked me a question, I froze. I used to think my English was the problem. It turned out that fear was the problem. That night, I decided to practice every day, even for ten minutes. At first, it felt useless. Then, little by little, things changed. Having practiced with stories, conversations and real missions, I started to speak in meetings, and later I started to lead them. This brings me to my next point: where I am now. Today, I tend to feel calm when I speak English, although there is always room for improvement. I've led five projects with international clients, and I've learned that clear ideas matter more than a perfect accent. So, what's next? I'm aiming to work abroad within two years, ideally in Canada, in the energy sector. My girlfriend and I are planning this together, because we want to grow together, not apart. By 2028, I'll have moved, and I'll be working on projects that help cities use cleaner energy. To sum up, if I hadn't decided to practice that night, I wouldn't be here now. Learning a language seems slow, but it's a long-term game. And remember: mistakes are just data. Thank you."
+      ],
+      "item_ids": [
+        "gr-b2u8-l10",
+        "it-b2u8-l10-k1"
+      ]
+    }
+  ]
+}

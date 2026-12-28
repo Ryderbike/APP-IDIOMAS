@@ -1,0 +1,191 @@
+{
+  "id": "b1u2-l05",
+  "unit_id": "b1u2",
+  "position": 5,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Moverse por la ciudad",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "pedir y dar direcciones; transporte; how long does it take",
+  "can_do_es": "Preguntar cómo llegar y entender la respuesta.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l05",
+      "kind": "grammar",
+      "text_en": "pedir y dar direcciones; transporte; how long does it take",
+      "meaning_es": "Preguntar cómo llegar y entender la respuesta."
+    },
+    {
+      "id": "it-b1u2-l05-k1",
+      "kind": "chunk",
+      "text_en": "How do I get to the station?",
+      "meaning_es": "¿Cómo llego a la estación?"
+    },
+    {
+      "id": "it-b1u2-l05-k2",
+      "kind": "chunk",
+      "text_en": "Get off at the third stop.",
+      "meaning_es": "Bájate en la tercera parada."
+    },
+    {
+      "id": "it-b1u2-l05-k3",
+      "kind": "chunk",
+      "text_en": "How long does it take?",
+      "meaning_es": "¿Cuánto se tarda?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l05-ex01",
+      "type": "story",
+      "lines": [
+        "The bus in Dublin has a secret rule: you wave, or it doesn't stop.",
+        "Nobody told me. I watched three buses drive past me.",
+        "Now I ask locals: how do I get to the station?",
+        "They always help, and they always tell a story on the way.",
+        "Get off at the third stop, then turn left at the pub. There is always a pub."
+      ],
+      "glossary": {
+        "wave": "hacer señas con la mano",
+        "drive past": "pasar de largo",
+        "locals": "gente del lugar",
+        "get off": "bajarse",
+        "turn left": "girar a la izquierda"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l05-ex02",
+      "type": "listen",
+      "say": "The bus in Dublin has a secret rule: you wave, or it doesn't stop.",
+      "question_es": "¿Qué hay que hacer para que pare el bus?",
+      "answers": [
+        "Wave at it"
+      ],
+      "distractors": [
+        "Buy a ticket first",
+        "Call the driver"
+      ],
+      "why_es": "Hay que hacer señas: \"you wave, or it doesn't stop\".",
+      "item_ids": [
+        "gr-b1u2-l05"
+      ]
+    },
+    {
+      "id": "b1u2-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Cuánto se tarda?",
+      "answers": [
+        "How long does it take"
+      ],
+      "distractors": [
+        "much",
+        "takes",
+        "time"
+      ],
+      "item_ids": [
+        "gr-b1u2-l05",
+        "it-b1u2-l05-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "Get ___ at the third stop and turn left.",
+      "answers": [
+        "off"
+      ],
+      "distractors": [
+        "out",
+        "down"
+      ],
+      "why_es": "Del bus o tren nos bajamos con \"get off\".",
+      "item_ids": [
+        "gr-b1u2-l05",
+        "it-b1u2-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l05-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Excuse me, you look lost. Can I help?",
+          "options": [
+            {
+              "text": "Yes, please. How do I get to the train station?",
+              "ok": true,
+              "reply": "Take the 16 and get off at the third stop."
+            },
+            {
+              "text": "Yes. Where is the way to train station?",
+              "ok": false,
+              "reply": "More natural: How do I get to the train station?"
+            }
+          ]
+        },
+        {
+          "say": "It's easy. Any other question?",
+          "options": [
+            {
+              "text": "How long does it take by bus?",
+              "ok": true,
+              "reply": "About twenty minutes. Thirty if it rains. It always rains."
+            },
+            {
+              "text": "How long it takes with bus?",
+              "ok": false,
+              "reply": "Try: How long does it take by bus?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l05",
+        "it-b1u2-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l05-ex06",
+      "type": "dictation",
+      "text": "Get off at the third stop. How long does it take?",
+      "item_ids": [
+        "it-b1u2-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l05-ex07",
+      "type": "spot_error",
+      "sentence": "I got out the bus at the wrong stop.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I got off the bus at the wrong stop.",
+      "why_es": "Del bus nos bajamos con get off. \"Get out\" es para coches y taxis.",
+      "item_ids": [
+        "gr-b1u2-l05",
+        "it-b1u2-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l05-ex08",
+      "type": "write",
+      "task_es": "Explica a un amigo cómo llegar desde tu casa a tu café favorito.",
+      "must": [
+        "take",
+        "get"
+      ],
+      "answers": [
+        "Take the 12 bus and get off at the fourth stop. Then walk straight for two minutes. The café is next to the bank.",
+        "Walk to the metro and take line 1. Get off at Plaza Italia. It takes about fifteen minutes."
+      ],
+      "item_ids": [
+        "gr-b1u2-l05",
+        "it-b1u2-l05-k2"
+      ]
+    }
+  ]
+}

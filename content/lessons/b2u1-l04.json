@@ -1,0 +1,192 @@
+{
+  "id": "b2u1-l04",
+  "unit_id": "b2u1",
+  "position": 4,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Emociones con matiz",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "adjetivos de emoción B2: relieved, overwhelmed, thrilled, ashamed, frustrated, grateful; -ed vs -ing",
+  "can_do_es": "Describir emociones con precisión.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l04",
+      "kind": "grammar",
+      "text_en": "adjetivos de emoción B2: relieved, overwhelmed, thrilled, ashamed, frustrated, grateful; -ed vs -ing",
+      "meaning_es": "Describir emociones con precisión."
+    },
+    {
+      "id": "it-b2u1-l04-k1",
+      "kind": "chunk",
+      "text_en": "I was completely overwhelmed.",
+      "meaning_es": "Estaba completamente sobrepasado."
+    },
+    {
+      "id": "it-b2u1-l04-k2",
+      "kind": "chunk",
+      "text_en": "I felt relieved when it was over.",
+      "meaning_es": "Sentí alivio cuando terminó."
+    },
+    {
+      "id": "it-b2u1-l04-k3",
+      "kind": "chunk",
+      "text_en": "I'm thrilled about the news.",
+      "meaning_es": "Estoy encantado con la noticia."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Emotion lab. \"Good\" and \"bad\" are not enough data.",
+        "Overwhelmed: too much at once, like fifty browser tabs in your head.",
+        "Relieved: the feeling when the exam is over and you didn't fail.",
+        "Thrilled: very, very happy. Like me when the coffee machine works.",
+        "And careful: I'm bored means I feel it. I'm boring means you feel it. Big difference."
+      ],
+      "glossary": {
+        "not enough": "no es suficiente",
+        "at once": "a la vez",
+        "browser tabs": "pestañas del navegador",
+        "over": "terminado",
+        "careful": "cuidado"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l04-ex02",
+      "type": "listen",
+      "say": "Overwhelmed: too much at once, like fifty browser tabs in your head.",
+      "question_es": "¿Qué significa \"overwhelmed\"?",
+      "answers": [
+        "Too many things at once"
+      ],
+      "distractors": [
+        "Very happy",
+        "Calm after a problem"
+      ],
+      "why_es": "Overwhelmed = sobrepasado, saturado.",
+      "item_ids": [
+        "gr-b2u1-l04",
+        "it-b2u1-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Sentí alivio cuando terminó.",
+      "answers": [
+        "I felt relieved when it was over"
+      ],
+      "distractors": [
+        "relieving",
+        "finished",
+        "feel"
+      ],
+      "item_ids": [
+        "gr-b2u1-l04",
+        "it-b2u1-l04-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "The new job is exciting, but some days I feel totally ___.",
+      "answers": [
+        "overwhelmed"
+      ],
+      "distractors": [
+        "overwhelming",
+        "thrilling"
+      ],
+      "why_es": "La persona siente la emoción: -ed.",
+      "item_ids": [
+        "gr-b2u1-l04",
+        "it-b2u1-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l04-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "How did you feel on your first day at your current job?",
+          "options": [
+            {
+              "text": "I was thrilled, but a bit overwhelmed by all the new information.",
+              "ok": true,
+              "reply": "Thrilled and overwhelmed. The classic combo."
+            },
+            {
+              "text": "I was thrilling and a bit overwhelming.",
+              "ok": false,
+              "reply": "For your feelings use -ed: thrilled, overwhelmed."
+            }
+          ]
+        },
+        {
+          "say": "And how did you feel after your first month?",
+          "options": [
+            {
+              "text": "I felt relieved, because I finally knew what I was doing.",
+              "ok": true,
+              "reply": "Relief. The sweetest emotion."
+            },
+            {
+              "text": "I felt relieving because I knew what I did.",
+              "ok": false,
+              "reply": "Use: I felt relieved..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l04",
+        "it-b2u1-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l04-ex06",
+      "type": "dictation",
+      "text": "I was completely overwhelmed. I felt relieved when it was over.",
+      "item_ids": [
+        "it-b2u1-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l04-ex07",
+      "type": "spot_error",
+      "sentence": "The meeting was so bored that I almost fell asleep.",
+      "wrong": [
+        4
+      ],
+      "fixed": "The meeting was so boring that I almost fell asleep.",
+      "why_es": "La reunión causa el aburrimiento: boring.",
+      "item_ids": [
+        "gr-b2u1-l04"
+      ]
+    },
+    {
+      "id": "b2u1-l04-ex08",
+      "type": "write",
+      "task_es": "Describe con emociones precisas un momento importante de tu vida (un examen, una mudanza, una entrevista).",
+      "must": [
+        "felt"
+      ],
+      "answers": [
+        "Before my thesis presentation, I felt overwhelmed and nervous. When it was over, I was so relieved. And when they gave me the highest mark, I was thrilled.",
+        "When I moved to a new city, I felt frustrated at first. After a few months, I was grateful for the experience."
+      ],
+      "item_ids": [
+        "gr-b2u1-l04",
+        "it-b2u1-l04-k2",
+        "it-b2u1-l04-k3"
+      ]
+    }
+  ]
+}

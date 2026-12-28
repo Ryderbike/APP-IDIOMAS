@@ -40,7 +40,7 @@ export function cleanAnswer(v: unknown, userId: string): FactAnswer | null {
     user_id: userId,
     date_key: int(v.date_key, 20200101, 21001231),
     answered_at: iso(v.answered_at),
-    answer_text: text(v.answer_text, 1000, undefined, true),
+    answer_text: text(v.answer_text, 2000, undefined, true),
     is_correct: int(v.is_correct, 0, 1),
     grade: int(v.grade, 0, 3),
     hints_used: int(v.hints_used, 0, 100),

@@ -1,0 +1,190 @@
+{
+  "id": "b1u2-l03",
+  "unit_id": "b1u2",
+  "position": 3,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Used to: lo que hacías antes",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "used to y didn't use to para hábitos pasados",
+  "can_do_es": "Comparar tu vida antes y después de mudarte.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l03",
+      "kind": "grammar",
+      "text_en": "used to y didn't use to para hábitos pasados",
+      "meaning_es": "Comparar tu vida antes y después de mudarte."
+    },
+    {
+      "id": "it-b1u2-l03-k1",
+      "kind": "chunk",
+      "text_en": "I used to live with my parents.",
+      "meaning_es": "Antes vivía con mis padres."
+    },
+    {
+      "id": "it-b1u2-l03-k2",
+      "kind": "chunk",
+      "text_en": "I didn't use to cook.",
+      "meaning_es": "Antes no cocinaba."
+    },
+    {
+      "id": "it-b1u2-l03-k3",
+      "kind": "chunk",
+      "text_en": "Did you use to have a car?",
+      "meaning_es": "¿Antes tenías coche?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Back in Canada, I used to hang from a tall maple tree.",
+        "I didn't use to worry about rent. Trees don't pay rent.",
+        "Now I share a flat with two students and a cat.",
+        "I used to hate cooking. Now I make soup every Sunday.",
+        "Did you use to live somewhere else? Tell me everything."
+      ],
+      "glossary": {
+        "hang": "colgar",
+        "maple tree": "arce",
+        "rent": "alquiler",
+        "flat": "piso, departamento",
+        "share": "compartir"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l03-ex02",
+      "type": "listen",
+      "say": "I didn't use to worry about rent. Trees don't pay rent.",
+      "question_es": "¿Qué no le preocupaba a Lía antes?",
+      "answers": [
+        "The rent"
+      ],
+      "distractors": [
+        "Cooking",
+        "The cat"
+      ],
+      "why_es": "\"I didn't use to\" = antes no… Antes el alquiler no era su problema.",
+      "item_ids": [
+        "gr-b1u2-l03",
+        "it-b1u2-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Antes no cocinaba.",
+      "answers": [
+        "I didn't use to cook"
+      ],
+      "distractors": [
+        "used",
+        "cooking",
+        "never"
+      ],
+      "item_ids": [
+        "gr-b1u2-l03",
+        "it-b1u2-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "___ you use to play any sports at school?",
+      "answers": [
+        "Did"
+      ],
+      "distractors": [
+        "Do",
+        "Were"
+      ],
+      "why_es": "Pregunta en pasado con used to: Did you use to...?",
+      "item_ids": [
+        "gr-b1u2-l03",
+        "it-b1u2-l03-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l03-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Did you use to live in another city?",
+          "options": [
+            {
+              "text": "Yes, I used to live in a small town near the coast.",
+              "ok": true,
+              "reply": "The coast! Do you miss the sea?"
+            },
+            {
+              "text": "Yes, I use to live in a small town.",
+              "ok": false,
+              "reply": "In affirmative sentences it's \"used to\", with d."
+            }
+          ]
+        },
+        {
+          "say": "What's something you didn't use to do, but you do now?",
+          "options": [
+            {
+              "text": "I didn't use to exercise, but now I run twice a week.",
+              "ok": true,
+              "reply": "Look at you. A runner!"
+            },
+            {
+              "text": "I didn't used to exercise.",
+              "ok": false,
+              "reply": "With \"didn't\" we write \"use to\", without d."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l03",
+        "it-b1u2-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l03-ex06",
+      "type": "dictation",
+      "text": "Did you use to have a car?",
+      "item_ids": [
+        "it-b1u2-l03-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l03-ex07",
+      "type": "spot_error",
+      "sentence": "When I was a kid, I use to play football every day.",
+      "wrong": [
+        6
+      ],
+      "fixed": "When I was a kid, I used to play football every day.",
+      "why_es": "En afirmativo es used to, con d.",
+      "item_ids": [
+        "gr-b1u2-l03"
+      ]
+    },
+    {
+      "id": "b1u2-l03-ex08",
+      "type": "write",
+      "task_es": "Compara tu vida de hace cinco años con la de ahora. Usa used to y didn't use to.",
+      "must": [
+        "used to"
+      ],
+      "answers": [
+        "I used to live with my parents and I didn't use to cook. Now I live alone and I cook every day.",
+        "Five years ago I used to work in a shop. I didn't use to speak English at all."
+      ],
+      "item_ids": [
+        "gr-b1u2-l03",
+        "it-b1u2-l03-k1"
+      ]
+    }
+  ]
+}

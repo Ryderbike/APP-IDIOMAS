@@ -1,0 +1,221 @@
+{
+  "id": "b2u4-l10",
+  "unit_id": "b2u4",
+  "position": 10,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Misión: defiende una inversión en 2 minutos",
+  "theme_es": "Inversiones",
+  "grammar_es": "todo lo de la unidad B2-4",
+  "can_do_es": "Defender una inversión con argumentos, riesgos y probabilidad.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad B2-4",
+      "meaning_es": "Defender una inversión con argumentos, riesgos y probabilidad."
+    },
+    {
+      "id": "it-b2u4-l10-k1",
+      "kind": "chunk",
+      "text_en": "Let me make the case for...",
+      "meaning_es": "Permítanme defender..."
+    },
+    {
+      "id": "it-b2u4-l10-k2",
+      "kind": "chunk",
+      "text_en": "The upside is... and the downside is...",
+      "meaning_es": "Lo bueno es... y lo malo es..."
+    },
+    {
+      "id": "it-b2u4-l10-k3",
+      "kind": "chunk",
+      "text_en": "All things considered,",
+      "meaning_es": "Considerándolo todo,"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Mission: the pitch. You have two minutes to defend an investment.",
+        "It can be an index fund, a business, a course, or yourself. Education is an investment too.",
+        "Structure: what it is, why it's likely to grow, the risks, and your final view.",
+        "Pastor and Chispa will ask hard questions. Pastor will also offer you a taco.",
+        "Use: let me make the case for... the upside is... all things considered..."
+      ],
+      "glossary": {
+        "pitch": "presentación breve para convencer",
+        "defend": "defender",
+        "final view": "conclusión",
+        "hard": "difíciles"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l10-ex02",
+      "type": "listen",
+      "say": "Education is an investment too.",
+      "question_es": "¿Qué dice Pastor sobre la educación?",
+      "answers": [
+        "It's also an investment"
+      ],
+      "distractors": [
+        "It's too expensive",
+        "It's not a real investment"
+      ],
+      "why_es": "Invertir en ti también cuenta.",
+      "item_ids": [
+        "gr-b2u4-l10"
+      ]
+    },
+    {
+      "id": "b2u4-l10-ex03",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Two minutes. Go! What are you defending?",
+          "options": [
+            {
+              "text": "Let me make the case for investing in a good English course.",
+              "ok": true,
+              "reply": "Ha! Smart. Continue."
+            },
+            {
+              "text": "Let me make a case of investing in an English course.",
+              "ok": false,
+              "reply": "The phrase: make the case for..."
+            }
+          ]
+        },
+        {
+          "say": "Why is it a good investment?",
+          "options": [
+            {
+              "text": "The upside is that people with good English are likely to earn more, and the skills don't lose value.",
+              "ok": true,
+              "reply": "Data and logic. Strong."
+            },
+            {
+              "text": "The upside are people with English earn probably more.",
+              "ok": false,
+              "reply": "Try: The upside is that people with good English are likely to earn more."
+            }
+          ]
+        },
+        {
+          "say": "And the risks?",
+          "options": [
+            {
+              "text": "The downside is that it takes time, and it won't pay off unless I practice every day.",
+              "ok": true,
+              "reply": "Honest. Investors love honesty."
+            },
+            {
+              "text": "The downside is it takes time and won't pay off if I not practice.",
+              "ok": false,
+              "reply": "Use: unless I practice every day."
+            }
+          ]
+        },
+        {
+          "say": "Final view?",
+          "options": [
+            {
+              "text": "All things considered, by the time I finish B2, I'll have doubled my job options.",
+              "ok": true,
+              "reply": "Future perfect for the win. Taco earned!"
+            },
+            {
+              "text": "All things considering, I'll double my job options when I'll finish.",
+              "ok": false,
+              "reply": "Fixed phrase: All things considered. And: by the time I finish."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l10",
+        "it-b2u4-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Considerándolo todo, vale la pena.",
+      "answers": [
+        "All things considered it's worth it",
+        "All things considered it is worth it"
+      ],
+      "distractors": [
+        "considering",
+        "thing",
+        "worthy"
+      ],
+      "item_ids": [
+        "gr-b2u4-l10",
+        "it-b2u4-l10-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "The ___ is the potential return, and the downside is the risk.",
+      "answers": [
+        "upside"
+      ],
+      "distractors": [
+        "upper",
+        "upsize"
+      ],
+      "why_es": "Upside = lo positivo. Downside = lo negativo.",
+      "item_ids": [
+        "gr-b2u4-l10",
+        "it-b2u4-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l10-ex06",
+      "type": "dictation",
+      "text": "Let me make the case for index funds. All things considered, it's a good choice.",
+      "item_ids": [
+        "it-b2u4-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l10-ex07",
+      "type": "spot_error",
+      "sentence": "The downside are the high fees.",
+      "wrong": [
+        2
+      ],
+      "fixed": "The downside is the high fees.",
+      "why_es": "The downside es singular: is.",
+      "item_ids": [
+        "gr-b2u4-l10",
+        "it-b2u4-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe tu discurso de 2 minutos (150 a 200 palabras) defendiendo una inversión: qué es, por qué es probable que crezca, riesgos y conclusión.",
+      "must": [
+        "The upside",
+        "All things considered"
+      ],
+      "answers": [
+        "Let me make the case for investing in a low-cost global index fund. An index fund tracks thousands of companies, so you don't have to pick winners. The upside is that, historically, global markets have grown over the long run, and fees are very low. The more years you stay invested, the less short-term drops matter. The downside is that markets are bound to fall sometimes, and you might see your money go down by twenty or thirty percent in a bad year. That's why it's important not to invest money you'll need soon, and to keep an emergency fund. Past performance is no guarantee of future results, of course. But all things considered, if I invest a fixed amount every month, by the time I'm sixty I'll have built a solid portfolio. It's a long-term game, and it's not worth losing sleep over the daily news."
+      ],
+      "item_ids": [
+        "gr-b2u4-l10",
+        "it-b2u4-l10-k1"
+      ]
+    }
+  ]
+}

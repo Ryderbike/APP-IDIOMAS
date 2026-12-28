@@ -1,0 +1,188 @@
+{
+  "id": "b1u2-l09",
+  "unit_id": "b1u2",
+  "position": 9,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Constelación 2",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades 1 y 2",
+  "can_do_es": "Recordar lo de las unidades 1 y 2 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades 1 y 2",
+      "meaning_es": "Recordar lo de las unidades 1 y 2 sin mirar."
+    },
+    {
+      "id": "it-b1u2-l09-k1",
+      "kind": "chunk",
+      "text_en": "I'm still getting used to the weather.",
+      "meaning_es": "Todavía me estoy acostumbrando al clima."
+    },
+    {
+      "id": "it-b1u2-l09-k2",
+      "kind": "chunk",
+      "text_en": "It took me a while.",
+      "meaning_es": "Me tomó un tiempo."
+    },
+    {
+      "id": "it-b1u2-l09-k3",
+      "kind": "chunk",
+      "text_en": "Back home, we used to eat late.",
+      "meaning_es": "En mi país, solíamos comer tarde."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l09-ex01",
+      "type": "listen",
+      "say": "Back home, we used to eat late. Here, dinner is at six!",
+      "question_es": "¿Qué le sorprende a Lía?",
+      "answers": [
+        "People eat dinner early"
+      ],
+      "distractors": [
+        "People eat very late",
+        "Dinner is very big"
+      ],
+      "why_es": "\"Back home we used to eat late\": en su país cenaban tarde. Aquí, a las seis.",
+      "item_ids": [
+        "gr-b1u2-l09",
+        "it-b1u2-l09-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Me tomó un tiempo.",
+      "answers": [
+        "It took me a while"
+      ],
+      "distractors": [
+        "takes",
+        "time",
+        "moment"
+      ],
+      "item_ids": [
+        "gr-b1u2-l09",
+        "it-b1u2-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "While I ___ for the bus, I met my neighbor.",
+      "answers": [
+        "was waiting"
+      ],
+      "distractors": [
+        "waited for",
+        "am waiting"
+      ],
+      "why_es": "Acción larga de fondo: was waiting.",
+      "item_ids": [
+        "gr-b1u2-l09",
+        "it-b1u2-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "She ___ in Dublin, but this month she's staying in Cork.",
+      "answers": [
+        "lives"
+      ],
+      "distractors": [
+        "is living",
+        "live"
+      ],
+      "why_es": "Su casa estable: lives. Lo temporal: is staying.",
+      "item_ids": [
+        "gr-b1u2-l09"
+      ]
+    },
+    {
+      "id": "b1u2-l09-ex05",
+      "type": "spot_error",
+      "sentence": "I didn't used to like soup, but now I love it.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "I didn't use to like soup, but now I love it.",
+      "why_es": "Con didn't va use to, sin d.",
+      "item_ids": [
+        "gr-b1u2-l09"
+      ]
+    },
+    {
+      "id": "b1u2-l09-ex06",
+      "type": "dictation",
+      "text": "I'm still getting used to the weather.",
+      "item_ids": [
+        "it-b1u2-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l09-ex07",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "What surprised you most when you moved, or when you traveled?",
+          "options": [
+            {
+              "text": "People ate dinner really early, and it took me a while to adapt.",
+              "ok": true,
+              "reply": "Six o'clock dinners. A true culture shock."
+            },
+            {
+              "text": "People eated dinner early.",
+              "ok": false,
+              "reply": "Eat is irregular: ate."
+            }
+          ]
+        },
+        {
+          "say": "What do you miss from home?",
+          "options": [
+            {
+              "text": "I miss my family and the food. I used to eat my grandma's soup every Sunday.",
+              "ok": true,
+              "reply": "Grandma soup. Impossible to replace."
+            },
+            {
+              "text": "I'm missing my family and I use to eat soup.",
+              "ok": false,
+              "reply": "Say: I miss my family... I used to eat..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l09",
+        "it-b1u2-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe sobre una costumbre de tu país que echas o echarías de menos viviendo fuera.",
+      "must": [
+        "used to"
+      ],
+      "answers": [
+        "Back home, we used to have long lunches with family on Sundays. I would miss that a lot.",
+        "In Chile we used to eat bread with avocado every day. It took me a while to find good avocados here."
+      ],
+      "item_ids": [
+        "gr-b1u2-l09",
+        "it-b1u2-l09-k2"
+      ]
+    }
+  ]
+}

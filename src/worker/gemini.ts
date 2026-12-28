@@ -56,7 +56,7 @@ export function parseResult(text: string): CorrectResult | null {
   if (!data || typeof data !== 'object') return null;
   const d = data as Record<string, unknown>;
   if (typeof d.ok !== 'boolean' || typeof d.corrected !== 'string' || typeof d.explanation_es !== 'string') return null;
-  const corrected = d.corrected.trim().slice(0, 1000);
+  const corrected = d.corrected.trim().slice(0, 2500);
   const explanation = d.explanation_es.trim().slice(0, 500);
   if (!corrected || !explanation) return null;
   const tip = typeof d.tip_es === 'string' ? d.tip_es.trim().slice(0, 300) : '';
@@ -121,7 +121,7 @@ export async function correct(env: Env, req: CorrectRequest, waitUntil: (p: Prom
     const body = {
       contents: [{ role: 'user', parts: [{ text: prompt(req) }] }],
       systemInstruction: { parts: [{ text: SYSTEM }] },
-      generationConfig: { temperature: 0.2, maxOutputTokens: 600, ...(isGemma ? {} : { responseMimeType: 'application/json' }) },
+      generationConfig: { temperature: 0.2, maxOutputTokens: 1500, ...(isGemma ? {} : { responseMimeType: 'application/json' }) },
     };
     const t0 = Date.now();
     let res: Response;

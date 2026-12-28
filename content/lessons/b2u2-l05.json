@@ -1,0 +1,207 @@
+{
+  "id": "b2u2-l05",
+  "unit_id": "b2u2",
+  "position": 5,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "El método STAR paso a paso",
+  "theme_es": "Carrera e ingeniería",
+  "grammar_es": "estructura STAR: situation, task, action, result; tiempos del pasado",
+  "can_do_es": "Responder preguntas de entrevista con una estructura clara.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u2-l05",
+      "kind": "grammar",
+      "text_en": "estructura STAR: situation, task, action, result; tiempos del pasado",
+      "meaning_es": "Responder preguntas de entrevista con una estructura clara."
+    },
+    {
+      "id": "it-b2u2-l05-k1",
+      "kind": "chunk",
+      "text_en": "The situation was...",
+      "meaning_es": "La situación era..."
+    },
+    {
+      "id": "it-b2u2-l05-k2",
+      "kind": "chunk",
+      "text_en": "My task was to...",
+      "meaning_es": "Mi tarea era..."
+    },
+    {
+      "id": "it-b2u2-l05-k3",
+      "kind": "chunk",
+      "text_en": "As a result,",
+      "meaning_es": "Como resultado,"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u2-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Behavioral question: tell me about a time you solved a difficult problem.",
+        "Use STAR. Situation: the context, in one or two sentences.",
+        "Task: what you had to do. My task was to...",
+        "Action: what you did. Use \"I\", not \"we\". The interviewer is hiring you, not your team.",
+        "Result: what happened, with a number. As a result, we... Clean. Logical. Beautiful."
+      ],
+      "glossary": {
+        "behavioral": "conductual",
+        "context": "contexto",
+        "hiring": "contratando",
+        "logical": "lógico"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u2-l05-ex02",
+      "type": "listen",
+      "say": "Action: what you did. Use \"I\", not \"we\".",
+      "question_es": "¿Por qué Tuerca pide usar \"I\" en la acción?",
+      "answers": [
+        "Because they are hiring you, not your team"
+      ],
+      "distractors": [
+        "Because \"we\" is a grammar mistake",
+        "Because it's shorter"
+      ],
+      "why_es": "El entrevistador quiere saber qué hiciste tú.",
+      "item_ids": [
+        "gr-b2u2-l05"
+      ]
+    },
+    {
+      "id": "b2u2-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Como resultado, ahorramos dos semanas.",
+      "answers": [
+        "As a result we saved two weeks",
+        "As a result we saved two weeks of work"
+      ],
+      "distractors": [
+        "results",
+        "saving",
+        "in"
+      ],
+      "item_ids": [
+        "gr-b2u2-l05",
+        "it-b2u2-l05-k3"
+      ]
+    },
+    {
+      "id": "b2u2-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "My ___ was to find the cause of the delays.",
+      "answers": [
+        "task"
+      ],
+      "distractors": [
+        "work of",
+        "homework"
+      ],
+      "why_es": "STAR: Situation, Task, Action, Result.",
+      "item_ids": [
+        "gr-b2u2-l05",
+        "it-b2u2-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l05-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Tell me about a time you solved a difficult problem. Start with the situation.",
+          "options": [
+            {
+              "text": "The situation was that our main client was about to cancel the contract.",
+              "ok": true,
+              "reply": "Clear context. Proceed."
+            },
+            {
+              "text": "The situation were that our client was cancel.",
+              "ok": false,
+              "reply": "Try: The situation was that our main client was about to cancel."
+            }
+          ]
+        },
+        {
+          "say": "Task and action?",
+          "options": [
+            {
+              "text": "My task was to keep the client. I called them, listened, and proposed a new plan.",
+              "ok": true,
+              "reply": "Action with \"I\". Good."
+            },
+            {
+              "text": "My task was keep the client. We called them.",
+              "ok": false,
+              "reply": "Use \"to\" and \"I\": My task was to keep the client. I called them."
+            }
+          ]
+        },
+        {
+          "say": "Result?",
+          "options": [
+            {
+              "text": "As a result, they renewed the contract for two more years.",
+              "ok": true,
+              "reply": "Number included. STAR complete."
+            },
+            {
+              "text": "In result, they renew the contract.",
+              "ok": false,
+              "reply": "The connector: As a result. And past: renewed."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u2-l05",
+        "it-b2u2-l05-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l05-ex06",
+      "type": "dictation",
+      "text": "The situation was difficult. As a result, we finished on time.",
+      "item_ids": [
+        "it-b2u2-l05-k1"
+      ]
+    },
+    {
+      "id": "b2u2-l05-ex07",
+      "type": "spot_error",
+      "sentence": "My task was find a cheaper supplier in two weeks.",
+      "wrong": [
+        3
+      ],
+      "fixed": "My task was to find a cheaper supplier in two weeks.",
+      "why_es": "My task was + to + verbo.",
+      "item_ids": [
+        "gr-b2u2-l05",
+        "it-b2u2-l05-k2"
+      ]
+    },
+    {
+      "id": "b2u2-l05-ex08",
+      "type": "write",
+      "task_es": "Responde con STAR (4 frases): \"Tell me about a time you had to meet a tight deadline.\"",
+      "must": [
+        "My task was",
+        "As a result"
+      ],
+      "answers": [
+        "The situation was that our client moved the launch date forward by one month. My task was to finish the app on time. I reorganized the tasks and worked closely with the designer every day. As a result, we launched on time with zero critical bugs.",
+        "The situation was that my colleague got sick before a big presentation. My task was to prepare it in two days. I focused on the key data and asked my boss for feedback early. As a result, the client approved the project."
+      ],
+      "item_ids": [
+        "gr-b2u2-l05",
+        "it-b2u2-l05-k1"
+      ]
+    }
+  ]
+}

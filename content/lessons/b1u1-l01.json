@@ -1,0 +1,189 @@
+{
+  "id": "b1u1-l01",
+  "unit_id": "b1u1",
+  "position": 1,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Llega el nuevo",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "presente simple y continuo",
+  "can_do_es": "Entender una presentación corta y decir qué haces.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l01",
+      "kind": "grammar",
+      "text_en": "presente simple y continuo",
+      "meaning_es": "Entender una presentación corta y decir qué haces."
+    },
+    {
+      "id": "it-b1u1-l01-k1",
+      "kind": "chunk",
+      "text_en": "Welcome to the lab.",
+      "meaning_es": "Bienvenido al laboratorio."
+    },
+    {
+      "id": "it-b1u1-l01-k2",
+      "kind": "chunk",
+      "text_en": "I'm working on a new project.",
+      "meaning_es": "Estoy trabajando en un proyecto nuevo."
+    },
+    {
+      "id": "it-b1u1-l01-k3",
+      "kind": "chunk",
+      "text_en": "What do you do?",
+      "meaning_es": "¿A qué te dedicas?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Welcome to the lab! I'm Chispa, and I study humans.",
+        "Don't worry, I only run harmless experiments. Mostly.",
+        "Every morning I drink cold coffee and check my test tubes.",
+        "Right now I'm working on a new project: you.",
+        "So tell me, what do you do when you're not here?"
+      ],
+      "glossary": {
+        "harmless": "inofensivo",
+        "mostly": "casi siempre",
+        "test tubes": "tubos de ensayo",
+        "right now": "ahora mismo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l01-ex02",
+      "type": "listen",
+      "say": "Right now I'm working on a new project: you.",
+      "question_es": "¿En qué está trabajando Chispa ahora?",
+      "answers": [
+        "On a project about the new person"
+      ],
+      "distractors": [
+        "On a cold coffee machine",
+        "On a project about test tubes"
+      ],
+      "why_es": "\"Right now I'm working on…\" = lo que hace en este momento: estudiarte a ti.",
+      "item_ids": [
+        "gr-b1u1-l01",
+        "it-b1u1-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Estoy trabajando en un proyecto nuevo.",
+      "answers": [
+        "I'm working on a new project",
+        "I am working on a new project"
+      ],
+      "distractors": [
+        "work",
+        "projects",
+        "at"
+      ],
+      "item_ids": [
+        "gr-b1u1-l01",
+        "it-b1u1-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "Every morning Chispa ___ cold coffee.",
+      "answers": [
+        "drinks"
+      ],
+      "distractors": [
+        "is drinking",
+        "drink"
+      ],
+      "why_es": "Es una rutina (every morning), así que va en presente simple: drinks.",
+      "item_ids": [
+        "gr-b1u1-l01"
+      ]
+    },
+    {
+      "id": "b1u1-l01-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Hi there! So, what do you do?",
+          "options": [
+            {
+              "text": "I'm an engineer. I design small machines.",
+              "ok": true,
+              "reply": "An engineer! My test tubes are very excited."
+            },
+            {
+              "text": "I'm design small machines.",
+              "ok": false,
+              "reply": "Almost. Say \"I design\", without \"I'm\"."
+            }
+          ]
+        },
+        {
+          "say": "And what are you doing these days?",
+          "options": [
+            {
+              "text": "I'm learning English and changing some habits.",
+              "ok": true,
+              "reply": "Perfect. You're my favorite experiment already."
+            },
+            {
+              "text": "I learn English these days.",
+              "ok": false,
+              "reply": "For \"these days\" we say \"I'm learning\"."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l01"
+      ]
+    },
+    {
+      "id": "b1u1-l01-ex06",
+      "type": "dictation",
+      "text": "Welcome to the lab, I'm working on a new project.",
+      "item_ids": [
+        "it-b1u1-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l01-ex07",
+      "type": "spot_error",
+      "sentence": "Every morning she check her test tubes.",
+      "wrong": [
+        3
+      ],
+      "fixed": "Every morning she checks her test tubes.",
+      "why_es": "Con she, he o it, el presente simple lleva -s: checks.",
+      "item_ids": [
+        "gr-b1u1-l01"
+      ]
+    },
+    {
+      "id": "b1u1-l01-ex08",
+      "type": "write",
+      "task_es": "Preséntate a Chispa: di a qué te dedicas y en qué estás trabajando estos días.",
+      "must": [
+        "I'm"
+      ],
+      "answers": [
+        "I'm a designer. These days I'm working on a new app.",
+        "I work in a bank, and right now I'm learning English."
+      ],
+      "item_ids": [
+        "gr-b1u1-l01",
+        "it-b1u1-l01-k2",
+        "it-b1u1-l01-k3"
+      ]
+    }
+  ]
+}

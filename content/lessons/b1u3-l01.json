@@ -1,0 +1,190 @@
+{
+  "id": "b1u3-l01",
+  "unit_id": "b1u3",
+  "position": 1,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Pastor abre en Austin",
+  "theme_es": "Dinero y compras",
+  "grammar_es": "contables e incontables; there is / there are",
+  "can_do_es": "Entender a alguien que cuenta cómo abrió su negocio.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l01",
+      "kind": "grammar",
+      "text_en": "contables e incontables; there is / there are",
+      "meaning_es": "Entender a alguien que cuenta cómo abrió su negocio."
+    },
+    {
+      "id": "it-b1u3-l01-k1",
+      "kind": "chunk",
+      "text_en": "I opened my own business.",
+      "meaning_es": "Abrí mi propio negocio."
+    },
+    {
+      "id": "it-b1u3-l01-k2",
+      "kind": "chunk",
+      "text_en": "There isn't much money left.",
+      "meaning_es": "No queda mucho dinero."
+    },
+    {
+      "id": "it-b1u3-l01-k3",
+      "kind": "chunk",
+      "text_en": "It was worth it.",
+      "meaning_es": "Valió la pena."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Five years ago, I had a dream, a grill, and very little money.",
+        "I bought an old truck. It had no wheels. A small detail.",
+        "There weren't many customers at first. Three people and a dog.",
+        "Now there's a line every Friday, and there isn't much money left at the end of the month, but I'm happy.",
+        "Opening my own business was hard. It was worth it."
+      ],
+      "glossary": {
+        "grill": "parrilla",
+        "wheels": "ruedas",
+        "customers": "clientes",
+        "line": "fila",
+        "worth it": "vale la pena"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l01-ex02",
+      "type": "listen",
+      "say": "There weren't many customers at first. Three people and a dog.",
+      "question_es": "¿Cuántos clientes tenía Pastor al principio?",
+      "answers": [
+        "Very few"
+      ],
+      "distractors": [
+        "Hundreds",
+        "None at all"
+      ],
+      "why_es": "\"There weren't many\" = no había muchos. Tres personas y un perro.",
+      "item_ids": [
+        "gr-b1u3-l01"
+      ]
+    },
+    {
+      "id": "b1u3-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Valió la pena.",
+      "answers": [
+        "It was worth it",
+        "It was worth"
+      ],
+      "distractors": [
+        "worthy",
+        "is",
+        "value"
+      ],
+      "item_ids": [
+        "gr-b1u3-l01",
+        "it-b1u3-l01-k3"
+      ]
+    },
+    {
+      "id": "b1u3-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "There ___ many customers on rainy days.",
+      "answers": [
+        "aren't"
+      ],
+      "distractors": [
+        "isn't",
+        "hasn't"
+      ],
+      "why_es": "Customers es contable y plural: there aren't many.",
+      "item_ids": [
+        "gr-b1u3-l01"
+      ]
+    },
+    {
+      "id": "b1u3-l01-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Welcome, amigo! Do you know how I started this truck?",
+          "options": [
+            {
+              "text": "No, tell me. Was it expensive to start?",
+              "ok": true,
+              "reply": "Very. I sold my motorcycle and my guitar."
+            },
+            {
+              "text": "No, tell me. Was expensive to start?",
+              "ok": false,
+              "reply": "Don't forget \"it\": Was it expensive?"
+            }
+          ]
+        },
+        {
+          "say": "Would you open your own business one day?",
+          "options": [
+            {
+              "text": "Maybe. I'd like to, but I'm scared of the risk.",
+              "ok": true,
+              "reply": "Smart. Fear is just your budget talking."
+            },
+            {
+              "text": "Maybe. I like to but I'm scared of risk.",
+              "ok": false,
+              "reply": "For a wish: I'd like to."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l01"
+      ]
+    },
+    {
+      "id": "b1u3-l01-ex06",
+      "type": "dictation",
+      "text": "There isn't much money left, but it was worth it.",
+      "item_ids": [
+        "it-b1u3-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l01-ex07",
+      "type": "spot_error",
+      "sentence": "There is many tacos on the menu today.",
+      "wrong": [
+        1
+      ],
+      "fixed": "There are many tacos on the menu today.",
+      "why_es": "Tacos es plural: there are.",
+      "item_ids": [
+        "gr-b1u3-l01"
+      ]
+    },
+    {
+      "id": "b1u3-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta en 3 frases cómo empezó un negocio o proyecto que conoces.",
+      "must": [
+        "There"
+      ],
+      "answers": [
+        "My uncle opened a small bakery ten years ago. There weren't many customers at first. Now there's a line every morning.",
+        "My friend started an online shop. There wasn't much money, but it was worth it."
+      ],
+      "item_ids": [
+        "gr-b1u3-l01",
+        "it-b1u3-l01-k3",
+        "it-b1u3-l01-k1"
+      ]
+    }
+  ]
+}

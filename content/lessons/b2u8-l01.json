@@ -1,0 +1,190 @@
+{
+  "id": "b2u8-l01",
+  "unit_id": "b2u8",
+  "position": 1,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "El equipo se separa",
+  "theme_es": "Vivir fuera y autoconocimiento",
+  "grammar_es": "hedging y gerundio/infinitivo (primer contacto); despedidas",
+  "can_do_es": "Entender una despedida con planes y emociones con matiz.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l01",
+      "kind": "grammar",
+      "text_en": "hedging y gerundio/infinitivo (primer contacto); despedidas",
+      "meaning_es": "Entender una despedida con planes y emociones con matiz."
+    },
+    {
+      "id": "it-b2u8-l01-k1",
+      "kind": "chunk",
+      "text_en": "It seems that our paths are splitting.",
+      "meaning_es": "Parece que nuestros caminos se separan."
+    },
+    {
+      "id": "it-b2u8-l01-k2",
+      "kind": "chunk",
+      "text_en": "I'll never forget working with you.",
+      "meaning_es": "Nunca olvidaré haber trabajado contigo."
+    },
+    {
+      "id": "it-b2u8-l01-k3",
+      "kind": "chunk",
+      "text_en": "Let's stay in touch.",
+      "meaning_es": "Sigamos en contacto."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Puente is live, stable, and growing. And now the team is splitting up.",
+        "Lía got a job in Vancouver. She's going home, but a different home.",
+        "Tuerca is joining a bridge project in Norway. Real bridges. She seems almost emotional. Almost.",
+        "Pastor is opening a third truck. Kiko is... staying in the hammock. Some things never change.",
+        "I'll never forget working with all of you. Let's stay in touch. And you? What's your next chapter?"
+      ],
+      "glossary": {
+        "splitting up": "separándose",
+        "stable": "estable",
+        "emotional": "emocionada",
+        "chapter": "capítulo"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l01-ex02",
+      "type": "listen",
+      "say": "Tuerca is joining a bridge project in Norway. Real bridges.",
+      "question_es": "¿Qué hará Tuerca?",
+      "answers": [
+        "Work on a bridge project in Norway"
+      ],
+      "distractors": [
+        "Open a taco truck",
+        "Move to Vancouver"
+      ],
+      "why_es": "Tuerca se va a construir puentes reales en Noruega.",
+      "item_ids": [
+        "gr-b2u8-l01"
+      ]
+    },
+    {
+      "id": "b2u8-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Sigamos en contacto.",
+      "answers": [
+        "Let's stay in touch"
+      ],
+      "distractors": [
+        "stays",
+        "contact",
+        "keep in"
+      ],
+      "item_ids": [
+        "gr-b2u8-l01",
+        "it-b2u8-l01-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "I'll never forget ___ with this team.",
+      "answers": [
+        "working"
+      ],
+      "distractors": [
+        "to work",
+        "work"
+      ],
+      "why_es": "Remember/forget + -ing = recordar algo que hiciste.",
+      "item_ids": [
+        "gr-b2u8-l01",
+        "it-b2u8-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l01-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "The team is splitting up. How do you feel?",
+          "options": [
+            {
+              "text": "I feel a bit sad, but I'm grateful. I'll never forget working with you.",
+              "ok": true,
+              "reply": "Grateful. Best emotion for endings."
+            },
+            {
+              "text": "I feel sad but grateful. I'll never forget to work with you.",
+              "ok": false,
+              "reply": "For past memories: forget working."
+            }
+          ]
+        },
+        {
+          "say": "What's your next chapter?",
+          "options": [
+            {
+              "text": "It seems that I'm ready for a job in English. I'd like to apply abroad.",
+              "ok": true,
+              "reply": "Data says: yes, you are."
+            },
+            {
+              "text": "It seems I'm ready to a job in English.",
+              "ok": false,
+              "reply": "Ready for a job. Or: ready to apply."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l01",
+        "it-b2u8-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l01-ex06",
+      "type": "dictation",
+      "text": "I'll never forget working with you. Let's stay in touch.",
+      "item_ids": [
+        "it-b2u8-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u8-l01-ex07",
+      "type": "spot_error",
+      "sentence": "It seem that we won't see each other for a while.",
+      "wrong": [
+        1
+      ],
+      "fixed": "It seems that we won't see each other for a while.",
+      "why_es": "It + presente: seems.",
+      "item_ids": [
+        "gr-b2u8-l01"
+      ]
+    },
+    {
+      "id": "b2u8-l01-ex08",
+      "type": "write",
+      "task_es": "Escribe una despedida corta para un equipo o grupo con el que compartiste algo importante.",
+      "must": [
+        "I'll never forget",
+        "stay in touch"
+      ],
+      "answers": [
+        "I'll never forget working with you on this project. You taught me a lot. Let's stay in touch, and visit me in Chile!",
+        "It seems that our paths are splitting, but I'll never forget the late nights and the laughs. Let's stay in touch."
+      ],
+      "item_ids": [
+        "gr-b2u8-l01",
+        "it-b2u8-l01-k1"
+      ]
+    }
+  ]
+}

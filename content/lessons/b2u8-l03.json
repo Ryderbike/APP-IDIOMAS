@@ -1,0 +1,191 @@
+{
+  "id": "b2u8-l03",
+  "unit_id": "b2u8",
+  "position": 3,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Formal o informal: la misma idea dos veces",
+  "theme_es": "Registro",
+  "grammar_es": "registro formal e informal: vocabulario (get/receive, ask/enquire, help/assist), contracciones, phrasal verbs vs verbos latinos",
+  "can_do_es": "Adaptar el mismo mensaje a un contexto formal o informal.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l03",
+      "kind": "grammar",
+      "text_en": "registro formal e informal: vocabulario (get/receive, ask/enquire, help/assist), contracciones, phrasal verbs vs verbos latinos",
+      "meaning_es": "Adaptar el mismo mensaje a un contexto formal o informal."
+    },
+    {
+      "id": "it-b2u8-l03-k1",
+      "kind": "chunk",
+      "text_en": "I'd like to enquire about the position.",
+      "meaning_es": "Quisiera consultar sobre el puesto."
+    },
+    {
+      "id": "it-b2u8-l03-k2",
+      "kind": "chunk",
+      "text_en": "Just wanted to check in.",
+      "meaning_es": "Solo quería saber cómo va todo."
+    },
+    {
+      "id": "it-b2u8-l03-k3",
+      "kind": "chunk",
+      "text_en": "Please find attached my CV.",
+      "meaning_es": "Adjunto mi currículum."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment from Lía: one idea, two outfits.",
+        "Informal: Hey! Just wanted to check in about the job. Any news?",
+        "Formal: Dear Ms. Chen, I am writing to enquire about the status of my application.",
+        "Informal uses contractions, phrasal verbs, short sentences: find out, get, ask.",
+        "Formal uses full forms and longer verbs: discover, receive, enquire. Neither is better. It depends on who's reading."
+      ],
+      "glossary": {
+        "outfits": "atuendos",
+        "check in": "saber cómo va",
+        "status": "estado",
+        "enquire": "consultar",
+        "full forms": "formas completas"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l03-ex02",
+      "type": "listen",
+      "say": "Informal uses contractions, phrasal verbs, short sentences: find out, get, ask.",
+      "question_es": "¿Qué caracteriza el estilo informal?",
+      "answers": [
+        "Contractions, phrasal verbs and short sentences"
+      ],
+      "distractors": [
+        "Long Latin verbs",
+        "Very long sentences"
+      ],
+      "why_es": "Informal: contracciones y phrasal verbs.",
+      "item_ids": [
+        "gr-b2u8-l03"
+      ]
+    },
+    {
+      "id": "b2u8-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Adjunto mi currículum.",
+      "answers": [
+        "Please find attached my CV",
+        "Please find my CV attached"
+      ],
+      "distractors": [
+        "attach",
+        "find of",
+        "CVs"
+      ],
+      "item_ids": [
+        "gr-b2u8-l03",
+        "it-b2u8-l03-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "Formal: \"I would like to ___ about the position.\"",
+      "answers": [
+        "enquire"
+      ],
+      "distractors": [
+        "ask around",
+        "check in"
+      ],
+      "why_es": "Formal: enquire. Informal: ask.",
+      "item_ids": [
+        "gr-b2u8-l03",
+        "it-b2u8-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l03-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Make this formal: \"Hey, can you help me with the form?\"",
+          "options": [
+            {
+              "text": "Dear Sir or Madam, could you please assist me with the application form?",
+              "ok": true,
+              "reply": "Suit and tie. Perfect."
+            },
+            {
+              "text": "Dear Sir, can you please help me with the form, thanks!",
+              "ok": false,
+              "reply": "Still a bit informal. Try: could you please assist me..."
+            }
+          ]
+        },
+        {
+          "say": "Now make this informal: \"I have received your message and I will reply shortly.\"",
+          "options": [
+            {
+              "text": "Got your message, I'll get back to you soon!",
+              "ok": true,
+              "reply": "Relaxed and natural. Lovely."
+            },
+            {
+              "text": "I received your message and I shall reply shortly.",
+              "ok": false,
+              "reply": "Still formal. Try: Got your message, I'll get back to you soon!"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l03"
+      ]
+    },
+    {
+      "id": "b2u8-l03-ex06",
+      "type": "dictation",
+      "text": "I'd like to enquire about the position. Please find attached my CV.",
+      "item_ids": [
+        "it-b2u8-l03-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l03-ex07",
+      "type": "spot_error",
+      "sentence": "Dear Mr. Lee, I'm gonna send you the report tomorrow.",
+      "wrong": [
+        4
+      ],
+      "fixed": "Dear Mr. Lee, I will send you the report tomorrow.",
+      "why_es": "En un correo formal no se usa \"gonna\": I will.",
+      "item_ids": [
+        "gr-b2u8-l03"
+      ]
+    },
+    {
+      "id": "b2u8-l03-ex08",
+      "type": "write",
+      "task_es": "Escribe la misma idea dos veces: pedir información sobre un curso a un amigo (informal) y a una universidad (formal).",
+      "must": [
+        "Dear"
+      ],
+      "answers": [
+        "Hey Sam! Do you know anything about the data course? When does it start? Dear Admissions Office, I am writing to enquire about the Data Science course. Could you please tell me the start date and the fees?",
+        "Hi Ana, any idea how much the course costs? Dear Sir or Madam, I would like to request information about the fees and schedule of your English program."
+      ],
+      "item_ids": [
+        "gr-b2u8-l03",
+        "it-b2u8-l03-k1",
+        "it-b2u8-l03-k2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "b1u8-l02",
+  "unit_id": "b1u8",
+  "position": 2,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "If + pasado: el condicional 2",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "condicional 2: if + pasado, would + verbo; If I were",
+  "can_do_es": "Hablar de situaciones imaginarias o poco probables.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l02",
+      "kind": "grammar",
+      "text_en": "condicional 2: if + pasado, would + verbo; If I were",
+      "meaning_es": "Hablar de situaciones imaginarias o poco probables."
+    },
+    {
+      "id": "it-b1u8-l02-k1",
+      "kind": "chunk",
+      "text_en": "If I had more time, I'd learn to paint.",
+      "meaning_es": "Si tuviera más tiempo, aprendería a pintar."
+    },
+    {
+      "id": "it-b1u8-l02-k2",
+      "kind": "chunk",
+      "text_en": "What would you do if you won the lottery?",
+      "meaning_es": "¿Qué harías si ganaras la lotería?"
+    },
+    {
+      "id": "it-b1u8-l02-k3",
+      "kind": "chunk",
+      "text_en": "I wouldn't change a thing.",
+      "meaning_es": "No cambiaría nada."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Imagination lab. Today we build worlds that don't exist.",
+        "If I had a million dollars, I'd build a bigger lab. With a pool. For science.",
+        "The trick: the past here doesn't mean past. It means imaginary.",
+        "If + past, then would + verb. If I were taller, I'd reach the top shelf.",
+        "Real life? I'm short and broke. But in the experiment, I'm rich."
+      ],
+      "glossary": {
+        "build": "construir",
+        "pool": "piscina",
+        "trick": "truco",
+        "reach": "alcanzar",
+        "shelf": "estante",
+        "broke": "sin dinero"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l02-ex02",
+      "type": "listen",
+      "say": "The trick: the past here doesn't mean past. It means imaginary.",
+      "question_es": "¿Qué significa el pasado en el condicional 2?",
+      "answers": [
+        "That the situation is imaginary"
+      ],
+      "distractors": [
+        "That it happened yesterday",
+        "That it's a rule"
+      ],
+      "why_es": "En el condicional 2 el pasado marca algo imaginario.",
+      "item_ids": [
+        "gr-b1u8-l02"
+      ]
+    },
+    {
+      "id": "b1u8-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Qué harías si ganaras la lotería?",
+      "answers": [
+        "What would you do if you won the lottery"
+      ],
+      "distractors": [
+        "will",
+        "win",
+        "wins"
+      ],
+      "item_ids": [
+        "gr-b1u8-l02",
+        "it-b1u8-l02-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "If I ___ more time, I'd learn to play the piano.",
+      "answers": [
+        "had"
+      ],
+      "distractors": [
+        "have",
+        "would have"
+      ],
+      "why_es": "Condicional 2: if + pasado.",
+      "item_ids": [
+        "gr-b1u8-l02",
+        "it-b1u8-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l02-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Experiment! What would you do if you won the lottery?",
+          "options": [
+            {
+              "text": "I'd pay my debts and travel around South America.",
+              "ok": true,
+              "reply": "Responsible and fun. Rare combination."
+            },
+            {
+              "text": "I will pay my debts and travel.",
+              "ok": false,
+              "reply": "Imaginary: I'd pay, I'd travel."
+            }
+          ]
+        },
+        {
+          "say": "If you could change one thing about your life, what would it be?",
+          "options": [
+            {
+              "text": "Honestly, I wouldn't change a thing. Maybe my sleep.",
+              "ok": true,
+              "reply": "Sleep. The universal upgrade."
+            },
+            {
+              "text": "Honestly, I won't change nothing.",
+              "ok": false,
+              "reply": "Try: I wouldn't change a thing."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l02",
+        "it-b1u8-l02-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l02-ex06",
+      "type": "dictation",
+      "text": "If I had more time, I'd learn to paint.",
+      "item_ids": [
+        "it-b1u8-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l02-ex07",
+      "type": "spot_error",
+      "sentence": "If I was knowing the answer, I would tell you.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "If I knew the answer, I would tell you.",
+      "why_es": "Know es verbo de estado y en el if va en pasado simple: knew.",
+      "item_ids": [
+        "gr-b1u8-l02"
+      ]
+    },
+    {
+      "id": "b1u8-l02-ex08",
+      "type": "write",
+      "task_es": "Responde: ¿qué harías si no tuvieras que trabajar durante un año? Escribe 3 frases con condicional 2.",
+      "must": [
+        "If I",
+        "I'd"
+      ],
+      "answers": [
+        "If I didn't have to work for a year, I'd travel to Asia. I'd learn to cook Thai food. I'd also spend more time with my parents.",
+        "If I had a free year, I'd study engineering again. I'd read a lot, and I'd go to the gym every day."
+      ],
+      "item_ids": [
+        "gr-b1u8-l02",
+        "it-b1u8-l02-k1"
+      ]
+    }
+  ]
+}

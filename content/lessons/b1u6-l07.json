@@ -1,0 +1,207 @@
+{
+  "id": "b1u6-l07",
+  "unit_id": "b1u6",
+  "position": 7,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Chispa revisa las cuentas",
+  "theme_es": "Inversiones básicas",
+  "grammar_es": "condicional 1, unless, might y vocabulario de presupuesto en conversación",
+  "can_do_es": "Revisar cuentas con alguien y proponer cambios.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l07",
+      "kind": "grammar",
+      "text_en": "condicional 1, unless, might y vocabulario de presupuesto en conversación",
+      "meaning_es": "Revisar cuentas con alguien y proponer cambios."
+    },
+    {
+      "id": "it-b1u6-l07-k1",
+      "kind": "chunk",
+      "text_en": "The numbers don't add up.",
+      "meaning_es": "Las cuentas no cuadran."
+    },
+    {
+      "id": "it-b1u6-l07-k2",
+      "kind": "chunk",
+      "text_en": "Where did this money go?",
+      "meaning_es": "¿A dónde se fue este dinero?"
+    },
+    {
+      "id": "it-b1u6-l07-k3",
+      "kind": "chunk",
+      "text_en": "Let's go through it line by line.",
+      "meaning_es": "Revisémoslo línea por línea."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l07-ex01",
+      "type": "story",
+      "lines": [
+        "I opened Pastor's spreadsheet. I almost fainted. Again.",
+        "Row twelve says \"stuff\": nine hundred dollars. Stuff.",
+        "The numbers don't add up. There's a hole of two hundred dollars.",
+        "Pastor says the hole is \"seasonal\". I say holes are not seasons.",
+        "We're going to go through it line by line. Bring coffee."
+      ],
+      "glossary": {
+        "spreadsheet": "planilla, hoja de cálculo",
+        "fainted": "me desmayé",
+        "row": "fila",
+        "stuff": "cosas",
+        "seasonal": "de temporada"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l07-ex02",
+      "type": "listen",
+      "say": "Row twelve says \"stuff\": nine hundred dollars.",
+      "question_es": "¿Qué problema hay en la fila doce?",
+      "answers": [
+        "It says \"stuff\", with no detail"
+      ],
+      "distractors": [
+        "The total is negative",
+        "The row is empty"
+      ],
+      "why_es": "\"Stuff\" no explica nada. Nueve cientos en \"cosas\".",
+      "item_ids": [
+        "gr-b1u6-l07"
+      ]
+    },
+    {
+      "id": "b1u6-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Revisémoslo línea por línea.",
+      "answers": [
+        "Let's go through it line by line"
+      ],
+      "distractors": [
+        "lines",
+        "across",
+        "going"
+      ],
+      "item_ids": [
+        "gr-b1u6-l07",
+        "it-b1u6-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u6-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "The numbers don't ___ up. Something is missing.",
+      "answers": [
+        "add"
+      ],
+      "distractors": [
+        "sum",
+        "make"
+      ],
+      "why_es": "\"Add up\" = cuadrar.",
+      "item_ids": [
+        "gr-b1u6-l07",
+        "it-b1u6-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l07-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Pastor's numbers don't add up. Where do we start?",
+          "options": [
+            {
+              "text": "Let's go through it line by line. First, what is \"stuff\"?",
+              "ok": true,
+              "reply": "\"Stuff\" was a guitar. Mystery solved."
+            },
+            {
+              "text": "Let's go by it line for line.",
+              "ok": false,
+              "reply": "The phrase: go through it line by line."
+            }
+          ]
+        },
+        {
+          "say": "He wants to buy the truck next month. Your advice?",
+          "options": [
+            {
+              "text": "He shouldn't buy it unless he has six months of savings.",
+              "ok": true,
+              "reply": "Wise. Pastor is crying, but wise."
+            },
+            {
+              "text": "He shouldn't buy it unless he will have savings.",
+              "ok": false,
+              "reply": "After unless: present. Unless he has savings."
+            }
+          ]
+        },
+        {
+          "say": "Final advice for Pastor?",
+          "options": [
+            {
+              "text": "If he tracks every expense, he'll find the money.",
+              "ok": true,
+              "reply": "Tracking. The most boring superpower."
+            },
+            {
+              "text": "If he will track expenses, he finds the money.",
+              "ok": false,
+              "reply": "First conditional: If he tracks..., he'll find..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l07",
+        "it-b1u6-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u6-l07-ex06",
+      "type": "dictation",
+      "text": "The numbers don't add up. Where did this money go?",
+      "item_ids": [
+        "it-b1u6-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l07-ex07",
+      "type": "spot_error",
+      "sentence": "We might to need more money for repairs.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "We might need more money for repairs.",
+      "why_es": "Después de might no va to.",
+      "item_ids": [
+        "gr-b1u6-l07"
+      ]
+    },
+    {
+      "id": "b1u6-l07-ex08",
+      "type": "write",
+      "task_es": "Revisa tus gastos del último mes y escribe tres frases: algo que no cuadra, una pregunta y un consejo.",
+      "must": [
+        "If"
+      ],
+      "answers": [
+        "I spent two hundred dollars on \"other\". Where did that money go? If I track every purchase, I'll understand my spending.",
+        "My numbers don't add up, I'm missing fifty dollars. Was it the app subscriptions? If I cancel two apps, I'll save a lot."
+      ],
+      "item_ids": [
+        "gr-b1u6-l07",
+        "it-b1u6-l07-k1",
+        "it-b1u6-l07-k2"
+      ]
+    }
+  ]
+}

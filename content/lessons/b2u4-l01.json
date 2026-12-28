@@ -1,0 +1,193 @@
+{
+  "id": "b2u4-l01",
+  "unit_id": "b2u4",
+  "position": 1,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Pastor quiere invertir las ganancias",
+  "theme_es": "Inversiones",
+  "grammar_es": "future continuous y future perfect (primer contacto); vocabulario de inversión",
+  "can_do_es": "Entender a alguien que piensa en invertir a largo plazo.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l01",
+      "kind": "grammar",
+      "text_en": "future continuous y future perfect (primer contacto); vocabulario de inversión",
+      "meaning_es": "Entender a alguien que piensa en invertir a largo plazo."
+    },
+    {
+      "id": "it-b2u4-l01-k1",
+      "kind": "chunk",
+      "text_en": "The business made a profit this year.",
+      "meaning_es": "El negocio dio ganancias este año."
+    },
+    {
+      "id": "it-b2u4-l01-k2",
+      "kind": "chunk",
+      "text_en": "By then, I'll have paid off the loan.",
+      "meaning_es": "Para entonces, habré pagado el préstamo."
+    },
+    {
+      "id": "it-b2u4-l01-k3",
+      "kind": "chunk",
+      "text_en": "I don't want to put all my eggs in one basket.",
+      "meaning_es": "No quiero poner todos los huevos en la misma canasta."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Good news, amigos. Both trucks made a profit this year. A real profit.",
+        "By March, I'll have paid off the loan. Then the money is free. Well, free-ish.",
+        "My cousin says: buy crypto. My neighbor says: buy gold. My mother says: buy more tortillas.",
+        "Chispa says: don't put all your eggs in one basket. Also: don't trust your cousin.",
+        "In ten years, I'll be living on a beach. Or I'll be working in a truck. Depends on this decision."
+      ],
+      "glossary": {
+        "profit": "ganancia",
+        "paid off": "pagado por completo",
+        "free-ish": "más o menos libre",
+        "gold": "oro",
+        "basket": "canasta"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l01-ex02",
+      "type": "listen",
+      "say": "By March, I'll have paid off the loan.",
+      "question_es": "¿Qué habrá hecho Pastor para marzo?",
+      "answers": [
+        "Paid off the loan"
+      ],
+      "distractors": [
+        "Bought crypto",
+        "Opened a third truck"
+      ],
+      "why_es": "\"I'll have paid off\" = habré pagado (terminado antes de marzo).",
+      "item_ids": [
+        "gr-b2u4-l01",
+        "it-b2u4-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "No quiero poner todos los huevos en la misma canasta.",
+      "answers": [
+        "I don't want to put all my eggs in one basket"
+      ],
+      "distractors": [
+        "the",
+        "baskets",
+        "egg"
+      ],
+      "item_ids": [
+        "gr-b2u4-l01",
+        "it-b2u4-l01-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "In ten years, I'll ___ living on a beach. Hopefully.",
+      "answers": [
+        "be"
+      ],
+      "distractors": [
+        "have",
+        "being"
+      ],
+      "why_es": "Future continuous: will be + -ing.",
+      "item_ids": [
+        "gr-b2u4-l01"
+      ]
+    },
+    {
+      "id": "b2u4-l01-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "So, what should I do with the profit?",
+          "options": [
+            {
+              "text": "First, I'd build an emergency fund. Then I wouldn't put all your eggs in one basket.",
+              "ok": true,
+              "reply": "Emergency fund first. My mother agrees."
+            },
+            {
+              "text": "First, emergency fund. Then don't put eggs in same basket.",
+              "ok": false,
+              "reply": "Full phrase: don't put all your eggs in one basket."
+            }
+          ]
+        },
+        {
+          "say": "And my cousin's crypto idea?",
+          "options": [
+            {
+              "text": "It's very risky. If I were you, I'd only invest what you can afford to lose.",
+              "ok": true,
+              "reply": "Sad cousin. Happy wallet."
+            },
+            {
+              "text": "Is very risky. If I am you, I invest what you can lose.",
+              "ok": false,
+              "reply": "Second conditional: If I were you, I'd only invest..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l01",
+        "it-b2u4-l01-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l01-ex06",
+      "type": "dictation",
+      "text": "The business made a profit this year. By then, I'll have paid off the loan.",
+      "item_ids": [
+        "it-b2u4-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l01-ex07",
+      "type": "spot_error",
+      "sentence": "By next year, I will pay off my student loan.",
+      "wrong": [
+        4,
+        5
+      ],
+      "fixed": "By next year, I will have paid off my student loan.",
+      "why_es": "\"By + tiempo futuro\" pide future perfect: will have paid.",
+      "item_ids": [
+        "gr-b2u4-l01",
+        "it-b2u4-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l01-ex08",
+      "type": "write",
+      "task_es": "¿Qué harías con una ganancia inesperada? Escribe 3 frases con un plan y una advertencia.",
+      "must": [
+        "I'd",
+        "eggs"
+      ],
+      "answers": [
+        "First, I'd pay off my credit card. Then I'd put some money in an index fund. I wouldn't put all my eggs in one basket.",
+        "I'd save half in an emergency fund. With the rest, I'd invest in different things, because I don't want to put all my eggs in one basket."
+      ],
+      "item_ids": [
+        "gr-b2u4-l01",
+        "it-b2u4-l01-k3"
+      ]
+    }
+  ]
+}

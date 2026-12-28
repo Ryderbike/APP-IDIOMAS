@@ -1,0 +1,194 @@
+{
+  "id": "b1u6-l05",
+  "unit_id": "b1u6",
+  "position": 5,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Ahorro e interés compuesto en palabras simples",
+  "theme_es": "Inversiones básicas",
+  "grammar_es": "explicar con condicional 0: if you..., it...; números y porcentajes",
+  "can_do_es": "Explicar el interés compuesto de forma simple.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l05",
+      "kind": "grammar",
+      "text_en": "explicar con condicional 0: if you..., it...; números y porcentajes",
+      "meaning_es": "Explicar el interés compuesto de forma simple."
+    },
+    {
+      "id": "it-b1u6-l05-k1",
+      "kind": "chunk",
+      "text_en": "It grows over time.",
+      "meaning_es": "Crece con el tiempo."
+    },
+    {
+      "id": "it-b1u6-l05-k2",
+      "kind": "chunk",
+      "text_en": "Interest earns more interest.",
+      "meaning_es": "El interés genera más interés."
+    },
+    {
+      "id": "it-b1u6-l05-k3",
+      "kind": "chunk",
+      "text_en": "The earlier you start, the better.",
+      "meaning_es": "Cuanto antes empieces, mejor."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l05-ex01",
+      "type": "story",
+      "lines": [
+        "Compound interest is my favorite chemical reaction.",
+        "If you save money, it earns interest. If you leave the interest there, it earns interest too.",
+        "It's like a snowball rolling down a hill. It grows over time.",
+        "Small amounts, many years: big result.",
+        "The secret ingredient is time. So the earlier you start, the better."
+      ],
+      "glossary": {
+        "compound interest": "interés compuesto",
+        "earns": "gana",
+        "snowball": "bola de nieve",
+        "rolling down": "rodando cuesta abajo",
+        "amounts": "cantidades"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l05-ex02",
+      "type": "listen",
+      "say": "It's like a snowball rolling down a hill. It grows over time.",
+      "question_es": "¿Con qué compara Chispa el interés compuesto?",
+      "answers": [
+        "A snowball"
+      ],
+      "distractors": [
+        "A chemical bomb",
+        "A hammock"
+      ],
+      "why_es": "Una bola de nieve que crece al rodar.",
+      "item_ids": [
+        "gr-b1u6-l05",
+        "it-b1u6-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l05-ex03",
+      "type": "word_bank",
+      "prompt_es": "Crece con el tiempo.",
+      "answers": [
+        "It grows over time",
+        "It grows with time"
+      ],
+      "distractors": [
+        "grow",
+        "along",
+        "times"
+      ],
+      "item_ids": [
+        "gr-b1u6-l05",
+        "it-b1u6-l05-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l05-ex04",
+      "type": "fill_gap",
+      "sentence": "If you leave your money in the account, it ___ interest.",
+      "answers": [
+        "earns"
+      ],
+      "distractors": [
+        "will earning",
+        "earned"
+      ],
+      "why_es": "Condicional 0 (algo que siempre pasa): if + presente, presente.",
+      "item_ids": [
+        "gr-b1u6-l05",
+        "it-b1u6-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l05-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Explain compound interest to Kiko. He's listening. Kind of.",
+          "options": [
+            {
+              "text": "If you save money, it earns interest, and then that interest earns more interest.",
+              "ok": true,
+              "reply": "Kiko says: \"So money makes babies?\" Yes, Kiko."
+            },
+            {
+              "text": "If you will save money, it earn interest.",
+              "ok": false,
+              "reply": "Rule zero: If you save money, it earns interest."
+            }
+          ]
+        },
+        {
+          "say": "Why is time so important?",
+          "options": [
+            {
+              "text": "Because the earlier you start, the bigger the snowball.",
+              "ok": true,
+              "reply": "Perfect metaphor. You're a scientist now."
+            },
+            {
+              "text": "Because more early you start, more big the snowball.",
+              "ok": false,
+              "reply": "The pattern: the earlier..., the bigger..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l05",
+        "it-b1u6-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l05-ex06",
+      "type": "dictation",
+      "text": "Interest earns more interest. The earlier you start, the better.",
+      "item_ids": [
+        "it-b1u6-l05-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l05-ex07",
+      "type": "spot_error",
+      "sentence": "If you will save a little every month, it adds up.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "If you save a little every month, it adds up.",
+      "why_es": "Con verdades generales: if + presente.",
+      "item_ids": [
+        "gr-b1u6-l05"
+      ]
+    },
+    {
+      "id": "b1u6-l05-ex08",
+      "type": "write",
+      "task_es": "Explica el interés compuesto a un amigo en 3 frases simples.",
+      "must": [
+        "If you"
+      ],
+      "answers": [
+        "If you save money, it earns interest. Then the interest earns more interest. So the earlier you start, the better.",
+        "It's like a snowball: if you leave your savings there, they grow over time, and the growth also grows."
+      ],
+      "item_ids": [
+        "gr-b1u6-l05",
+        "it-b1u6-l05-k1",
+        "it-b1u6-l05-k3"
+      ]
+    }
+  ]
+}

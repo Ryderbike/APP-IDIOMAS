@@ -1,0 +1,194 @@
+{
+  "id": "b1u3-l02",
+  "unit_id": "b1u3",
+  "position": 2,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Some, any, much, many, a few, a little",
+  "theme_es": "Dinero y compras",
+  "grammar_es": "cuantificadores con contables e incontables",
+  "can_do_es": "Hablar de cantidades sin equivocarte.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l02",
+      "kind": "grammar",
+      "text_en": "cuantificadores con contables e incontables",
+      "meaning_es": "Hablar de cantidades sin equivocarte."
+    },
+    {
+      "id": "it-b1u3-l02-k1",
+      "kind": "chunk",
+      "text_en": "We need a little salt.",
+      "meaning_es": "Necesitamos un poco de sal."
+    },
+    {
+      "id": "it-b1u3-l02-k2",
+      "kind": "chunk",
+      "text_en": "There are a few tortillas left.",
+      "meaning_es": "Quedan unas pocas tortillas."
+    },
+    {
+      "id": "it-b1u3-l02-k3",
+      "kind": "chunk",
+      "text_en": "Do we have any lemons?",
+      "meaning_es": "¿Tenemos limones?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l02-ex01",
+      "type": "story",
+      "lines": [
+        "Chispa came to the truck with a clipboard. She wants data.",
+        "Can you count it? Tortillas, lemons, onions. Many, a few.",
+        "Can't you count it? Salt, rice, money. Much, a little.",
+        "Some for positive sentences, any for questions and negatives.",
+        "Chispa says I'm a living experiment. I say I'm hungry."
+      ],
+      "glossary": {
+        "clipboard": "carpeta con pinza",
+        "count": "contar",
+        "onions": "cebollas",
+        "rice": "arroz",
+        "hungry": "con hambre"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l02-ex02",
+      "type": "listen",
+      "say": "Can't you count it? Salt, rice, money. Much, a little.",
+      "question_es": "¿Con qué se usa \"much\"?",
+      "answers": [
+        "Things you can't count, like salt"
+      ],
+      "distractors": [
+        "Things you can count, like lemons",
+        "Only with money"
+      ],
+      "why_es": "Much y a little van con incontables: salt, rice, money.",
+      "item_ids": [
+        "gr-b1u3-l02",
+        "it-b1u3-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l02-ex03",
+      "type": "word_bank",
+      "prompt_es": "Necesitamos un poco de sal.",
+      "answers": [
+        "We need a little salt",
+        "We need some salt"
+      ],
+      "distractors": [
+        "few",
+        "many",
+        "salts"
+      ],
+      "item_ids": [
+        "gr-b1u3-l02",
+        "it-b1u3-l02-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l02-ex04",
+      "type": "fill_gap",
+      "sentence": "There are only ___ tortillas left. Hurry up!",
+      "answers": [
+        "a few"
+      ],
+      "distractors": [
+        "a little",
+        "much"
+      ],
+      "why_es": "Tortillas se pueden contar: a few.",
+      "item_ids": [
+        "gr-b1u3-l02",
+        "it-b1u3-l02-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l02-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "I'm making salsa. Do we have any lemons?",
+          "options": [
+            {
+              "text": "Yes, there are a few in the box.",
+              "ok": true,
+              "reply": "Perfect. Lemons are life."
+            },
+            {
+              "text": "Yes, there is a little lemons in the box.",
+              "ok": false,
+              "reply": "Lemons can be counted: there are a few."
+            }
+          ]
+        },
+        {
+          "say": "And how much rice do we have?",
+          "options": [
+            {
+              "text": "Not much. We need to buy some today.",
+              "ok": true,
+              "reply": "Okay, add it to the list."
+            },
+            {
+              "text": "Not many. We need buy any.",
+              "ok": false,
+              "reply": "Rice is uncountable: not much. And: we need to buy some."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l02",
+        "it-b1u3-l02-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l02-ex06",
+      "type": "dictation",
+      "text": "There are a few tortillas left. Do we have any lemons?",
+      "item_ids": [
+        "it-b1u3-l02-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l02-ex07",
+      "type": "spot_error",
+      "sentence": "How many money do you have in your wallet?",
+      "wrong": [
+        1
+      ],
+      "fixed": "How much money do you have in your wallet?",
+      "why_es": "Money es incontable: how much.",
+      "item_ids": [
+        "gr-b1u3-l02"
+      ]
+    },
+    {
+      "id": "b1u3-l02-ex08",
+      "type": "write",
+      "task_es": "Escribe la lista de lo que hay y no hay en tu cocina hoy. Usa some, any, a few y a little.",
+      "must": [
+        "some",
+        "any"
+      ],
+      "answers": [
+        "There's some rice and a little milk. There are a few eggs, but there aren't any tomatoes.",
+        "We have some bread and a few apples, but there isn't any coffee. Disaster."
+      ],
+      "item_ids": [
+        "gr-b1u3-l02",
+        "it-b1u3-l02-k2",
+        "it-b1u3-l02-k3"
+      ]
+    }
+  ]
+}

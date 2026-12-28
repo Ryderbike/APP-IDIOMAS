@@ -1,0 +1,193 @@
+{
+  "id": "b1u6-l03",
+  "unit_id": "b1u6",
+  "position": 3,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Unless, when, as soon as",
+  "theme_es": "Inversiones básicas",
+  "grammar_es": "unless, when, as soon as, as long as con presente para el futuro",
+  "can_do_es": "Poner condiciones y momentos con precisión.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l03",
+      "kind": "grammar",
+      "text_en": "unless, when, as soon as, as long as con presente para el futuro",
+      "meaning_es": "Poner condiciones y momentos con precisión."
+    },
+    {
+      "id": "it-b1u6-l03-k1",
+      "kind": "chunk",
+      "text_en": "I won't invest unless I understand it.",
+      "meaning_es": "No invertiré a menos que lo entienda."
+    },
+    {
+      "id": "it-b1u6-l03-k2",
+      "kind": "chunk",
+      "text_en": "I'll call you as soon as I know.",
+      "meaning_es": "Te llamo en cuanto lo sepa."
+    },
+    {
+      "id": "it-b1u6-l03-k3",
+      "kind": "chunk",
+      "text_en": "As long as you're careful, it's fine.",
+      "meaning_es": "Mientras tengas cuidado, está bien."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l03-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment: four little words that control money.",
+        "Unless: if not. I won't invest unless I understand it. My golden rule.",
+        "When: it will happen, I just don't know the date. When I get paid, I'll save ten percent.",
+        "As soon as: immediately after. As soon as the market opens, Pastor panics.",
+        "As long as: only with this condition. As long as you have a plan, it's fine."
+      ],
+      "glossary": {
+        "golden rule": "regla de oro",
+        "get paid": "me paguen",
+        "immediately": "inmediatamente",
+        "panics": "entra en pánico",
+        "condition": "condición"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l03-ex02",
+      "type": "listen",
+      "say": "Unless: if not. I won't invest unless I understand it.",
+      "question_es": "¿Cuál es la regla de oro de Chispa?",
+      "answers": [
+        "Don't invest in what you don't understand"
+      ],
+      "distractors": [
+        "Always invest when the market opens",
+        "Never save money"
+      ],
+      "why_es": "\"Unless I understand it\" = a menos que lo entienda.",
+      "item_ids": [
+        "gr-b1u6-l03",
+        "it-b1u6-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l03-ex03",
+      "type": "word_bank",
+      "prompt_es": "Te llamo en cuanto lo sepa.",
+      "answers": [
+        "I'll call you as soon as I know"
+      ],
+      "distractors": [
+        "will",
+        "sooner",
+        "when"
+      ],
+      "item_ids": [
+        "gr-b1u6-l03",
+        "it-b1u6-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l03-ex04",
+      "type": "fill_gap",
+      "sentence": "I won't buy that stock ___ I read the company report.",
+      "answers": [
+        "unless"
+      ],
+      "distractors": [
+        "as soon as",
+        "as long as"
+      ],
+      "why_es": "\"Unless\" = a menos que. Sin leer el informe, no compra.",
+      "item_ids": [
+        "gr-b1u6-l03",
+        "it-b1u6-l03-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l03-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Would you invest in a coin your cousin recommends?",
+          "options": [
+            {
+              "text": "Not unless I understand how it works.",
+              "ok": true,
+              "reply": "Excellent. You passed the cousin test."
+            },
+            {
+              "text": "Not unless I will understand it.",
+              "ok": false,
+              "reply": "After unless, present: unless I understand it."
+            }
+          ]
+        },
+        {
+          "say": "When will you start saving?",
+          "options": [
+            {
+              "text": "As soon as I get my next salary, I'll save a fixed amount.",
+              "ok": true,
+              "reply": "Automatic saving. Beautiful science."
+            },
+            {
+              "text": "As soon as I will get my salary.",
+              "ok": false,
+              "reply": "Use present: As soon as I get my next salary."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l03",
+        "it-b1u6-l03-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l03-ex06",
+      "type": "dictation",
+      "text": "As long as you're careful, it's fine.",
+      "item_ids": [
+        "it-b1u6-l03-k3"
+      ]
+    },
+    {
+      "id": "b1u6-l03-ex07",
+      "type": "spot_error",
+      "sentence": "I'll pay you back when I will get my salary.",
+      "wrong": [
+        6,
+        7
+      ],
+      "fixed": "I'll pay you back when I get my salary.",
+      "why_es": "Después de when (futuro) va presente: when I get.",
+      "item_ids": [
+        "gr-b1u6-l03"
+      ]
+    },
+    {
+      "id": "b1u6-l03-ex08",
+      "type": "write",
+      "task_es": "Escribe tres reglas de dinero personales con unless, as soon as y as long as.",
+      "must": [
+        "unless",
+        "as soon as"
+      ],
+      "answers": [
+        "I won't buy anything big unless I have the money. As soon as I get paid, I save twenty percent. As long as I track my spending, I feel calm.",
+        "I don't use my credit card unless it's an emergency. I'll invest as soon as I have an emergency fund."
+      ],
+      "item_ids": [
+        "gr-b1u6-l03",
+        "it-b1u6-l03-k1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "b1u6-l08",
+  "unit_id": "b1u6",
+  "position": 8,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Escribir: tu plan de ahorro",
+  "theme_es": "Inversiones básicas",
+  "grammar_es": "going to y will para metas; condicional 1; porcentajes",
+  "can_do_es": "Escribir un plan de ahorro claro.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l08",
+      "kind": "grammar",
+      "text_en": "going to y will para metas; condicional 1; porcentajes",
+      "meaning_es": "Escribir un plan de ahorro claro."
+    },
+    {
+      "id": "it-b1u6-l08-k1",
+      "kind": "chunk",
+      "text_en": "My goal is to save five thousand dollars.",
+      "meaning_es": "Mi meta es ahorrar cinco mil dólares."
+    },
+    {
+      "id": "it-b1u6-l08-k2",
+      "kind": "chunk",
+      "text_en": "I'm going to set aside ten percent.",
+      "meaning_es": "Voy a apartar el diez por ciento."
+    },
+    {
+      "id": "it-b1u6-l08-k3",
+      "kind": "chunk",
+      "text_en": "I'll review it every month.",
+      "meaning_es": "Lo revisaré cada mes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l08-ex01",
+      "type": "story",
+      "lines": [
+        "A savings plan has four parts. Write them like a lab report.",
+        "One: the goal. How much, and for what.",
+        "Two: the method. I'm going to set aside ten percent of my salary.",
+        "Three: the risks. If I lose my job, I'll pause the plan.",
+        "Four: the check. I'll review it every month. With coffee and courage."
+      ],
+      "glossary": {
+        "savings plan": "plan de ahorro",
+        "lab report": "informe de laboratorio",
+        "set aside": "apartar",
+        "pause": "pausar",
+        "courage": "valentía"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l08-ex02",
+      "type": "listen",
+      "say": "Two: the method. I'm going to set aside ten percent of my salary.",
+      "question_es": "¿Qué parte del plan es el \"método\"?",
+      "answers": [
+        "How you will save the money"
+      ],
+      "distractors": [
+        "The amount of the goal",
+        "When you review it"
+      ],
+      "why_es": "El método: cuánto y cómo vas a ahorrar.",
+      "item_ids": [
+        "gr-b1u6-l08",
+        "it-b1u6-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Voy a apartar el diez por ciento.",
+      "answers": [
+        "I'm going to set aside ten percent",
+        "I am going to set aside ten percent"
+      ],
+      "distractors": [
+        "put",
+        "per",
+        "sets"
+      ],
+      "item_ids": [
+        "gr-b1u6-l08",
+        "it-b1u6-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "If I get a raise, I ___ more.",
+      "answers": [
+        "'ll save"
+      ],
+      "distractors": [
+        "saved",
+        "save will"
+      ],
+      "why_es": "Condicional 1: if + presente, will + verbo.",
+      "item_ids": [
+        "gr-b1u6-l08"
+      ]
+    },
+    {
+      "id": "b1u6-l08-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "What's your goal?",
+          "options": [
+            {
+              "text": "My goal is to save three thousand dollars for an emergency fund.",
+              "ok": true,
+              "reply": "An emergency fund. The seatbelt of money."
+            },
+            {
+              "text": "My goal is save three thousand dollars.",
+              "ok": false,
+              "reply": "Add \"to\": My goal is to save..."
+            }
+          ]
+        },
+        {
+          "say": "How are you going to do it?",
+          "options": [
+            {
+              "text": "I'm going to set aside fifteen percent every month, as soon as I get paid.",
+              "ok": true,
+              "reply": "Automatic. Perfect."
+            },
+            {
+              "text": "I go to set aside fifteen percent.",
+              "ok": false,
+              "reply": "Going to: I'm going to set aside..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l08",
+        "it-b1u6-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l08-ex06",
+      "type": "dictation",
+      "text": "My goal is to save five thousand dollars. I'll review it every month.",
+      "item_ids": [
+        "it-b1u6-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l08-ex07",
+      "type": "spot_error",
+      "sentence": "I'm going save ten percent of my salary.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I'm going to save ten percent of my salary.",
+      "why_es": "Going to + verbo: going to save.",
+      "item_ids": [
+        "gr-b1u6-l08",
+        "it-b1u6-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe tu plan de ahorro con las cuatro partes: meta, método, riesgo y revisión.",
+      "must": [
+        "My goal",
+        "going to"
+      ],
+      "answers": [
+        "My goal is to save four thousand dollars for a trip. I'm going to set aside twelve percent of my salary. If I have an emergency, I'll pause the plan. I'll review it on the first day of every month.",
+        "My goal is to build an emergency fund of six months. I'm going to save as soon as I get paid. If my expenses go up, I'll cut down on eating out. I'll review it every month."
+      ],
+      "item_ids": [
+        "gr-b1u6-l08",
+        "it-b1u6-l08-k3"
+      ]
+    }
+  ]
+}

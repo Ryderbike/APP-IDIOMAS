@@ -1,0 +1,222 @@
+{
+  "id": "b2u6-l10",
+  "unit_id": "b2u6",
+  "position": 10,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Misión: negocia un salario o un alquiler",
+  "theme_es": "Dinero y negociación",
+  "grammar_es": "todo lo de la unidad B2-6",
+  "can_do_es": "Negociar un salario o un alquiler con argumentos, contraste y propuestas.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad B2-6",
+      "meaning_es": "Negociar un salario o un alquiler con argumentos, contraste y propuestas."
+    },
+    {
+      "id": "it-b2u6-l10-k1",
+      "kind": "chunk",
+      "text_en": "Based on my research,",
+      "meaning_es": "Según lo que he investigado,"
+    },
+    {
+      "id": "it-b2u6-l10-k2",
+      "kind": "chunk",
+      "text_en": "I'd like to revisit the salary.",
+      "meaning_es": "Me gustaría revisar el salario."
+    },
+    {
+      "id": "it-b2u6-l10-k3",
+      "kind": "chunk",
+      "text_en": "I'm confident we can reach an agreement.",
+      "meaning_es": "Estoy seguro de que podemos llegar a un acuerdo."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Final mission of the unit. You choose: salary or rent.",
+        "Today: salary. You got an offer from a tech company. The offer is lower than you expected.",
+        "Before the call: research. What do similar roles pay?",
+        "During the call: thank them, show value, ask with data, offer options.",
+        "And remember: the first offer is rarely the last. Ask my cousin. Actually, don't."
+      ],
+      "glossary": {
+        "research": "investigación",
+        "similar roles": "puestos similares",
+        "value": "valor",
+        "rarely": "rara vez"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u6-l10-ex02",
+      "type": "listen",
+      "say": "And remember: the first offer is rarely the last.",
+      "question_es": "¿Qué recuerda Pastor?",
+      "answers": [
+        "The first offer can usually be improved"
+      ],
+      "distractors": [
+        "Always accept the first offer",
+        "Never negotiate salary"
+      ],
+      "why_es": "La primera oferta casi nunca es la final.",
+      "item_ids": [
+        "gr-b2u6-l10"
+      ]
+    },
+    {
+      "id": "b2u6-l10-ex03",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "I'm the HR manager. We're offering you two thousand dollars a month.",
+          "options": [
+            {
+              "text": "Thank you, I'm really excited about the role. However, I'd like to revisit the salary.",
+              "ok": true,
+              "reply": "Positive and firm. Go on."
+            },
+            {
+              "text": "Thanks. But two thousand is very bad.",
+              "ok": false,
+              "reply": "Start positive: I'm excited about the role. However, I'd like to revisit the salary."
+            }
+          ]
+        },
+        {
+          "say": "What did you have in mind?",
+          "options": [
+            {
+              "text": "Based on my research, similar roles pay between two thousand four hundred and two thousand eight hundred.",
+              "ok": true,
+              "reply": "You've done your homework. Hmm."
+            },
+            {
+              "text": "Based in my research, similar roles pays two thousand eight hundred.",
+              "ok": false,
+              "reply": "Based on. And: similar roles pay."
+            }
+          ]
+        },
+        {
+          "say": "I'm afraid the budget is limited.",
+          "options": [
+            {
+              "text": "I understand. What if we agreed on two thousand five hundred, with a review after six months?",
+              "ok": true,
+              "reply": "That could work. Let me check with finance."
+            },
+            {
+              "text": "I understand. What if we agree two thousand five hundred?",
+              "ok": false,
+              "reply": "Agree on a number: agreed on two thousand five hundred."
+            }
+          ]
+        },
+        {
+          "say": "Finance says two thousand four hundred, plus one extra day of holiday.",
+          "options": [
+            {
+              "text": "That sounds fair. I'm confident we can reach an agreement. Could you send it in writing?",
+              "ok": true,
+              "reply": "Deal! Welcome to the team. Tacos on Friday."
+            },
+            {
+              "text": "That sounds fair. I'm confident we can reach to an agreement.",
+              "ok": false,
+              "reply": "No \"to\": reach an agreement."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l10",
+        "it-b2u6-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Me gustaría revisar el salario.",
+      "answers": [
+        "I'd like to revisit the salary",
+        "I would like to revisit the salary"
+      ],
+      "distractors": [
+        "revise",
+        "salaries",
+        "love"
+      ],
+      "item_ids": [
+        "gr-b2u6-l10",
+        "it-b2u6-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "___ the budget is limited, we can offer extra holidays.",
+      "answers": [
+        "Although"
+      ],
+      "distractors": [
+        "Despite",
+        "In spite"
+      ],
+      "why_es": "Although + frase completa.",
+      "item_ids": [
+        "gr-b2u6-l10"
+      ]
+    },
+    {
+      "id": "b2u6-l10-ex06",
+      "type": "dictation",
+      "text": "Based on my research, I'd like to revisit the salary.",
+      "item_ids": [
+        "it-b2u6-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l10-ex07",
+      "type": "spot_error",
+      "sentence": "I'm confident that we reaching an agreement soon.",
+      "wrong": [
+        2,
+        3,
+        4
+      ],
+      "fixed": "I'm confident that we can reach an agreement soon.",
+      "why_es": "Falta el verbo: we can reach.",
+      "item_ids": [
+        "gr-b2u6-l10",
+        "it-b2u6-l10-k3"
+      ]
+    },
+    {
+      "id": "b2u6-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe tu guion para negociar un salario o un alquiler (150 a 200 palabras): agradecimiento, argumento con datos, propuesta, respuesta a un \"no\" y cierre.",
+      "must": [
+        "Based on my research",
+        "What if"
+      ],
+      "answers": [
+        "Thank you for the offer. I'm really excited about the role and the team. However, I'd like to revisit the salary. Based on my research, similar positions in Santiago pay between two million and two million four hundred thousand pesos, and I bring five years of experience in data analysis. What I'm asking for is two million three hundred. I understand that the budget may be limited. If that's not possible, what if we agreed on two million one hundred now, with a salary review after six months based on clear goals? I'd also be willing to discuss other benefits, like two days of remote work. Despite the difference in numbers, I'm confident we can reach an agreement that works for both of us. Could you send me the final offer in writing? Thank you again."
+      ],
+      "item_ids": [
+        "gr-b2u6-l10",
+        "it-b2u6-l10-k1"
+      ]
+    }
+  ]
+}

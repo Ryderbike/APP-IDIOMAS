@@ -1,0 +1,194 @@
+{
+  "id": "b2u6-l01",
+  "unit_id": "b2u6",
+  "position": 1,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Pastor negocia con un inversor",
+  "theme_es": "Dinero y negociación",
+  "grammar_es": "conectores de contraste (primer contacto); vocabulario de negociación",
+  "can_do_es": "Entender una negociación contada por uno de sus protagonistas.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l01",
+      "kind": "grammar",
+      "text_en": "conectores de contraste (primer contacto); vocabulario de negociación",
+      "meaning_es": "Entender una negociación contada por uno de sus protagonistas."
+    },
+    {
+      "id": "it-b2u6-l01-k1",
+      "kind": "chunk",
+      "text_en": "He offered fifty thousand for twenty percent.",
+      "meaning_es": "Ofreció cincuenta mil por el veinte por ciento."
+    },
+    {
+      "id": "it-b2u6-l01-k2",
+      "kind": "chunk",
+      "text_en": "Although the offer was tempting, I said no.",
+      "meaning_es": "Aunque la oferta era tentadora, dije que no."
+    },
+    {
+      "id": "it-b2u6-l01-k3",
+      "kind": "chunk",
+      "text_en": "We met halfway.",
+      "meaning_es": "Llegamos a un punto medio."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l01-ex01",
+      "type": "story",
+      "lines": [
+        "An investor came to see Puente. Mr. Haldane. Expensive shoes, no smile.",
+        "He offered fifty thousand dollars for twenty percent of the company.",
+        "Although the offer was tempting, Chispa kicked me under the table. That meant no.",
+        "I said: what we need is a partner, not just money. He thought for a long time.",
+        "In the end we met halfway: fifty thousand for twelve percent, and he joins as an advisor. Still no smile."
+      ],
+      "glossary": {
+        "investor": "inversor",
+        "tempting": "tentadora",
+        "kicked": "pateó",
+        "advisor": "asesor",
+        "in the end": "al final"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u6-l01-ex02",
+      "type": "listen",
+      "say": "Although the offer was tempting, Chispa kicked me under the table. That meant no.",
+      "question_es": "¿Qué significaba la patada de Chispa?",
+      "answers": [
+        "Don't accept the offer"
+      ],
+      "distractors": [
+        "Accept quickly",
+        "Ask for more shoes"
+      ],
+      "why_es": "La patada era un \"no\" disimulado.",
+      "item_ids": [
+        "gr-b2u6-l01",
+        "it-b2u6-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Llegamos a un punto medio.",
+      "answers": [
+        "We met halfway",
+        "We met in the middle"
+      ],
+      "distractors": [
+        "meet",
+        "half",
+        "on"
+      ],
+      "item_ids": [
+        "gr-b2u6-l01",
+        "it-b2u6-l01-k3"
+      ]
+    },
+    {
+      "id": "b2u6-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "___ the offer was tempting, we said no.",
+      "answers": [
+        "Although"
+      ],
+      "distractors": [
+        "Despite",
+        "However"
+      ],
+      "why_es": "Although + frase completa.",
+      "item_ids": [
+        "gr-b2u6-l01",
+        "it-b2u6-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l01-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Would you accept fifty thousand for twenty percent?",
+          "options": [
+            {
+              "text": "Although it's tempting, I think twenty percent is too much for that amount.",
+              "ok": true,
+              "reply": "You sound like Chispa. That's a compliment."
+            },
+            {
+              "text": "Despite it's tempting, twenty percent is too much.",
+              "ok": false,
+              "reply": "Despite + noun. With a full sentence: Although it's tempting..."
+            }
+          ]
+        },
+        {
+          "say": "So what would you propose?",
+          "options": [
+            {
+              "text": "I'd propose meeting halfway: the same money for a smaller percentage.",
+              "ok": true,
+              "reply": "Exactly what happened! You're a natural."
+            },
+            {
+              "text": "I'd propose to meet halfway with same money.",
+              "ok": false,
+              "reply": "Propose + -ing: I'd propose meeting halfway."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l01",
+        "it-b2u6-l01-k3"
+      ]
+    },
+    {
+      "id": "b2u6-l01-ex06",
+      "type": "dictation",
+      "text": "Although the offer was tempting, I said no. We met halfway.",
+      "item_ids": [
+        "it-b2u6-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l01-ex07",
+      "type": "spot_error",
+      "sentence": "Despite we had little money, we refused the offer.",
+      "wrong": [
+        0
+      ],
+      "fixed": "Although we had little money, we refused the offer.",
+      "why_es": "Con frase completa (sujeto + verbo): although.",
+      "item_ids": [
+        "gr-b2u6-l01"
+      ]
+    },
+    {
+      "id": "b2u6-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta una negociación que tuviste (compra, trabajo, alquiler): qué te ofrecieron, qué respondiste y cómo terminó.",
+      "must": [
+        "Although",
+        "halfway"
+      ],
+      "answers": [
+        "The seller offered me the car for eight thousand. Although I liked it, I said it was too expensive. In the end we met halfway at seven thousand.",
+        "My boss offered me a ten percent raise. Although it was good, I asked for fifteen. We met halfway at twelve."
+      ],
+      "item_ids": [
+        "gr-b2u6-l01",
+        "it-b2u6-l01-k3",
+        "it-b2u6-l01-k1"
+      ]
+    }
+  ]
+}

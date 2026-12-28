@@ -1,0 +1,192 @@
+{
+  "id": "b1u4-l08",
+  "unit_id": "b1u4",
+  "position": 8,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Escribir: el reporte del día",
+  "theme_es": "Ingeniería",
+  "grammar_es": "escribir un reporte breve: done, in progress, blocked",
+  "can_do_es": "Escribir un reporte claro y corto.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u4-l08",
+      "kind": "grammar",
+      "text_en": "escribir un reporte breve: done, in progress, blocked",
+      "meaning_es": "Escribir un reporte claro y corto."
+    },
+    {
+      "id": "it-b1u4-l08-k1",
+      "kind": "chunk",
+      "text_en": "Done:",
+      "meaning_es": "Hecho:"
+    },
+    {
+      "id": "it-b1u4-l08-k2",
+      "kind": "chunk",
+      "text_en": "In progress:",
+      "meaning_es": "En curso:"
+    },
+    {
+      "id": "it-b1u4-l08-k3",
+      "kind": "chunk",
+      "text_en": "Blocked by:",
+      "meaning_es": "Bloqueado por:"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u4-l08-ex01",
+      "type": "story",
+      "lines": [
+        "A good report has three parts. Done, in progress, blocked.",
+        "Done: things you have finished. Use the present perfect.",
+        "In progress: things you are doing now. Use the present continuous.",
+        "Blocked: things you can't do, and why.",
+        "Tuerca's last report had one word: done. She was very proud."
+      ],
+      "glossary": {
+        "report": "reporte",
+        "blocked": "bloqueado",
+        "why": "por qué",
+        "proud": "orgullosa"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u4-l08-ex02",
+      "type": "listen",
+      "say": "Blocked: things you can't do, and why.",
+      "question_es": "¿Qué va en \"blocked\"?",
+      "answers": [
+        "What you can't do and why"
+      ],
+      "distractors": [
+        "What you have finished",
+        "What you are doing now"
+      ],
+      "why_es": "\"Blocked by\" = bloqueado por: algo que te impide avanzar.",
+      "item_ids": [
+        "gr-b1u4-l08",
+        "it-b1u4-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Bloqueado por el equipo legal.",
+      "answers": [
+        "Blocked by the legal team"
+      ],
+      "distractors": [
+        "from",
+        "legally",
+        "for"
+      ],
+      "item_ids": [
+        "gr-b1u4-l08",
+        "it-b1u4-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u4-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "In progress: I'm ___ the user guide.",
+      "answers": [
+        "writing"
+      ],
+      "distractors": [
+        "written",
+        "write"
+      ],
+      "why_es": "Lo que haces ahora: presente continuo.",
+      "item_ids": [
+        "gr-b1u4-l08",
+        "it-b1u4-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l08-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Read me your \"done\" line.",
+          "options": [
+            {
+              "text": "Done: I've fixed the login bug.",
+              "ok": true,
+              "reply": "Concise. Excellent."
+            },
+            {
+              "text": "Done: I fixing the login bug.",
+              "ok": false,
+              "reply": "\"Done\" needs a finished action: I've fixed."
+            }
+          ]
+        },
+        {
+          "say": "And your \"blocked\" line?",
+          "options": [
+            {
+              "text": "Blocked by: I don't have access to the server.",
+              "ok": true,
+              "reply": "Valid. I will request access."
+            },
+            {
+              "text": "Blocked by: I haven't access to server.",
+              "ok": false,
+              "reply": "More natural: I don't have access to the server."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u4-l08",
+        "it-b1u4-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l08-ex06",
+      "type": "dictation",
+      "text": "Done, in progress, blocked by.",
+      "item_ids": [
+        "it-b1u4-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u4-l08-ex07",
+      "type": "spot_error",
+      "sentence": "In progress: I'm write the test plan.",
+      "wrong": [
+        3
+      ],
+      "fixed": "In progress: I'm writing the test plan.",
+      "why_es": "Presente continuo: am + -ing.",
+      "item_ids": [
+        "gr-b1u4-l08",
+        "it-b1u4-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u4-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe tu reporte del día con las tres partes: Done, In progress y Blocked by.",
+      "must": [
+        "Done",
+        "In progress"
+      ],
+      "answers": [
+        "Done: I've sent the offer to the client. In progress: I'm preparing the slides. Blocked by: I'm waiting for the final prices.",
+        "Done: I've cleaned the database. In progress: I'm testing the new feature. Blocked by: nothing today."
+      ],
+      "item_ids": [
+        "gr-b1u4-l08",
+        "it-b1u4-l08-k1"
+      ]
+    }
+  ]
+}

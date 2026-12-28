@@ -1,0 +1,220 @@
+{
+  "id": "b1u3-l10",
+  "unit_id": "b1u3",
+  "position": 10,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Misión: pedir, reclamar y negociar",
+  "theme_es": "Dinero y compras",
+  "grammar_es": "todo lo de la unidad 3 en una situación real",
+  "can_do_es": "Pedir en un local, resolver un problema y negociar un precio.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad 3 en una situación real",
+      "meaning_es": "Pedir en un local, resolver un problema y negociar un precio."
+    },
+    {
+      "id": "it-b1u3-l10-k1",
+      "kind": "chunk",
+      "text_en": "Can I get the special, please?",
+      "meaning_es": "¿Me da el especial, por favor?"
+    },
+    {
+      "id": "it-b1u3-l10-k2",
+      "kind": "chunk",
+      "text_en": "This isn't what I ordered.",
+      "meaning_es": "Esto no es lo que pedí."
+    },
+    {
+      "id": "it-b1u3-l10-k3",
+      "kind": "chunk",
+      "text_en": "Let's call it even.",
+      "meaning_es": "Dejémoslo así, quedamos a mano."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Final mission at the truck. Three steps.",
+        "Step one: order for you and a friend.",
+        "Step two: something goes wrong. Stay calm and polite.",
+        "Step three: Pastor wants you to cater his cousin's party. Negotiate the price.",
+        "Ready? Your table is the one with the broken chair."
+      ],
+      "glossary": {
+        "cater": "encargarse de la comida de un evento",
+        "broken": "rota",
+        "calm": "tranquilo",
+        "party": "fiesta"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l10-ex02",
+      "type": "listen",
+      "say": "Step three: Pastor wants you to cater his cousin's party.",
+      "question_es": "¿Qué quiere Pastor en el paso tres?",
+      "answers": [
+        "Food for his cousin's party"
+      ],
+      "distractors": [
+        "A new truck",
+        "A broken chair"
+      ],
+      "why_es": "\"To cater a party\" = encargarse de la comida de una fiesta.",
+      "item_ids": [
+        "gr-b1u3-l10"
+      ]
+    },
+    {
+      "id": "b1u3-l10-ex03",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Hola! What can I get you?",
+          "options": [
+            {
+              "text": "Can I get two specials, please? One without onion.",
+              "ok": true,
+              "reply": "Two specials, one sad without onion. Coming up!"
+            },
+            {
+              "text": "I want two special, one no onion.",
+              "ok": false,
+              "reply": "Softer: Can I get two specials, please?"
+            }
+          ]
+        },
+        {
+          "say": "Here you go! Enjoy!",
+          "options": [
+            {
+              "text": "Sorry, I'm afraid this isn't what I ordered. This one has onion.",
+              "ok": true,
+              "reply": "Ay, my mistake! I'll fix it now."
+            },
+            {
+              "text": "This is wrong. You put onion.",
+              "ok": false,
+              "reply": "More polite: I'm afraid this isn't what I ordered."
+            }
+          ]
+        },
+        {
+          "say": "So sorry! Now, my cousin's party: fifty people. I can do it for nine hundred.",
+          "options": [
+            {
+              "text": "That's a bit high. Would you take seven hundred?",
+              "ok": true,
+              "reply": "Seven hundred? You want to kill me. Eight fifty."
+            },
+            {
+              "text": "Is very high. You take seven hundred?",
+              "ok": false,
+              "reply": "Try: That's a bit high. Would you take seven hundred?"
+            }
+          ]
+        },
+        {
+          "say": "Eight fifty, and I include drinks.",
+          "options": [
+            {
+              "text": "How about eight hundred with drinks? Let's call it even.",
+              "ok": true,
+              "reply": "Deal, amigo! You negotiate like my grandma."
+            },
+            {
+              "text": "How about eight hundred with drink and let's be even.",
+              "ok": false,
+              "reply": "Say: Let's call it even."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l10",
+        "it-b1u3-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Esto no es lo que pedí.",
+      "answers": [
+        "This isn't what I ordered",
+        "This is not what I ordered"
+      ],
+      "distractors": [
+        "order",
+        "which",
+        "wasn't"
+      ],
+      "item_ids": [
+        "gr-b1u3-l10",
+        "it-b1u3-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "Would you take less ___ I pay in cash?",
+      "answers": [
+        "if"
+      ],
+      "distractors": [
+        "unless",
+        "so"
+      ],
+      "why_es": "\"If I pay in cash\" = si pago en efectivo.",
+      "item_ids": [
+        "gr-b1u3-l10"
+      ]
+    },
+    {
+      "id": "b1u3-l10-ex06",
+      "type": "dictation",
+      "text": "Can I get the special, please? This isn't what I ordered.",
+      "item_ids": [
+        "it-b1u3-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l10-ex07",
+      "type": "spot_error",
+      "sentence": "I'm afraid the my order is wrong.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "I'm afraid my order is wrong.",
+      "why_es": "No se usa the junto a my.",
+      "item_ids": [
+        "gr-b1u3-l10"
+      ]
+    },
+    {
+      "id": "b1u3-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje a un servicio de comida para una fiesta: qué quieres, para cuántas personas, y pide un mejor precio.",
+      "must": [
+        "Would you"
+      ],
+      "answers": [
+        "Hi, I'd like tacos for thirty people next Saturday. Your price is five hundred. Would you take four hundred if we pick them up?",
+        "Hello, we need food for a birthday party, about twenty people. Is there a discount for big orders? Would you take three hundred?"
+      ],
+      "item_ids": [
+        "gr-b1u3-l10",
+        "it-b1u3-l10-k3"
+      ]
+    }
+  ]
+}

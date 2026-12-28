@@ -1,0 +1,204 @@
+{
+  "id": "b1u8-l09",
+  "unit_id": "b1u8",
+  "position": 9,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Constelación 8",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de todo B1",
+  "can_do_es": "Recordar lo más importante de B1 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l09",
+      "kind": "grammar",
+      "text_en": "repaso de todo B1",
+      "meaning_es": "Recordar lo más importante de B1 sin mirar."
+    },
+    {
+      "id": "it-b1u8-l09-k1",
+      "kind": "chunk",
+      "text_en": "It's a tough call.",
+      "meaning_es": "Es una decisión difícil."
+    },
+    {
+      "id": "it-b1u8-l09-k2",
+      "kind": "chunk",
+      "text_en": "Better safe than sorry.",
+      "meaning_es": "Más vale prevenir que lamentar."
+    },
+    {
+      "id": "it-b1u8-l09-k3",
+      "kind": "chunk",
+      "text_en": "There's no rush.",
+      "meaning_es": "No hay prisa."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l09-ex01",
+      "type": "listen",
+      "say": "It's a tough call. Both options are good.",
+      "question_es": "¿Qué quiere decir Chispa?",
+      "answers": [
+        "The decision is difficult"
+      ],
+      "distractors": [
+        "The phone call was difficult",
+        "Both options are bad"
+      ],
+      "why_es": "\"A tough call\" = una decisión difícil.",
+      "item_ids": [
+        "gr-b1u8-l09",
+        "it-b1u8-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "No hay prisa.",
+      "answers": [
+        "There's no rush",
+        "There is no rush"
+      ],
+      "distractors": [
+        "hurry",
+        "rushing",
+        "isn't"
+      ],
+      "item_ids": [
+        "gr-b1u8-l09",
+        "it-b1u8-l09-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "I've worked here ___ 2021.",
+      "answers": [
+        "since"
+      ],
+      "distractors": [
+        "for",
+        "from"
+      ],
+      "why_es": "Punto de inicio: since.",
+      "item_ids": [
+        "gr-b1u8-l09"
+      ]
+    },
+    {
+      "id": "b1u8-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "If I ___ you, I'd wait a bit.",
+      "answers": [
+        "were"
+      ],
+      "distractors": [
+        "am",
+        "will be"
+      ],
+      "why_es": "Consejo fijo: If I were you.",
+      "item_ids": [
+        "gr-b1u8-l09"
+      ]
+    },
+    {
+      "id": "b1u8-l09-ex05",
+      "type": "fill_gap",
+      "sentence": "I'll tell you as soon as I ___ the results.",
+      "answers": [
+        "get"
+      ],
+      "distractors": [
+        "will get",
+        "got"
+      ],
+      "why_es": "As soon as + presente.",
+      "item_ids": [
+        "gr-b1u8-l09"
+      ]
+    },
+    {
+      "id": "b1u8-l09-ex06",
+      "type": "spot_error",
+      "sentence": "You mustn't bring anything. Food and drinks are included.",
+      "wrong": [
+        1
+      ],
+      "fixed": "You don't have to bring anything. Food and drinks are included.",
+      "why_es": "No es necesario, no está prohibido: don't have to.",
+      "item_ids": [
+        "gr-b1u8-l09"
+      ]
+    },
+    {
+      "id": "b1u8-l09-ex07",
+      "type": "dictation",
+      "text": "It's a tough call. Better safe than sorry.",
+      "item_ids": [
+        "it-b1u8-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l09-ex08",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Last night review of B1! Tell me one thing you've learned this year.",
+          "options": [
+            {
+              "text": "I've learned to talk about my plans and give advice in English.",
+              "ok": true,
+              "reply": "Data confirmed. You're ready for B2."
+            },
+            {
+              "text": "I learned to talking about my plans.",
+              "ok": false,
+              "reply": "Learn + to + verb: I've learned to talk..."
+            }
+          ]
+        },
+        {
+          "say": "If you could give advice to yourself one year ago, what would you say?",
+          "options": [
+            {
+              "text": "I'd say: don't be afraid of mistakes, they're just data.",
+              "ok": true,
+              "reply": "That's my line! I'm honored."
+            },
+            {
+              "text": "I will say don't afraid mistakes.",
+              "ok": false,
+              "reply": "Imaginary: I'd say. And: don't be afraid of mistakes."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l09"
+      ]
+    },
+    {
+      "id": "b1u8-l09-ex09",
+      "type": "write",
+      "task_es": "Escribe un resumen de tu año aprendiendo: algo que solías hacer, algo que has aprendido y algo que harás.",
+      "must": [
+        "used to",
+        "I've"
+      ],
+      "answers": [
+        "I used to be scared of speaking English. I've learned to talk about my work and my plans. Next year I'm going to start B2 and travel to London.",
+        "I used to avoid meetings in English. Now I've given two presentations. If I keep practicing, I'll get a job abroad."
+      ],
+      "item_ids": [
+        "gr-b1u8-l09",
+        "it-b1u8-l09-k2"
+      ]
+    }
+  ]
+}

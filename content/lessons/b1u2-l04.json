@@ -1,0 +1,192 @@
+{
+  "id": "b1u2-l04",
+  "unit_id": "b1u2",
+  "position": 4,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Buscar piso: anuncios y visitas",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "vocabulario de vivienda; preguntas en pasado y presente",
+  "can_do_es": "Entender un anuncio y preguntar por un piso.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l04",
+      "kind": "grammar",
+      "text_en": "vocabulario de vivienda; preguntas en pasado y presente",
+      "meaning_es": "Entender un anuncio y preguntar por un piso."
+    },
+    {
+      "id": "it-b1u2-l04-k1",
+      "kind": "chunk",
+      "text_en": "Is the deposit refundable?",
+      "meaning_es": "¿Se devuelve el depósito?"
+    },
+    {
+      "id": "it-b1u2-l04-k2",
+      "kind": "chunk",
+      "text_en": "Bills are included.",
+      "meaning_es": "Las cuentas están incluidas."
+    },
+    {
+      "id": "it-b1u2-l04-k3",
+      "kind": "chunk",
+      "text_en": "It's a ten-minute walk from the centre.",
+      "meaning_es": "Está a diez minutos a pie del centro."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Finding a flat in Dublin is a sport. A very competitive sport.",
+        "I visited six flats last week. Forty people came to one viewing.",
+        "One flat had no window. The landlord called it \"cosy\".",
+        "Finally I found a room. Bills are included, and it's a ten-minute walk from the centre.",
+        "The deposit was big, but the landlady makes cookies."
+      ],
+      "glossary": {
+        "viewing": "visita al piso",
+        "landlord": "casero",
+        "landlady": "casera",
+        "cosy": "acogedor",
+        "deposit": "depósito, fianza",
+        "bills": "cuentas (luz, agua)"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l04-ex02",
+      "type": "listen",
+      "say": "One flat had no window. The landlord called it \"cosy\".",
+      "question_es": "¿Qué problema tenía uno de los pisos?",
+      "answers": [
+        "It had no window"
+      ],
+      "distractors": [
+        "It was too far",
+        "It was very expensive"
+      ],
+      "why_es": "El casero lo llamó \"acogedor\", pero no tenía ventana. Ironía irlandesa.",
+      "item_ids": [
+        "gr-b1u2-l04"
+      ]
+    },
+    {
+      "id": "b1u2-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Las cuentas están incluidas.",
+      "answers": [
+        "Bills are included",
+        "The bills are included"
+      ],
+      "distractors": [
+        "include",
+        "bill",
+        "inside"
+      ],
+      "item_ids": [
+        "gr-b1u2-l04",
+        "it-b1u2-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "Is the deposit ___? I might move out early.",
+      "answers": [
+        "refundable"
+      ],
+      "distractors": [
+        "refunding",
+        "refunded back"
+      ],
+      "why_es": "\"Refundable\" = que se puede devolver.",
+      "item_ids": [
+        "gr-b1u2-l04",
+        "it-b1u2-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l04-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "I'm the landlady. Any questions about the room?",
+          "options": [
+            {
+              "text": "Yes. Are bills included in the rent?",
+              "ok": true,
+              "reply": "They are. Internet too, when it works."
+            },
+            {
+              "text": "Yes. Bills are included in the rent?",
+              "ok": false,
+              "reply": "As a question, start with the verb: Are bills included?"
+            }
+          ]
+        },
+        {
+          "say": "The deposit is one month's rent. Okay?",
+          "options": [
+            {
+              "text": "That's fine. Is it refundable when I leave?",
+              "ok": true,
+              "reply": "Of course, if the cat survives."
+            },
+            {
+              "text": "Is fine. Is refund when I leave?",
+              "ok": false,
+              "reply": "Try: That's fine. Is it refundable when I leave?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l04",
+        "it-b1u2-l04-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l04-ex06",
+      "type": "dictation",
+      "text": "It's a ten-minute walk from the centre.",
+      "item_ids": [
+        "it-b1u2-l04-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l04-ex07",
+      "type": "spot_error",
+      "sentence": "How much cost the room per month?",
+      "wrong": [
+        2
+      ],
+      "fixed": "How much does the room cost per month?",
+      "why_es": "La pregunta necesita does: How much does it cost?",
+      "item_ids": [
+        "gr-b1u2-l04"
+      ]
+    },
+    {
+      "id": "b1u2-l04-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje a un casero preguntando por un piso: precio, cuentas y depósito.",
+      "must": [
+        "Is"
+      ],
+      "answers": [
+        "Hi, I saw your ad. How much is the rent? Are bills included? Is the deposit refundable?",
+        "Hello, is the room still available? I'd like to know if bills are included and when I can visit it."
+      ],
+      "item_ids": [
+        "gr-b1u2-l04",
+        "it-b1u2-l04-k1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "b2u5-l07",
+  "unit_id": "b2u5",
+  "position": 7,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "La reunión sin culpables",
+  "theme_es": "Ingeniería",
+  "grammar_es": "lenguaje sin culpa: what happened was, the process allowed, we didn't catch; condicionales y modales en pasado",
+  "can_do_es": "Participar en una reunión de análisis sin culpar a nadie.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u5-l07",
+      "kind": "grammar",
+      "text_en": "lenguaje sin culpa: what happened was, the process allowed, we didn't catch; condicionales y modales en pasado",
+      "meaning_es": "Participar en una reunión de análisis sin culpar a nadie."
+    },
+    {
+      "id": "it-b2u5-l07-k1",
+      "kind": "chunk",
+      "text_en": "This isn't about blaming anyone.",
+      "meaning_es": "Esto no se trata de culpar a nadie."
+    },
+    {
+      "id": "it-b2u5-l07-k2",
+      "kind": "chunk",
+      "text_en": "The process allowed it to happen.",
+      "meaning_es": "El proceso permitió que pasara."
+    },
+    {
+      "id": "it-b2u5-l07-k3",
+      "kind": "chunk",
+      "text_en": "What could we do differently next time?",
+      "meaning_es": "¿Qué podríamos hacer distinto la próxima vez?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u5-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Blameless postmortem. Rule number one: this isn't about blaming anyone.",
+        "Bad: Pastor deleted the index. Good: the index was deleted, and our process didn't catch it.",
+        "Humans make mistakes. Good systems catch them.",
+        "Questions we ask: what happened, why did the process allow it, what could we do differently next time?",
+        "Pastor brought tacos. That is not a bribe. It's emotional support."
+      ],
+      "glossary": {
+        "blameless": "sin culpables",
+        "catch": "detectar",
+        "bribe": "soborno",
+        "emotional support": "apoyo emocional"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u5-l07-ex02",
+      "type": "listen",
+      "say": "Humans make mistakes. Good systems catch them.",
+      "question_es": "¿Cuál es la idea del postmortem sin culpables?",
+      "answers": [
+        "Systems should catch human mistakes"
+      ],
+      "distractors": [
+        "Find the person responsible",
+        "Never talk about mistakes"
+      ],
+      "why_es": "Se mejora el sistema, no se castiga a la persona.",
+      "item_ids": [
+        "gr-b2u5-l07"
+      ]
+    },
+    {
+      "id": "b2u5-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Qué podríamos hacer distinto la próxima vez?",
+      "answers": [
+        "What could we do differently next time"
+      ],
+      "distractors": [
+        "different",
+        "can",
+        "times"
+      ],
+      "item_ids": [
+        "gr-b2u5-l07",
+        "it-b2u5-l07-k3"
+      ]
+    },
+    {
+      "id": "b2u5-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "The index was deleted, and our process didn't ___ it.",
+      "answers": [
+        "catch"
+      ],
+      "distractors": [
+        "caught",
+        "catching"
+      ],
+      "why_es": "Catch = detectar a tiempo.",
+      "item_ids": [
+        "gr-b2u5-l07"
+      ]
+    },
+    {
+      "id": "b2u5-l07-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Pastor says: \"It was my fault. I deleted the index.\" How do you respond?",
+          "options": [
+            {
+              "text": "This isn't about blaming anyone. The process allowed it to happen, so let's fix the process.",
+              "ok": true,
+              "reply": "Blameless culture. Perfect answer."
+            },
+            {
+              "text": "Yes, it was your fault. You should be more careful.",
+              "ok": false,
+              "reply": "That's blame. Focus on the process, not the person."
+            }
+          ]
+        },
+        {
+          "say": "What should we have done?",
+          "options": [
+            {
+              "text": "We should have had a review step for database changes.",
+              "ok": true,
+              "reply": "Correct. Action item created."
+            },
+            {
+              "text": "We should had a review step.",
+              "ok": false,
+              "reply": "Should have had: have + participle."
+            }
+          ]
+        },
+        {
+          "say": "What could we do differently next time?",
+          "options": [
+            {
+              "text": "We could add automatic checks, and we could run load tests before every launch.",
+              "ok": true,
+              "reply": "Two improvements. Recorded."
+            },
+            {
+              "text": "We could adding automatic checks.",
+              "ok": false,
+              "reply": "Could + base verb: could add."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u5-l07",
+        "it-b2u5-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l07-ex06",
+      "type": "dictation",
+      "text": "This isn't about blaming anyone. What could we do differently next time?",
+      "item_ids": [
+        "it-b2u5-l07-k1"
+      ]
+    },
+    {
+      "id": "b2u5-l07-ex07",
+      "type": "spot_error",
+      "sentence": "The process allowed to happen the error.",
+      "wrong": [
+        2,
+        3,
+        4
+      ],
+      "fixed": "The process allowed the error to happen.",
+      "why_es": "Allow + objeto + to + verbo.",
+      "item_ids": [
+        "gr-b2u5-l07",
+        "it-b2u5-l07-k2"
+      ]
+    },
+    {
+      "id": "b2u5-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe 3 frases para una reunión sin culpables sobre un error de equipo: qué pasó, por qué el proceso lo permitió y qué cambiaréis.",
+      "must": [
+        "next time"
+      ],
+      "answers": [
+        "What happened was that the wrong price was published on the website. Our process allowed it because nobody reviewed changes on Fridays. Next time, we'll add a second review before publishing.",
+        "This isn't about blaming anyone. The client received the wrong file because we didn't have a naming system. Next time, we could use a shared checklist."
+      ],
+      "item_ids": [
+        "gr-b2u5-l07",
+        "it-b2u5-l07-k1"
+      ]
+    }
+  ]
+}

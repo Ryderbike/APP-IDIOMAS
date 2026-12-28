@@ -1,0 +1,187 @@
+{
+  "id": "b1u1-l09",
+  "unit_id": "b1u1",
+  "position": 9,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Constelación 1",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de la unidad 1",
+  "can_do_es": "Recordar lo de la unidad 1 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l09",
+      "kind": "grammar",
+      "text_en": "repaso de la unidad 1",
+      "meaning_es": "Recordar lo de la unidad 1 sin mirar."
+    },
+    {
+      "id": "it-b1u1-l09-k1",
+      "kind": "chunk",
+      "text_en": "I'm still figuring myself out.",
+      "meaning_es": "Todavía me estoy conociendo."
+    },
+    {
+      "id": "it-b1u1-l09-k2",
+      "kind": "chunk",
+      "text_en": "It depends on the day.",
+      "meaning_es": "Depende del día."
+    },
+    {
+      "id": "it-b1u1-l09-k3",
+      "kind": "chunk",
+      "text_en": "That's not like me at all.",
+      "meaning_es": "Eso no es nada propio de mí."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l09-ex01",
+      "type": "listen",
+      "say": "It depends on the day. Some days I'm a genius, some days I lose my glasses.",
+      "question_es": "¿Qué dice Chispa de sí misma?",
+      "answers": [
+        "She changes a lot from day to day"
+      ],
+      "distractors": [
+        "She is always a genius",
+        "She never loses her glasses"
+      ],
+      "why_es": "\"It depends on the day\" = depende del día.",
+      "item_ids": [
+        "gr-b1u1-l09",
+        "it-b1u1-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Eso no es nada propio de mí.",
+      "answers": [
+        "That's not like me at all"
+      ],
+      "distractors": [
+        "isn't",
+        "liking",
+        "all of"
+      ],
+      "item_ids": [
+        "gr-b1u1-l09",
+        "it-b1u1-l09-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "I ___ that you're right, but I need more data.",
+      "answers": [
+        "believe"
+      ],
+      "distractors": [
+        "am believing",
+        "believing"
+      ],
+      "why_es": "\"Believe\" es verbo de estado: I believe.",
+      "item_ids": [
+        "gr-b1u1-l09"
+      ]
+    },
+    {
+      "id": "b1u1-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "Kiko ___ in his hammock right now. Don't wake him.",
+      "answers": [
+        "is sleeping"
+      ],
+      "distractors": [
+        "sleeps",
+        "sleep"
+      ],
+      "why_es": "\"Right now\" pide presente continuo.",
+      "item_ids": [
+        "gr-b1u1-l09"
+      ]
+    },
+    {
+      "id": "b1u1-l09-ex05",
+      "type": "spot_error",
+      "sentence": "Tuerca rarely is wrong about numbers.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "Tuerca is rarely wrong about numbers.",
+      "why_es": "Con be, el adverbio va después: is rarely.",
+      "item_ids": [
+        "gr-b1u1-l09"
+      ]
+    },
+    {
+      "id": "b1u1-l09-ex06",
+      "type": "dictation",
+      "text": "I'm still figuring myself out, it depends on the day.",
+      "item_ids": [
+        "it-b1u1-l09-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l09-ex07",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Night review. Are you a morning person or a night person?",
+          "options": [
+            {
+              "text": "It depends on the day, but usually a morning person.",
+              "ok": true,
+              "reply": "Usually. Good hedge. Very scientific."
+            },
+            {
+              "text": "It depend of the day.",
+              "ok": false,
+              "reply": "Fix it: It depends on the day."
+            }
+          ]
+        },
+        {
+          "say": "Tell me something you're doing differently these days.",
+          "options": [
+            {
+              "text": "I'm going to bed earlier and I'm reading more.",
+              "ok": true,
+              "reply": "Two experiments at once. Ambitious."
+            },
+            {
+              "text": "I go to bed earlier these days and I read more.",
+              "ok": false,
+              "reply": "For change in progress: I'm going to bed earlier."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l09",
+        "it-b1u1-l09-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe una nota para tu yo del futuro: cómo eres hoy y qué estás cambiando.",
+      "must": [
+        "I'm"
+      ],
+      "answers": [
+        "Dear future me, I'm curious but a bit lazy. These days I'm getting up earlier and I'm learning English every day.",
+        "Today I'm quite stressed, but I'm working on it. I usually walk after work, and that helps."
+      ],
+      "item_ids": [
+        "gr-b1u1-l09",
+        "it-b1u1-l09-k2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "b2u1-l01",
+  "unit_id": "b2u1",
+  "position": 1,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "El día que Chispa se hizo la muerta de verdad",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "past perfect y past perfect continuous (primer contacto)",
+  "can_do_es": "Seguir una historia personal con saltos en el tiempo.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l01",
+      "kind": "grammar",
+      "text_en": "past perfect y past perfect continuous (primer contacto)",
+      "meaning_es": "Seguir una historia personal con saltos en el tiempo."
+    },
+    {
+      "id": "it-b2u1-l01-k1",
+      "kind": "chunk",
+      "text_en": "By the time I woke up, everyone had left.",
+      "meaning_es": "Para cuando desperté, todos se habían ido."
+    },
+    {
+      "id": "it-b2u1-l01-k2",
+      "kind": "chunk",
+      "text_en": "I had been working nonstop for weeks.",
+      "meaning_es": "Llevaba semanas trabajando sin parar."
+    },
+    {
+      "id": "it-b2u1-l01-k3",
+      "kind": "chunk",
+      "text_en": "It was a wake-up call.",
+      "meaning_es": "Fue una llamada de atención."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Season two. The Puente project begins. But first, a confession.",
+        "Two years ago, I fainted in the middle of a presentation. Not the dramatic opossum act. A real one.",
+        "I had been working nonstop for weeks, and I hadn't slept properly in days.",
+        "By the time I woke up, the investors had left and someone had eaten my sandwich.",
+        "It was a wake-up call. That's when I started taking rest as seriously as research."
+      ],
+      "glossary": {
+        "confession": "confesión",
+        "fainted": "me desmayé",
+        "properly": "como corresponde",
+        "investors": "inversores",
+        "wake-up call": "llamada de atención"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l01-ex02",
+      "type": "listen",
+      "say": "I had been working nonstop for weeks, and I hadn't slept properly in days.",
+      "question_es": "¿Por qué se desmayó Chispa?",
+      "answers": [
+        "She had been overworking and not sleeping"
+      ],
+      "distractors": [
+        "She was pretending, as usual",
+        "She had eaten a bad sandwich"
+      ],
+      "why_es": "\"Had been working nonstop\" = llevaba tiempo trabajando sin parar antes del desmayo.",
+      "item_ids": [
+        "gr-b2u1-l01",
+        "it-b2u1-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Fue una llamada de atención.",
+      "answers": [
+        "It was a wake-up call"
+      ],
+      "distractors": [
+        "woke",
+        "calling",
+        "is"
+      ],
+      "item_ids": [
+        "gr-b2u1-l01",
+        "it-b2u1-l01-k3"
+      ]
+    },
+    {
+      "id": "b2u1-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "By the time I woke up, the investors ___ left.",
+      "answers": [
+        "had"
+      ],
+      "distractors": [
+        "have",
+        "were"
+      ],
+      "why_es": "Algo anterior a otro momento pasado: had left.",
+      "item_ids": [
+        "gr-b2u1-l01",
+        "it-b2u1-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l01-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Has anything ever been a wake-up call for you?",
+          "options": [
+            {
+              "text": "Yes. I'd been ignoring my health until I got sick for a month.",
+              "ok": true,
+              "reply": "Same story, different body. Thank you for sharing."
+            },
+            {
+              "text": "Yes. I was ignoring my health until I had got sick.",
+              "ok": false,
+              "reply": "Swap them: I'd been ignoring my health until I got sick."
+            }
+          ]
+        },
+        {
+          "say": "What changed after that?",
+          "options": [
+            {
+              "text": "I started setting boundaries at work, which I had never done before.",
+              "ok": true,
+              "reply": "Boundaries. The best invention after coffee."
+            },
+            {
+              "text": "I started set boundaries, I never did before.",
+              "ok": false,
+              "reply": "Try: I started setting boundaries, which I had never done before."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l01"
+      ]
+    },
+    {
+      "id": "b2u1-l01-ex06",
+      "type": "dictation",
+      "text": "By the time I woke up, everyone had left.",
+      "item_ids": [
+        "it-b2u1-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l01-ex07",
+      "type": "spot_error",
+      "sentence": "When I arrived at the station, the train already left.",
+      "wrong": [
+        8,
+        9
+      ],
+      "fixed": "When I arrived at the station, the train had already left.",
+      "why_es": "El tren salió antes de que llegaras: past perfect, had already left.",
+      "item_ids": [
+        "gr-b2u1-l01"
+      ]
+    },
+    {
+      "id": "b2u1-l01-ex08",
+      "type": "write",
+      "task_es": "Cuenta en 3 o 4 frases un momento que fue una llamada de atención para ti. Usa past perfect o past perfect continuous.",
+      "must": [
+        "had"
+      ],
+      "answers": [
+        "I had been working two jobs for a year when my body said stop. I got sick for weeks. It was a wake-up call, and I quit one of the jobs.",
+        "I hadn't seen my grandfather for months. When he got ill, I realized I had been too busy for the people I love. Now I call him every Sunday."
+      ],
+      "item_ids": [
+        "gr-b2u1-l01",
+        "it-b2u1-l01-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "b2u7-l06",
+  "unit_id": "b2u7",
+  "position": 6,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Leer un artículo de opinión",
+  "theme_es": "Tecnología",
+  "grammar_es": "leer opinión: argumentos, concesiones (admittedly, granted), conectores (moreover, nevertheless, on balance)",
+  "can_do_es": "Entender la postura y los argumentos de un artículo de opinión.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l06",
+      "kind": "grammar",
+      "text_en": "leer opinión: argumentos, concesiones (admittedly, granted), conectores (moreover, nevertheless, on balance)",
+      "meaning_es": "Entender la postura y los argumentos de un artículo de opinión."
+    },
+    {
+      "id": "it-b2u7-l06-k1",
+      "kind": "chunk",
+      "text_en": "Admittedly, there are some risks.",
+      "meaning_es": "Hay que reconocer que hay algunos riesgos."
+    },
+    {
+      "id": "it-b2u7-l06-k2",
+      "kind": "chunk",
+      "text_en": "Nevertheless, the benefits are clear.",
+      "meaning_es": "Sin embargo, los beneficios son claros."
+    },
+    {
+      "id": "it-b2u7-l06-k3",
+      "kind": "chunk",
+      "text_en": "On balance, I'm in favor.",
+      "meaning_es": "En general, estoy a favor."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Article summary: \"Should schools let students use AI?\"",
+        "The writer argues that AI can give every student a personal tutor. Moreover, it can help teachers save time.",
+        "Admittedly, there are some risks: cheating, and students not learning to think alone.",
+        "Nevertheless, the writer believes the benefits are clear, as long as schools teach how to use it well.",
+        "On balance, the writer is in favor, with rules. My analysis: logical structure. Seven out of ten."
+      ],
+      "glossary": {
+        "argues": "sostiene",
+        "tutor": "tutor",
+        "cheating": "hacer trampa",
+        "as long as": "siempre que",
+        "analysis": "análisis"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l06-ex02",
+      "type": "listen",
+      "say": "Admittedly, there are some risks: cheating, and students not learning to think alone.",
+      "question_es": "¿Qué riesgos reconoce el autor?",
+      "answers": [
+        "Cheating and not learning to think alone"
+      ],
+      "distractors": [
+        "Losing jobs and money",
+        "Slow internet"
+      ],
+      "why_es": "\"Admittedly\" introduce una concesión: los riesgos.",
+      "item_ids": [
+        "gr-b2u7-l06",
+        "it-b2u7-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "En general, estoy a favor.",
+      "answers": [
+        "On balance I'm in favor",
+        "On balance I am in favor"
+      ],
+      "distractors": [
+        "favour of",
+        "in balance",
+        "against"
+      ],
+      "item_ids": [
+        "gr-b2u7-l06",
+        "it-b2u7-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u7-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "AI saves time. ___, it can personalize learning.",
+      "answers": [
+        "Moreover"
+      ],
+      "distractors": [
+        "Nevertheless",
+        "Admittedly"
+      ],
+      "why_es": "Moreover añade otro argumento a favor.",
+      "item_ids": [
+        "gr-b2u7-l06"
+      ]
+    },
+    {
+      "id": "b2u7-l06-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "What is the writer's opinion?",
+          "options": [
+            {
+              "text": "On balance, the writer is in favor of AI in schools, but with clear rules.",
+              "ok": true,
+              "reply": "Accurate summary. Approved."
+            },
+            {
+              "text": "On balance, the writer is in favor to AI in schools.",
+              "ok": false,
+              "reply": "In favor of."
+            }
+          ]
+        },
+        {
+          "say": "What's one weakness of the article?",
+          "options": [
+            {
+              "text": "Admittedly, it's well structured. Nevertheless, it doesn't give any data.",
+              "ok": true,
+              "reply": "Concession plus criticism. Advanced."
+            },
+            {
+              "text": "Admittedly, is well structured. Nevertheless, doesn't give data.",
+              "ok": false,
+              "reply": "Add subjects: it's well structured, it doesn't give data."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l06",
+        "it-b2u7-l06-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l06-ex06",
+      "type": "dictation",
+      "text": "Admittedly, there are some risks. Nevertheless, the benefits are clear.",
+      "item_ids": [
+        "it-b2u7-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l06-ex07",
+      "type": "spot_error",
+      "sentence": "Nevertheless AI is useful, it can be dangerous.",
+      "wrong": [
+        0
+      ],
+      "fixed": "Although AI is useful, it can be dangerous.",
+      "why_es": "Nevertheless no une dos frases así. Para eso: although.",
+      "item_ids": [
+        "gr-b2u7-l06"
+      ]
+    },
+    {
+      "id": "b2u7-l06-ex08",
+      "type": "write",
+      "task_es": "Resume en 3 o 4 frases un artículo de opinión que hayas leído (o inventa uno sobre tecnología) con admittedly, nevertheless y on balance.",
+      "must": [
+        "Admittedly",
+        "On balance"
+      ],
+      "answers": [
+        "The article says that social media is bad for teenagers. Admittedly, it helps them stay in touch with friends. Nevertheless, the writer shows that anxiety has increased. On balance, she thinks parents should set limits.",
+        "The writer argues that electric cars are the future. Moreover, they are cheaper to maintain. Admittedly, batteries are expensive. On balance, he is in favor."
+      ],
+      "item_ids": [
+        "gr-b2u7-l06",
+        "it-b2u7-l06-k3"
+      ]
+    }
+  ]
+}

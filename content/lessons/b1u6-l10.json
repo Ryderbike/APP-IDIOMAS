@@ -1,0 +1,220 @@
+{
+  "id": "b1u6-l10",
+  "unit_id": "b1u6",
+  "position": 10,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Misión: explica tu presupuesto",
+  "theme_es": "Inversiones básicas",
+  "grammar_es": "todo lo de la unidad 6",
+  "can_do_es": "Explicar tu presupuesto y tu plan de ahorro a otra persona.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad 6",
+      "meaning_es": "Explicar tu presupuesto y tu plan de ahorro a otra persona."
+    },
+    {
+      "id": "it-b1u6-l10-k1",
+      "kind": "chunk",
+      "text_en": "Let me walk you through it.",
+      "meaning_es": "Te lo explico paso a paso."
+    },
+    {
+      "id": "it-b1u6-l10-k2",
+      "kind": "chunk",
+      "text_en": "Most of my income goes to rent.",
+      "meaning_es": "La mayor parte de mis ingresos se va en el alquiler."
+    },
+    {
+      "id": "it-b1u6-l10-k3",
+      "kind": "chunk",
+      "text_en": "My plan is realistic.",
+      "meaning_es": "Mi plan es realista."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Final mission: the Money Talk.",
+        "Pastor will listen to your budget and ask hard questions.",
+        "Tell him your income, your biggest expenses, and your goal.",
+        "Explain your plan and your plan B.",
+        "If you convince Pastor, you get a free taco. If you don't, you also get a free taco. He's soft."
+      ],
+      "glossary": {
+        "money talk": "charla de dinero",
+        "hard questions": "preguntas difíciles",
+        "convince": "convencer",
+        "soft": "blando"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l10-ex02",
+      "type": "listen",
+      "say": "If you convince Pastor, you get a free taco. If you don't, you also get a free taco.",
+      "question_es": "¿Qué pasa si no convences a Pastor?",
+      "answers": [
+        "You also get a free taco"
+      ],
+      "distractors": [
+        "You pay double",
+        "You do the mission again"
+      ],
+      "why_es": "Pastor es blando: taco gratis igual.",
+      "item_ids": [
+        "gr-b1u6-l10"
+      ]
+    },
+    {
+      "id": "b1u6-l10-ex03",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Okay, amigo. Let me see your budget. Where does your money go?",
+          "options": [
+            {
+              "text": "Let me walk you through it. Most of my income goes to rent, and then food and transport.",
+              "ok": true,
+              "reply": "Rent, the big monster. Normal."
+            },
+            {
+              "text": "Let me walk through you. Most of my money go to rent.",
+              "ok": false,
+              "reply": "Try: Let me walk you through it. Most of my income goes to rent."
+            }
+          ]
+        },
+        {
+          "say": "And how much do you save?",
+          "options": [
+            {
+              "text": "I save ten percent, but I'm going to increase it to fifteen.",
+              "ok": true,
+              "reply": "Fifteen! Ambitious. I like it."
+            },
+            {
+              "text": "I'm saving ten percent but I will to increase it.",
+              "ok": false,
+              "reply": "Say: I'm going to increase it to fifteen."
+            }
+          ]
+        },
+        {
+          "say": "What if something goes wrong?",
+          "options": [
+            {
+              "text": "If I have an emergency, I'll use my emergency fund. I won't touch it unless it's serious.",
+              "ok": true,
+              "reply": "Plan B with rules. You're better than me."
+            },
+            {
+              "text": "If I will have an emergency, I use my fund.",
+              "ok": false,
+              "reply": "First conditional: If I have an emergency, I'll use..."
+            }
+          ]
+        },
+        {
+          "say": "Last question. Is your plan realistic?",
+          "options": [
+            {
+              "text": "Yes, my plan is realistic, because I've already tested it for three months.",
+              "ok": true,
+              "reply": "Tested! Chispa would be proud. Taco time."
+            },
+            {
+              "text": "Yes, my plan is realist.",
+              "ok": false,
+              "reply": "The adjective is realistic."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l10",
+        "it-b1u6-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "La mayor parte de mis ingresos se va en el alquiler.",
+      "answers": [
+        "Most of my income goes to rent"
+      ],
+      "distractors": [
+        "go",
+        "incomes",
+        "in"
+      ],
+      "item_ids": [
+        "gr-b1u6-l10",
+        "it-b1u6-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "As soon as I ___ paid, I move money to my savings.",
+      "answers": [
+        "get"
+      ],
+      "distractors": [
+        "will get",
+        "getting"
+      ],
+      "why_es": "As soon as + presente.",
+      "item_ids": [
+        "gr-b1u6-l10"
+      ]
+    },
+    {
+      "id": "b1u6-l10-ex06",
+      "type": "dictation",
+      "text": "Let me walk you through it. My plan is realistic.",
+      "item_ids": [
+        "it-b1u6-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l10-ex07",
+      "type": "spot_error",
+      "sentence": "Most of my money go to rent and food.",
+      "wrong": [
+        4
+      ],
+      "fixed": "Most of my money goes to rent and food.",
+      "why_es": "Money es singular: goes.",
+      "item_ids": [
+        "gr-b1u6-l10",
+        "it-b1u6-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u6-l10-ex08",
+      "type": "write",
+      "task_es": "Explica tu presupuesto completo: ingresos, gastos principales, cuánto ahorras, tu meta y tu plan B.",
+      "must": [
+        "If"
+      ],
+      "answers": [
+        "Most of my income goes to rent and food. I spend too much on eating out, so I'm cutting down. I save ten percent every month as soon as I get paid. My goal is to save five thousand dollars for a master's degree. If I lose my job, I'll use my emergency fund.",
+        "My salary is about one thousand dollars. Rent takes forty percent. I'm going to set aside fifteen percent for a trip to Brazil. If prices go up, I'll cut down on subscriptions. I'll review my budget every month."
+      ],
+      "item_ids": [
+        "gr-b1u6-l10",
+        "it-b1u6-l10-k2",
+        "it-b1u6-l10-k3"
+      ]
+    }
+  ]
+}

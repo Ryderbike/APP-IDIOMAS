@@ -1,0 +1,192 @@
+{
+  "id": "b2u7-l08",
+  "unit_id": "b2u7",
+  "position": 8,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Escribir: un ensayo de opinión corto",
+  "theme_es": "Tecnología",
+  "grammar_es": "ensayo de opinión: introducción con postura, dos argumentos, contraargumento, conclusión; conectores formales",
+  "can_do_es": "Escribir un ensayo de opinión breve y bien organizado.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l08",
+      "kind": "grammar",
+      "text_en": "ensayo de opinión: introducción con postura, dos argumentos, contraargumento, conclusión; conectores formales",
+      "meaning_es": "Escribir un ensayo de opinión breve y bien organizado."
+    },
+    {
+      "id": "it-b2u7-l08-k1",
+      "kind": "chunk",
+      "text_en": "In my view,",
+      "meaning_es": "En mi opinión,"
+    },
+    {
+      "id": "it-b2u7-l08-k2",
+      "kind": "chunk",
+      "text_en": "Firstly, ... Secondly, ...",
+      "meaning_es": "En primer lugar... En segundo lugar..."
+    },
+    {
+      "id": "it-b2u7-l08-k3",
+      "kind": "chunk",
+      "text_en": "In conclusion,",
+      "meaning_es": "En conclusión,"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l08-ex01",
+      "type": "story",
+      "lines": [
+        "Essay structure. Four paragraphs. Engineering for ideas.",
+        "Introduction: the topic and your position. In my view, remote work is here to stay.",
+        "Body: two arguments. Firstly, it saves time. Secondly, it opens jobs to people in other countries.",
+        "Counter-argument: admittedly, some people feel isolated. However, hybrid models can solve this.",
+        "Conclusion: in conclusion, restate your view in new words. Do not add new arguments. That is cheating."
+      ],
+      "glossary": {
+        "essay": "ensayo",
+        "here to stay": "llegó para quedarse",
+        "counter-argument": "contraargumento",
+        "hybrid": "híbrido",
+        "restate": "reformular"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l08-ex02",
+      "type": "listen",
+      "say": "Conclusion: in conclusion, restate your view in new words. Do not add new arguments.",
+      "question_es": "¿Qué no se debe hacer en la conclusión?",
+      "answers": [
+        "Add new arguments"
+      ],
+      "distractors": [
+        "Repeat your view",
+        "Use \"in conclusion\""
+      ],
+      "why_es": "En la conclusión se resume, no se añaden argumentos nuevos.",
+      "item_ids": [
+        "gr-b2u7-l08",
+        "it-b2u7-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "En mi opinión, el trabajo remoto llegó para quedarse.",
+      "answers": [
+        "In my view remote work is here to stay"
+      ],
+      "distractors": [
+        "opinion",
+        "stays",
+        "for"
+      ],
+      "item_ids": [
+        "gr-b2u7-l08",
+        "it-b2u7-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "___, some people feel isolated. However, hybrid models can help.",
+      "answers": [
+        "Admittedly"
+      ],
+      "distractors": [
+        "Firstly",
+        "In conclusion"
+      ],
+      "why_es": "La concesión se introduce con admittedly.",
+      "item_ids": [
+        "gr-b2u7-l08"
+      ]
+    },
+    {
+      "id": "b2u7-l08-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Give me your introduction. Topic: social media and young people.",
+          "options": [
+            {
+              "text": "In my view, social media does more harm than good to teenagers.",
+              "ok": true,
+              "reply": "Clear position. Proceed."
+            },
+            {
+              "text": "In my view, social media do more harm than good.",
+              "ok": false,
+              "reply": "Social media is usually singular: does."
+            }
+          ]
+        },
+        {
+          "say": "Give me a counter-argument.",
+          "options": [
+            {
+              "text": "Admittedly, it helps young people find communities. However, the risks are bigger.",
+              "ok": true,
+              "reply": "Balanced. Approved."
+            },
+            {
+              "text": "Admittedly, it help young people find communities.",
+              "ok": false,
+              "reply": "It helps, with -s."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l08",
+        "it-b2u7-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l08-ex06",
+      "type": "dictation",
+      "text": "In my view, it is here to stay. In conclusion, the benefits are clear.",
+      "item_ids": [
+        "it-b2u7-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l08-ex07",
+      "type": "spot_error",
+      "sentence": "Firstly, it saves time. Secondly, it open jobs to people in other countries.",
+      "wrong": [
+        6
+      ],
+      "fixed": "Firstly, it saves time. Secondly, it opens jobs to people in other countries.",
+      "why_es": "Con it, el presente simple lleva -s: opens.",
+      "item_ids": [
+        "gr-b2u7-l08",
+        "it-b2u7-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe un ensayo de opinión de 140 a 190 palabras: \"Should companies use AI to choose job candidates?\"",
+      "must": [
+        "In my view",
+        "In conclusion"
+      ],
+      "answers": [
+        "In my view, companies should use AI to support hiring decisions, but not to make them alone. Firstly, AI can read thousands of applications quickly, which saves time for small teams. Secondly, if it is well designed, it can reduce some human biases, such as judging people by their names. Admittedly, AI systems can also be biased, especially if they are trained on old data from companies that discriminated in the past. Moreover, candidates may feel that a machine cannot understand their story. However, these risks can be reduced if a human always reviews the final decision and if companies explain how the system works. In conclusion, AI can be a useful tool in hiring, as long as people remain responsible for the choice. Used carefully, it could make the process faster and fairer."
+      ],
+      "item_ids": [
+        "gr-b2u7-l08",
+        "it-b2u7-l08-k1",
+        "it-b2u7-l08-k3"
+      ]
+    }
+  ]
+}

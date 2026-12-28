@@ -1,0 +1,192 @@
+{
+  "id": "b2u6-l08",
+  "unit_id": "b2u6",
+  "position": 8,
+  "cefr": "B2",
+  "character": "pastor",
+  "title_es": "Escribir: un correo con tu propuesta",
+  "theme_es": "Dinero y negociación",
+  "grammar_es": "correo formal de propuesta: I'm writing to propose, In return, I would be happy to, I look forward to",
+  "can_do_es": "Escribir una propuesta clara y persuasiva por correo.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l08",
+      "kind": "grammar",
+      "text_en": "correo formal de propuesta: I'm writing to propose, In return, I would be happy to, I look forward to",
+      "meaning_es": "Escribir una propuesta clara y persuasiva por correo."
+    },
+    {
+      "id": "it-b2u6-l08-k1",
+      "kind": "chunk",
+      "text_en": "I'm writing to propose...",
+      "meaning_es": "Les escribo para proponer..."
+    },
+    {
+      "id": "it-b2u6-l08-k2",
+      "kind": "chunk",
+      "text_en": "In return, we would...",
+      "meaning_es": "A cambio, nosotros..."
+    },
+    {
+      "id": "it-b2u6-l08-k3",
+      "kind": "chunk",
+      "text_en": "I'd be happy to discuss this further.",
+      "meaning_es": "Con gusto lo conversamos con más detalle."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l08-ex01",
+      "type": "story",
+      "lines": [
+        "A proposal email is a negotiation in writing. Short, clear, polite.",
+        "Paragraph one: the purpose. I'm writing to propose a partnership with your café.",
+        "Paragraph two: what you offer and what you ask. We would supply tacos on Fridays. In return, we would ask for a small space in your terrace.",
+        "Paragraph three: the benefits for them. Despite the extra work, your sales are likely to increase.",
+        "Close: I'd be happy to discuss this further. I look forward to hearing from you. Send. Pray."
+      ],
+      "glossary": {
+        "proposal": "propuesta",
+        "partnership": "alianza",
+        "supply": "proveer",
+        "terrace": "terraza",
+        "pray": "rezar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u6-l08-ex02",
+      "type": "listen",
+      "say": "Paragraph three: the benefits for them.",
+      "question_es": "¿Qué va en el tercer párrafo?",
+      "answers": [
+        "The benefits for the other person"
+      ],
+      "distractors": [
+        "Your personal story",
+        "The price only"
+      ],
+      "why_es": "Hay que mostrar qué gana la otra parte.",
+      "item_ids": [
+        "gr-b2u6-l08"
+      ]
+    },
+    {
+      "id": "b2u6-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "A cambio, pediríamos un pequeño espacio.",
+      "answers": [
+        "In return we would ask for a small space"
+      ],
+      "distractors": [
+        "returns",
+        "asked",
+        "little"
+      ],
+      "item_ids": [
+        "gr-b2u6-l08",
+        "it-b2u6-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "I'm writing ___ propose a partnership with your company.",
+      "answers": [
+        "to"
+      ],
+      "distractors": [
+        "for",
+        "about"
+      ],
+      "why_es": "I'm writing to + verbo.",
+      "item_ids": [
+        "gr-b2u6-l08",
+        "it-b2u6-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l08-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "How do you open the email?",
+          "options": [
+            {
+              "text": "Dear Ms. Ortiz, I'm writing to propose a partnership between our food truck and your café.",
+              "ok": true,
+              "reply": "Professional. She will read it."
+            },
+            {
+              "text": "Dear Ms. Ortiz, I write you for propose a partnership.",
+              "ok": false,
+              "reply": "Try: I'm writing to propose..."
+            }
+          ]
+        },
+        {
+          "say": "And how do you close it?",
+          "options": [
+            {
+              "text": "I'd be happy to discuss this further. I look forward to hearing from you.",
+              "ok": true,
+              "reply": "Perfect close. Now we wait."
+            },
+            {
+              "text": "I'm happy to discuss further. I look forward to hear from you.",
+              "ok": false,
+              "reply": "Look forward to + -ing: hearing."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l08",
+        "it-b2u6-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l08-ex06",
+      "type": "dictation",
+      "text": "I'm writing to propose a new plan. I'd be happy to discuss this further.",
+      "item_ids": [
+        "it-b2u6-l08-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l08-ex07",
+      "type": "spot_error",
+      "sentence": "In returns, we would offer free delivery.",
+      "wrong": [
+        1
+      ],
+      "fixed": "In return, we would offer free delivery.",
+      "why_es": "La expresión es in return, en singular.",
+      "item_ids": [
+        "gr-b2u6-l08",
+        "it-b2u6-l08-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe un correo de propuesta (120 a 160 palabras) a una empresa, casero o jefe: propósito, oferta, lo que pides a cambio, beneficios y cierre.",
+      "must": [
+        "I'm writing to propose",
+        "In return"
+      ],
+      "answers": [
+        "Dear Mr. Pérez, I'm writing to propose a change to my work schedule. I would like to work from home on Mondays and Fridays. In return, I would be available for urgent calls from eight in the morning, and I would send a weekly report of my progress. Although this is a new arrangement for the team, I believe it is likely to increase my productivity, since I would save two hours of commuting each day. What I'm asking for is a three-month trial; after that, we could review the results together. I'd be happy to discuss this further at your convenience. I look forward to hearing from you. Kind regards, Andrés"
+      ],
+      "item_ids": [
+        "gr-b2u6-l08",
+        "it-b2u6-l08-k1",
+        "it-b2u6-l08-k3"
+      ]
+    }
+  ]
+}

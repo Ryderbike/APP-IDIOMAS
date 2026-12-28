@@ -1,0 +1,189 @@
+{
+  "id": "b2u7-l01",
+  "unit_id": "b2u7",
+  "position": 1,
+  "cefr": "B2",
+  "character": "kiko",
+  "title_es": "Kiko deja que una IA le planee el día",
+  "theme_es": "Tecnología",
+  "grammar_es": "relativas explicativas y participle clauses (primer contacto); vocabulario de IA",
+  "can_do_es": "Entender un relato sobre usar IA en la vida diaria.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l01",
+      "kind": "grammar",
+      "text_en": "relativas explicativas y participle clauses (primer contacto); vocabulario de IA",
+      "meaning_es": "Entender un relato sobre usar IA en la vida diaria."
+    },
+    {
+      "id": "it-b2u7-l01-k1",
+      "kind": "chunk",
+      "text_en": "I let an AI plan my whole day.",
+      "meaning_es": "Dejé que una IA me planeara todo el día."
+    },
+    {
+      "id": "it-b2u7-l01-k2",
+      "kind": "chunk",
+      "text_en": "It was surprisingly useful.",
+      "meaning_es": "Fue sorprendentemente útil."
+    },
+    {
+      "id": "it-b2u7-l01-k3",
+      "kind": "chunk",
+      "text_en": "It doesn't know me that well.",
+      "meaning_es": "No me conoce tan bien."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Experiment, Kiko style. I let an AI plan my whole day.",
+        "It woke me up at seven, which was a crime against hammocks.",
+        "Having checked my calendar, it scheduled three meetings, a run and a salad. A salad!",
+        "To be fair, it was surprisingly useful. I finished everything before five.",
+        "But it doesn't know me that well. It didn't schedule a single nap. Unacceptable."
+      ],
+      "glossary": {
+        "whole": "entero",
+        "crime": "crimen",
+        "scheduled": "agendó",
+        "to be fair": "para ser justos",
+        "unacceptable": "inaceptable"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l01-ex02",
+      "type": "listen",
+      "say": "It woke me up at seven, which was a crime against hammocks.",
+      "question_es": "¿Qué opina Kiko de despertarse a las siete?",
+      "answers": [
+        "He hated it"
+      ],
+      "distractors": [
+        "He loved it",
+        "He didn't notice"
+      ],
+      "why_es": "\"A crime against hammocks\": para Kiko, horrible.",
+      "item_ids": [
+        "gr-b2u7-l01"
+      ]
+    },
+    {
+      "id": "b2u7-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Fue sorprendentemente útil.",
+      "answers": [
+        "It was surprisingly useful"
+      ],
+      "distractors": [
+        "surprising",
+        "used",
+        "very"
+      ],
+      "item_ids": [
+        "gr-b2u7-l01",
+        "it-b2u7-l01-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "It scheduled a run, ___ I actually enjoyed.",
+      "answers": [
+        "which"
+      ],
+      "distractors": [
+        "that",
+        "what"
+      ],
+      "why_es": "Relativa explicativa (con coma) sobre una cosa: which.",
+      "item_ids": [
+        "gr-b2u7-l01"
+      ]
+    },
+    {
+      "id": "b2u7-l01-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Would you let an AI plan your day?",
+          "options": [
+            {
+              "text": "Maybe for work, but not for my free time, which is sacred.",
+              "ok": true,
+              "reply": "Sacred free time. You get it."
+            },
+            {
+              "text": "Maybe for work, but not for my free time, that is sacred.",
+              "ok": false,
+              "reply": "After a comma, use which, not that."
+            }
+          ]
+        },
+        {
+          "say": "What would you use AI for?",
+          "options": [
+            {
+              "text": "For boring tasks, like summarizing long emails. That would save me hours.",
+              "ok": true,
+              "reply": "Boring tasks out, naps in. Love it."
+            },
+            {
+              "text": "For boring tasks, like summarize long emails.",
+              "ok": false,
+              "reply": "After \"like\": summarizing."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l01"
+      ]
+    },
+    {
+      "id": "b2u7-l01-ex06",
+      "type": "dictation",
+      "text": "I let an AI plan my whole day. It was surprisingly useful.",
+      "item_ids": [
+        "it-b2u7-l01-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l01-ex07",
+      "type": "spot_error",
+      "sentence": "My phone, that I bought last year, is already slow.",
+      "wrong": [
+        2
+      ],
+      "fixed": "My phone, which I bought last year, is already slow.",
+      "why_es": "Con comas (información extra) no se usa that: which.",
+      "item_ids": [
+        "gr-b2u7-l01"
+      ]
+    },
+    {
+      "id": "b2u7-l01-ex08",
+      "type": "write",
+      "task_es": "¿Para qué usas (o usarías) la IA en tu día a día? Escribe 3 frases, una con which.",
+      "must": [
+        "which"
+      ],
+      "answers": [
+        "I use AI to summarize reports, which saves me a lot of time. I don't use it for personal messages. It doesn't know me that well.",
+        "I asked an AI to plan my trip to Peru, which was surprisingly useful. But I still prefer to choose restaurants myself."
+      ],
+      "item_ids": [
+        "gr-b2u7-l01",
+        "it-b2u7-l01-k2",
+        "it-b2u7-l01-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "b1u1-l07",
+  "unit_id": "b1u1",
+  "position": 7,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "La primera reunión con Chispa",
+  "theme_es": "Autoconocimiento",
+  "grammar_es": "presente simple, continuo y verbos de estado en conversación",
+  "can_do_es": "Mantener una conversación corta sobre ti y tu trabajo.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u1-l07",
+      "kind": "grammar",
+      "text_en": "presente simple, continuo y verbos de estado en conversación",
+      "meaning_es": "Mantener una conversación corta sobre ti y tu trabajo."
+    },
+    {
+      "id": "it-b1u1-l07-k1",
+      "kind": "chunk",
+      "text_en": "Let me introduce myself.",
+      "meaning_es": "Déjame presentarme."
+    },
+    {
+      "id": "it-b1u1-l07-k2",
+      "kind": "chunk",
+      "text_en": "I'm in charge of the tests.",
+      "meaning_es": "Estoy a cargo de las pruebas."
+    },
+    {
+      "id": "it-b1u1-l07-k3",
+      "kind": "chunk",
+      "text_en": "That sounds interesting.",
+      "meaning_es": "Eso suena interesante."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u1-l07-ex01",
+      "type": "story",
+      "lines": [
+        "First team meeting. Tuerca is here, and she brought a stopwatch.",
+        "I'm in charge of the experiments. Tuerca is in charge of the tests.",
+        "Kiko is in charge of... vibes, I think.",
+        "Now it's your turn. Introduce yourself in under a minute.",
+        "Tuerca is already timing you. No pressure."
+      ],
+      "glossary": {
+        "stopwatch": "cronómetro",
+        "in charge of": "a cargo de",
+        "vibes": "buen ambiente",
+        "timing": "cronometrando"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u1-l07-ex02",
+      "type": "listen",
+      "say": "Tuerca is in charge of the tests.",
+      "question_es": "¿De qué se encarga Tuerca?",
+      "answers": [
+        "The tests"
+      ],
+      "distractors": [
+        "The experiments",
+        "The vibes"
+      ],
+      "why_es": "\"In charge of\" = a cargo de. Tuerca lleva las pruebas.",
+      "item_ids": [
+        "gr-b1u1-l07",
+        "it-b1u1-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Estoy a cargo de las pruebas.",
+      "answers": [
+        "I'm in charge of the tests",
+        "I am in charge of the tests"
+      ],
+      "distractors": [
+        "on",
+        "charging",
+        "test"
+      ],
+      "item_ids": [
+        "gr-b1u1-l07",
+        "it-b1u1-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u1-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "That ___ interesting. Tell me more.",
+      "answers": [
+        "sounds"
+      ],
+      "distractors": [
+        "is sounding",
+        "sound"
+      ],
+      "why_es": "\"Sound\" aquí es un verbo de estado y con \"that\" lleva -s: that sounds.",
+      "item_ids": [
+        "gr-b1u1-l07",
+        "it-b1u1-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u1-l07-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Okay, new person. Let me introduce myself first. I'm Chispa, head scientist. And you?",
+          "options": [
+            {
+              "text": "Nice to meet you. I'm a developer, and I'm learning English here.",
+              "ok": true,
+              "reply": "Excellent. A developer who learns. Rare species."
+            },
+            {
+              "text": "Nice to meet you. I developer and I learn English.",
+              "ok": false,
+              "reply": "Let's add the verbs: I'm a developer, and I'm learning English."
+            }
+          ]
+        },
+        {
+          "say": "What do you want to get from this lab?",
+          "options": [
+            {
+              "text": "I want to speak with confidence at work.",
+              "ok": true,
+              "reply": "Confidence. We can synthesize that."
+            },
+            {
+              "text": "I'm wanting to speak better at work.",
+              "ok": false,
+              "reply": "Remember: want is a state. I want to speak..."
+            }
+          ]
+        },
+        {
+          "say": "Any questions for us?",
+          "options": [
+            {
+              "text": "Yes. What does a normal day look like here?",
+              "ok": true,
+              "reply": "Chaos, coffee, then results. In that order."
+            },
+            {
+              "text": "Yes. What looks like a normal day here?",
+              "ok": false,
+              "reply": "Almost. Try: What does a normal day look like?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u1-l07"
+      ]
+    },
+    {
+      "id": "b1u1-l07-ex06",
+      "type": "dictation",
+      "text": "Let me introduce myself, I'm in charge of the tests.",
+      "item_ids": [
+        "it-b1u1-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u1-l07-ex07",
+      "type": "spot_error",
+      "sentence": "I'm a nurse, and I am working at night every week.",
+      "wrong": [
+        5,
+        6
+      ],
+      "fixed": "I'm a nurse, and I work at night every week.",
+      "why_es": "Una rutina fija (every week) va en presente simple: I work.",
+      "item_ids": [
+        "gr-b1u1-l07"
+      ]
+    },
+    {
+      "id": "b1u1-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe tu presentación para la primera reunión: quién eres, qué haces y qué quieres aprender.",
+      "must": [
+        "I want"
+      ],
+      "answers": [
+        "Hi, I'm Ana. I'm a civil engineer, and I'm working on a bridge project. I want to feel confident in meetings.",
+        "Hello everyone. I work in finance. These days I'm learning English because I want to work abroad."
+      ],
+      "item_ids": [
+        "gr-b1u1-l07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "b1u8-l07",
+  "unit_id": "b1u8",
+  "position": 7,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "El elenco opina sobre tu decisión",
+  "theme_es": "Decisiones",
+  "grammar_es": "dar y pedir opinión: in my opinion, I see your point, I'd go for",
+  "can_do_es": "Pedir varias opiniones y responder con educación.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l07",
+      "kind": "grammar",
+      "text_en": "dar y pedir opinión: in my opinion, I see your point, I'd go for",
+      "meaning_es": "Pedir varias opiniones y responder con educación."
+    },
+    {
+      "id": "it-b1u8-l07-k1",
+      "kind": "chunk",
+      "text_en": "What would you do in my shoes?",
+      "meaning_es": "¿Qué harías tú en mi lugar?"
+    },
+    {
+      "id": "it-b1u8-l07-k2",
+      "kind": "chunk",
+      "text_en": "I see your point, but...",
+      "meaning_es": "Entiendo lo que dices, pero..."
+    },
+    {
+      "id": "it-b1u8-l07-k3",
+      "kind": "chunk",
+      "text_en": "I'd go for it.",
+      "meaning_es": "Yo me lanzaría."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Group meeting. Topic: your decision. Everyone has an opinion. Of course.",
+        "Lía: I'd go for it. You'll never know if you don't try.",
+        "Pastor: think about the money. And about my tacos, which you'll miss.",
+        "Tuerca: risk level, medium. Reward level, high. Proceed.",
+        "Kiko: whatever you do, sleep on it first."
+      ],
+      "glossary": {
+        "opinion": "opinión",
+        "reward": "recompensa",
+        "proceed": "proceder",
+        "sleep on it": "consultarlo con la almohada"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l07-ex02",
+      "type": "listen",
+      "say": "Kiko: whatever you do, sleep on it first.",
+      "question_es": "¿Qué aconseja Kiko?",
+      "answers": [
+        "Wait a night before deciding"
+      ],
+      "distractors": [
+        "Decide right now",
+        "Ask Pastor about money"
+      ],
+      "why_es": "\"Sleep on it\" = consultarlo con la almohada.",
+      "item_ids": [
+        "gr-b1u8-l07"
+      ]
+    },
+    {
+      "id": "b1u8-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Qué harías tú en mi lugar?",
+      "answers": [
+        "What would you do in my shoes"
+      ],
+      "distractors": [
+        "will",
+        "shoe",
+        "on"
+      ],
+      "item_ids": [
+        "gr-b1u8-l07",
+        "it-b1u8-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "I see your ___, but I'm still not sure.",
+      "answers": [
+        "point"
+      ],
+      "distractors": [
+        "idea point",
+        "view"
+      ],
+      "why_es": "\"I see your point\" = entiendo lo que dices.",
+      "item_ids": [
+        "gr-b1u8-l07",
+        "it-b1u8-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l07-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "So, Toronto. What's your gut feeling?",
+          "options": [
+            {
+              "text": "My gut says yes, but I'm scared. What would you do in my shoes?",
+              "ok": true,
+              "reply": "In your shoes? I'd go for it. Scared means it matters."
+            },
+            {
+              "text": "My gut says yes but I scared. What you would do in my shoes?",
+              "ok": false,
+              "reply": "Try: I'm scared. What would you do in my shoes?"
+            }
+          ]
+        },
+        {
+          "say": "Pastor thinks it's too risky. What do you say?",
+          "options": [
+            {
+              "text": "I see his point, but I think the experience is worth it.",
+              "ok": true,
+              "reply": "Respectful and clear. Nice."
+            },
+            {
+              "text": "I see his point but I'm thinking the experience worths it.",
+              "ok": false,
+              "reply": "Try: I think the experience is worth it."
+            }
+          ]
+        },
+        {
+          "say": "Final answer?",
+          "options": [
+            {
+              "text": "I'll sleep on it and decide tomorrow.",
+              "ok": true,
+              "reply": "Kiko would be so proud."
+            },
+            {
+              "text": "I'll sleep in it and decide tomorrow.",
+              "ok": false,
+              "reply": "It's \"sleep on it\"."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l07",
+        "it-b1u8-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l07-ex06",
+      "type": "dictation",
+      "text": "What would you do in my shoes? I'd go for it.",
+      "item_ids": [
+        "it-b1u8-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l07-ex07",
+      "type": "spot_error",
+      "sentence": "In my opinion, you should to take the job.",
+      "wrong": [
+        4,
+        5,
+        6
+      ],
+      "fixed": "In my opinion, you should take the job.",
+      "why_es": "Después de should, sin to.",
+      "item_ids": [
+        "gr-b1u8-l07"
+      ]
+    },
+    {
+      "id": "b1u8-l07-ex08",
+      "type": "write",
+      "task_es": "Pide la opinión de dos amigos sobre una decisión y responde a uno de ellos con \"I see your point, but...\".",
+      "must": [
+        "What would you do",
+        "I see your point"
+      ],
+      "answers": [
+        "I'm thinking of quitting my job to study. What would you do in my shoes? Ana says it's risky. I see your point, but I think it's the right time.",
+        "Should I buy a flat or keep renting? What would you do? Leo says rent is a waste. I see your point, but I want to stay flexible."
+      ],
+      "item_ids": [
+        "gr-b1u8-l07",
+        "it-b1u8-l07-k1",
+        "it-b1u8-l07-k3"
+      ]
+    }
+  ]
+}

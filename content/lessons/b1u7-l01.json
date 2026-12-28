@@ -1,0 +1,195 @@
+{
+  "id": "b1u7-l01",
+  "unit_id": "b1u7",
+  "position": 1,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "El robot de Tuerca",
+  "theme_es": "Tecnología",
+  "grammar_es": "pasiva simple (primer contacto) y relativas",
+  "can_do_es": "Entender la descripción de un aparato.",
+  "experiment_type": "episodio",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l01",
+      "kind": "grammar",
+      "text_en": "pasiva simple (primer contacto) y relativas",
+      "meaning_es": "Entender la descripción de un aparato."
+    },
+    {
+      "id": "it-b1u7-l01-k1",
+      "kind": "chunk",
+      "text_en": "It was designed to clean the lab.",
+      "meaning_es": "Fue diseñado para limpiar el laboratorio."
+    },
+    {
+      "id": "it-b1u7-l01-k2",
+      "kind": "chunk",
+      "text_en": "It's controlled by an app.",
+      "meaning_es": "Se controla con una app."
+    },
+    {
+      "id": "it-b1u7-l01-k3",
+      "kind": "chunk",
+      "text_en": "The robot that makes coffee.",
+      "meaning_es": "El robot que hace café."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l01-ex01",
+      "type": "story",
+      "lines": [
+        "Introducing Unit Seven. A robot. Designed by me. Built by me.",
+        "It was designed to clean the lab. It is controlled by an app on my phone.",
+        "It has a sensor that detects dirt, and an arm which picks up objects.",
+        "Yesterday it picked up Kiko. He was asleep. He was not happy.",
+        "Version two will have a \"do not pick up Kiko\" setting."
+      ],
+      "glossary": {
+        "designed": "diseñado",
+        "built": "construido",
+        "detects": "detecta",
+        "dirt": "suciedad",
+        "picks up": "recoge",
+        "setting": "ajuste"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l01-ex02",
+      "type": "listen",
+      "say": "Yesterday it picked up Kiko. He was asleep.",
+      "question_es": "¿Qué pasó ayer con el robot?",
+      "answers": [
+        "It picked up Kiko"
+      ],
+      "distractors": [
+        "It made coffee",
+        "It broke down"
+      ],
+      "why_es": "El robot levantó a Kiko mientras dormía.",
+      "item_ids": [
+        "gr-b1u7-l01"
+      ]
+    },
+    {
+      "id": "b1u7-l01-ex03",
+      "type": "word_bank",
+      "prompt_es": "Se controla con una app.",
+      "answers": [
+        "It's controlled by an app",
+        "It is controlled by an app"
+      ],
+      "distractors": [
+        "control",
+        "with",
+        "from"
+      ],
+      "item_ids": [
+        "gr-b1u7-l01",
+        "it-b1u7-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l01-ex04",
+      "type": "fill_gap",
+      "sentence": "The robot ___ designed to clean the lab.",
+      "answers": [
+        "was"
+      ],
+      "distractors": [
+        "were",
+        "did"
+      ],
+      "why_es": "Pasiva en pasado con singular: was designed.",
+      "item_ids": [
+        "gr-b1u7-l01",
+        "it-b1u7-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l01-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "What do you think of my robot?",
+          "options": [
+            {
+              "text": "It's amazing. Who was it designed by?",
+              "ok": true,
+              "reply": "By me. Obviously. Ninety hours."
+            },
+            {
+              "text": "It's amazing. Who designed by?",
+              "ok": false,
+              "reply": "Passive question: Who was it designed by?"
+            }
+          ]
+        },
+        {
+          "say": "It has a sensor that detects dirt. Useful?",
+          "options": [
+            {
+              "text": "Very useful. Can it be controlled from my phone too?",
+              "ok": true,
+              "reply": "Yes. Download the app. Password: tuerca123. Do not tell Kiko."
+            },
+            {
+              "text": "Very useful. Can it control from my phone?",
+              "ok": false,
+              "reply": "The robot is controlled: Can it be controlled from my phone?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l01",
+        "it-b1u7-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l01-ex06",
+      "type": "dictation",
+      "text": "It was designed to clean the lab. It's controlled by an app.",
+      "item_ids": [
+        "it-b1u7-l01-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l01-ex07",
+      "type": "spot_error",
+      "sentence": "The coffee machine is control by a small computer.",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "The coffee machine is controlled by a small computer.",
+      "why_es": "Pasiva: is + participio, controlled.",
+      "item_ids": [
+        "gr-b1u7-l01",
+        "it-b1u7-l01-k2"
+      ]
+    },
+    {
+      "id": "b1u7-l01-ex08",
+      "type": "write",
+      "task_es": "Describe un aparato que tienes en casa: para qué fue diseñado y cómo se controla.",
+      "must": [
+        "by"
+      ],
+      "answers": [
+        "My robot vacuum was designed to clean floors. It's controlled by an app, and it has a sensor that detects walls.",
+        "My smart speaker is controlled by voice. It was made by a big tech company, and it plays music that I like."
+      ],
+      "item_ids": [
+        "gr-b1u7-l01",
+        "it-b1u7-l01-k2",
+        "it-b1u7-l01-k3"
+      ]
+    }
+  ]
+}

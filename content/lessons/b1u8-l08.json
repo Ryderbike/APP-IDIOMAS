@@ -1,0 +1,193 @@
+{
+  "id": "b1u8-l08",
+  "unit_id": "b1u8",
+  "position": 8,
+  "cefr": "B1",
+  "character": "chispa",
+  "title_es": "Escribir: un correo pidiendo consejo",
+  "theme_es": "Decisiones",
+  "grammar_es": "correo semiformal: I'm writing to ask, I was wondering if, I'd really appreciate",
+  "can_do_es": "Escribir un correo para pedir consejo a alguien con experiencia.",
+  "experiment_type": "escribir",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u8-l08",
+      "kind": "grammar",
+      "text_en": "correo semiformal: I'm writing to ask, I was wondering if, I'd really appreciate",
+      "meaning_es": "Escribir un correo para pedir consejo a alguien con experiencia."
+    },
+    {
+      "id": "it-b1u8-l08-k1",
+      "kind": "chunk",
+      "text_en": "I'm writing to ask for your advice.",
+      "meaning_es": "Te escribo para pedirte un consejo."
+    },
+    {
+      "id": "it-b1u8-l08-k2",
+      "kind": "chunk",
+      "text_en": "I was wondering if you could help me.",
+      "meaning_es": "Me preguntaba si podrías ayudarme."
+    },
+    {
+      "id": "it-b1u8-l08-k3",
+      "kind": "chunk",
+      "text_en": "I'd really appreciate your thoughts.",
+      "meaning_es": "Te agradecería mucho tu opinión."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u8-l08-ex01",
+      "type": "story",
+      "lines": [
+        "Sometimes you need advice from someone with experience. A former boss, a teacher, a friend abroad.",
+        "A good email has a clear structure.",
+        "Start: I'm writing to ask for your advice.",
+        "Middle: explain the situation in three or four lines. Then ask: I was wondering if you could...",
+        "End: I'd really appreciate your thoughts. Thanks so much. Short, warm, clear."
+      ],
+      "glossary": {
+        "former boss": "ex jefe",
+        "structure": "estructura",
+        "situation": "situación",
+        "warm": "cálido"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u8-l08-ex02",
+      "type": "listen",
+      "say": "A good email has a clear structure.",
+      "question_es": "¿Qué necesita un buen correo, según Chispa?",
+      "answers": [
+        "A clear structure"
+      ],
+      "distractors": [
+        "Many long paragraphs",
+        "Lots of emojis"
+      ],
+      "why_es": "Inicio, situación, petición y cierre.",
+      "item_ids": [
+        "gr-b1u8-l08"
+      ]
+    },
+    {
+      "id": "b1u8-l08-ex03",
+      "type": "word_bank",
+      "prompt_es": "Te agradecería mucho tu opinión.",
+      "answers": [
+        "I'd really appreciate your thoughts",
+        "I would really appreciate your thoughts"
+      ],
+      "distractors": [
+        "appreciated",
+        "thinking",
+        "really thank"
+      ],
+      "item_ids": [
+        "gr-b1u8-l08",
+        "it-b1u8-l08-k3"
+      ]
+    },
+    {
+      "id": "b1u8-l08-ex04",
+      "type": "fill_gap",
+      "sentence": "I was wondering ___ you could give me some advice.",
+      "answers": [
+        "if"
+      ],
+      "distractors": [
+        "that",
+        "what"
+      ],
+      "why_es": "\"I was wondering if…\" = me preguntaba si…",
+      "item_ids": [
+        "gr-b1u8-l08",
+        "it-b1u8-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l08-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "How do you start an email asking for advice?",
+          "options": [
+            {
+              "text": "Hi Laura, I hope you're well. I'm writing to ask for your advice.",
+              "ok": true,
+              "reply": "Warm and direct. Excellent."
+            },
+            {
+              "text": "Hi Laura, I write you for ask advice.",
+              "ok": false,
+              "reply": "Try: I'm writing to ask for your advice."
+            }
+          ]
+        },
+        {
+          "say": "And how do you ask the main question?",
+          "options": [
+            {
+              "text": "I was wondering if you could tell me about working in Canada.",
+              "ok": true,
+              "reply": "Polite and specific. Perfect."
+            },
+            {
+              "text": "I was wondering if could you tell me.",
+              "ok": false,
+              "reply": "No inversion here: if you could tell me."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u8-l08",
+        "it-b1u8-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l08-ex06",
+      "type": "dictation",
+      "text": "I'm writing to ask for your advice. I'd really appreciate your thoughts.",
+      "item_ids": [
+        "it-b1u8-l08-k1"
+      ]
+    },
+    {
+      "id": "b1u8-l08-ex07",
+      "type": "spot_error",
+      "sentence": "I am wondering if you could have a quick call with me.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "I was wondering if you could have a quick call with me.",
+      "why_es": "La fórmula cortés va en pasado: I was wondering.",
+      "item_ids": [
+        "gr-b1u8-l08",
+        "it-b1u8-l08-k2"
+      ]
+    },
+    {
+      "id": "b1u8-l08-ex08",
+      "type": "write",
+      "task_es": "Escribe un correo a alguien con experiencia pidiéndole consejo sobre una decisión (mudarte, cambiar de trabajo, estudiar).",
+      "must": [
+        "I'm writing to",
+        "I was wondering if"
+      ],
+      "answers": [
+        "Hi Marco, I hope you're well. I'm writing to ask for your advice. I got a job offer in Madrid, and I know you lived there for years. I was wondering if you could tell me about the cost of living. I'd really appreciate your thoughts. Thanks so much!",
+        "Dear Ms. Rojas, I'm writing to ask for your advice about doing a master's degree. I was wondering if you think it's better to study now or work for two more years. I'd really appreciate your thoughts. Best regards."
+      ],
+      "item_ids": [
+        "gr-b1u8-l08",
+        "it-b1u8-l08-k1"
+      ]
+    }
+  ]
+}

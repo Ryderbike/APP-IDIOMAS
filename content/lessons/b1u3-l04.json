@@ -1,0 +1,193 @@
+{
+  "id": "b1u3-l04",
+  "unit_id": "b1u3",
+  "position": 4,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "La carta y los ingredientes",
+  "theme_es": "Dinero y compras",
+  "grammar_es": "vocabulario de comida; describir platos: made with, comes with",
+  "can_do_es": "Entender una carta y preguntar qué lleva un plato.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l04",
+      "kind": "grammar",
+      "text_en": "vocabulario de comida; describir platos: made with, comes with",
+      "meaning_es": "Entender una carta y preguntar qué lleva un plato."
+    },
+    {
+      "id": "it-b1u3-l04-k1",
+      "kind": "chunk",
+      "text_en": "What does it come with?",
+      "meaning_es": "¿Con qué viene?"
+    },
+    {
+      "id": "it-b1u3-l04-k2",
+      "kind": "chunk",
+      "text_en": "It's made with slow-cooked pork.",
+      "meaning_es": "Está hecho con cerdo cocinado a fuego lento."
+    },
+    {
+      "id": "it-b1u3-l04-k3",
+      "kind": "chunk",
+      "text_en": "Is there anything vegetarian?",
+      "meaning_es": "¿Hay algo vegetariano?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Today I'm writing a new menu. Chispa is my food scientist.",
+        "The special is made with slow-cooked pork, pineapple and fresh cilantro.",
+        "It comes with beans and a cold drink.",
+        "For vegetarians, there's a mushroom taco. Kiko says it tastes like peace.",
+        "Chispa wants a taco made with cheese and more cheese. I said no. She is still sad."
+      ],
+      "glossary": {
+        "slow-cooked": "cocinado a fuego lento",
+        "pineapple": "piña",
+        "beans": "frijoles, porotos",
+        "mushroom": "champiñón",
+        "tastes like": "sabe a"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l04-ex02",
+      "type": "listen",
+      "say": "It comes with beans and a cold drink.",
+      "question_es": "¿Qué trae el especial?",
+      "answers": [
+        "Beans and a cold drink"
+      ],
+      "distractors": [
+        "Rice and coffee",
+        "Cheese and more cheese"
+      ],
+      "why_es": "\"It comes with\" = viene con.",
+      "item_ids": [
+        "gr-b1u3-l04"
+      ]
+    },
+    {
+      "id": "b1u3-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Con qué viene?",
+      "answers": [
+        "What does it come with"
+      ],
+      "distractors": [
+        "comes",
+        "which",
+        "do"
+      ],
+      "item_ids": [
+        "gr-b1u3-l04",
+        "it-b1u3-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "The special is ___ with pork and pineapple.",
+      "answers": [
+        "made"
+      ],
+      "distractors": [
+        "making",
+        "did"
+      ],
+      "why_es": "\"Made with\" = hecho con.",
+      "item_ids": [
+        "gr-b1u3-l04"
+      ]
+    },
+    {
+      "id": "b1u3-l04-ex05",
+      "type": "conversation",
+      "character": "pastor",
+      "turns": [
+        {
+          "say": "Hello, amigo! Ready to order?",
+          "options": [
+            {
+              "text": "Almost. What does the special come with?",
+              "ok": true,
+              "reply": "Beans, a drink, and my best smile."
+            },
+            {
+              "text": "Almost. With what comes the special?",
+              "ok": false,
+              "reply": "More natural: What does the special come with?"
+            }
+          ]
+        },
+        {
+          "say": "Anything else?",
+          "options": [
+            {
+              "text": "Yes. Is there anything vegetarian?",
+              "ok": true,
+              "reply": "The mushroom taco. Kiko's favorite."
+            },
+            {
+              "text": "Yes. There is something vegetarian?",
+              "ok": false,
+              "reply": "As a question: Is there anything vegetarian?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l04",
+        "it-b1u3-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l04-ex06",
+      "type": "dictation",
+      "text": "It's made with slow-cooked pork. What does it come with?",
+      "item_ids": [
+        "it-b1u3-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l04-ex07",
+      "type": "spot_error",
+      "sentence": "What it comes with, fries or salad?",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "What does it come with, fries or salad?",
+      "why_es": "Pregunta con does: What does it come with?",
+      "item_ids": [
+        "gr-b1u3-l04",
+        "it-b1u3-l04-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l04-ex08",
+      "type": "write",
+      "task_es": "Describe tu plato favorito como si fuera para una carta: con qué está hecho y con qué viene.",
+      "must": [
+        "made with",
+        "comes with"
+      ],
+      "answers": [
+        "Pastel de choclo: made with corn, beef, onion and a little sugar. It comes with a tomato salad.",
+        "My grandmother's soup is made with chicken and vegetables. It comes with fresh bread."
+      ],
+      "item_ids": [
+        "gr-b1u3-l04",
+        "it-b1u3-l04-k2",
+        "it-b1u3-l04-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "b1u5-l07",
+  "unit_id": "b1u5",
+  "position": 7,
+  "cefr": "B1",
+  "character": "kiko",
+  "title_es": "El plan que cambia tres veces",
+  "theme_es": "Planes y slang",
+  "grammar_es": "cambiar planes: actually, instead, let's push it back, does that work for you",
+  "can_do_es": "Cambiar un plan varias veces sin perder la paciencia.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u5-l07",
+      "kind": "grammar",
+      "text_en": "cambiar planes: actually, instead, let's push it back, does that work for you",
+      "meaning_es": "Cambiar un plan varias veces sin perder la paciencia."
+    },
+    {
+      "id": "it-b1u5-l07-k1",
+      "kind": "chunk",
+      "text_en": "Actually, can we change the time?",
+      "meaning_es": "En realidad, ¿podemos cambiar la hora?"
+    },
+    {
+      "id": "it-b1u5-l07-k2",
+      "kind": "chunk",
+      "text_en": "Let's push it back to seven.",
+      "meaning_es": "Atrasémoslo para las siete."
+    },
+    {
+      "id": "it-b1u5-l07-k3",
+      "kind": "chunk",
+      "text_en": "Does that work for you?",
+      "meaning_es": "¿Te viene bien?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u5-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Saturday plan, version one: beach at ten.",
+        "Version two: beach at twelve. Kiko woke up. Slowly.",
+        "Version three: no beach. It's going to rain. Pizza at my place instead.",
+        "Version four: pizza delivered to the hammock.",
+        "The plan changed four times. The friendship survived. That's the real goal."
+      ],
+      "glossary": {
+        "version": "versión",
+        "slowly": "lentamente",
+        "instead": "en lugar de eso",
+        "delivered": "a domicilio",
+        "survived": "sobrevivió"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u5-l07-ex02",
+      "type": "listen",
+      "say": "Version three: no beach. It's going to rain. Pizza at my place instead.",
+      "question_es": "¿Por qué cambió el plan tres?",
+      "answers": [
+        "Because it was going to rain"
+      ],
+      "distractors": [
+        "Because Kiko was hungry",
+        "Because the beach was closed"
+      ],
+      "why_es": "Iba a llover, así que pizza en casa en lugar de playa.",
+      "item_ids": [
+        "gr-b1u5-l07"
+      ]
+    },
+    {
+      "id": "b1u5-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Atrasémoslo para las siete.",
+      "answers": [
+        "Let's push it back to seven"
+      ],
+      "distractors": [
+        "pull",
+        "at",
+        "pushing"
+      ],
+      "item_ids": [
+        "gr-b1u5-l07",
+        "it-b1u5-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "We can't go to the beach. Let's watch a movie ___.",
+      "answers": [
+        "instead"
+      ],
+      "distractors": [
+        "also",
+        "either"
+      ],
+      "why_es": "\"Instead\" = en lugar de eso.",
+      "item_ids": [
+        "gr-b1u5-l07"
+      ]
+    },
+    {
+      "id": "b1u5-l07-ex05",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Hey, we said lunch at one, right?",
+          "options": [
+            {
+              "text": "Yes, but actually, can we push it back to two?",
+              "ok": true,
+              "reply": "Two works. More time in the hammock."
+            },
+            {
+              "text": "Yes, but actually, can we push back it to two?",
+              "ok": false,
+              "reply": "With \"it\": push it back."
+            }
+          ]
+        },
+        {
+          "say": "Two is fine. Same place?",
+          "options": [
+            {
+              "text": "Actually, how about the café near the park instead? Does that work for you?",
+              "ok": true,
+              "reply": "Park café. Even better."
+            },
+            {
+              "text": "How about the café instead? Is working for you?",
+              "ok": false,
+              "reply": "Try: Does that work for you?"
+            }
+          ]
+        },
+        {
+          "say": "Oh no. My cousin just arrived. Can she come too?",
+          "options": [
+            {
+              "text": "Sure, the more the merrier!",
+              "ok": true,
+              "reply": "Ha, love it. See you at two."
+            },
+            {
+              "text": "Sure, more people more happy.",
+              "ok": false,
+              "reply": "The fixed phrase: the more the merrier."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u5-l07",
+        "it-b1u5-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u5-l07-ex06",
+      "type": "dictation",
+      "text": "Actually, can we change the time? Does that work for you?",
+      "item_ids": [
+        "it-b1u5-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u5-l07-ex07",
+      "type": "spot_error",
+      "sentence": "Can we push back it to Sunday?",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "Can we push it back to Sunday?",
+      "why_es": "Con it, va en medio: push it back.",
+      "item_ids": [
+        "gr-b1u5-l07",
+        "it-b1u5-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u5-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe tres mensajes para cambiar un plan: cambia la hora, luego el lugar y confirma.",
+      "must": [
+        "instead"
+      ],
+      "answers": [
+        "Hey, actually can we meet at eight instead of seven? Also, how about the bar near your house instead? Does that work for you?",
+        "Sorry, can we push it back to Sunday? And let's go to the park instead of the mall. Does that work for you?"
+      ],
+      "item_ids": [
+        "gr-b1u5-l07",
+        "it-b1u5-l07-k2"
+      ]
+    }
+  ]
+}

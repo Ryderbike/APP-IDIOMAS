@@ -1,0 +1,191 @@
+{
+  "id": "b2u6-l06",
+  "unit_id": "b2u6",
+  "position": 6,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Discutir sin pelear: en el trabajo y en pareja",
+  "theme_es": "Negociación y pareja",
+  "grammar_es": "desacuerdo respetuoso: I see where you're coming from, I feel... when..., Can we find a middle ground?",
+  "can_do_es": "Discutir un tema delicado con firmeza y cariño.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l06",
+      "kind": "grammar",
+      "text_en": "desacuerdo respetuoso: I see where you're coming from, I feel... when..., Can we find a middle ground?",
+      "meaning_es": "Discutir un tema delicado con firmeza y cariño."
+    },
+    {
+      "id": "it-b2u6-l06-k1",
+      "kind": "chunk",
+      "text_en": "I see where you're coming from.",
+      "meaning_es": "Entiendo de dónde vienes."
+    },
+    {
+      "id": "it-b2u6-l06-k2",
+      "kind": "chunk",
+      "text_en": "I feel frustrated when plans change last minute.",
+      "meaning_es": "Me frustra cuando los planes cambian a último momento."
+    },
+    {
+      "id": "it-b2u6-l06-k3",
+      "kind": "chunk",
+      "text_en": "Can we find a middle ground?",
+      "meaning_es": "¿Podemos encontrar un punto medio?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Negotiation isn't only about money. Couples negotiate every day. Who cooks, where to spend Christmas, how much to save.",
+        "Experiment: replace \"you always\" with \"I feel... when...\".",
+        "Bad: you always change the plans! Good: I feel frustrated when plans change last minute.",
+        "Then listen: I see where you're coming from. Then build: can we find a middle ground?",
+        "Result: fewer fights, more solutions. Also more tacos. Pastor is in every experiment."
+      ],
+      "glossary": {
+        "couples": "parejas",
+        "replace": "reemplazar",
+        "fights": "peleas",
+        "solutions": "soluciones"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u6-l06-ex02",
+      "type": "listen",
+      "say": "Experiment: replace \"you always\" with \"I feel... when...\".",
+      "question_es": "¿Qué cambia Chispa en la forma de quejarse?",
+      "answers": [
+        "Talking about your feelings instead of accusing"
+      ],
+      "distractors": [
+        "Shouting louder",
+        "Saying nothing"
+      ],
+      "why_es": "\"I feel... when...\" habla de ti, no ataca al otro.",
+      "item_ids": [
+        "gr-b2u6-l06"
+      ]
+    },
+    {
+      "id": "b2u6-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "¿Podemos encontrar un punto medio?",
+      "answers": [
+        "Can we find a middle ground"
+      ],
+      "distractors": [
+        "meet",
+        "grounds",
+        "in"
+      ],
+      "item_ids": [
+        "gr-b2u6-l06",
+        "it-b2u6-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u6-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "I see where you're coming ___, but I need more time.",
+      "answers": [
+        "from"
+      ],
+      "distractors": [
+        "to",
+        "of"
+      ],
+      "why_es": "\"I see where you're coming from\" = entiendo tu punto de vista.",
+      "item_ids": [
+        "gr-b2u6-l06",
+        "it-b2u6-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l06-ex05",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "Your partner wants Christmas with her family. You want yours. What do you say?",
+          "options": [
+            {
+              "text": "I see where you're coming from. Can we find a middle ground, like Christmas Eve with yours and Christmas Day with mine?",
+              "ok": true,
+              "reply": "Diplomatic genius. Family peace achieved."
+            },
+            {
+              "text": "You always want your family. Mine is more important.",
+              "ok": false,
+              "reply": "Ouch. Try: I see where you're coming from. Can we find a middle ground?"
+            }
+          ]
+        },
+        {
+          "say": "Your colleague keeps sending you work at night. How do you raise it?",
+          "options": [
+            {
+              "text": "I feel stressed when I get messages late at night. Could we agree on a time limit?",
+              "ok": true,
+              "reply": "Clear boundary. No attack. Perfect."
+            },
+            {
+              "text": "You always send me stupid messages at night.",
+              "ok": false,
+              "reply": "Too aggressive. Try: I feel stressed when..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l06",
+        "it-b2u6-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l06-ex06",
+      "type": "dictation",
+      "text": "I see where you're coming from. Can we find a middle ground?",
+      "item_ids": [
+        "it-b2u6-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l06-ex07",
+      "type": "spot_error",
+      "sentence": "I feel frustrating when you don't answer my messages.",
+      "wrong": [
+        2
+      ],
+      "fixed": "I feel frustrated when you don't answer my messages.",
+      "why_es": "Lo que sientes: -ed.",
+      "item_ids": [
+        "gr-b2u6-l06"
+      ]
+    },
+    {
+      "id": "b2u6-l06-ex08",
+      "type": "write",
+      "task_es": "Escribe cómo plantearías a tu pareja un tema delicado (dinero, tiempo juntos, tareas de casa) usando I feel... when, I see where you're coming from y middle ground.",
+      "must": [
+        "I feel",
+        "middle ground"
+      ],
+      "answers": [
+        "I feel a bit overwhelmed when I do most of the cooking. I see where you're coming from, you work late. Can we find a middle ground, like you cook on weekends?",
+        "I feel worried when we don't talk about money. I see where you're coming from, it's not fun. Can we find a middle ground and check our budget once a month?"
+      ],
+      "item_ids": [
+        "gr-b2u6-l06",
+        "it-b2u6-l06-k1",
+        "it-b2u6-l06-k2"
+      ]
+    }
+  ]
+}

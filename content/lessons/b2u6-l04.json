@@ -1,0 +1,194 @@
+{
+  "id": "b2u6-l04",
+  "unit_id": "b2u6",
+  "position": 4,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Have something done, it is said that",
+  "theme_es": "Dinero y negociación",
+  "grammar_es": "causativa (have/get something done) y pasiva de reporte (it is said that, he is believed to)",
+  "can_do_es": "Hablar de servicios que encargas y de lo que se dice.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u6-l04",
+      "kind": "grammar",
+      "text_en": "causativa (have/get something done) y pasiva de reporte (it is said that, he is believed to)",
+      "meaning_es": "Hablar de servicios que encargas y de lo que se dice."
+    },
+    {
+      "id": "it-b2u6-l04-k1",
+      "kind": "chunk",
+      "text_en": "We had the contract reviewed by a lawyer.",
+      "meaning_es": "Hicimos que un abogado revisara el contrato."
+    },
+    {
+      "id": "it-b2u6-l04-k2",
+      "kind": "chunk",
+      "text_en": "I'm getting my car fixed.",
+      "meaning_es": "Me están arreglando el coche."
+    },
+    {
+      "id": "it-b2u6-l04-k3",
+      "kind": "chunk",
+      "text_en": "It is said that he never loses a negotiation.",
+      "meaning_es": "Se dice que nunca pierde una negociación."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u6-l04-ex01",
+      "type": "story",
+      "lines": [
+        "Two structures for professionals.",
+        "One: have something done. You don't do it; someone does it for you. We had the contract reviewed by a lawyer. I did not review it. I am not a lawyer. Yet.",
+        "Informal: get. Pastor is getting his truck painted. Orange. Again.",
+        "Two: it is said that. Distance from the information. It is said that Mr. Haldane never smiles.",
+        "Also: he is believed to own three islands. Unconfirmed. Probably false."
+      ],
+      "glossary": {
+        "lawyer": "abogado",
+        "painted": "pintado",
+        "distance": "distancia",
+        "own": "ser dueño",
+        "unconfirmed": "sin confirmar"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u6-l04-ex02",
+      "type": "listen",
+      "say": "We had the contract reviewed by a lawyer. I did not review it.",
+      "question_es": "¿Quién revisó el contrato?",
+      "answers": [
+        "A lawyer"
+      ],
+      "distractors": [
+        "Tuerca",
+        "Pastor"
+      ],
+      "why_es": "\"Had the contract reviewed\": otra persona lo hizo.",
+      "item_ids": [
+        "gr-b2u6-l04",
+        "it-b2u6-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l04-ex03",
+      "type": "word_bank",
+      "prompt_es": "Me están arreglando el coche.",
+      "answers": [
+        "I'm getting my car fixed",
+        "I am getting my car fixed"
+      ],
+      "distractors": [
+        "fixing",
+        "have",
+        "repair"
+      ],
+      "item_ids": [
+        "gr-b2u6-l04",
+        "it-b2u6-l04-k2"
+      ]
+    },
+    {
+      "id": "b2u6-l04-ex04",
+      "type": "fill_gap",
+      "sentence": "It is ___ that the company will be sold next year.",
+      "answers": [
+        "said"
+      ],
+      "distractors": [
+        "saying",
+        "told"
+      ],
+      "why_es": "Pasiva de reporte: It is said that...",
+      "item_ids": [
+        "gr-b2u6-l04"
+      ]
+    },
+    {
+      "id": "b2u6-l04-ex05",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "Did you fix the office internet yourself?",
+          "options": [
+            {
+              "text": "No, we had it fixed by a technician yesterday.",
+              "ok": true,
+              "reply": "Correct delegation. Efficient."
+            },
+            {
+              "text": "No, we had fixed it by a technician.",
+              "ok": false,
+              "reply": "Causative order: we had it fixed."
+            }
+          ]
+        },
+        {
+          "say": "What do people say about the new investor?",
+          "options": [
+            {
+              "text": "It is said that he's very demanding, but fair.",
+              "ok": true,
+              "reply": "Distance from information. Professional."
+            },
+            {
+              "text": "It says that he's demanding.",
+              "ok": false,
+              "reply": "Use the passive: It is said that..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u6-l04"
+      ]
+    },
+    {
+      "id": "b2u6-l04-ex06",
+      "type": "dictation",
+      "text": "We had the contract reviewed by a lawyer. It is said that he never loses.",
+      "item_ids": [
+        "it-b2u6-l04-k1"
+      ]
+    },
+    {
+      "id": "b2u6-l04-ex07",
+      "type": "spot_error",
+      "sentence": "I need to cut my hair before the interview.",
+      "wrong": [
+        3,
+        4,
+        5
+      ],
+      "fixed": "I need to have my hair cut before the interview.",
+      "why_es": "Si te lo hace otra persona: have my hair cut.",
+      "item_ids": [
+        "gr-b2u6-l04"
+      ]
+    },
+    {
+      "id": "b2u6-l04-ex08",
+      "type": "write",
+      "task_es": "Escribe 2 cosas que mandaste hacer hace poco (have/get something done) y 1 rumor de tu sector con it is said that.",
+      "must": [
+        "had",
+        "It is said that"
+      ],
+      "answers": [
+        "Last week I had my laptop repaired, and I got my suit cleaned. It is said that our company will open an office in Peru.",
+        "I'm getting my kitchen painted next month. I had my eyes checked yesterday. It is said that salaries in tech are going down."
+      ],
+      "item_ids": [
+        "gr-b2u6-l04",
+        "it-b2u6-l04-k2",
+        "it-b2u6-l04-k3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "b1u3-l07",
+  "unit_id": "b1u3",
+  "position": 7,
+  "cefr": "B1",
+  "character": "pastor",
+  "title_es": "Regatear en el mercado",
+  "theme_es": "Dinero y compras",
+  "grammar_es": "ofrecer y contraofertar: how about, would you take, that's my final offer",
+  "can_do_es": "Regatear en un mercado con humor y respeto.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u3-l07",
+      "kind": "grammar",
+      "text_en": "ofrecer y contraofertar: how about, would you take, that's my final offer",
+      "meaning_es": "Regatear en un mercado con humor y respeto."
+    },
+    {
+      "id": "it-b1u3-l07-k1",
+      "kind": "chunk",
+      "text_en": "Would you take forty?",
+      "meaning_es": "¿Me lo dejaría en cuarenta?"
+    },
+    {
+      "id": "it-b1u3-l07-k2",
+      "kind": "chunk",
+      "text_en": "How about we meet in the middle?",
+      "meaning_es": "¿Qué tal si quedamos a medias?"
+    },
+    {
+      "id": "it-b1u3-l07-k3",
+      "kind": "chunk",
+      "text_en": "That's my final offer.",
+      "meaning_es": "Es mi última oferta."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u3-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Saturday is market day. I need a new grill.",
+        "The seller says fifty dollars. I say: would you take thirty?",
+        "He laughs. I laugh. We are both actors now.",
+        "He says forty-five. I say: how about we meet in the middle?",
+        "We agree on forty. He gives me a free spoon. Everyone wins."
+      ],
+      "glossary": {
+        "seller": "vendedor",
+        "laughs": "se ríe",
+        "actors": "actores",
+        "agree": "acordamos",
+        "spoon": "cuchara"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u3-l07-ex02",
+      "type": "listen",
+      "say": "We agree on forty. He gives me a free spoon.",
+      "question_es": "¿En cuánto quedó la parrilla?",
+      "answers": [
+        "Forty dollars"
+      ],
+      "distractors": [
+        "Thirty dollars",
+        "Fifty dollars"
+      ],
+      "why_es": "Empezó en 50, Pastor ofreció 30 y quedaron en 40.",
+      "item_ids": [
+        "gr-b1u3-l07",
+        "it-b1u3-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Es mi última oferta.",
+      "answers": [
+        "That's my final offer",
+        "That is my final offer"
+      ],
+      "distractors": [
+        "last",
+        "offers",
+        "finally"
+      ],
+      "item_ids": [
+        "gr-b1u3-l07",
+        "it-b1u3-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u3-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "How ___ we meet in the middle?",
+      "answers": [
+        "about"
+      ],
+      "distractors": [
+        "if",
+        "for"
+      ],
+      "why_es": "\"How about…?\" sirve para proponer.",
+      "item_ids": [
+        "gr-b1u3-l07",
+        "it-b1u3-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l07-ex05",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "This lamp is sixty dollars. Beautiful, right?",
+          "options": [
+            {
+              "text": "It's nice, but it's a bit old. Would you take forty?",
+              "ok": true,
+              "reply": "Forty? My heart hurts. Fifty-five."
+            },
+            {
+              "text": "It's nice but old. You take forty?",
+              "ok": false,
+              "reply": "Make it polite: Would you take forty?"
+            }
+          ]
+        },
+        {
+          "say": "Fifty-five. It's an antique!",
+          "options": [
+            {
+              "text": "How about we meet in the middle? Forty-eight.",
+              "ok": true,
+              "reply": "Hmm... okay, okay. Fifty."
+            },
+            {
+              "text": "How about we meet in middle?",
+              "ok": false,
+              "reply": "Almost: in the middle."
+            }
+          ]
+        },
+        {
+          "say": "Fifty. Final price!",
+          "options": [
+            {
+              "text": "Fifty is fine, if you include the light bulb.",
+              "ok": true,
+              "reply": "Deal! You're tough, friend."
+            },
+            {
+              "text": "Fifty, is okay, if you includes the bulb.",
+              "ok": false,
+              "reply": "Try: Fifty is fine, if you include the bulb."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u3-l07",
+        "it-b1u3-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l07-ex06",
+      "type": "dictation",
+      "text": "Would you take forty? That's my final offer.",
+      "item_ids": [
+        "it-b1u3-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u3-l07-ex07",
+      "type": "spot_error",
+      "sentence": "How about meet in the middle?",
+      "wrong": [
+        2
+      ],
+      "fixed": "How about meeting in the middle?",
+      "why_es": "Después de how about va -ing, o bien: How about we meet...",
+      "item_ids": [
+        "gr-b1u3-l07",
+        "it-b1u3-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u3-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe un diálogo corto (4 líneas) regateando por algo en un mercado.",
+      "must": [
+        "Would you take"
+      ],
+      "answers": [
+        "A: How much is this jacket? B: Eighty. A: Would you take sixty? B: Seventy, and that's my final offer.",
+        "A: This chair is fifty dollars. B: Would you take thirty? A: How about forty? B: Deal."
+      ],
+      "item_ids": [
+        "gr-b1u3-l07",
+        "it-b1u3-l07-k1"
+      ]
+    }
+  ]
+}

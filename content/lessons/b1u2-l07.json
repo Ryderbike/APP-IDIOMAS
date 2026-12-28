@@ -1,0 +1,206 @@
+{
+  "id": "b1u2-l07",
+  "unit_id": "b1u2",
+  "position": 7,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "El casero de Lía",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "pasado simple y continuo en una queja; could you",
+  "can_do_es": "Explicar un problema en casa y pedir una solución.",
+  "experiment_type": "conversación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l07",
+      "kind": "grammar",
+      "text_en": "pasado simple y continuo en una queja; could you",
+      "meaning_es": "Explicar un problema en casa y pedir una solución."
+    },
+    {
+      "id": "it-b1u2-l07-k1",
+      "kind": "chunk",
+      "text_en": "The heating stopped working.",
+      "meaning_es": "La calefacción dejó de funcionar."
+    },
+    {
+      "id": "it-b1u2-l07-k2",
+      "kind": "chunk",
+      "text_en": "Could you send someone to fix it?",
+      "meaning_es": "¿Podría mandar a alguien a arreglarlo?"
+    },
+    {
+      "id": "it-b1u2-l07-k3",
+      "kind": "chunk",
+      "text_en": "It happened while I was sleeping.",
+      "meaning_es": "Pasó mientras dormía."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l07-ex01",
+      "type": "story",
+      "lines": [
+        "Last night, while I was sleeping, the heating stopped working.",
+        "I woke up at three. My leaves were shaking.",
+        "This morning I called the landlord, Mr. Byrne.",
+        "He says it's \"a bit chilly, sure, but grand\".",
+        "Grand means fine in Ireland. It was not grand."
+      ],
+      "glossary": {
+        "heating": "calefacción",
+        "shaking": "temblando",
+        "chilly": "fresquito",
+        "grand": "bien (Irlanda)",
+        "woke up": "me desperté"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l07-ex02",
+      "type": "listen",
+      "say": "He says it's \"a bit chilly, sure, but grand\".",
+      "question_es": "¿Qué significa \"grand\" en Irlanda?",
+      "answers": [
+        "Fine"
+      ],
+      "distractors": [
+        "Huge",
+        "Expensive"
+      ],
+      "why_es": "En Irlanda \"grand\" se usa mucho para decir \"bien\".",
+      "item_ids": [
+        "gr-b1u2-l07"
+      ]
+    },
+    {
+      "id": "b1u2-l07-ex03",
+      "type": "word_bank",
+      "prompt_es": "Pasó mientras dormía.",
+      "answers": [
+        "It happened while I was sleeping"
+      ],
+      "distractors": [
+        "slept",
+        "happen",
+        "when"
+      ],
+      "item_ids": [
+        "gr-b1u2-l07",
+        "it-b1u2-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l07-ex04",
+      "type": "fill_gap",
+      "sentence": "The heating ___ working last night.",
+      "answers": [
+        "stopped"
+      ],
+      "distractors": [
+        "was stopping",
+        "stops"
+      ],
+      "why_es": "Es un evento concreto en el pasado: stopped.",
+      "item_ids": [
+        "gr-b1u2-l07",
+        "it-b1u2-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l07-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "You're Lía. Call Mr. Byrne about the heating. He answers: \"Hello?\"",
+          "options": [
+            {
+              "text": "Hi, Mr. Byrne. The heating stopped working last night.",
+              "ok": true,
+              "reply": "Ah no. Did you try turning it off and on?"
+            },
+            {
+              "text": "Hi. The heating stop work last night.",
+              "ok": false,
+              "reply": "Try: The heating stopped working last night."
+            }
+          ]
+        },
+        {
+          "say": "\"Did you try turning it off and on?\"",
+          "options": [
+            {
+              "text": "Yes, I did. It still doesn't work.",
+              "ok": true,
+              "reply": "Right so. That's not grand at all."
+            },
+            {
+              "text": "Yes, I tried. It still don't work.",
+              "ok": false,
+              "reply": "Careful: It still doesn't work."
+            }
+          ]
+        },
+        {
+          "say": "\"What do you want me to do?\"",
+          "options": [
+            {
+              "text": "Could you send someone to fix it today?",
+              "ok": true,
+              "reply": "I'll send my cousin. He's an expert. Mostly."
+            },
+            {
+              "text": "You send somebody fix it today.",
+              "ok": false,
+              "reply": "More polite: Could you send someone to fix it today?"
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l07",
+        "it-b1u2-l07-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l07-ex06",
+      "type": "dictation",
+      "text": "Could you send someone to fix it?",
+      "item_ids": [
+        "it-b1u2-l07-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l07-ex07",
+      "type": "spot_error",
+      "sentence": "While I slept, the window opened and the rain came in.",
+      "wrong": [
+        2
+      ],
+      "fixed": "While I was sleeping, the window opened and the rain came in.",
+      "why_es": "La acción larga de fondo va en pasado continuo: was sleeping.",
+      "item_ids": [
+        "gr-b1u2-l07",
+        "it-b1u2-l07-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l07-ex08",
+      "type": "write",
+      "task_es": "Escribe un mensaje a tu casero explicando un problema que pasó y pidiendo una solución.",
+      "must": [
+        "Could you"
+      ],
+      "answers": [
+        "Hi, the shower stopped working this morning while I was getting ready. Could you send someone to fix it?",
+        "Hello, the kitchen light broke last night. Could you send someone to look at it this week?"
+      ],
+      "item_ids": [
+        "gr-b1u2-l07",
+        "it-b1u2-l07-k2"
+      ]
+    }
+  ]
+}

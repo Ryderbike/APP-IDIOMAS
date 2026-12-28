@@ -1,0 +1,192 @@
+{
+  "id": "b2u8-l06",
+  "unit_id": "b2u8",
+  "position": 6,
+  "cefr": "B2",
+  "character": "lia",
+  "title_es": "Historias de gente que empezó de cero en otro país",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "leer relatos reales: past perfect, used to, hedging, conectores",
+  "can_do_es": "Entender relatos de personas que empezaron de cero fuera de su país.",
+  "experiment_type": "laboratorio de frases",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u8-l06",
+      "kind": "grammar",
+      "text_en": "leer relatos reales: past perfect, used to, hedging, conectores",
+      "meaning_es": "Entender relatos de personas que empezaron de cero fuera de su país."
+    },
+    {
+      "id": "it-b2u8-l06-k1",
+      "kind": "chunk",
+      "text_en": "She started from scratch.",
+      "meaning_es": "Empezó de cero."
+    },
+    {
+      "id": "it-b2u8-l06-k2",
+      "kind": "chunk",
+      "text_en": "He had to retrain as a nurse.",
+      "meaning_es": "Tuvo que volver a formarse como enfermero."
+    },
+    {
+      "id": "it-b2u8-l06-k3",
+      "kind": "chunk",
+      "text_en": "It took them years to feel at home.",
+      "meaning_es": "Les tomó años sentirse en casa."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u8-l06-ex01",
+      "type": "story",
+      "lines": [
+        "Three people I met through Puente users.",
+        "Nadia had been a dentist in Syria. In Germany, she started from scratch: language classes, exams, two years of waiting. Today she has her own clinic.",
+        "Diego, from Bolivia, used to be a lawyer. In Canada, his degree wasn't recognized, so he retrained as a nurse. He says he's happier now, which surprised him.",
+        "Mei and Tom, a couple from Taiwan and Wales, moved to Chile without speaking Spanish. It took them years to feel at home. Now they run a guesthouse in Valdivia.",
+        "The pattern seems clear: the first year is hard, the third year is home."
+      ],
+      "glossary": {
+        "dentist": "dentista",
+        "recognized": "reconocido",
+        "retrained": "se volvió a formar",
+        "guesthouse": "hostal",
+        "pattern": "patrón"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u8-l06-ex02",
+      "type": "listen",
+      "say": "Diego, from Bolivia, used to be a lawyer. In Canada, his degree wasn't recognized.",
+      "question_es": "¿Por qué Diego se formó como enfermero?",
+      "answers": [
+        "His law degree wasn't recognized in Canada"
+      ],
+      "distractors": [
+        "He didn't like law",
+        "He wanted to move to Chile"
+      ],
+      "why_es": "Su título de abogado no era válido en Canadá.",
+      "item_ids": [
+        "gr-b2u8-l06"
+      ]
+    },
+    {
+      "id": "b2u8-l06-ex03",
+      "type": "word_bank",
+      "prompt_es": "Empezó de cero.",
+      "answers": [
+        "She started from scratch"
+      ],
+      "distractors": [
+        "scratched",
+        "zero",
+        "of"
+      ],
+      "item_ids": [
+        "gr-b2u8-l06",
+        "it-b2u8-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l06-ex04",
+      "type": "fill_gap",
+      "sentence": "Nadia ___ a dentist in Syria before she moved to Germany.",
+      "answers": [
+        "had been"
+      ],
+      "distractors": [
+        "has been",
+        "was being"
+      ],
+      "why_es": "Antes de otro hecho pasado: past perfect.",
+      "item_ids": [
+        "gr-b2u8-l06"
+      ]
+    },
+    {
+      "id": "b2u8-l06-ex05",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "Which story inspired you the most?",
+          "options": [
+            {
+              "text": "Nadia's. Having started from scratch, she built her own clinic. That takes courage.",
+              "ok": true,
+              "reply": "Participle clause, and real admiration. Lovely."
+            },
+            {
+              "text": "Nadia's. Having start from scratch she builds a clinic.",
+              "ok": false,
+              "reply": "Having started... she built."
+            }
+          ]
+        },
+        {
+          "say": "Would you be willing to start from scratch in another country?",
+          "options": [
+            {
+              "text": "I think so, although it would probably take me years to feel at home.",
+              "ok": true,
+              "reply": "Honest. That's what everyone says, and then they do it."
+            },
+            {
+              "text": "I think yes, although it would take me years for feel at home.",
+              "ok": false,
+              "reply": "Try: it would take me years to feel at home."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u8-l06",
+        "it-b2u8-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l06-ex06",
+      "type": "dictation",
+      "text": "She started from scratch. It took them years to feel at home.",
+      "item_ids": [
+        "it-b2u8-l06-k1"
+      ]
+    },
+    {
+      "id": "b2u8-l06-ex07",
+      "type": "spot_error",
+      "sentence": "It took to them three years to learn the language.",
+      "wrong": [
+        2,
+        3
+      ],
+      "fixed": "It took them three years to learn the language.",
+      "why_es": "Estructura: It took + persona + tiempo + to + verbo.",
+      "item_ids": [
+        "gr-b2u8-l06",
+        "it-b2u8-l06-k3"
+      ]
+    },
+    {
+      "id": "b2u8-l06-ex08",
+      "type": "write",
+      "task_es": "Cuenta la historia (real o imaginada) de alguien que empezó de cero en otro país: qué hacía antes, qué tuvo que cambiar y cómo le va ahora.",
+      "must": [
+        "had"
+      ],
+      "answers": [
+        "My cousin had been an architect in Venezuela. When she moved to Chile, she started from scratch, working in a café. It took her three years to get her degree recognized. Now she designs houses again and seems really happy.",
+        "A friend used to work in a bank in Lima. In Australia, he had to retrain as an electrician. Looking back, he says it was the best decision of his life."
+      ],
+      "item_ids": [
+        "gr-b2u8-l06",
+        "it-b2u8-l06-k1",
+        "it-b2u8-l06-k2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "b1u2-l10",
+  "unit_id": "b1u2",
+  "position": 10,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "Misión: cuenta tu primera semana fuera",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "relato en pasado: simple, continuo, used to",
+  "can_do_es": "Contar una experiencia de llegada con orden y detalles.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l10",
+      "kind": "grammar",
+      "text_en": "relato en pasado: simple, continuo, used to",
+      "meaning_es": "Contar una experiencia de llegada con orden y detalles."
+    },
+    {
+      "id": "it-b1u2-l10-k1",
+      "kind": "chunk",
+      "text_en": "On my first day,",
+      "meaning_es": "El primer día,"
+    },
+    {
+      "id": "it-b1u2-l10-k2",
+      "kind": "chunk",
+      "text_en": "Then something funny happened.",
+      "meaning_es": "Entonces pasó algo gracioso."
+    },
+    {
+      "id": "it-b1u2-l10-k3",
+      "kind": "chunk",
+      "text_en": "By the end of the week,",
+      "meaning_es": "Al final de la semana,"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Mission: tell your first week abroad. Real or imagined, your choice.",
+        "A good story has an order: on my first day, then, by the end of the week.",
+        "Add one surprise: then something funny happened.",
+        "Use the past: simple for events, continuous for the background.",
+        "Aoife and I are listening. She brought tea. Of course she did."
+      ],
+      "glossary": {
+        "imagined": "imaginada",
+        "surprise": "sorpresa",
+        "background": "fondo",
+        "of course": "por supuesto"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l10-ex02",
+      "type": "listen",
+      "say": "A good story has an order: on my first day, then, by the end of the week.",
+      "question_es": "¿Qué necesita un buen relato, según Lía?",
+      "answers": [
+        "A clear order"
+      ],
+      "distractors": [
+        "Lots of difficult words",
+        "Only the present tense"
+      ],
+      "why_es": "Primero, luego, al final. Orden claro.",
+      "item_ids": [
+        "gr-b1u2-l10",
+        "it-b1u2-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l10-ex03",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "So, tell us. What happened on your first day?",
+          "options": [
+            {
+              "text": "On my first day, I got lost looking for my flat.",
+              "ok": true,
+              "reply": "Welcome to the club. We have jackets."
+            },
+            {
+              "text": "On my first day I get lost looking my flat.",
+              "ok": false,
+              "reply": "In the past: I got lost looking for my flat."
+            }
+          ]
+        },
+        {
+          "say": "Oh no. And then?",
+          "options": [
+            {
+              "text": "Then something funny happened. A stranger walked me there and invited me to dinner.",
+              "ok": true,
+              "reply": "That is so Irish. Or so human."
+            },
+            {
+              "text": "Then something funny was happening. A stranger walk me there.",
+              "ok": false,
+              "reply": "Short events: something funny happened, a stranger walked me."
+            }
+          ]
+        },
+        {
+          "say": "What were you doing when you finally felt at home?",
+          "options": [
+            {
+              "text": "I was cooking with my flatmates on Friday. That's when I felt at home.",
+              "ok": true,
+              "reply": "Cooking together. The universal glue."
+            },
+            {
+              "text": "I cooked with flatmates when I felt home.",
+              "ok": false,
+              "reply": "Try: I was cooking with my flatmates when I felt at home."
+            }
+          ]
+        },
+        {
+          "say": "How did you feel by the end of the week?",
+          "options": [
+            {
+              "text": "By the end of the week, I was tired but happy.",
+              "ok": true,
+              "reply": "Tired but happy. The official mood of moving."
+            },
+            {
+              "text": "At the end of week I am tired but happy.",
+              "ok": false,
+              "reply": "Past: By the end of the week, I was tired but happy."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l10",
+        "it-b1u2-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Entonces pasó algo gracioso.",
+      "answers": [
+        "Then something funny happened"
+      ],
+      "distractors": [
+        "happens",
+        "fun",
+        "was"
+      ],
+      "item_ids": [
+        "gr-b1u2-l10",
+        "it-b1u2-l10-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "By the end of the week, I ___ my way around.",
+      "answers": [
+        "knew"
+      ],
+      "distractors": [
+        "was knowing",
+        "know"
+      ],
+      "why_es": "\"Know\" es de estado y aquí va en pasado: knew.",
+      "item_ids": [
+        "gr-b1u2-l10",
+        "it-b1u2-l10-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l10-ex06",
+      "type": "dictation",
+      "text": "On my first day, I got lost. By the end of the week, I felt at home.",
+      "item_ids": [
+        "it-b1u2-l10-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l10-ex07",
+      "type": "spot_error",
+      "sentence": "When I arrive, it was raining and I didn't have an umbrella.",
+      "wrong": [
+        2
+      ],
+      "fixed": "When I arrived, it was raining and I didn't have an umbrella.",
+      "why_es": "Todo el relato está en pasado: arrived.",
+      "item_ids": [
+        "gr-b1u2-l10"
+      ]
+    },
+    {
+      "id": "b1u2-l10-ex08",
+      "type": "write",
+      "task_es": "Cuenta tu primera semana en otro país (real o imaginada) en 5 o 6 frases. Incluye una sorpresa y cómo te sentiste al final.",
+      "must": [
+        "On my first day",
+        "Then"
+      ],
+      "answers": [
+        "On my first day in Toronto, I got lost on the subway. Then something funny happened: a man recognized my Chilean accent and helped me. While we were talking, I missed my stop again. By the end of the week, I knew the city a little better. I was tired, but happy.",
+        "On my first day, it was snowing and I didn't have a coat. I used to think cold was ten degrees. Then something funny happened: my neighbor lent me a jacket that was three sizes too big. By the end of the week, I had a coat and two friends."
+      ],
+      "item_ids": [
+        "gr-b1u2-l10",
+        "it-b1u2-l10-k1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "b2u7-l10",
+  "unit_id": "b2u7",
+  "position": 10,
+  "cefr": "B2",
+  "character": "tuerca",
+  "title_es": "Misión: debate con matices sobre la IA",
+  "theme_es": "Tecnología",
+  "grammar_es": "todo lo de la unidad B2-7",
+  "can_do_es": "Debatir sobre la IA en tu trabajo con argumentos, concesiones e idioms.",
+  "experiment_type": "misión real",
+  "xp_base": 30,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u7-l10",
+      "kind": "grammar",
+      "text_en": "todo lo de la unidad B2-7",
+      "meaning_es": "Debatir sobre la IA en tu trabajo con argumentos, concesiones e idioms."
+    },
+    {
+      "id": "it-b2u7-l10-k1",
+      "kind": "chunk",
+      "text_en": "Let me play devil's advocate.",
+      "meaning_es": "Déjame hacer de abogado del diablo."
+    },
+    {
+      "id": "it-b2u7-l10-k2",
+      "kind": "chunk",
+      "text_en": "Where do you draw the line?",
+      "meaning_es": "¿Dónde pones el límite?"
+    },
+    {
+      "id": "it-b2u7-l10-k3",
+      "kind": "chunk",
+      "text_en": "I've changed my mind.",
+      "meaning_es": "He cambiado de opinión."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u7-l10-ex01",
+      "type": "story",
+      "lines": [
+        "Final mission of the unit. Debate: AI in your job. Friend or threat?",
+        "Kiko will play devil's advocate. Whatever you say, he'll argue the opposite.",
+        "Use relative clauses, participle clauses, idioms, and debate phrases.",
+        "Concede at least once. It shows strength, not weakness.",
+        "Chispa will ask the final question: where do you draw the line?"
+      ],
+      "glossary": {
+        "threat": "amenaza",
+        "devil's advocate": "abogado del diablo",
+        "opposite": "lo contrario",
+        "concede": "conceder",
+        "strength": "fuerza"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u7-l10-ex02",
+      "type": "listen",
+      "say": "Concede at least once. It shows strength, not weakness.",
+      "question_es": "¿Por qué conceder un punto en el debate?",
+      "answers": [
+        "It shows strength"
+      ],
+      "distractors": [
+        "It means you lost",
+        "It makes the debate shorter"
+      ],
+      "why_es": "Reconocer un buen punto muestra seguridad.",
+      "item_ids": [
+        "gr-b2u7-l10"
+      ]
+    },
+    {
+      "id": "b2u7-l10-ex03",
+      "type": "conversation",
+      "character": "kiko",
+      "turns": [
+        {
+          "say": "Is AI a friend or a threat in your job?",
+          "options": [
+            {
+              "text": "I'd argue it's mostly a friend, which surprises some of my colleagues. It's already a game changer for reports.",
+              "ok": true,
+              "reply": "Strong start. Now let me play devil's advocate."
+            },
+            {
+              "text": "I'd argue is mostly a friend, that surprises colleagues.",
+              "ok": false,
+              "reply": "Try: I'd argue it's mostly a friend, which surprises..."
+            }
+          ]
+        },
+        {
+          "say": "Devil's advocate: AI will replace you in five years.",
+          "options": [
+            {
+              "text": "That's true to some extent for repetitive tasks. Nevertheless, having worked with clients, I know they want human judgment.",
+              "ok": true,
+              "reply": "Participle clause AND concession. Ugh, you're good."
+            },
+            {
+              "text": "That's true in some extent. Having work with clients, I know.",
+              "ok": false,
+              "reply": "To some extent. And: having worked."
+            }
+          ]
+        },
+        {
+          "say": "But companies love cutting costs. They'll cut corners.",
+          "options": [
+            {
+              "text": "I take your point. Admittedly, some will. But cutting corners with AI is bound to backfire.",
+              "ok": true,
+              "reply": "Idioms and probability. Chispa is impressed."
+            },
+            {
+              "text": "I take your point. Admittedly some will. But cut corners with AI bound to backfire.",
+              "ok": false,
+              "reply": "Try: cutting corners with AI is bound to backfire."
+            }
+          ]
+        },
+        {
+          "say": "Chispa asks: where do you draw the line?",
+          "options": [
+            {
+              "text": "I draw the line at decisions about people, like hiring or health, which should always involve a human.",
+              "ok": true,
+              "reply": "Clear line. Debate won. Kiko goes back to the hammock."
+            },
+            {
+              "text": "I draw the line in decisions about people, that should involve a human.",
+              "ok": false,
+              "reply": "Draw the line at. And with comma: which."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u7-l10",
+        "it-b2u7-l10-k2"
+      ]
+    },
+    {
+      "id": "b2u7-l10-ex04",
+      "type": "word_bank",
+      "prompt_es": "Déjame hacer de abogado del diablo.",
+      "answers": [
+        "Let me play devil's advocate"
+      ],
+      "distractors": [
+        "devil",
+        "plays",
+        "lawyer"
+      ],
+      "item_ids": [
+        "gr-b2u7-l10",
+        "it-b2u7-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l10-ex05",
+      "type": "fill_gap",
+      "sentence": "___ listened to all the arguments, I've changed my mind.",
+      "answers": [
+        "Having"
+      ],
+      "distractors": [
+        "Have",
+        "After"
+      ],
+      "why_es": "Having + participio: Having listened...",
+      "item_ids": [
+        "gr-b2u7-l10",
+        "it-b2u7-l10-k3"
+      ]
+    },
+    {
+      "id": "b2u7-l10-ex06",
+      "type": "dictation",
+      "text": "Let me play devil's advocate. Where do you draw the line?",
+      "item_ids": [
+        "it-b2u7-l10-k1"
+      ]
+    },
+    {
+      "id": "b2u7-l10-ex07",
+      "type": "spot_error",
+      "sentence": "I have change my mind after reading the article.",
+      "wrong": [
+        1,
+        2
+      ],
+      "fixed": "I have changed my mind after reading the article.",
+      "why_es": "Present perfect: have + participio, changed.",
+      "item_ids": [
+        "gr-b2u7-l10",
+        "it-b2u7-l10-k3"
+      ]
+    },
+    {
+      "id": "b2u7-l10-ex08",
+      "type": "write",
+      "task_es": "Escribe tu intervención final en el debate (150 a 190 palabras): postura, dos argumentos, una concesión, un idiom y dónde pones el límite.",
+      "must": [
+        "I'd argue",
+        "draw the line"
+      ],
+      "answers": [
+        "I'd argue that AI is more of a friend than a threat in my job as an accountant. Firstly, it handles repetitive tasks, like checking invoices, which used to take me hours every week. Secondly, having more time, I can focus on advising clients, which is the part of the job I enjoy most. Admittedly, some junior roles are likely to disappear, and that worries me. It's a double-edged sword. Nevertheless, I believe new roles will appear, as they did with computers and spreadsheets. Companies that cut corners and replace everyone with AI are bound to make expensive mistakes. So where do I draw the line? I draw the line at final decisions that affect people's money or careers. Those should always be checked by a human. Only time will tell how fast things will change, but I'd rather learn the tools than fear them."
+      ],
+      "item_ids": [
+        "gr-b2u7-l10",
+        "it-b2u7-l10-k2"
+      ]
+    }
+  ]
+}

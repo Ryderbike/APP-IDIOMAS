@@ -1,0 +1,190 @@
+{
+  "id": "b2u4-l09",
+  "unit_id": "b2u4",
+  "position": 9,
+  "cefr": "B2",
+  "character": "chispa",
+  "title_es": "Constelación 12",
+  "theme_es": "Repaso",
+  "grammar_es": "repaso de las unidades B2-1 a B2-4",
+  "can_do_es": "Recordar lo de las unidades B2-1 a B2-4 sin mirar.",
+  "experiment_type": "constelación",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l09",
+      "kind": "grammar",
+      "text_en": "repaso de las unidades B2-1 a B2-4",
+      "meaning_es": "Recordar lo de las unidades B2-1 a B2-4 sin mirar."
+    },
+    {
+      "id": "it-b2u4-l09-k1",
+      "kind": "chunk",
+      "text_en": "It's a long-term game.",
+      "meaning_es": "Es un juego a largo plazo."
+    },
+    {
+      "id": "it-b2u4-l09-k2",
+      "kind": "chunk",
+      "text_en": "I'll keep an eye on it.",
+      "meaning_es": "Lo vigilaré."
+    },
+    {
+      "id": "it-b2u4-l09-k3",
+      "kind": "chunk",
+      "text_en": "It's not worth losing sleep over.",
+      "meaning_es": "No vale la pena perder el sueño por eso."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l09-ex01",
+      "type": "listen",
+      "say": "It's a long-term game. Don't check the price every hour.",
+      "question_es": "¿Qué aconseja Chispa?",
+      "answers": [
+        "To think long term"
+      ],
+      "distractors": [
+        "To check prices often",
+        "To sell everything"
+      ],
+      "why_es": "\"Long-term game\" = juego a largo plazo.",
+      "item_ids": [
+        "gr-b2u4-l09",
+        "it-b2u4-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l09-ex02",
+      "type": "word_bank",
+      "prompt_es": "Lo vigilaré.",
+      "answers": [
+        "I'll keep an eye on it",
+        "I will keep an eye on it"
+      ],
+      "distractors": [
+        "eyes",
+        "look",
+        "keeping"
+      ],
+      "item_ids": [
+        "gr-b2u4-l09",
+        "it-b2u4-l09-k2"
+      ]
+    },
+    {
+      "id": "b2u4-l09-ex03",
+      "type": "fill_gap",
+      "sentence": "By the end of the year, I ___ my emergency fund.",
+      "answers": [
+        "'ll have built"
+      ],
+      "distractors": [
+        "'ll build up",
+        "'m building"
+      ],
+      "why_es": "By + futuro: future perfect.",
+      "item_ids": [
+        "gr-b2u4-l09"
+      ]
+    },
+    {
+      "id": "b2u4-l09-ex04",
+      "type": "fill_gap",
+      "sentence": "She warned me ___ to invest in things I don't understand.",
+      "answers": [
+        "not"
+      ],
+      "distractors": [
+        "to not",
+        "don't"
+      ],
+      "why_es": "Warn + not to + verbo.",
+      "item_ids": [
+        "gr-b2u4-l09"
+      ]
+    },
+    {
+      "id": "b2u4-l09-ex05",
+      "type": "spot_error",
+      "sentence": "Prices are bound rising after the new tax.",
+      "wrong": [
+        3
+      ],
+      "fixed": "Prices are bound to rise after the new tax.",
+      "why_es": "Bound to + verbo base.",
+      "item_ids": [
+        "gr-b2u4-l09"
+      ]
+    },
+    {
+      "id": "b2u4-l09-ex06",
+      "type": "dictation",
+      "text": "It's a long-term game. It's not worth losing sleep over.",
+      "item_ids": [
+        "it-b2u4-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l09-ex07",
+      "type": "conversation",
+      "character": "chispa",
+      "turns": [
+        {
+          "say": "The market dropped five percent today. Are you worried?",
+          "options": [
+            {
+              "text": "Not really. It's a long-term game, and it's not worth losing sleep over.",
+              "ok": true,
+              "reply": "Zen investor. Teach Pastor."
+            },
+            {
+              "text": "Not really. Is long term game, not worth to lose sleep.",
+              "ok": false,
+              "reply": "Try: It's not worth losing sleep over."
+            }
+          ]
+        },
+        {
+          "say": "What will you be doing in ten years, money-wise?",
+          "options": [
+            {
+              "text": "I'll be investing every month, and I'll have built a solid emergency fund.",
+              "ok": true,
+              "reply": "Continuous and perfect. Both futures used."
+            },
+            {
+              "text": "I'll invest every month and I'll build a fund by then.",
+              "ok": false,
+              "reply": "Richer: I'll be investing..., I'll have built..."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l09",
+        "it-b2u4-l09-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l09-ex08",
+      "type": "write",
+      "task_es": "Escribe tu filosofía de inversión personal en 3 o 4 frases con al menos un futuro perfecto y una expresión de probabilidad.",
+      "must": [
+        "likely",
+        "I'll have"
+      ],
+      "answers": [
+        "My philosophy is simple: invest every month and don't panic. Markets are bound to drop sometimes, but they're likely to grow in the long run. By the time I'm fifty, I'll have built a good portfolio.",
+        "I'll keep my investments diversified. Prices are likely to go up and down. In twenty years, I'll have saved enough for a quiet life."
+      ],
+      "item_ids": [
+        "gr-b2u4-l09",
+        "it-b2u4-l09-k2",
+        "it-b2u4-l09-k3"
+      ]
+    }
+  ]
+}
