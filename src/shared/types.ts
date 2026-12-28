@@ -12,14 +12,14 @@ export interface Character {
   voice: { rate: number; pitch: number; lang: string };
 }
 
-export interface Item { id: string; kind: 'word' | 'chunk' | 'grammar'; text_en: string; meaning_es: string }
+export interface Item { id: string; kind: 'word' | 'chunk' | 'grammar'; text_en: string; meaning_es: string; /** Solo en palabras: frase de ejemplo que la contiene una vez. */ example_en?: string }
 
 /** lesson_id solo viene en ejercicios que se mezclan desde otra lección (repaso, controles, errores). */
 interface ExBase { id: string; item_ids: string[]; character?: CharacterId; lesson_id?: string; /** Abre la sesión como repaso de algo anterior. */ _review?: boolean }
 export interface StoryEx extends ExBase { type: 'story'; lines: string[]; glossary: Record<string, string> }
 export interface ListenEx extends ExBase { type: 'listen'; say: string; question_es: string; answers: string[]; distractors: string[]; why_es: string }
 export interface WordBankEx extends ExBase { type: 'word_bank'; prompt_es: string; answers: string[]; distractors: string[]; why_es?: string }
-export interface FillGapEx extends ExBase { type: 'fill_gap'; sentence: string; answers: string[]; distractors: string[]; why_es: string }
+export interface FillGapEx extends ExBase { type: 'fill_gap'; sentence: string; /** Significado que se busca: sin él, varias palabras podrían encajar. */ hint_es?: string; answers: string[]; distractors: string[]; why_es: string }
 export interface ConversationEx extends ExBase {
   type: 'conversation'; turns: { say: string; options: { text: string; ok: boolean; reply: string }[] }[];
 }
@@ -43,9 +43,12 @@ export interface Lesson {
 
 export interface Unit { id: string; position: number; cefr: 'B1' | 'B2'; title_es: string; note_es: string; lessons: string[] }
 
+/** Control al final de un subnivel. Los ejercicios son inéditos y apuntan a las reglas que evalúan. */
+export interface Control { id: string; section_id: string; title_es: string; intro_es: string; exercises: Exercise[] }
+
 export interface Course {
   version: string; published_at: string; notes: string; retired_ids: string[];
-  units: Unit[]; lessons: Lesson[]; characters: Character[];
+  units: Unit[]; lessons: Lesson[]; characters: Character[]; controls: Control[];
 }
 
 // ---------- Progreso (se sincroniza) ----------

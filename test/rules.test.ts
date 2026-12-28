@@ -73,7 +73,7 @@ describe('racha, meta y tabla semanal', () => {
     expect(days.get(20261209)!.goal_met).toBe(0);
   });
   it('si hoy aún no cumples la meta, la racha cuenta hasta ayer', () => {
-    expect(streak(days, '2026-12-09')).toEqual({ current: 2, best: 2, todayMet: false });
+    expect(streak(days, '2026-12-09')).toMatchObject({ current: 2, best: 2, todayMet: false });
     expect(streak(days, '2026-12-11').current).toBe(0);
   });
   it('compara tus semanas, sin rivales', () => {

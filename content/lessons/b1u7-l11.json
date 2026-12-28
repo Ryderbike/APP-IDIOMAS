@@ -1,0 +1,207 @@
+{
+  "id": "b1u7-l11",
+  "unit_id": "b1u7",
+  "position": 7,
+  "cefr": "B1",
+  "character": "tuerca",
+  "title_es": "Tiene que ser la batería",
+  "theme_es": "Tecnología",
+  "grammar_es": "deducción en presente: must be, might be, can't be",
+  "can_do_es": "Sacar conclusiones a partir de pistas.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u7-l11",
+      "kind": "grammar",
+      "text_en": "deducción en presente: must be, might be, can't be",
+      "meaning_es": "Sacar conclusiones a partir de pistas."
+    },
+    {
+      "id": "it-b1u7-l11-k1",
+      "kind": "chunk",
+      "text_en": "It must be the battery.",
+      "meaning_es": "Tiene que ser la batería."
+    },
+    {
+      "id": "it-b1u7-l11-k2",
+      "kind": "chunk",
+      "text_en": "It can't be the screen.",
+      "meaning_es": "No puede ser la pantalla."
+    },
+    {
+      "id": "it-b1u7-l11-k3",
+      "kind": "chunk",
+      "text_en": "It might be a loose cable.",
+      "meaning_es": "Puede que sea un cable suelto."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u7-l11-ex01",
+      "type": "story",
+      "lines": [
+        "The robot doesn't move. We will use logic, not hammers.",
+        "The lights are on, so it can't be the power supply.",
+        "It makes a strange noise. It might be a loose cable, or it might be singing.",
+        "The battery is two years old and very hot. It must be the battery.",
+        "I'm sure: must be. It's possible: might be. It's impossible: can't be. Logic is beautiful."
+      ],
+      "glossary": {
+        "hammers": "martillos",
+        "power supply": "fuente de alimentación",
+        "loose": "suelto",
+        "noise": "ruido"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u7-l11-ex02",
+      "type": "listen",
+      "say": "The lights are on, so it can't be the power supply.",
+      "question_es": "¿Qué descarta Tuerca?",
+      "answers": [
+        "The power supply"
+      ],
+      "distractors": [
+        "The battery",
+        "The cable"
+      ],
+      "why_es": "Can't be = es imposible que sea. Hay luz, así que la alimentación funciona.",
+      "item_ids": [
+        "gr-b1u7-l11"
+      ]
+    },
+    {
+      "id": "b1u7-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Tiene que ser la batería.",
+      "answers": [
+        "It must be the battery"
+      ],
+      "distractors": [
+        "has",
+        "can",
+        "being"
+      ],
+      "item_ids": [
+        "gr-b1u7-l11",
+        "it-b1u7-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "You've worked for twelve hours. You ___ exhausted.",
+      "answers": [
+        "must be"
+      ],
+      "distractors": [
+        "can't be",
+        "must to be"
+      ],
+      "why_es": "Conclusión casi segura: must be, sin to.",
+      "item_ids": [
+        "gr-b1u7-l11"
+      ]
+    },
+    {
+      "id": "b1u7-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "That ___ Kiko. He never gets up before ten.",
+      "answers": [
+        "can't be"
+      ],
+      "distractors": [
+        "must be",
+        "mustn't be"
+      ],
+      "why_es": "Conclusión de que es imposible: can't be, no mustn't be.",
+      "item_ids": [
+        "gr-b1u7-l11"
+      ]
+    },
+    {
+      "id": "b1u7-l11-ex06",
+      "type": "conversation",
+      "character": "tuerca",
+      "turns": [
+        {
+          "say": "My phone is hot and very slow. Diagnosis?",
+          "options": [
+            {
+              "text": "It might be an app. Close them all first.",
+              "ok": true,
+              "reply": "Reasonable hypothesis. Testing now."
+            },
+            {
+              "text": "It might is an app. Close them all first.",
+              "ok": false,
+              "reply": "After \"might\", use \"be\"."
+            }
+          ]
+        },
+        {
+          "say": "All apps are closed. Still hot.",
+          "options": [
+            {
+              "text": "Then it must be the battery.",
+              "ok": true,
+              "reply": "Excellent deduction. You may hold my hammer."
+            },
+            {
+              "text": "Then it must to be the battery.",
+              "ok": false,
+              "reply": "No \"to\" after \"must\": it must be."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u7-l11"
+      ]
+    },
+    {
+      "id": "b1u7-l11-ex07",
+      "type": "dictation",
+      "text": "It can't be the screen. It might be a loose cable.",
+      "item_ids": [
+        "it-b1u7-l11-k2",
+        "it-b1u7-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u7-l11-ex08",
+      "type": "spot_error",
+      "sentence": "The shop is dark, so it must to be closed.",
+      "wrong": [
+        7
+      ],
+      "fixed": "The shop is dark, so it must be closed.",
+      "why_es": "Los modales van seguidos del verbo sin to.",
+      "item_ids": [
+        "gr-b1u7-l11",
+        "it-b1u7-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u7-l11-ex09",
+      "type": "write",
+      "task_es": "El wifi de tu casa no funciona. Escribe qué descartas, qué es posible y qué crees que es.",
+      "must": [
+        "be"
+      ],
+      "answers": [
+        "It can't be my phone because the laptop doesn't work either. It might be the cable, but it must be the router.",
+        "The router lights are off, so it must be the power. It can't be the company."
+      ],
+      "item_ids": [
+        "gr-b1u7-l11",
+        "it-b1u7-l11-k1",
+        "it-b1u7-l11-k2",
+        "it-b1u7-l11-k3"
+      ]
+    }
+  ]
+}

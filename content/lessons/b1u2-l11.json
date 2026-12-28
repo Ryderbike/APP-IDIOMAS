@@ -1,0 +1,208 @@
+{
+  "id": "b1u2-l11",
+  "unit_id": "b1u2",
+  "position": 7,
+  "cefr": "B1",
+  "character": "lia",
+  "title_es": "A, the o nada",
+  "theme_es": "Vivir fuera",
+  "grammar_es": "artículos: a/an la primera vez, the cuando ya se sabe cuál, sin artículo para hablar en general",
+  "can_do_es": "Elegir entre a, the y ningún artículo al contar algo.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u2-l11",
+      "kind": "grammar",
+      "text_en": "artículos: a/an la primera vez, the cuando ya se sabe cuál, sin artículo para hablar en general",
+      "meaning_es": "Elegir entre a, the y ningún artículo al contar algo."
+    },
+    {
+      "id": "it-b1u2-l11-k1",
+      "kind": "chunk",
+      "text_en": "I found a flat near the river.",
+      "meaning_es": "Encontré un piso cerca del río."
+    },
+    {
+      "id": "it-b1u2-l11-k2",
+      "kind": "chunk",
+      "text_en": "The flat is small but bright.",
+      "meaning_es": "El piso es pequeño pero luminoso."
+    },
+    {
+      "id": "it-b1u2-l11-k3",
+      "kind": "chunk",
+      "text_en": "People here love talking about the weather.",
+      "meaning_es": "A la gente de aquí le encanta hablar del clima."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u2-l11-ex01",
+      "type": "story",
+      "lines": [
+        "Yesterday I found a flat near the river. The flat is small but bright.",
+        "First time I mention it: a flat. Now you know which one: the flat.",
+        "People here love talking about the weather. Not \"the people\". People in general.",
+        "I also bought an umbrella. The umbrella lasted eleven minutes.",
+        "Life is hard for a leaf. But life is never boring."
+      ],
+      "glossary": {
+        "bright": "luminoso",
+        "mention": "menciono",
+        "lasted": "duró",
+        "leaf": "hoja"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u2-l11-ex02",
+      "type": "listen",
+      "say": "I also bought an umbrella. The umbrella lasted eleven minutes.",
+      "question_es": "¿Qué pasó con el paraguas de Lía?",
+      "answers": [
+        "It broke almost immediately"
+      ],
+      "distractors": [
+        "She lost it on the bus",
+        "She bought eleven of them"
+      ],
+      "why_es": "Primero \"an umbrella\" y luego \"the umbrella\": ya sabemos cuál. Duró once minutos.",
+      "item_ids": [
+        "gr-b1u2-l11"
+      ]
+    },
+    {
+      "id": "b1u2-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "El piso es pequeño pero luminoso.",
+      "answers": [
+        "The flat is small but bright"
+      ],
+      "distractors": [
+        "a",
+        "it",
+        "are"
+      ],
+      "item_ids": [
+        "gr-b1u2-l11",
+        "it-b1u2-l11-k2"
+      ]
+    },
+    {
+      "id": "b1u2-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "___ is expensive in this city.",
+      "answers": [
+        "Rent"
+      ],
+      "distractors": [
+        "The rent",
+        "A rent"
+      ],
+      "why_es": "Hablas del alquiler en general: sin artículo.",
+      "item_ids": [
+        "gr-b1u2-l11",
+        "it-b1u2-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "I saw a cat in the garden. ___ cat was asleep on my shoes.",
+      "answers": [
+        "The"
+      ],
+      "distractors": [
+        "A",
+        "An"
+      ],
+      "why_es": "Segunda vez que aparece: ya sabemos qué gato es, así que the.",
+      "item_ids": [
+        "gr-b1u2-l11",
+        "it-b1u2-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u2-l11-ex06",
+      "type": "conversation",
+      "character": "lia",
+      "turns": [
+        {
+          "say": "So, did you find somewhere to live?",
+          "options": [
+            {
+              "text": "Yes, I found a room in a shared house.",
+              "ok": true,
+              "reply": "Lovely! Shared houses have shared biscuits."
+            },
+            {
+              "text": "Yes, I found room in shared house.",
+              "ok": false,
+              "reply": "Nearly. Countable and singular: a room in a shared house."
+            }
+          ]
+        },
+        {
+          "say": "And what's the room like?",
+          "options": [
+            {
+              "text": "The room is tiny, but the view is amazing.",
+              "ok": true,
+              "reply": "Tiny room, big view. Very Dublin."
+            },
+            {
+              "text": "A room is tiny, but view is amazing.",
+              "ok": false,
+              "reply": "We already know which one: the room, the view."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u2-l11"
+      ]
+    },
+    {
+      "id": "b1u2-l11-ex07",
+      "type": "dictation",
+      "text": "People here love talking about the weather.",
+      "item_ids": [
+        "it-b1u2-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l11-ex08",
+      "type": "spot_error",
+      "sentence": "The life is more expensive in big cities.",
+      "wrong": [
+        0
+      ],
+      "fixed": "Life is more expensive in big cities.",
+      "why_es": "Para hablar de la vida en general no se usa the: Life is…",
+      "item_ids": [
+        "gr-b1u2-l11",
+        "it-b1u2-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u2-l11-ex09",
+      "type": "write",
+      "task_es": "Describe el lugar donde vives a alguien que no lo conoce. Usa a la primera vez y the después.",
+      "must": [
+        "a",
+        "the"
+      ],
+      "answers": [
+        "I live in a small flat in the south of the city. The flat has a balcony, and the balcony is full of plants.",
+        "I live in a house with a garden. The garden is small, but the kitchen is huge."
+      ],
+      "item_ids": [
+        "gr-b1u2-l11",
+        "it-b1u2-l11-k1",
+        "it-b1u2-l11-k2"
+      ]
+    }
+  ]
+}
