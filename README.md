@@ -1,8 +1,10 @@
-# Puente
+# Triolingo
 
 App web privada para aprender inglés de B1 a B2, con interfaz en español y estilo "Cuaderno de viaje". Chispa (la zarigüeya científica), Lía, Pastor, Kiko y Tuerca te hablan en cada lección. Funciona sin internet y junta tu progreso entre todos tus aparatos.
 
 Uso personal, sin fines comerciales. Personajes, dibujos, sonidos y frases son originales.
+
+La app se llamaba Puente. Los nombres técnicos siguen siendo `puente` (Worker, base D1, cookie, IndexedDB, copias de seguridad) para no perder la dirección, las sesiones ni el progreso. En las lecciones de B2, "Puente" es el proyecto que construyen los personajes.
 
 ## Qué trae la versión 1
 - **Entrar con un código de seguridad** que eliges tú la primera vez. Se guarda solo como hash (PBKDF2). Cada aparato queda recordado un año; desde Perfil ves tus aparatos y puedes cerrar la sesión de uno perdido o cambiar el código.
