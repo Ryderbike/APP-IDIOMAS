@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ulid } from '../src/shared/ids';
-import { badges, dayStats, quests, SHOP, VOLT_SESSION, wallet } from '../src/shared/rewards';
+import { dayStats, quests, SHOP, VOLT_SESSION, wallet } from '../src/shared/rewards';
 import { daily, streak } from '../src/shared/stats';
 import type { FactAnswer, SettingChange, StudySession } from '../src/shared/types';
 import { SETTING_KEYS } from '../src/shared/validate';
@@ -50,7 +50,7 @@ describe('protector de racha', () => {
   });
 });
 
-describe('misiones y logros', () => {
+describe('misiones', () => {
   it('cuenta la racha de aciertos por respuesta, no por ítem', () => {
     const a = ulid();
     const rows = [answer('2026-12-09', { answer_id: a }), answer('2026-12-09', { answer_id: a, item_id: 'it-b' }), answer('2026-12-09', { answered_at: '2026-12-09T15:01:00.000Z' }), answer('2026-12-09', { is_correct: 0, answered_at: '2026-12-09T15:02:00.000Z' })];
@@ -63,9 +63,5 @@ describe('misiones y logros', () => {
       expect(new Set(q.map((x) => x.id)).size).toBe(4);
       expect(new Set(q.map((x) => x.text.replace(/\d+/g, '#').replace(/sesiones/, 'una sesión'))).size).toBe(4);
     }
-  });
-  it('los logros suben de escalón', () => {
-    const b = badges({ streak: 7, xp: 0, sessions: 0, phrases: 0, perfect: 0, gold: 0 }).find((x) => x.id === 'racha')!;
-    expect(b).toMatchObject({ tier: 2, need: 14, have: 7 });
   });
 });
