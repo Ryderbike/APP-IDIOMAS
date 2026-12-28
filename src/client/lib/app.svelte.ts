@@ -124,18 +124,9 @@ class App {
     applyTheme(progress.settings.theme);
   }
 
-  /** Pide al navegador no borrar los datos. Si no lo garantiza, avisa una sola vez. */
+  /** Pide al navegador no borrar los datos. Si se niega no se molesta con un aviso: todo está también en la nube. */
   private async askPersistence() {
-    try {
-      if (!navigator.storage?.persist) return;
-      if (await navigator.storage.persisted()) return;
-      const ok = await navigator.storage.persist();
-      if (!ok && !(await getMeta('warnedPersist'))) {
-        await setMeta('warnedPersist', true);
-        // Con la nube activa el riesgo es menor; igual se avisa una vez.
-        setTimeout(() => this.notify(MSG.mayLoseData, 'warn'), 4_000);
-      }
-    } catch { /* nada */ }
+    try { if (navigator.storage?.persist && !(await navigator.storage.persisted())) await navigator.storage.persist(); } catch { /* nada */ }
   }
 
   /** Aviso suave abajo. Un mismo aviso no se repite en la misma sesión (si se le da una clave). */

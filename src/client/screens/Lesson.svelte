@@ -35,6 +35,7 @@
   const exam = run.exam !== null;
   const sessionId = ulid();
   const startedAt = new Date().toISOString();
+  const readyBefore = new Set(progress.claimable.map((q) => q.id));
   const metBefore = progress.streak.todayMet;
 
   type Q = Exercise & { _retry?: boolean };
@@ -377,6 +378,14 @@
     const outcome = await correctWrite(e, text, writeAnswerId, 'short', () => (thinking = true));
     thinking = false;
     lastOutcome = outcome;
+    if (exam) {
+      // En un control la escritura también se corrige, pero se ve al final.
+      const local = offlineWriteCheck(text, e.must, e.answers);
+      const ok = outcome.kind === 'ai' ? outcome.result.ok : local.ok;
+      await save(e, text, ok, ok ? XP.write : 0, writeAnswerId);
+      review = [...review, outcome.kind === 'ai' ? { q: e.task_es, mine: text, ans: outcome.result.corrected, why: outcome.result.explanation_es } : { q: e.task_es, mine: text, ans: e.answers[0], why: outcome.message }];
+      return next();
+    }
     if (outcome.kind === 'ai') {
       const r = outcome.result;
       await save(e, text, r.ok, r.ok ? XP.write : 0, writeAnswerId);
@@ -479,6 +488,7 @@
     tookMs = Date.now() - Date.parse(startedAt);
     bonus = passed ? run.bonus + (miss === 0 ? 5 : 0) : 0;
     finished = true;
+    sheet = null;
     await progress.endSession({ session_id: sessionId, ...run.save, started_at: startedAt, completed: passed ? 1 : 0, xp: bonus });
     nudge();
     if (passed) SND.done(); else SND.bad();
@@ -599,7 +609,7 @@
       <div class="done">
         {#if passed}<div class="sparks" aria-hidden="true">{#each Array(14) as _, k (k)}<i style="--a:{k * 25.7}deg;--d:{90 + (k % 3) * 34}px;--h:var(--{['volt', 'c0', 'c1', 'c2'][k % 4]})"></i>{/each}</div>{/if}
         <Character id={run.character} size={170} bind:el={face} />
-        <h1>{#if !passed}{exam ? `${Math.round(score * 100)}%. Te faltó poco` : 'Se acabaron las vidas'}{:else if exam}{play.kind === 'salto' ? 'Salto logrado' : 'Control aprobado'}{:else if play.kind === 'oro'}Nivel dorado{:else if run.last}Nivel completo{:else if miss === 0}Sin un solo error{:else}Sesión terminada{/if}</h1>
+        <h1>{#if !passed}{exam ? `${Math.round(score * 100)}%: ${score >= run.exam! - 0.15 ? 'te faltó poco' : 'todavía no'}` : 'Se acabaron las vidas'}{:else if exam}{play.kind === 'salto' ? 'Salto logrado' : 'Control aprobado'}{:else if play.kind === 'oro'}Nivel dorado{:else if run.last}Nivel completo{:else if miss === 0}Sin un solo error{:else}Sesión terminada{/if}</h1>
         <p class="muted">{#if !passed}{exam ? `Se aprueba con ${Math.round(run.exam! * 100)}%. Mira abajo qué repasar y vuelve a intentarlo cuando quieras.` : 'Repasa el nivel y vuelve por el oro.'}{:else}{run.title}{/if}</p>
         <div class="stats num">
           <div style="--c:var(--c1)"><span>XP</span><b>+{xp + bonus}</b></div>
@@ -607,7 +617,7 @@
           <div style="--c:var(--c3)"><span>Tiempo</span><b>{clock(tookMs)}</b></div>
         </div>
         {#if passed}<p class="gain num">{@html I.volt}+{VOLT_SESSION} voltios{#if bestCombo >= 5}<span>· {bestCombo} aciertos seguidos</span>{/if}</p>{/if}
-        {#each progress.claimable as q (q.id)}<p class="quest">{@html I.n_misiones}<span>Misión lista: {q.text}</span></p>{/each}
+        {#each progress.claimable.filter((q) => !readyBefore.has(q.id)) as q (q.id)}<p class="quest">{@html I.n_misiones}<span>Misión lista: {q.text}</span></p>{/each}
         {#if review.length}
           <div class="rev"><h2>Para repasar</h2>
             {#each review as r, k (k)}<div><small>{r.q}</small><b lang="en">{r.ans}</b><p>{r.why}</p></div>{/each}
@@ -651,10 +661,11 @@
           {@render opts()}
         {:else if ex.type === 'fill_gap'}
           {@const parts = ex.sentence.split('___')}
+          {@const tail = parts[1].match(/^(\S*)([\s\S]*)$/)!}
           <h1>Completa la frase</h1>
           <div class="scene">
             <Character id={who} size={110} bind:el={face} />
-            <div class="bub big-t" lang="en">{parts[0]}<span class="blank" class:fill={picked !== null}>{picked !== null ? options[picked].t : '\u00a0'}</span>{parts[1]}</div>
+            <div class="bub big-t" lang="en">{parts[0]}<span class="nb"><span class="blank" class:fill={picked !== null}>{picked !== null ? options[picked].t : '\u00a0'}</span>{tail[1]}</span>{tail[2]}{#if ex.hint_es}<p class="tr" lang="es">{ex.hint_es}</p>{/if}</div>
           </div>
           {@render opts(true)}
         {:else if ex.type === 'match'}
@@ -766,7 +777,8 @@
   <Modal title="¿Salir de la sesión?" onclose={() => (confirming = false)}>
     <div class="out"><Character id="chispa" size={120} />
       <p>Lo que respondiste queda guardado, pero esta sesión empezará desde el principio.</p>
-      <button class="btn block" onclick={() => (confirming = false)}>Seguir estudiando</button>
+      <!-- svelte-ignore a11y_autofocus -->
+      <button class="btn block" autofocus onclick={() => (confirming = false)}>Seguir estudiando</button>
       <button class="link" onclick={exit}>Salir igual</button></div>
   </Modal>
 {/if}
@@ -816,6 +828,7 @@
   .pairs .opt.ok { opacity: 0.45; transition: opacity 0.6s 0.35s; }
   @media (hover: hover) { .opt:not(:disabled):not([aria-pressed='true']):not(.on):not(.no):hover, .tile:not(:disabled):hover { background: var(--bg); } }
 
+  .nb { white-space: nowrap; }
   .blank { display: inline-block; min-width: 84px; border-bottom: 3px solid var(--mute); text-align: center; font-weight: 700; line-height: 1.25; padding: 0 6px; margin: 0 2px; }
   .blank.fill { color: var(--c1); border-color: var(--c1); }
   :global([data-theme='dark']) .blank.fill { color: #8DB4FF; }
@@ -849,7 +862,7 @@
 
   .chat { display: flex; flex-direction: column; gap: 10px; }
   .msg { display: flex; gap: 8px; align-items: flex-end; max-width: 88%; animation: rise 0.35s var(--out) both; }
-  .msg .bub { margin: 0; }
+  .msg .bub { margin: 0; flex: 0 1 auto; }
   .msg.me { align-self: flex-end; }
   .msg.me .bub { background: var(--c1); border-color: var(--c1); color: #fff; border-radius: 18px 18px 5px 18px; }
   .msg.hint .bub { background: color-mix(in srgb, var(--volt) 20%, var(--surface)); border-color: var(--volt); }

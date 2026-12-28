@@ -1,7 +1,7 @@
 /** Prepara cada tipo de sesión: qué ejercicios lleva, con qué reglas y cómo se guarda. */
 import {
   buildControl, buildGold, buildJump, buildPractice, buildReview, buildSession, CONTROL_PASS, controlKey, findExercise, goldKey, jumpKey, JUMP_PASS,
-  LIVES, pathNodes, SESSION_NAMES, SESSIONS, sessionKey, type PracticeKind, type SessionCtx,
+  LIVES, pathNodes, reviewQueue, SESSION_NAMES, SESSIONS, sessionKey, type PracticeKind, type SessionCtx,
 } from '../../shared/path';
 import type { CharacterId, Exercise, StudySession } from '../../shared/types';
 import type { LoadedCourse } from './course';
@@ -52,7 +52,7 @@ export const seenLessons = (course: LoadedCourse) => {
   const ids = new Set(progress.answers.map((a) => a.lesson_id));
   return course.order.filter((l) => ids.has(l.id));
 };
-export const dueItems = (course: LoadedCourse) => progress.due.map((d) => course.itemById.get(d.item_id)).filter((x) => !!x);
+export const dueItems = (course: LoadedCourse) => reviewQueue(progress.cards.values(), course.itemById, progress.today);
 
 export function prepare(p: Play, course: LoadedCourse): Prepared {
   const ctx: SessionCtx = { course, review: dueItems(course) };
@@ -72,7 +72,7 @@ export function prepare(p: Play, course: LoadedCourse): Prepared {
       }
       case 'control': {
         const s = course.sections.find((x) => x.id === p.sectionId)!;
-        return { ...base, title: `Control ${s.code}`, sub: s.title_es, exercises: buildControl(s, ctx), character: 'tuerca', exam: CONTROL_PASS, bonus: 40, save: { kind: 'lesson', lesson_id: controlKey(s.id) } };
+        return { ...base, title: course.controls?.find((c) => c.section_id === s.id)?.title_es ?? `Control ${s.code}`, sub: s.title_es, exercises: buildControl(s, ctx), character: 'tuerca', exam: CONTROL_PASS, bonus: 40, save: { kind: 'lesson', lesson_id: controlKey(s.id) } };
       }
       case 'salto': {
         const nodes = pathNodes(course.sections, progress.lessons);

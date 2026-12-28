@@ -8,8 +8,8 @@
 <section class="card goal">
   <svg viewBox="0 0 64 64" role="img" aria-label="{xp} de {progress.goal} XP hoy"><circle cx="32" cy="32" r="26" stroke="var(--node)" /><circle cx="32" cy="32" r="26" stroke={pct >= 1 ? 'var(--ok)' : 'var(--pri)'} stroke-dasharray="{C * pct} {C}" stroke-linecap="round" transform="rotate(-90 32 32)" opacity={pct ? 1 : 0} class="v" /></svg>
   <div>
-    <b class="num">{xp} de {progress.goal} XP hoy</b>
-    <p>{#if progress.streak.todayMet}Meta cumplida. La racha está a salvo.
+    <b class="num">{pct >= 1 ? `${xp} XP hoy` : `${xp} de ${progress.goal} XP hoy`}</b>
+    <p>{#if progress.streak.todayMet}Meta de {progress.goal} cumplida. La racha está a salvo.
       {:else if progress.streak.current}Faltan {progress.goal - xp} XP para no cortar {progress.streak.current === 1 ? 'tu racha' : `${progress.streak.current} días de racha`}.
       {:else}Una sesión corta y empiezas racha.{/if}</p>
   </div>

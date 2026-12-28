@@ -25,6 +25,7 @@
   const sec = $derived(secs.find((s) => s.id === secId)!);
   const next = $derived(secs[secs.indexOf(sec) + 1] as Section | undefined);
   const passed = (s: Section) => progress.lessons.get(controlKey(s.id))?.status === 'completed';
+  const control = (s: Section) => course.controls?.find((c) => c.section_id === s.id);
   const secPct = (s: Section) => {
     const ids = s.units.flatMap((u) => u.lessons);
     return Math.round((100 * ids.reduce((n, id) => n + sessionsDone(progress.lessons, id), 0)) / (ids.length * SESSIONS));
@@ -89,10 +90,22 @@
     secId = s.id;
     document.querySelector('.scroll')?.scrollTo({ top: 0 });
   }
-  onMount(() => {
+  const toCurrent = () => {
     const el = document.querySelector<HTMLElement>('.node.current');
     // Al abrir por primera vez se ve el comienzo; después, justo donde quedaste.
     if (el && current !== course.order[0].id) el.scrollIntoView({ block: 'center' });
+  };
+  onMount(toCurrent);
+  // En un aparato nuevo el progreso llega de la nube unos segundos después de abrir.
+  const opened = Date.now();
+  // svelte-ignore state_referenced_locally
+  let shown = current;
+  $effect(() => {
+    if (current === shown) return;
+    shown = current;
+    if (Date.now() - opened > 8_000 || sel) return;
+    secId = sectionOf(current).id;
+    void tick().then(toCurrent);
   });
   const unitDone = (u: Unit) => u.lessons.filter((id) => nodes.get(id)!.done === SESSIONS).length;
 </script>
@@ -179,7 +192,7 @@
   <span class="medal-ic" class:on={passed(sec)}>{@html passed(sec) ? I.check : I.trophy}</span>
   <div>
     <h2>Control {sec.code}</h2>
-    <p class="muted">{passed(sec) ? 'Aprobado. Puedes repetirlo cuando quieras.' : `Preguntas de las ${sec.units.length} unidades, sin pistas. Apruebas con 70%. Si ya dominas este subnivel, hazlo ahora y pasas al siguiente.`}</p>
+    <p class="muted">{passed(sec) ? 'Aprobado. Puedes repetirlo cuando quieras.' : `${control(sec)?.intro_es ?? 'Preguntas de todas las unidades, sin pistas.'} Si ya dominas este subnivel, puedes hacerlo ahora y pasar al siguiente.`}</p>
   </div>
   <button class="btn" class:ghost={passed(sec)} onclick={() => { SND.tap(); app.start({ kind: 'control', sectionId: sec.id }); }}>{passed(sec) ? 'Repetir control' : 'Hacer el control'}</button>
 </section>

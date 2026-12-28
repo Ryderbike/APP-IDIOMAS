@@ -117,7 +117,7 @@ textarea { min-height: 120px; resize: none; }
 @keyframes wave { to { transform: rotate(-20deg); } }
 @keyframes jump { 15% { transform: scale(1.06, 0.92); } 50% { transform: translateY(-13%) scale(0.97, 1.05); } 85% { transform: scale(1.05, 0.94); } }
 @keyframes shake { 25% { transform: translateX(-4%); } 75% { transform: translateX(4%); } }
-@keyframes dead { 15%, 72% { transform: rotate(-86deg) translate(6%, 16%); } }
+@keyframes dead { 15%, 72% { transform: rotate(-86deg) translate(24%, 44%); } }
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
 @keyframes pop { from { transform: scale(0.7); opacity: 0; } }
 @keyframes slide { from { opacity: 0; transform: translateX(28px); } }

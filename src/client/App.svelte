@@ -123,7 +123,7 @@
   nav .t-tienda { display: none; }
   .ic { position: relative; }
   .ic :global(svg) { width: 25px; height: 25px; }
-  .badge { position: absolute; top: -6px; left: 14px; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 99px; background: var(--bad); color: #fff; font: 700 11px/19px var(--body); text-align: center; box-shadow: 0 0 0 2px var(--surface); }
+  .badge { position: absolute; top: -7px; left: 17px; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 99px; background: var(--bad); color: #fff; font: 700 11px/19px var(--body); text-align: center; box-shadow: 0 0 0 2px var(--surface); }
   .banner { display: flex; gap: 12px; align-items: center; padding: 10px 16px; background: var(--volt); color: #2F2000; font-size: 15px; line-height: 1.35; }
   .banner span { flex: 1; }
   .banner .mini { background: #2F2000; color: #fff; flex: none; }
@@ -144,7 +144,7 @@
   /* PC: menú con nombres, ruta al centro y tu día a la derecha. */
   @media (min-width: 1080px) {
     nav { width: 248px; padding: 24px 16px 18px; }
-    nav button { display: flex; justify-content: flex-start; align-items: center; gap: 16px; padding: 0 16px; min-height: 52px; font: 700 17px var(--display); }
+    nav button, nav .t-tienda { display: flex; justify-content: flex-start; align-items: center; gap: 16px; padding: 0 16px; min-height: 52px; font: 700 17px var(--display); }
     nav button .lb { color: var(--ink); }
     .logo { display: flex; align-items: center; gap: 12px; padding: 0 8px; margin-bottom: 20px; }
     .logo b { display: block; font: 850 25px var(--display); font-stretch: 116%; letter-spacing: -0.035em; }

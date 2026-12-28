@@ -19,7 +19,6 @@ export const MSG = {
   audioFailed: 'Este audio no quiso cargar. Te dejo el texto, o puedes saltar el ejercicio sin perder nada.',
   tapForSound: 'Toca aquí para activar el sonido.',
   saveFailed: 'No pude guardar tu progreso en este dispositivo. Descarga una copia ahora para no perder nada.',
-  mayLoseData: 'Este navegador podría borrar tu progreso. Te recomiendo descargar una copia de vez en cuando.',
   syncStuck: 'Hace un día que no logro guardar tu progreso en la nube. Aquí sigue a salvo y lo intento de nuevo solo.',
   badBackup: 'Este archivo no parece una copia de Triolingo, o está dañado. No cambié nada.',
   crashed: 'Algo se rompió por aquí. Te llevé de vuelta y no perdiste nada.',

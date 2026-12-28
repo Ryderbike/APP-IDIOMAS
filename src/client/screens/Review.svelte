@@ -33,9 +33,9 @@
   const hash = (s: string) => { let h = 2166136261; for (const ch of s) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return h >>> 0; };
   const pos = (id: string, k: number) => {
     const h = hash(id);
-    // Rejilla suelta para que no se encimen: 4 columnas, filas según el orden.
+    // Rejilla suelta para que no se encimen: 4 columnas, filas alternadas y un desorden pequeño.
     const col = k % 4, row = Math.floor(k / 4);
-    return { x: 10 + col * 25 + (h % 12), y: 8 + row * 15 + ((h >> 8) % 8) };
+    return { x: 10.5 + col * 25 + (row % 2) * 4 + (h % 4), y: 7 + row * 16 + ((h >> 8) % 5) };
   };
 
   // Tarjeta actual
@@ -156,7 +156,7 @@
   .star :global(svg) { width: 20px; height: 20px; transition: transform 0.3s var(--spr); }
   .star.due :global(svg) { color: #FF7A3D; animation: tw 1.6s ease-in-out infinite; }
   .star.on :global(svg) { transform: scale(1.6); }
-  .star span { color: #DCE5F0; max-width: 104px; line-height: 1.15; }
+  .star span { color: #DCE5F0; width: 78px; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   @keyframes tw { 50% { transform: scale(1.35); } }
   .empty { display: grid; justify-items: center; gap: 16px; padding: 40px 0; }
   .rcard { background: #FFFFFF14; border-radius: 18px; padding: 16px; animation: rise 0.35s var(--out); display: grid; gap: 10px; }

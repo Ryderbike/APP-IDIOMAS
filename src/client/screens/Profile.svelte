@@ -156,7 +156,7 @@
 <div class="head"><h1>Perfil</h1></div>
 
 <h2 class="section-title">Ajustes</h2>
-<div class="card settings">
+<div class="card settings cols2">
   <label>Meta diaria
     <select value={progress.settings.daily_xp_goal} onchange={(e) => set('daily_xp_goal', e.currentTarget.value)}>
       {#each ['10', '20', '30', '50', '100', '150'] as g (g)}<option value={g}>{g} XP {g === '10' ? '(suave)' : g === '30' ? '(una sesión corta)' : g === '100' ? '(intensa)' : g === '150' ? '(modo examen)' : ''}</option>{/each}
@@ -331,5 +331,5 @@
   .tech { margin: 28px 0 18px; border-top: 2px solid var(--line); padding: 14px 2px; }
   .tech summary { font-weight: 700; cursor: pointer; min-height: 32px; }
   .tech .list { margin: 8px 0 12px; gap: 4px; }
-  @media (min-width: 600px) { .settings:first-of-type { grid-template-columns: 1fr 1fr; align-items: start; } .settings:first-of-type > p { grid-column: 1 / -1; } }
+  @media (min-width: 600px) { .cols2 { grid-template-columns: 1fr 1fr; align-items: start; } .cols2 > p { grid-column: 1 / -1; } }
 </style>
