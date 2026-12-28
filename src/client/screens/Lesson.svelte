@@ -17,6 +17,7 @@
   import { correctWrite, enqueue, type Outcome } from '../lib/ai';
   import { app } from '../lib/app.svelte';
   import { I } from '../lib/art';
+  import { medals } from '../lib/badges.svelte';
   import { getMeta, setMeta } from '../lib/db';
   import { clock } from '../lib/format';
   import { hear, SPEAK_PASS, speakScore, stopHearing, wordHits } from '../lib/hear';
@@ -490,6 +491,7 @@
     finished = true;
     sheet = null;
     await progress.endSession({ session_id: sessionId, ...run.save, started_at: startedAt, completed: passed ? 1 : 0, xp: bonus });
+    medals.quiet = false;
     nudge();
     if (passed) SND.done(); else SND.bad();
     await tick();
@@ -545,8 +547,9 @@
     }
   }
 
-  onMount(() => { void step(); });
-  onDestroy(() => { stopVoice(); stopHearing(); });
+  // Los avisos de logro esperan al final: a mitad de un ejercicio distraen y tapan la voz.
+  onMount(() => { medals.quiet = true; void step(); });
+  onDestroy(() => { medals.quiet = false; stopVoice(); stopHearing(); });
 
   const goLabel = $derived(ex?.type === 'story' || ex?.type === 'conversation' || exam ? 'Continuar' : 'Comprobar');
   const writeHasMust = (e: WriteEx) => e.must.filter((m) => !norm(typed).includes(norm(m)));
