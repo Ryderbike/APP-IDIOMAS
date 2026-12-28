@@ -1,9 +1,9 @@
 /**
  * Lista todo lo que se dice en voz alta en la app, en el orden de la ruta, con su archivo de voz.
  * Lee el contenido ya compilado (npm run content), donde el nombre del personaje está puesto.
- * Uso: node scripts/audio-lines.mjs [unidad ...] > frases.json   (Node 22.18 o más)
+ * Uso: node scripts/audio-lines.mjs [unidad o tramo ...] > frases.json   (Node 22.18 o más)
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { clipId, clipText } from '../src/shared/clip.ts';
 
@@ -18,35 +18,31 @@ const say = (text) => {
   if (!t) return;
   if (/[{}]/.test(t)) throw new Error(`Falta reemplazar un nombre en "${t}"`);
   const file = `${who}/${clipId(t)}.mp3`;
-  if (!out.has(file)) out.set(file, { file, text: t, name: t.includes(name) });
+  // La versión con puntuación dice mejor la frase (una pregunta suena a pregunta).
+  if (!out.has(file) || t.length > out.get(file).text.length) out.set(file, { file, text: t, name: t.includes(name) });
 };
 const exercise = (e) => {
-  if (e.type === 'read') return; // las lecturas no llevan voz
+  if (e.type === 'read' || e.type === 'listen') say(e.answers[0]); // la respuesta se oye al corregir; la lectura no
+  if (e.type === 'read') return;
   e.lines?.forEach(say);
-  Object.keys(e.glossary ?? {}).forEach(say);
   say(e.say); say(e.fixed);
   if (e.type === 'dictation') say(e.text);
   for (const t of e.turns ?? []) { say(t.say); t.options.forEach((o) => say(o.reply)); }
   if (e.type === 'word_bank' || e.type === 'write') say(e.answers[0]);
-  if (e.type === 'fill_gap') say(e.sentence.replace('___', e.answers[0]));
+  if (e.type === 'fill_gap') say(e.sentence.replace('___', e.answers[0]).replace(' / ', ' '));
 };
 
 const c = course.characters[0];
-[c.hello, ...c.praise, ...c.oops].forEach(say);
+const DONE = ['Not this time. Now we know what to practice.', 'Perfect run. Not a single mistake.', 'Done! Mistakes became data. Great work.'];
+[c.hello, ...c.praise, ...c.oops, ...DONE].forEach(say);
 const lessons = new Map(course.lessons.map((l) => [l.id, l]));
 for (const u of course.units) {
   if (only.size && !only.has(u.id)) continue;
   for (const id of u.lessons) {
     const l = lessons.get(id);
-    for (const i of l.items) if (i.kind === 'chunk') say(i.text_en);
+    for (const i of l.items) if (i.kind !== 'grammar') { say(i.text_en); say(i.example_en); }
     l.exercises.forEach(exercise);
   }
 }
-if (!only.size) {
-  for (const k of course.controls ?? []) k.exercises.forEach(exercise);
-  if (existsSync(root + 'content/vocab.json')) {
-    const v = read('content/vocab.json');
-    for (const w of Array.isArray(v) ? v : Object.values(v).flat()) { say(w.en); say(w.example); }
-  }
-}
+for (const k of course.controls ?? []) if (!only.size || only.has(k.section_id)) k.exercises.forEach(exercise);
 process.stdout.write(JSON.stringify([...out.values()], null, 1));

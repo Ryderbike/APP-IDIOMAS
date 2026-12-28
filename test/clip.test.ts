@@ -5,6 +5,7 @@ describe('audios de los personajes', () => {
   it('la misma frase da el mismo archivo con comillas o apóstrofos distintos', () => {
     expect(clipId('“I’m Lía.”')).toBe(clipId("I'm Lía."));
     expect(clipId("I'm Lía.")).not.toBe(clipId("I'm Lia."));
+    expect(clipId('What do you do?')).toBe(clipId('What do you do'));
     expect(clipId('Hi')).toMatch(/^[0-9a-f]{14}$/);
     expect(clipText('  a   b ')).toBe('a b');
   });

@@ -1,10 +1,10 @@
 /** Nombre del archivo de voz de una frase: lo usan la app y el script que genera los audios. */
 export const clipText = (text: string) => text.trim().replace(/^[“"]+|[”"]+$/g, '').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
 
-/** Huella corta y estable de la frase (cyrb53). */
+/** Huella corta y estable de la frase (cyrb53). El punto final no cuenta: la app muestra algunas frases sin él. */
 export function clipId(text: string): string {
   let a = 0xdeadbeef, b = 0x41c6ce57;
-  for (const ch of clipText(text)) {
+  for (const ch of clipText(text).replace(/[.!?…]+$/, '')) {
     const c = ch.codePointAt(0)!;
     a = Math.imul(a ^ c, 2654435761);
     b = Math.imul(b ^ c, 1597334677);

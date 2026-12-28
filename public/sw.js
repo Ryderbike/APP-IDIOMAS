@@ -1,5 +1,5 @@
 /* Service worker de Triolingo: la app y las lecciones funcionan sin internet. Basado en el de App pololos. */
-const VERSION = 'puente-v3';
+const VERSION = 'puente-v4';
 // Las voces pesan más y no cambian: van aparte y sobreviven a las actualizaciones de la app.
 const AUDIO = 'puente-voces-v1';
 const SHELL = ['/', '/content/course.json', '/manifest.webmanifest', '/icon.svg', '/apple-touch-icon.png'];
