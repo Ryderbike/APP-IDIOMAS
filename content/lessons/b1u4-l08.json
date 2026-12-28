@@ -3,7 +3,6 @@
   "unit_id": "b1u4",
   "position": 8,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Escribir: el reporte del día",
   "theme_es": "Ingeniería",
   "grammar_es": "escribir un reporte breve: done, in progress, blocked",
@@ -46,7 +45,7 @@
         "Done: things you have finished. Use the present perfect.",
         "In progress: things you are doing now. Use the present continuous.",
         "Blocked: things you can't do, and why.",
-        "Tuerca's last report had one word: done. She was very proud."
+        "My last report had one word: done. I was very proud."
       ],
       "glossary": {
         "report": "reporte",
@@ -111,7 +110,6 @@
     {
       "id": "b1u4-l08-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Read me your \"done\" line.",

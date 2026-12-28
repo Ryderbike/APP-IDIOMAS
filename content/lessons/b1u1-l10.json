@@ -3,7 +3,6 @@
   "unit_id": "b1u1",
   "position": 10,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Misión: preséntate en la videollamada",
   "theme_es": "Autoconocimiento",
   "grammar_es": "presentarse: presente simple y continuo, verbos de estado, preguntas",
@@ -42,9 +41,9 @@
       "id": "b1u1-l10-ex01",
       "type": "story",
       "lines": [
-        "Mission time. The whole lab is on a video call.",
-        "Kiko has his camera on. He's in his hammock, of course.",
-        "Lía is calling from Dublin. It's raining there, of course.",
+        "Mission time. The whole team is on a video call.",
+        "Leo has his camera on. He's in his hammock, of course.",
+        "Emma is calling from Dublin. It's raining there, of course.",
         "You have one minute to introduce yourself.",
         "Start with: can everyone hear me okay?"
       ],
@@ -59,8 +58,8 @@
     {
       "id": "b1u1-l10-ex02",
       "type": "listen",
-      "say": "Lía is calling from Dublin. It's raining there, of course.",
-      "question_es": "¿Qué tiempo hace donde está Lía?",
+      "say": "Emma is calling from Dublin. It's raining there, of course.",
+      "question_es": "¿Qué tiempo hace donde está Emma?",
       "answers": [
         "It's raining"
       ],
@@ -98,7 +97,7 @@
             {
               "text": "A bit about me: I'm an analyst, and I'm learning English to work abroad.",
               "ok": true,
-              "reply": "Work abroad! Lía is already packing a welcome umbrella."
+              "reply": "Work abroad! Emma is already packing a welcome umbrella."
             },
             {
               "text": "A bit about me: I'm analyst and I learning English.",
@@ -113,7 +112,7 @@
             {
               "text": "I like hiking and I'm into old movies.",
               "ok": true,
-              "reply": "Old movies. Kiko approves from the hammock."
+              "reply": "Old movies. Leo approves from the hammock."
             },
             {
               "text": "I'm liking hiking and old movies.",
@@ -128,7 +127,7 @@
             {
               "text": "Feel free to reach out if you need anything.",
               "ok": true,
-              "reply": "Very professional. The lab applauds."
+              "reply": "Very professional. The team applauds."
             },
             {
               "text": "Feel free to reach me out.",

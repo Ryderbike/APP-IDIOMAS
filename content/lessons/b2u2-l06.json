@@ -3,12 +3,11 @@
   "unit_id": "b2u2",
   "position": 6,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Preguntas difíciles y cómo ganar tiempo",
   "theme_es": "Carrera e ingeniería",
   "grammar_es": "ganar tiempo y responder con honestidad: That's a good question, Let me think about that, To be honest",
   "can_do_es": "Manejar preguntas incómodas sin bloquearte.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -110,7 +109,6 @@
     {
       "id": "b2u2-l06-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "What is your biggest weakness?",

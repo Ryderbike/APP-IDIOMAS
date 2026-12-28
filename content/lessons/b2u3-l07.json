@@ -3,8 +3,7 @@
   "unit_id": "b2u3",
   "position": 7,
   "cefr": "B2",
-  "character": "lia",
-  "title_es": "Lía te cuenta la reunión",
+  "title_es": "Lo que se dijo en la reunión",
   "theme_es": "Vivir fuera y trabajo",
   "grammar_es": "reportar lo dicho en una reunión: said, asked, suggested, agreed, pointed out",
   "can_do_es": "Entender un resumen oral de una reunión y hacer preguntas.",
@@ -43,9 +42,9 @@
       "type": "story",
       "lines": [
         "You missed the Puente team meeting. Don't worry, I took notes.",
-        "Tuerca said the app would be ready in March. Pastor asked whether we had enough money.",
-        "Chispa pointed out that the budget was tight, and suggested looking for an investor.",
-        "Kiko admitted he had fallen asleep. Twice.",
+        "Rita said the app would be ready in March. Marco asked whether we had enough money.",
+        "Nora pointed out that the budget was tight, and suggested looking for an investor.",
+        "Leo admitted he had fallen asleep. Twice.",
         "In the end, we agreed to meet again next Tuesday."
       ],
       "glossary": {
@@ -60,8 +59,8 @@
     {
       "id": "b2u3-l07-ex02",
       "type": "listen",
-      "say": "Chispa pointed out that the budget was tight, and suggested looking for an investor.",
-      "question_es": "¿Qué propuso Chispa?",
+      "say": "Nora pointed out that the budget was tight, and suggested looking for an investor.",
+      "question_es": "¿Qué propuso Nora?",
       "answers": [
         "Looking for an investor"
       ],
@@ -95,7 +94,7 @@
     {
       "id": "b2u3-l07-ex04",
       "type": "fill_gap",
-      "sentence": "Pastor asked ___ we had enough money.",
+      "sentence": "Marco asked ___ we had enough money.",
       "answers": [
         "whether"
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b2u3-l07-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "So, any questions about the meeting?",
@@ -119,7 +117,7 @@
             {
               "text": "Yes. Did anyone mention the deadline?",
               "ok": true,
-              "reply": "Tuerca said the app would be ready in March."
+              "reply": "Rita said the app would be ready in March."
             },
             {
               "text": "Yes. Somebody mentioned about the deadline?",
@@ -132,14 +130,14 @@
           "say": "Anything else?",
           "options": [
             {
-              "text": "What did Pastor say about the money?",
+              "text": "What did Marco say about the money?",
               "ok": true,
-              "reply": "He asked whether we had enough. Chispa said no, politely."
+              "reply": "He asked whether we had enough. Nora said no, politely."
             },
             {
-              "text": "What Pastor said about the money?",
+              "text": "What Marco said about the money?",
               "ok": false,
-              "reply": "Question order: What did Pastor say?"
+              "reply": "Question order: What did Marco say?"
             }
           ]
         },
@@ -149,7 +147,7 @@
             {
               "text": "Definitely. Could you tell me what time it starts?",
               "ok": true,
-              "reply": "At ten. Bring coffee for Kiko."
+              "reply": "At ten. Bring coffee for Leo."
             },
             {
               "text": "Definitely. Could you tell me what time does it start?",
@@ -175,12 +173,12 @@
     {
       "id": "b2u3-l07-ex07",
       "type": "spot_error",
-      "sentence": "Tuerca said the app will be ready in March.",
+      "sentence": "Rita said the app will be ready in March.",
       "wrong": [
         4,
         5
       ],
-      "fixed": "Tuerca said the app would be ready in March.",
+      "fixed": "Rita said the app would be ready in March.",
       "why_es": "En estilo indirecto, will pasa a would.",
       "item_ids": [
         "gr-b2u3-l07"

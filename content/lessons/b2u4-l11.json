@@ -1,0 +1,206 @@
+{
+  "id": "b2u4-l11",
+  "unit_id": "b2u4",
+  "position": 7,
+  "cefr": "B2",
+  "title_es": "Un poco más, muchísimo más",
+  "theme_es": "Inversiones",
+  "grammar_es": "modificar comparaciones: far, much, slightly, by far, nowhere near as… as, twice as… as",
+  "can_do_es": "Comparar cifras y opciones con precisión.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u4-l11",
+      "kind": "grammar",
+      "text_en": "modificar comparaciones: far, much, slightly, by far, nowhere near as… as, twice as… as",
+      "meaning_es": "Comparar cifras y opciones con precisión."
+    },
+    {
+      "id": "it-b2u4-l11-k1",
+      "kind": "chunk",
+      "text_en": "It's far more expensive than last year.",
+      "meaning_es": "Es mucho más caro que el año pasado."
+    },
+    {
+      "id": "it-b2u4-l11-k2",
+      "kind": "chunk",
+      "text_en": "This fund is slightly riskier.",
+      "meaning_es": "Este fondo es ligeramente más arriesgado."
+    },
+    {
+      "id": "it-b2u4-l11-k3",
+      "kind": "chunk",
+      "text_en": "It's by far the best option.",
+      "meaning_es": "Es, con diferencia, la mejor opción."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u4-l11-ex01",
+      "type": "story",
+      "lines": [
+        "I compared three ovens. The red one is slightly cheaper, but far slower.",
+        "The blue one costs twice as much as the red one. My wallet cried a little.",
+        "The old one is nowhere near as fast as the others. But it has history.",
+        "My mother says the old one is by far the best. She doesn't pay the electricity.",
+        "In business, better is not enough. How much better? That is the question."
+      ],
+      "glossary": {
+        "ovens": "hornos",
+        "wallet": "cartera",
+        "slightly": "ligeramente",
+        "electricity": "electricidad"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u4-l11-ex02",
+      "type": "listen",
+      "say": "The blue one costs twice as much as the red one.",
+      "question_es": "Si el rojo cuesta 500, ¿cuánto cuesta el azul?",
+      "answers": [
+        "1,000"
+      ],
+      "distractors": [
+        "500",
+        "250"
+      ],
+      "why_es": "Twice as much as = el doble que.",
+      "item_ids": [
+        "gr-b2u4-l11"
+      ]
+    },
+    {
+      "id": "b2u4-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Es, con diferencia, la mejor opción.",
+      "answers": [
+        "It's by far the best option",
+        "It is by far the best option"
+      ],
+      "distractors": [
+        "more",
+        "very",
+        "better"
+      ],
+      "item_ids": [
+        "gr-b2u4-l11",
+        "it-b2u4-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "Bonds are usually ___ safer than single stocks.",
+      "answers": [
+        "much"
+      ],
+      "distractors": [
+        "very",
+        "by far the"
+      ],
+      "why_es": "Con comparativos se usa much o far, nunca very.",
+      "item_ids": [
+        "gr-b2u4-l11",
+        "it-b2u4-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "My savings are nowhere near ___ yours.",
+      "answers": [
+        "as big as"
+      ],
+      "distractors": [
+        "bigger than",
+        "so big than"
+      ],
+      "why_es": "Nowhere near + as… as: ni de lejos tan grande como.",
+      "item_ids": [
+        "gr-b2u4-l11"
+      ]
+    },
+    {
+      "id": "b2u4-l11-ex06",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "Which truck should I buy, the new one or the used one?",
+          "options": [
+            {
+              "text": "The used one is far cheaper and only slightly older.",
+              "ok": true,
+              "reply": "You speak like my accountant, but nicer."
+            },
+            {
+              "text": "The used one is very cheaper and few older.",
+              "ok": false,
+              "reply": "Try: far cheaper, slightly older."
+            }
+          ]
+        },
+        {
+          "say": "And the electric one?",
+          "options": [
+            {
+              "text": "It costs twice as much as the used one.",
+              "ok": true,
+              "reply": "Twice! I need to sit down."
+            },
+            {
+              "text": "It costs the double than the used one.",
+              "ok": false,
+              "reply": "We say: twice as much as."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u4-l11"
+      ]
+    },
+    {
+      "id": "b2u4-l11-ex07",
+      "type": "dictation",
+      "text": "This fund is slightly riskier, but it's by far the best option.",
+      "item_ids": [
+        "it-b2u4-l11-k2",
+        "it-b2u4-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u4-l11-ex08",
+      "type": "spot_error",
+      "sentence": "This year's results are very better than last year's.",
+      "wrong": [
+        4
+      ],
+      "fixed": "This year's results are much better than last year's.",
+      "why_es": "Very no acompaña a comparativos: much better o far better.",
+      "item_ids": [
+        "gr-b2u4-l11",
+        "it-b2u4-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u4-l11-ex09",
+      "type": "write",
+      "task_es": "Compara dos cosas que pensaste en comprar. Di cuánto más caras, mejores o peores son.",
+      "must": [
+        "than"
+      ],
+      "answers": [
+        "The new laptop is far faster than the old one, but it's nowhere near as cheap. It costs twice as much as the basic model.",
+        "The electric bike is slightly heavier than the normal one, but it's by far the most comfortable option."
+      ],
+      "item_ids": [
+        "gr-b2u4-l11",
+        "it-b2u4-l11-k1",
+        "it-b2u4-l11-k3"
+      ]
+    }
+  ]
+}

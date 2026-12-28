@@ -3,12 +3,11 @@
   "unit_id": "b1u7",
   "position": 5,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Apps, cuentas y contraseñas",
   "theme_es": "Tecnología",
   "grammar_es": "vocabulario digital: sign up, log in, log out, reset, update; pasiva con have been",
   "can_do_es": "Entender y explicar problemas comunes con cuentas.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -43,9 +42,9 @@
       "type": "story",
       "lines": [
         "Bro, technology hates me. I tried to log in to my music app.",
-        "I forgot my password. I tried \"hammock\". Then \"hammock1\". Then \"hammock!\".",
+        "I forgot my password. I tried \"tricycle\". Then \"tricycle1\". Then \"tricycle!\".",
         "Now the app says: your account has been locked.",
-        "Tuerca says: reset your password, use a password manager, turn on two-step verification.",
+        "Rita says: reset your password, use a password manager, turn on two-step verification.",
         "I said: what if I just sing the songs myself?"
       ],
       "glossary": {
@@ -61,7 +60,7 @@
       "id": "b1u7-l05-ex02",
       "type": "listen",
       "say": "Now the app says: your account has been locked.",
-      "question_es": "¿Qué pasó con la cuenta de Kiko?",
+      "question_es": "¿Qué pasó con la cuenta de {name}?",
       "answers": [
         "It was locked"
       ],
@@ -113,7 +112,6 @@
     {
       "id": "b1u7-l05-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Help. I can't log in to my account.",

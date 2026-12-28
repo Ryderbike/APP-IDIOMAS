@@ -3,7 +3,6 @@
   "unit_id": "b2u8",
   "position": 3,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Formal o informal: la misma idea dos veces",
   "theme_es": "Registro",
   "grammar_es": "registro formal e informal: vocabulario (get/receive, ask/enquire, help/assist), contracciones, phrasal verbs vs verbos latinos",
@@ -42,7 +41,7 @@
       "id": "b2u8-l03-ex01",
       "type": "story",
       "lines": [
-        "Experiment from Lía: one idea, two outfits.",
+        "One idea, two outfits.",
         "Informal: Hey! Just wanted to check in about the job. Any news?",
         "Formal: Dear Ms. Chen, I am writing to enquire about the status of my application.",
         "Informal uses contractions, phrasal verbs, short sentences: find out, get, ask.",
@@ -112,7 +111,6 @@
     {
       "id": "b2u8-l03-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Make this formal: \"Hey, can you help me with the form?\"",

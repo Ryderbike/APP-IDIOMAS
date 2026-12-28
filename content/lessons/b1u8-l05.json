@@ -3,12 +3,11 @@
   "unit_id": "b1u8",
   "position": 5,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Hablar de pros y contras",
   "theme_es": "Decisiones",
   "grammar_es": "on the one hand, on the other hand, the main advantage, the downside is",
   "can_do_es": "Comparar ventajas y desventajas de una decisión.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -63,7 +62,7 @@
       "say": "On the other hand, I don't speak German. The downside is communication.",
       "question_es": "¿Cuál es el contra de la fábrica en Alemania?",
       "answers": [
-        "Tuerca doesn't speak German"
+        "{name} doesn't speak German"
       ],
       "distractors": [
         "The machines are old",
@@ -113,7 +112,6 @@
     {
       "id": "b1u8-l05-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Working from home or at the office? Analyze.",

@@ -1,35 +1,57 @@
-/** Dibujos propios: personajes (SVG por piezas para animarlas), íconos y sello de pasaporte. Vienen de la maqueta. */
-import type { CharacterId } from '../../shared/types';
+/** Íconos propios, macizos y de trazo grueso. Los personajes están en cast.ts. */
+const s = (d: string, w = 2.4) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const f = (d: string) => `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${d}</svg>`;
 
-const INK='#1E2A3A';
-const limbs=(a: string,l: string)=>`<g stroke="${INK}" stroke-width="3" stroke-linecap="round" fill="none">${l}<g class="ar">${a}</g></g>`;
-export const ART: Record<CharacterId, () => string>={
-chispa:()=>`<g class="bd"><ellipse cx="50" cy="93" rx="19" ry="9" fill="#fff" stroke="${INK}" stroke-width="2"/><path d="M78 74l-4 12h12l-4-12z" fill="#B9F3E4" stroke="${INK}" stroke-width="2"/><circle cx="29" cy="30" r="13" fill="#8E93A3"/><circle cx="29" cy="30" r="7" fill="#F4A7B9"/><circle cx="71" cy="30" r="13" fill="#8E93A3"/><circle cx="71" cy="30" r="7" fill="#F4A7B9"/><ellipse cx="50" cy="56" rx="30" ry="27" fill="#B7BCC9"/><path d="M45 31q5-12 12-6q-5 1-5 7z" fill="#8E93A3"/><ellipse cx="50" cy="63" rx="20" ry="17" fill="#F4F1EA"/><path d="M22 37h56" stroke="${INK}" stroke-width="3"/><circle cx="40" cy="37" r="7" fill="#7FE0D2" stroke="${INK}" stroke-width="2.5"/><circle cx="60" cy="37" r="7" fill="#7FE0D2" stroke="${INK}" stroke-width="2.5"/><circle class="ey" cx="42" cy="57" r="3.6" fill="${INK}"/><circle class="ey" cx="58" cy="57" r="3.6" fill="${INK}"/><ellipse cx="50" cy="66" rx="4.5" ry="3.2" fill="#F07C98"/><ellipse class="mo" cx="50" cy="74" rx="4.5" ry="2.6" fill="#7A2E3B"/></g>`,
-lia:()=>`<g class="bd">${limbs('<path d="M25 56L12 44"/><path d="M75 56L89 44"/>','<path d="M44 82l-4 13h-5"/><path d="M56 82l4 13h5"/>')}<path d="M50 12q3-8 9-8" stroke="#2E7D46" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M50 10C72 22 84 42 78 62C72 80 58 86 50 86C42 86 28 80 22 62C16 42 28 22 50 10Z" fill="#4FB06B" stroke="#2E7D46" stroke-width="2"/><path d="M50 68V84M50 74l-10-6M50 74l10-6" stroke="#2E7D46" stroke-width="2" fill="none"/><circle cx="41" cy="45" r="6.5" fill="#fff"/><circle cx="59" cy="45" r="6.5" fill="#fff"/><circle class="ey" cx="42" cy="46" r="3.3" fill="${INK}"/><circle class="ey" cx="60" cy="46" r="3.3" fill="${INK}"/><circle cx="34" cy="55" r="3.5" fill="#FF9DB0" opacity=".7"/><circle cx="66" cy="55" r="3.5" fill="#FF9DB0" opacity=".7"/><ellipse class="mo" cx="50" cy="58" rx="4.5" ry="3" fill="#1E4D2B"/></g>`,
-pastor:()=>`<g class="bd">${limbs('<path d="M18 68L8 56"/><path d="M82 68L92 56"/>','<path d="M42 79l-3 15h-5"/><path d="M58 79l3 15h5"/>')}<path d="M11 77A39 39 0 0 1 89 77" stroke="#5DBB63" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="7 3"/><circle cx="22" cy="58" r="3.5" fill="#E0523F"/><circle cx="78" cy="58" r="3.5" fill="#E0523F"/><circle cx="34" cy="45" r="3" fill="#E0523F"/><path d="M14 78A36 36 0 0 1 86 78Z" fill="#F2C14E" stroke="#C9932A" stroke-width="2.5"/><g class="hat"><ellipse cx="50" cy="40" rx="31" ry="6.5" fill="#D9483B" stroke="${INK}" stroke-width="2"/><path d="M38 39C38 20 62 20 62 39Z" fill="#D9483B" stroke="${INK}" stroke-width="2"/><path d="M39 35h22" stroke="#FFE14D" stroke-width="3.5"/></g><circle class="ey" cx="40" cy="57" r="3.6" fill="${INK}"/><circle class="ey" cx="60" cy="57" r="3.6" fill="${INK}"/><path d="M41 64q9-6 18 0q-9 3-18 0z" fill="#6B3B1F"/><ellipse class="mo" cx="50" cy="70" rx="4.5" ry="2.8" fill="#7A2E1B"/></g>`,
-kiko:()=>`<g class="bd"><path d="M4 40L10 66M96 40L90 66" stroke="#C9A36A" stroke-width="2.5"/>${limbs('<path d="M28 52q-12-8-2-18"/><path d="M72 52q12-8 2-18"/>','<path d="M43 82l-6 12"/><path d="M57 82l7 11"/>')}<circle cx="50" cy="58" r="26" fill="#7A4B2A"/><path d="M34 74q8 6 18 4M62 44q6 6 8 14" stroke="#5A3418" stroke-width="2" fill="none"/><ellipse cx="50" cy="35" rx="17" ry="5" fill="#FFF7E8" stroke="#5A3418" stroke-width="2"/><path d="M55 35L66 12" stroke="#FF5C8A" stroke-width="3.5" stroke-linecap="round"/><path d="M58 13Q68 1 80 11Z" fill="#FFE14D" stroke="${INK}" stroke-width="1.5"/><rect x="33" y="49" width="15" height="10" rx="4" fill="${INK}"/><rect x="52" y="49" width="15" height="10" rx="4" fill="${INK}"/><path d="M48 52h4" stroke="${INK}" stroke-width="2.5"/><path d="M36 52l4-2" stroke="#fff" stroke-width="1.6" opacity=".7"/><ellipse class="mo" cx="50" cy="69" rx="5.5" ry="2.4" fill="#2A160A"/><path d="M8 64Q50 104 92 64Q50 90 8 64Z" fill="#E8C98F" stroke="#C9A36A" stroke-width="2"/></g>`,
-tuerca:()=>`<g class="bd">${limbs('<path d="M21 62L10 70"/><path d="M79 60L91 49"/>','<path d="M42 83l-3 12h-5"/><path d="M58 83l3 12h5"/>')}<path d="M89 47l6-6m-3 9l5 2" stroke="#5E6B80" stroke-width="3" stroke-linecap="round"/><polygon points="80,58 65,84 35,84 20,58 35,32 65,32" fill="#AEB8C8" stroke="#5E6B80" stroke-width="3" stroke-linejoin="round"/><path d="M35 32L50 58M65 32L50 58" stroke="#C7D0DC" stroke-width="2" opacity=".6"/><path d="M29 34Q50 8 71 34Z" fill="#FFC83D" stroke="${INK}" stroke-width="2"/><rect x="25" y="31" width="50" height="5" rx="2.5" fill="#E0A81E" stroke="${INK}" stroke-width="1.5"/><circle class="ey" cx="41" cy="50" r="3.6" fill="${INK}"/><circle class="ey" cx="59" cy="50" r="3.6" fill="${INK}"/><circle class="mo" cx="50" cy="66" r="7" fill="#4A5568" stroke="#5E6B80" stroke-width="2"/></g>`
+export const I = {
+  flame: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 1.5c.6 4.2 6.5 6.3 6.5 12.7a7 7 0 0 1-14 0c0-3.1 1.6-5.3 3.3-6.7.2 1.7.9 2.7 1.9 3.2-.3-3.4.4-6.7 2.3-9.2z" fill="var(--flame)"/><path d="M12 21a3.7 3.7 0 0 1-3.7-3.7c0-2.3 2-3.3 3.2-5.3 1.7 1.7 4.2 2.9 4.2 5.3A3.7 3.7 0 0 1 12 21z" fill="var(--volt-hi)"/></svg>',
+  volt: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 1.5 3.5 13.7a.8.8 0 0 0 .6 1.3h5.7l-1.6 7.2c-.2.8.8 1.3 1.3.7L20.3 10.5a.8.8 0 0 0-.6-1.3h-6l1.5-7c.2-.8-.7-1.3-1.2-.7z" fill="var(--volt)"/></svg>',
+  xp: f('<path d="M12 1.8 14.9 8l6.7.8-5 4.6 1.3 6.7L12 16.8l-5.9 3.3 1.3-6.7-5-4.6L9.1 8z"/>'),
+  star: f('<path d="M12 1.8 14.9 8l6.7.8-5 4.6 1.3 6.7L12 16.8l-5.9 3.3 1.3-6.7-5-4.6L9.1 8z"/>'),
+  heart: f('<path d="M12 21C5 16 2 12.5 2 8.4A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 10 2.4C22 12.5 19 16 12 21z"/>'),
+  play: s('<path d="M4 9v6h3.5L13 19.5v-15L7.5 9z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19.3 5.7a9 9 0 0 1 0 12.6"/>'),
+  mute: s('<path d="M4 9v6h3.5L13 19.5v-15L7.5 9z" fill="currentColor"/><path d="m17 9.5 5 5m0-5-5 5"/>'),
+  slow: s('<path d="M3 16a7.5 7.5 0 0 1 15 0zM18 13.5h1.5a2 2 0 0 0 0-4H18.7M6.5 16 5.5 19M14.5 16l1 3" fill="none"/>'),
+  eye: s('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/>'),
+  close: s('<path d="M5 5l14 14M19 5 5 19"/>', 3),
+  check: s('<path d="m4.5 12.5 5 5 10-11"/>', 4),
+  cross: s('<path d="M6 6l12 12M18 6 6 18"/>', 4),
+  lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 11V8a4.5 4.5 0 0 1 9 0v3" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="4.5" y="10.5" width="15" height="10.5" rx="3" fill="currentColor"/></svg>',
+  arrow: s('<path d="M4 12h15M13 6l6 6-6 6"/>', 3),
+  back: s('<path d="M20 12H5M11 6l-6 6 6 6"/>', 3),
+  book: f('<path d="M11 5.5C9 4 6 3.5 2.5 3.7A1 1 0 0 0 1.5 4.7v13a1 1 0 0 0 1 1c3.5-.1 6.3.4 8.5 1.9zM13 5.5c2-1.5 5-2 8.5-1.8a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1c-3.5-.1-6.3.4-8.5 1.9z"/>'),
+  flask: f('<path d="M8 1.8h8a1.2 1.2 0 0 1 0 2.4h-.6V9l5.7 9.3A2.6 2.6 0 0 1 18.9 22H5.1a2.6 2.6 0 0 1-2.2-3.7L8.6 9V4.2H8a1.2 1.2 0 0 1 0-2.4zM8 14.5h8L13.5 10V4.2h-3V10z" fill-rule="evenodd"/>'),
+  blocks: f('<rect x="2" y="4" width="9" height="7" rx="2"/><rect x="13" y="4" width="9" height="7" rx="2"/><rect x="6" y="13" width="12" height="7" rx="2"/>'),
+  chat: f('<path d="M4 3h16a2.5 2.5 0 0 1 2.5 2.5v9A2.5 2.5 0 0 1 20 17h-7l-5.3 4.5c-.6.5-1.5.1-1.5-.7V17H4a2.5 2.5 0 0 1-2.5-2.5v-9A2.5 2.5 0 0 1 4 3z"/>'),
+  search: s('<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5.5 5.5"/>', 3.4),
+  pen: f('<path d="M3 21.5c-.5 0-.8-.4-.7-.9l1-4.6a2 2 0 0 1 .5-1L15.5 3.3a2.5 2.5 0 0 1 3.6 0l1.6 1.6a2.5 2.5 0 0 1 0 3.6L9 20.2a2 2 0 0 1-1 .5l-4.6 1z"/>'),
+  trophy: f('<path d="M6 2h12v2h3.5a1 1 0 0 1 1 1c0 4-2 6.5-5.2 7A6.5 6.5 0 0 1 13.5 15v3H17a1 1 0 0 1 1 1v3H6v-3a1 1 0 0 1 1-1h3.5v-3a6.5 6.5 0 0 1-3.8-3C3.5 11.5 1.5 9 1.5 5a1 1 0 0 1 1-1H6zm0 4H3.8c.2 1.8.9 3 2.3 3.6zm12 0v3.6c1.4-.6 2.1-1.8 2.3-3.6z" fill-rule="evenodd"/>'),
+  shield: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 3.5 4.7v6.6c0 5.3 3.4 9.2 8.5 11.2 5.1-2 8.5-5.9 8.5-11.2V4.7z" fill="#3A7BE0"/><path d="M12 1.5v21c5.1-2 8.5-5.9 8.5-11.2V4.7z" fill="#2A62BD"/><path d="M13 6 8.5 12.5h3L10.7 18l5-7h-3.2z" fill="#fff"/></svg>',
+  double: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="4" width="21" height="16" rx="5" fill="#0B7F74"/><text x="12" y="16.5" text-anchor="middle" font-size="11.5" font-weight="800" fill="#fff" font-family="Archivo Variable, sans-serif">2×</text></svg>',
+  mic: s('<rect x="8.5" y="2.5" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5 11.5a7 7 0 0 0 14 0M12 18.5v3"/>'),
+  ear: s('<path d="M6 9.5a6 6 0 0 1 12 0c0 4-4 4.8-4 8.3a3.2 3.2 0 0 1-6 1.4M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.7-2 2-2 4"/>'),
+  target: s('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/>'),
+  repeat: s('<path d="M4 11a8 8 0 0 1 14-4.5L20.5 9M20.5 3.5V9H15M20 13a8 8 0 0 1-14 4.5L3.5 15M3.5 20.5V15H9"/>', 2.8),
+  words: s('<path d="M3 18 7.5 6 12 18M4.7 14h5.6"/><path d="M20.5 11v7"/><circle cx="17.5" cy="14.5" r="3.2"/>', 2.8),
+  jump: s('<path d="m4 6 7 6-7 6zM13 6l7 6-7 6z" fill="currentColor"/>', 2),
+  sky: s('<path d="m12 2.5 2.3 5.8 6.2.4-4.8 4 1.6 6L12 15.3l-5.3 3.4 1.6-6-4.8-4 6.2-.4z"/>'),
+  cloud: s('<path d="M7 18.5h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.4 9.9 4.4 4.4 0 0 0 7 18.5z"/>'),
+  cloudOff: s('<path d="M7 18.5h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.4 9.9 4.4 4.4 0 0 0 7 18.5zM3.5 3.5l17 17"/>'),
+  // Navegación
+  n_ruta: f('<path d="M6.5 14.5a4 4 0 1 0 0 7.5H16a4.7 4.7 0 0 0 0-9.4H8.5a2 2 0 0 1 0-4h6.3a3.8 3.8 0 1 0 0-3H8.5a5 5 0 0 0 0 10H16a1.7 1.7 0 0 1 0 3.4h-5.7a4 4 0 0 0-3.8-4.5z"/>'),
+  n_practica: f('<path d="M2 9.5A1.5 1.5 0 0 1 3.5 8H4V6.5A1.5 1.5 0 0 1 5.5 5h1A1.5 1.5 0 0 1 8 6.5v4h8v-4A1.5 1.5 0 0 1 17.5 5h1A1.5 1.5 0 0 1 20 6.5V8h.5A1.5 1.5 0 0 1 22 9.5v5a1.5 1.5 0 0 1-1.5 1.5H20v1.5a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5v-4H8v4A1.5 1.5 0 0 1 6.5 19h-1A1.5 1.5 0 0 1 4 17.5V16h-.5A1.5 1.5 0 0 1 2 14.5z"/>'),
+  n_misiones: f('<path d="M5 2a1.3 1.3 0 0 1 1.3 1.3V4c5-2.5 7.5 2 13.3 0a1 1 0 0 1 1.4 1v9a1.3 1.3 0 0 1-.9 1.2c-6 2-8.3-2.2-13.8-.2v5.7a1.3 1.3 0 0 1-2.6 0V3.3A1.3 1.3 0 0 1 5 2z"/>'),
+  n_tienda: f('<path d="M4.5 3h15a1 1 0 0 1 1 .8l1.4 5.4a3.2 3.2 0 0 1-1.4 3.3V20a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 20v-7.5a3.2 3.2 0 0 1-1.4-3.3l1.4-5.4a1 1 0 0 1 1-.8zM9 14.5v4.5h6v-4.5z" fill-rule="evenodd"/>'),
+  n_progreso: f('<rect x="2.5" y="12" width="5" height="9.5" rx="1.7"/><rect x="9.5" y="2.5" width="5" height="19" rx="1.7"/><rect x="16.5" y="7.5" width="5" height="14" rx="1.7"/>'),
+  n_perfil: f('<circle cx="12" cy="7.5" r="5"/><path d="M12 14c5.3 0 8.7 2.7 9.4 6.8a1 1 0 0 1-1 1.2H3.6a1 1 0 0 1-1-1.2C3.3 16.7 6.7 14 12 14z"/>'),
+} as const;
+
+/** Cofre: cerrado, listo para abrir o vacío. */
+export const chestSVG = (state: 'locked' | 'ready' | 'open') => {
+  const [a, b, c] = state === 'ready' ? ['#FFB81F', '#E08E00', '#7A4A12'] : state === 'open' ? ['#C9A25A', '#A8843F', '#6F5526'] : ['var(--node)', 'var(--node-edge)', 'var(--node-ink)'];
+  const lid = state === 'open' ? '<path d="M12 22 18 6a5 5 0 0 1 4.7-3h18.6A5 5 0 0 1 46 6l6 16z" fill="' + b + '"/><path d="M13 22h38v6H13z" fill="#3B2C12"/>' : `<path d="M10 27v-7A11 11 0 0 1 21 9h22a11 11 0 0 1 11 11v7z" fill="${a}"/>`;
+  return `<svg viewBox="0 0 64 56" aria-hidden="true">${lid}<path d="M8 27h48v20a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5z" fill="${state === 'open' ? a : b}"/><path d="M8 27h48v5H8z" fill="${c}" opacity=".35"/><rect x="25" y="22" width="14" height="17" rx="4" fill="${c}"/><path d="M33.5 25 28.5 31.5h3l-1 4.5 5-6.5h-3z" fill="${a}"/></svg>`;
 };
 
-/** SVG completo de un personaje. */
-export const charSvg = (id: CharacterId) => `<svg viewBox="0 0 100 100" aria-hidden="true">${ART[id]()}</svg>`;
-
-export const I: Record<string, string> = {flame:'<svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-6.5 1-9.5z" fill="#F28C28" stroke="#C9671A" stroke-width="1.4"/></svg>',
- xp:'<svg viewBox="0 0 24 24"><path d="M12 2l2.6 6.6L21 9.3l-5 4.6 1.5 7L12 17.3 6.5 20.9 8 13.9 3 9.3l6.4-.7z" fill="#FFE14D" stroke="#1E2A3A" stroke-width="1.4"/></svg>',
- play:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
- slow:'<svg viewBox="0 0 24 24"><path d="M4 16c0-4 3.5-7 8-7s7 3 7 6H4zM19 13h2.5a1.5 1.5 0 0 0 0-3H20M7 16l-1 3M15 16l1 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
- eye:'<svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>',
- close:'<svg viewBox="0 0 24 24" width="24" height="24"><path d="M6 6l12 12M18 6L6 18" stroke="#1E2A3A" stroke-width="2.6" stroke-linecap="round"/></svg>',
- star:'<svg viewBox="-12 -12 24 24"><path d="M0-11L3 -3 11-3 4.5 2 7 10 0 5-7 10-4.5 2-11-3-3-3z" fill="currentColor"/></svg>',
- mute:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M17 9l5 6M22 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
- t_route:'<svg viewBox="0 0 24 24"><path d="M5 20c0-4 4-4 7-7s2-7 7-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3"/><circle cx="5" cy="20" r="2" fill="currentColor"/><circle cx="19" cy="4" r="2" fill="currentColor"/></svg>',
- t_cast:'<svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 5l4 0 3 4-3 4h-4l-3-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M2 21c1-4 3-6 6-6s5 2 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
- t_sky:'<svg viewBox="0 0 24 24"><path d="M12 3l1.6 4L18 8.2l-3.4 2.6L15.7 15 12 12.7 8.3 15l1.1-4.2L6 8.2l4.4-1.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="5" cy="19" r="1.4" fill="currentColor"/><circle cx="19" cy="19" r="1.4" fill="currentColor"/></svg>',
- t_me:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'};
-export const stampSVG=(t1: string,t2: string,c='#E0523F',sz=120)=>{let pts='';for(let i=0;i<24;i++){const a=i/24*Math.PI*2,r=i%2?38:41;pts+=`${(50+r*Math.cos(a)).toFixed(1)},${(50+r*Math.sin(a)).toFixed(1)} `}return `<svg viewBox="0 0 100 100" width="${sz}" height="${sz}" style="color:${c}"><polygon points="${pts}" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="31" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/><text x="50" y="47" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="12" fill="currentColor">${t1}</text><text x="50" y="62" text-anchor="middle" font-family="Atkinson Hyperlegible Next,sans-serif" font-weight="700" font-size="8.5" fill="currentColor">${t2}</text></svg>`};
-
-
-I.t_user = '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.2-4.5 4.2-6.5 8-6.5s6.8 2 8 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
-I.cloud = '<svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.1 9.5 4.3 4.3 0 0 0 7 18z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
-I.cloudOff = '<svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.1 9.5 4.3 4.3 0 0 0 7 18z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 4l16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
-I.pen = '<svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+/** Medalla de logro con su escalón. */
+export const medalSVG = (icon: string, on: boolean) =>
+  `<span class="medal${on ? ' on' : ''}"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 55 16.5v31L32 61 9 47.5v-31z" fill="${on ? 'var(--volt)' : 'var(--node)'}" stroke="${on ? 'var(--volt-edge)' : 'var(--node-edge)'}" stroke-width="4" stroke-linejoin="round"/></svg>${icon}</span>`;

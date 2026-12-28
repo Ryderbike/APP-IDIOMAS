@@ -3,7 +3,6 @@
   "unit_id": "b2u3",
   "position": 2,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "She said that…: cambio de tiempos",
   "theme_es": "Vivir fuera",
   "grammar_es": "estilo indirecto en afirmaciones: cambio de tiempos y referencias (today → that day, here → there)",
@@ -42,7 +41,7 @@
       "id": "b2u3-l02-ex01",
       "type": "story",
       "lines": [
-        "Experiment from Chispa: the time machine of reported speech.",
+        "A trick from Nora: the time machine of reported speech.",
         "Aoife said: \"I am tired.\" Reported: Aoife said she was tired. One step back in time.",
         "\"I will call tomorrow.\" Reported: he said he would call the next day.",
         "\"We have left.\" Reported: they said they had left. Present perfect goes back to past perfect.",
@@ -111,7 +110,6 @@
     {
       "id": "b2u3-l02-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Your colleague Ben said: \"I'll send the file today.\" Report it.",

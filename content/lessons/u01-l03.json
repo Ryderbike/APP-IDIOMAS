@@ -3,7 +3,6 @@
   "unit_id": "b1u3",
   "position": 5,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "En la taquería",
   "theme_es": "Pedir y charlar",
   "grammar_es": "I'd like, Can I get, it's my first time",
@@ -184,7 +183,7 @@
     {
       "id": "u01-l03-ex08",
       "type": "write",
-      "task_es": "Pide algo en el camión de Pastor y pregunta por el picante, con educación.",
+      "task_es": "Pide algo en el camión de {name} y pregunta por el picante, con educación.",
       "must": [],
       "answers": [
         "Can I get two chicken tacos, please? I'd like them not too spicy.",

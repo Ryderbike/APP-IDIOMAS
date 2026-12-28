@@ -3,7 +3,6 @@
   "unit_id": "b1u5",
   "position": 7,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "El plan que cambia tres veces",
   "theme_es": "Planes y slang",
   "grammar_es": "cambiar planes: actually, instead, let's push it back, does that work for you",
@@ -43,16 +42,15 @@
       "type": "story",
       "lines": [
         "Saturday plan, version one: beach at ten.",
-        "Version two: beach at twelve. Kiko woke up. Slowly.",
+        "Version two: beach at twelve. I woke up. Slowly.",
         "Version three: no beach. It's going to rain. Pizza at my place instead.",
-        "Version four: pizza delivered to the hammock.",
+        "Version four: I deliver the pizza by tricycle.",
         "The plan changed four times. The friendship survived. That's the real goal."
       ],
       "glossary": {
         "version": "versión",
         "slowly": "lentamente",
         "instead": "en lugar de eso",
-        "delivered": "a domicilio",
         "survived": "sobrevivió"
       },
       "item_ids": []
@@ -66,7 +64,7 @@
         "Because it was going to rain"
       ],
       "distractors": [
-        "Because Kiko was hungry",
+        "Because {name} was hungry",
         "Because the beach was closed"
       ],
       "why_es": "Iba a llover, así que pizza en casa en lugar de playa.",
@@ -110,7 +108,6 @@
     {
       "id": "b1u5-l07-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Hey, we said lunch at one, right?",
@@ -118,7 +115,7 @@
             {
               "text": "Yes, but actually, can we push it back to two?",
               "ok": true,
-              "reply": "Two works. More time in the hammock."
+              "reply": "Two works. More time in bed."
             },
             {
               "text": "Yes, but actually, can we push back it to two?",

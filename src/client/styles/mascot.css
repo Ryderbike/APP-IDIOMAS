@@ -1,0 +1,3 @@
+/* Marco del personaje. El dibujo y sus movimientos están en lib/rider.ts. */
+.ch { display: inline-block; flex: none; line-height: 0; }
+.ch-box { display: block; width: 100%; height: 100%; }

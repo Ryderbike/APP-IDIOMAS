@@ -3,12 +3,11 @@
   "unit_id": "b1u5",
   "position": 6,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Mensajes cortos: abreviaturas y tono",
   "theme_es": "Planes y slang",
   "grammar_es": "abreviaturas de chat (btw, lmk, omw, tbh) y cómo suena el tono",
   "can_do_es": "Entender y escribir mensajes cortos sin sonar seco.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -43,7 +42,7 @@
       "type": "story",
       "lines": [
         "Texting is a language inside the language.",
-        "OMW means on my way. I write it from the hammock. Liar.",
+        "OMW means on my way. I write it from my bed. Liar.",
         "LMK means let me know. BTW means by the way. TBH means to be honest.",
         "And tone matters. \"Ok.\" with a period sounds angry. \"Ok!\" sounds happy.",
         "One dot can end a friendship. Be careful out there."
@@ -112,7 +111,6 @@
     {
       "id": "b1u5-l06-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Where are you?? The movie starts in ten minutes!",

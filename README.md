@@ -1,14 +1,19 @@
 # Triolingo
 
-App web privada para aprender inglés de B1 a B2, con interfaz en español y estilo "Cuaderno de viaje". Chispa (la zarigüeya científica), Lía, Pastor, Kiko y Tuerca te hablan en cada lección. Funciona sin internet y junta tu progreso entre todos tus aparatos.
+App web privada para aprender inglés de B1 a B2, con interfaz en español. Un solo personaje te acompaña por una ruta de sesiones cortas. Tiene un diseño para PC, tableta y teléfono, en claro y oscuro. Funciona sin internet y junta tu progreso entre todos tus aparatos.
 
 Uso personal, sin fines comerciales. Personajes, dibujos, sonidos y frases son originales.
 
 La app se llamaba Puente. Los nombres técnicos siguen siendo `puente` (Worker, base D1, cookie, IndexedDB, copias de seguridad) para no perder la dirección, las sesiones ni el progreso. En las lecciones de B2, "Puente" es el proyecto que construyen los personajes.
 
-## Qué trae la versión 1
+## Qué trae
 - **Entrar con un código de seguridad** que eliges tú la primera vez. Se guarda solo como hash (PBKDF2). Cada aparato queda recordado un año; desde Perfil ves tus aparatos y puedes cerrar la sesión de uno perdido o cambiar el código.
-- **160 lecciones** en 16 unidades (8 de B1, temporada "Primer año fuera", y 8 de B2, "El proyecto Puente") con historia, escuchar y responder, armar la frase, completar, conversación con ramas, dictado, cazar el error y **escribir tú**, corregido con la IA gratis de Gemini. Los fallos vuelven al final de la lección.
+- **384 palabras** con ejemplo, 24 por unidad (`content/vocab.json`).
+- **176 lecciones** en 16 unidades (8 de B1, temporada "Primer año fuera", y 8 de B2, "El proyecto Puente") con historia, escuchar y responder, armar la frase, completar, conversación con ramas, dictado, cazar el error y **escribir tú**, corregido con la IA gratis de Gemini. Los fallos vuelven al final de la lección.
+- **Ruta** por subniveles (B1.1, B1.2, B2.1, B2.2). Cada nivel tiene tres sesiones de unos 4 minutos (Descubre, Practica, Úsalo) que empiezan repasando algo anterior, y un reto dorado opcional con tres vidas. Hay una prueba para saltar a cada unidad y un control al final de cada subnivel (`src/shared/path.ts`).
+- **Práctica**: repaso del día, tus errores, oído, pronunciación, vocabulario y lista de palabras.
+- **Misiones diarias, cofres y tienda** con voltios, que solo se ganan estudiando: protector de racha y XP doble (`src/shared/rewards.ts`). Todo se calcula desde las respuestas, las sesiones y dos registros en `setting_log` (`premio` y `compra`).
+- **Hablar**: usa el reconocimiento de voz del navegador (Chrome, Edge, Safari). Donde no existe, esos ejercicios no aparecen. Se apaga en Perfil.
 - **Voces** del navegador, una por personaje, con el texto apareciendo palabra por palabra. **Sonidos** de agua y campanitas sintetizados (sin archivos).
 - **Repaso espaciado** (cielo de frases, modo noche): intervalos de 1, 3, 7, 16, 35 y 90 días.
 - **Racha** con calendario, **meta diaria** de XP y **tabla semanal** sin rivales (te comparas con tus propias semanas).
@@ -45,7 +50,5 @@ Para probar la IA en local crea `.dev.vars` con `GEMINI_API_KEY=tu-clave`.
 Si Google cambia el nombre de un modelo, se edita `MODELS_SHORT` o `MODELS_DEEP` en `wrangler.jsonc`.
 
 ## Pendiente para próximas versiones
-- Los cuatro controles tipo examen y el simulacro final.
 - Voces generadas en tu PC y guardadas en R2 (hoy se usa la voz del navegador).
-- Práctica de reglas gramaticales en el repaso (hoy el cielo repasa frases).
 - Conversación hablada con Gemini Live.

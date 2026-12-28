@@ -3,12 +3,11 @@
   "unit_id": "b2u7",
   "position": 5,
   "cefr": "B2",
-  "character": "kiko",
   "title_es": "Idioms frecuentes con su contexto",
   "theme_es": "Tecnología y vida",
   "grammar_es": "idioms B2 frecuentes: the ball is in your court, cutting corners, back to square one, a game changer, on the fence",
   "can_do_es": "Usar idioms comunes en el momento justo.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -45,7 +44,7 @@
         "Idioms: phrases that don't mean what they say. Like me pretending to work.",
         "A game changer: something that changes everything. Smartphones were a game changer.",
         "Back to square one: start again from zero. The update failed, back to square one.",
-        "Cutting corners: doing something badly to save time or money. Tuerca hates it.",
+        "Cutting corners: doing something badly to save time or money. My friend Rita hates it.",
         "On the fence: you can't decide. Am I for or against AI? On the fence, bro."
       ],
       "glossary": {
@@ -59,7 +58,7 @@
     {
       "id": "b2u7-l05-ex02",
       "type": "listen",
-      "say": "Cutting corners: doing something badly to save time or money. Tuerca hates it.",
+      "say": "Cutting corners: doing something badly to save time or money. My friend Rita hates it.",
       "question_es": "¿Qué es \"cutting corners\"?",
       "answers": [
         "Doing something badly to save time or money"
@@ -110,7 +109,6 @@
     {
       "id": "b2u7-l05-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Is AI going to change your job?",
@@ -133,7 +131,7 @@
             {
               "text": "Well, we're back to square one, but at least we know what they don't want.",
               "ok": true,
-              "reply": "Positive. Kiko approves."
+              "reply": "Positive. I approve."
             },
             {
               "text": "Well, we're back to the square, but we know.",

@@ -3,7 +3,6 @@
   "unit_id": "b1u3",
   "position": 3,
   "cefr": "B1",
-  "character": "pastor",
   "title_es": "Más barato, el mejor, tan bueno como",
   "theme_es": "Dinero y compras",
   "grammar_es": "comparativos, superlativos y as… as",
@@ -44,7 +43,7 @@
       "lines": [
         "A new truck opened across the street. Burgers. Shiny.",
         "Their prices are lower than mine. Their truck is bigger.",
-        "But are their burgers as good as my tacos? No. Science says no.",
+        "But are their burgers as good as my tacos? No. My mother says no.",
         "My tacos are the cheapest and the most delicious in town.",
         "Okay, the second cheapest. But the most delicious, for sure."
       ],
@@ -59,13 +58,13 @@
     {
       "id": "b1u3-l03-ex02",
       "type": "listen",
-      "say": "Are their burgers as good as my tacos? No. Science says no.",
-      "question_es": "¿Qué piensa Pastor de las hamburguesas?",
+      "say": "Are their burgers as good as my tacos? No. My mother says no.",
+      "question_es": "¿Qué piensa {name} de las hamburguesas?",
       "answers": [
-        "They are not as good as his tacos"
+        "They are not as good as {his} tacos"
       ],
       "distractors": [
-        "They are better than his tacos",
+        "They are better than {his} tacos",
         "They are the cheapest in town"
       ],
       "why_es": "\"Not as good as\" = no tan bueno como.",
@@ -111,7 +110,6 @@
     {
       "id": "b1u3-l03-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Be honest. My tacos or the burgers across the street?",

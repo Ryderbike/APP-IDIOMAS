@@ -3,8 +3,7 @@
   "unit_id": "b2u6",
   "position": 1,
   "cefr": "B2",
-  "character": "pastor",
-  "title_es": "Pastor negocia con un inversor",
+  "title_es": "El inversor que no sonríe",
   "theme_es": "Dinero y negociación",
   "grammar_es": "conectores de contraste (primer contacto); vocabulario de negociación",
   "can_do_es": "Entender una negociación contada por uno de sus protagonistas.",
@@ -44,7 +43,7 @@
       "lines": [
         "An investor came to see Puente. Mr. Haldane. Expensive shoes, no smile.",
         "He offered fifty thousand dollars for twenty percent of the company.",
-        "Although the offer was tempting, Chispa kicked me under the table. That meant no.",
+        "Although the offer was tempting, Nora kicked me under the table. That meant no.",
         "I said: what we need is a partner, not just money. He thought for a long time.",
         "In the end we met halfway: fifty thousand for twelve percent, and he joins as an advisor. Still no smile."
       ],
@@ -60,8 +59,8 @@
     {
       "id": "b2u6-l01-ex02",
       "type": "listen",
-      "say": "Although the offer was tempting, Chispa kicked me under the table. That meant no.",
-      "question_es": "¿Qué significaba la patada de Chispa?",
+      "say": "Although the offer was tempting, Nora kicked me under the table. That meant no.",
+      "question_es": "¿Qué significaba la patada de Nora?",
       "answers": [
         "Don't accept the offer"
       ],
@@ -113,7 +112,6 @@
     {
       "id": "b2u6-l01-ex05",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "Would you accept fifty thousand for twenty percent?",
@@ -121,7 +119,7 @@
             {
               "text": "Although it's tempting, I think twenty percent is too much for that amount.",
               "ok": true,
-              "reply": "You sound like Chispa. That's a compliment."
+              "reply": "You sound like Nora. That's a compliment."
             },
             {
               "text": "Despite it's tempting, twenty percent is too much.",

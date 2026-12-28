@@ -3,12 +3,11 @@
   "unit_id": "b2u2",
   "position": 5,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "El método STAR paso a paso",
   "theme_es": "Carrera e ingeniería",
   "grammar_es": "estructura STAR: situation, task, action, result; tiempos del pasado",
   "can_do_es": "Responder preguntas de entrevista con una estructura clara.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -60,7 +59,7 @@
       "id": "b2u2-l05-ex02",
       "type": "listen",
       "say": "Action: what you did. Use \"I\", not \"we\".",
-      "question_es": "¿Por qué Tuerca pide usar \"I\" en la acción?",
+      "question_es": "¿Por qué {name} pide usar \"I\" en la acción?",
       "answers": [
         "Because they are hiring you, not your team"
       ],
@@ -111,7 +110,6 @@
     {
       "id": "b2u2-l05-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Tell me about a time you solved a difficult problem. Start with the situation.",

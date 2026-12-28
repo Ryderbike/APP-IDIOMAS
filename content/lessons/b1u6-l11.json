@@ -1,0 +1,204 @@
+{
+  "id": "b1u6-l11",
+  "unit_id": "b1u6",
+  "position": 7,
+  "cefr": "B1",
+  "title_es": "Depende de, pagar por, gastar en",
+  "theme_es": "Dinero",
+  "grammar_es": "verbos y adjetivos con preposición: depend on, pay for, spend on, worried about, good at",
+  "can_do_es": "Usar la preposición correcta con verbos y adjetivos de dinero.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b1u6-l11",
+      "kind": "grammar",
+      "text_en": "verbos y adjetivos con preposición: depend on, pay for, spend on, worried about, good at",
+      "meaning_es": "Usar la preposición correcta con verbos y adjetivos de dinero."
+    },
+    {
+      "id": "it-b1u6-l11-k1",
+      "kind": "chunk",
+      "text_en": "It depends on the price.",
+      "meaning_es": "Depende del precio."
+    },
+    {
+      "id": "it-b1u6-l11-k2",
+      "kind": "chunk",
+      "text_en": "Who's going to pay for this?",
+      "meaning_es": "¿Quién va a pagar esto?"
+    },
+    {
+      "id": "it-b1u6-l11-k3",
+      "kind": "chunk",
+      "text_en": "I'm worried about the rent.",
+      "meaning_es": "Me preocupa el alquiler."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b1u6-l11-ex01",
+      "type": "story",
+      "lines": [
+        "My accountant says I'm good at tacos and bad at numbers.",
+        "I spend too much money on avocados. But who can live without avocados?",
+        "She asked: are you worried about the rent? I said: it depends on the weekend.",
+        "Then the bill arrived. We both looked at it. Nobody wanted to pay for the coffee.",
+        "Learn the little words, amigo. On, for, about, at. They're small, but they're expensive."
+      ],
+      "glossary": {
+        "accountant": "contadora",
+        "avocados": "aguacates",
+        "bill": "cuenta",
+        "bad at": "malo para"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b1u6-l11-ex02",
+      "type": "listen",
+      "say": "I spend too much money on avocados.",
+      "question_es": "¿En qué gasta demasiado {name}?",
+      "answers": [
+        "On avocados"
+      ],
+      "distractors": [
+        "On coffee",
+        "On rent"
+      ],
+      "why_es": "Spend money on something = gastar dinero en algo.",
+      "item_ids": [
+        "gr-b1u6-l11"
+      ]
+    },
+    {
+      "id": "b1u6-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Depende del precio.",
+      "answers": [
+        "It depends on the price"
+      ],
+      "distractors": [
+        "of",
+        "from",
+        "depend"
+      ],
+      "item_ids": [
+        "gr-b1u6-l11",
+        "it-b1u6-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "How much do you spend ___ transport every month?",
+      "answers": [
+        "on"
+      ],
+      "distractors": [
+        "in",
+        "for"
+      ],
+      "why_es": "Se dice spend money on, nunca in.",
+      "item_ids": [
+        "gr-b1u6-l11"
+      ]
+    },
+    {
+      "id": "b1u6-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "Are you interested ___ opening a savings account?",
+      "answers": [
+        "in"
+      ],
+      "distractors": [
+        "on",
+        "for"
+      ],
+      "why_es": "Interested siempre va con in.",
+      "item_ids": [
+        "gr-b1u6-l11"
+      ]
+    },
+    {
+      "id": "b1u6-l11-ex06",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "So, will you buy the new oven?",
+          "options": [
+            {
+              "text": "It depends on the bank. I've applied for a loan.",
+              "ok": true,
+              "reply": "A wise and slightly scared answer."
+            },
+            {
+              "text": "It depends of the bank. I've applied to a loan.",
+              "ok": false,
+              "reply": "Depend ON, and apply FOR a loan."
+            }
+          ]
+        },
+        {
+          "say": "Are you nervous?",
+          "options": [
+            {
+              "text": "A little. I'm worried about the interest rate.",
+              "ok": true,
+              "reply": "Me too, amigo. Me too."
+            },
+            {
+              "text": "A little. I'm worried for the interest rate.",
+              "ok": false,
+              "reply": "Worried ABOUT a problem."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b1u6-l11"
+      ]
+    },
+    {
+      "id": "b1u6-l11-ex07",
+      "type": "dictation",
+      "text": "I'm worried about the rent. Who's going to pay for this?",
+      "item_ids": [
+        "it-b1u6-l11-k2",
+        "it-b1u6-l11-k3"
+      ]
+    },
+    {
+      "id": "b1u6-l11-ex08",
+      "type": "spot_error",
+      "sentence": "Everything depends of how much we save.",
+      "wrong": [
+        2
+      ],
+      "fixed": "Everything depends on how much we save.",
+      "why_es": "En español depende de; en inglés depends on.",
+      "item_ids": [
+        "gr-b1u6-l11",
+        "it-b1u6-l11-k1"
+      ]
+    },
+    {
+      "id": "b1u6-l11-ex09",
+      "type": "write",
+      "task_es": "¿En qué gastas más y qué te preocupa del dinero? Escribe dos frases.",
+      "must": [
+        "on"
+      ],
+      "answers": [
+        "I spend a lot of money on food. I'm worried about the rent because it's going up.",
+        "I spend too much on clothes, but I'm quite good at saving for holidays."
+      ],
+      "item_ids": [
+        "gr-b1u6-l11",
+        "it-b1u6-l11-k1",
+        "it-b1u6-l11-k3"
+      ]
+    }
+  ]
+}

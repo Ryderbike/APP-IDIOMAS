@@ -3,8 +3,7 @@
   "unit_id": "b1u1",
   "position": 7,
   "cefr": "B1",
-  "character": "chispa",
-  "title_es": "La primera reunión con Chispa",
+  "title_es": "La primera reunión con {name}",
   "theme_es": "Autoconocimiento",
   "grammar_es": "presente simple, continuo y verbos de estado en conversación",
   "can_do_es": "Mantener una conversación corta sobre ti y tu trabajo.",
@@ -42,11 +41,11 @@
       "id": "b1u1-l07-ex01",
       "type": "story",
       "lines": [
-        "First team meeting. Tuerca is here, and she brought a stopwatch.",
-        "I'm in charge of the experiments. Tuerca is in charge of the tests.",
-        "Kiko is in charge of... vibes, I think.",
+        "First team meeting. Rita is here, and she brought a stopwatch.",
+        "I'm in charge of the tricycle. Rita is in charge of the tests.",
+        "Leo is in charge of... vibes, I think.",
         "Now it's your turn. Introduce yourself in under a minute.",
-        "Tuerca is already timing you. No pressure."
+        "Rita is already timing you. No pressure."
       ],
       "glossary": {
         "stopwatch": "cronómetro",
@@ -59,16 +58,16 @@
     {
       "id": "b1u1-l07-ex02",
       "type": "listen",
-      "say": "Tuerca is in charge of the tests.",
-      "question_es": "¿De qué se encarga Tuerca?",
+      "say": "Rita is in charge of the tests.",
+      "question_es": "¿De qué se encarga Rita?",
       "answers": [
         "The tests"
       ],
       "distractors": [
-        "The experiments",
+        "The tricycle",
         "The vibes"
       ],
-      "why_es": "\"In charge of\" = a cargo de. Tuerca lleva las pruebas.",
+      "why_es": "\"In charge of\" = a cargo de. Rita lleva las pruebas.",
       "item_ids": [
         "gr-b1u1-l07",
         "it-b1u1-l07-k2"
@@ -114,7 +113,7 @@
       "type": "conversation",
       "turns": [
         {
-          "say": "Okay, new person. Let me introduce myself first. I'm Chispa, head scientist. And you?",
+          "say": "Okay, new person. Let me introduce myself first. I'm {name}, head driver. And you?",
           "options": [
             {
               "text": "Nice to meet you. I'm a developer, and I'm learning English here.",
@@ -129,7 +128,7 @@
           ]
         },
         {
-          "say": "What do you want to get from this lab?",
+          "say": "What do you want to get from this course?",
           "options": [
             {
               "text": "I want to speak with confidence at work.",

@@ -1,0 +1,1312 @@
+[
+ {
+  "id": "ctl-b1-1",
+  "section_id": "b1-1",
+  "title_es": "Control B1.1",
+  "intro_es": "Leer, escuchar, usar y escribir. Sin pistas; al final ves en qué fallaste y eso vuelve a tu repaso.",
+  "exercises": [
+   {
+    "id": "ctl-b1-1-ex01",
+    "type": "read",
+    "title": "A new start",
+    "text": "When Amir moved to Glasgow, he didn't know anybody. During his first week he got lost three times, and it was raining every time. His flat was small and it didn't have a washing machine, so he used to wash his clothes at his neighbour's place. That neighbour, Moira, has become one of his best friends. Amir has worked in a bakery for eight months now. He gets up at four, which he hates, but he says the smell of bread is the best alarm clock in the world.",
+    "question_es": "¿Por qué iba Amir a casa de su vecina al principio?",
+    "answers": [
+     "To wash his clothes"
+    ],
+    "distractors": [
+     "To ask for directions",
+     "To buy bread"
+    ],
+    "why_es": "\"His flat didn't have a washing machine, so…\"",
+    "item_ids": [
+     "gr-b1u2-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex02",
+    "type": "read",
+    "title": "A new start",
+    "text": "When Amir moved to Glasgow, he didn't know anybody. During his first week he got lost three times, and it was raining every time. His flat was small and it didn't have a washing machine, so he used to wash his clothes at his neighbour's place. That neighbour, Moira, has become one of his best friends. Amir has worked in a bakery for eight months now. He gets up at four, which he hates, but he says the smell of bread is the best alarm clock in the world.",
+    "question_es": "¿Qué es verdad sobre su trabajo?",
+    "answers": [
+     "He still works at the bakery"
+    ],
+    "distractors": [
+     "He left the bakery eight months ago",
+     "He starts work at eight"
+    ],
+    "why_es": "\"Has worked… for eight months\" = empezó y sigue.",
+    "item_ids": [
+     "gr-b1u4-l06"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex03",
+    "type": "read",
+    "title": "A new start",
+    "text": "When Amir moved to Glasgow, he didn't know anybody. During his first week he got lost three times, and it was raining every time. His flat was small and it didn't have a washing machine, so he used to wash his clothes at his neighbour's place. That neighbour, Moira, has become one of his best friends. Amir has worked in a bakery for eight months now. He gets up at four, which he hates, but he says the smell of bread is the best alarm clock in the world.",
+    "question_es": "¿Qué le molesta?",
+    "answers": [
+     "Getting up so early"
+    ],
+    "distractors": [
+     "The smell of bread",
+     "Living near Moira"
+    ],
+    "why_es": "\"He gets up at four, which he hates.\"",
+    "item_ids": [
+     "gr-b1u1-l04"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex04",
+    "type": "read",
+    "title": "Review: The Corner Kitchen",
+    "text": "We visited on a Friday night and had to wait forty minutes, although we had a reservation. The waiter was friendly and brought us some free bread. The fish was the best I've eaten this year, but the chips were cold and there weren't enough of them. It's more expensive than most places in the area. I'd go back for the fish, but not on a Friday.",
+    "question_es": "¿Qué problema tuvieron al llegar?",
+    "answers": [
+     "They waited a long time"
+    ],
+    "distractors": [
+     "They didn't have a reservation",
+     "The waiter was rude"
+    ],
+    "why_es": "Esperaron 40 minutos pese a tener reserva.",
+    "item_ids": [
+     "gr-b1u3-l06"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex05",
+    "type": "read",
+    "title": "Review: The Corner Kitchen",
+    "text": "We visited on a Friday night and had to wait forty minutes, although we had a reservation. The waiter was friendly and brought us some free bread. The fish was the best I've eaten this year, but the chips were cold and there weren't enough of them. It's more expensive than most places in the area. I'd go back for the fish, but not on a Friday.",
+    "question_es": "¿Qué dice de las patatas?",
+    "answers": [
+     "There were too few and they weren't hot"
+    ],
+    "distractors": [
+     "There were too many",
+     "They were better than the fish"
+    ],
+    "why_es": "\"Cold\" y \"weren't enough\".",
+    "item_ids": [
+     "gr-b1u3-l11"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex06",
+    "type": "read",
+    "title": "Review: The Corner Kitchen",
+    "text": "We visited on a Friday night and had to wait forty minutes, although we had a reservation. The waiter was friendly and brought us some free bread. The fish was the best I've eaten this year, but the chips were cold and there weren't enough of them. It's more expensive than most places in the area. I'd go back for the fish, but not on a Friday.",
+    "question_es": "¿Volvería el autor?",
+    "answers": [
+     "Yes, on a different day"
+    ],
+    "distractors": [
+     "No, never",
+     "Yes, next Friday"
+    ],
+    "why_es": "\"I'd go back… but not on a Friday.\"",
+    "item_ids": [
+     "gr-b1u3-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex07",
+    "type": "listen",
+    "say": "Hi, it's Dana from the clinic. I'm calling about your appointment on Tuesday. The doctor isn't available in the morning, so could you come at three instead?",
+    "question_es": "¿Qué pide Dana?",
+    "answers": [
+     "To change the time of the appointment"
+    ],
+    "distractors": [
+     "To cancel the appointment",
+     "To come on another day"
+    ],
+    "why_es": "Sigue siendo el martes, pero a las tres.",
+    "item_ids": [
+     "gr-b1u2-l06"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex08",
+    "type": "listen",
+    "say": "I've already painted the kitchen, but I haven't started the bathroom yet. I ran out of paint on Sunday.",
+    "question_es": "¿Qué falta por pintar?",
+    "answers": [
+     "The bathroom"
+    ],
+    "distractors": [
+     "The kitchen",
+     "Both rooms"
+    ],
+    "why_es": "\"Haven't started the bathroom yet.\"",
+    "item_ids": [
+     "gr-u01-l02"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex09",
+    "type": "listen",
+    "say": "I was walking home when I saw an old school friend. We were so happy that we talked in the street for an hour.",
+    "question_es": "¿Qué pasó de camino a casa?",
+    "answers": [
+     "He met someone he knew"
+    ],
+    "distractors": [
+     "He got lost",
+     "He visited his old school"
+    ],
+    "why_es": "\"I was walking home when I saw an old school friend.\"",
+    "item_ids": [
+     "gr-b1u2-l02"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex10",
+    "type": "listen",
+    "say": "Go straight on, take the second left, and the museum is opposite the bank. It takes about ten minutes on foot.",
+    "question_es": "¿Dónde está el museo?",
+    "answers": [
+     "Across from the bank"
+    ],
+    "distractors": [
+     "Next to the bank",
+     "On the first street on the left"
+    ],
+    "why_es": "Opposite = enfrente.",
+    "item_ids": [
+     "gr-b1u2-l05"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex11",
+    "type": "fill_gap",
+    "sentence": "I ___ what you mean. Let's do it.",
+    "answers": [
+     "understand"
+    ],
+    "distractors": [
+     "am understanding",
+     "understanding"
+    ],
+    "why_es": "Understand es un verbo de estado: no va en continuo.",
+    "item_ids": [
+     "gr-b1u1-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex12",
+    "type": "fill_gap",
+    "sentence": "They ___ to Canada in 2019.",
+    "answers": [
+     "moved"
+    ],
+    "distractors": [
+     "have moved",
+     "have been moving"
+    ],
+    "why_es": "Hay fecha terminada (in 2019): pasado simple.",
+    "item_ids": [
+     "gr-b1u4-l02"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex13",
+    "type": "fill_gap",
+    "sentence": "Is there ___ milk left?",
+    "answers": [
+     "any"
+    ],
+    "distractors": [
+     "some of",
+     "many"
+    ],
+    "why_es": "Pregunta con incontable: any.",
+    "item_ids": [
+     "gr-b1u3-l02"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex14",
+    "type": "fill_gap",
+    "sentence": "Your sister doesn't eat meat, ___?",
+    "answers": [
+     "does she"
+    ],
+    "distractors": [
+     "doesn't she",
+     "is she"
+    ],
+    "why_es": "Frase negativa: coletilla afirmativa con does.",
+    "item_ids": [
+     "gr-b1u1-l11"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex15",
+    "type": "fill_gap",
+    "sentence": "In my opinion, ___ is more important than money.",
+    "answers": [
+     "happiness"
+    ],
+    "distractors": [
+     "the happiness",
+     "a happiness"
+    ],
+    "why_es": "Happiness en general va sin artículo.",
+    "item_ids": [
+     "gr-b1u2-l11"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex16",
+    "type": "fill_gap",
+    "sentence": "It took hours, but we finally ___ repair the engine.",
+    "answers": [
+     "managed to"
+    ],
+    "distractors": [
+     "could to",
+     "were able"
+    ],
+    "why_es": "Logro difícil y puntual: managed to.",
+    "item_ids": [
+     "gr-b1u4-l11"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex17",
+    "type": "fill_gap",
+    "sentence": "This phone isn't as ___ the old one.",
+    "answers": [
+     "heavy as"
+    ],
+    "distractors": [
+     "heavier than",
+     "heavy than"
+    ],
+    "why_es": "Not as + adjetivo + as.",
+    "item_ids": [
+     "gr-b1u3-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex18",
+    "type": "fill_gap",
+    "sentence": "This knife is used for ___ bread.",
+    "answers": [
+     "cutting"
+    ],
+    "distractors": [
+     "cut",
+     "to cut"
+    ],
+    "why_es": "Used for + -ing.",
+    "item_ids": [
+     "gr-b1u4-l04"
+    ]
+   },
+   {
+    "id": "ctl-b1-1-ex19",
+    "type": "write",
+    "task_es": "Escribe a un amigo (60 a 80 palabras): cuéntale tu última semana, algo que ya hiciste, algo que aún no, y pregúntale algo.",
+    "must": [
+     "yet"
+    ],
+    "answers": [
+     "Hi Sam! Last week was busy. On Monday I started a new course and I met some nice people. I've already finished the first project, but I haven't read the book yet. On Saturday I was cooking when my parents arrived, so we had dinner together. How are you? Have you found a new flat yet? Write soon!"
+    ],
+    "item_ids": [
+     "gr-b1u2-l10",
+     "gr-u01-l02"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ctl-b1-2",
+  "section_id": "b1-2",
+  "title_es": "Control B1.2",
+  "intro_es": "Cierra B1. Apruebas con 70% y se abre B2.",
+  "exercises": [
+   {
+    "id": "ctl-b1-2-ex01",
+    "type": "read",
+    "title": "Email from a friend",
+    "text": "Hey! I need your advice. My company has offered me a job in Lisbon. The salary is slightly lower, but the rent is lower too, and I'd be near the sea. If I accept, I'll have to decide by Friday. My girlfriend can't come until next summer because she's finishing her degree. She says I should go. If I were braver, I'd say yes today! What would you do?",
+    "question_es": "¿Cuál es el principal problema?",
+    "answers": [
+     "He and his girlfriend would live apart for a while"
+    ],
+    "distractors": [
+     "The rent in Lisbon is too high",
+     "His girlfriend doesn't want him to go"
+    ],
+    "why_es": "Ella no puede ir hasta el verano, aunque lo anima.",
+    "item_ids": [
+     "gr-b1u8-l06"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex02",
+    "type": "read",
+    "title": "Email from a friend",
+    "text": "Hey! I need your advice. My company has offered me a job in Lisbon. The salary is slightly lower, but the rent is lower too, and I'd be near the sea. If I accept, I'll have to decide by Friday. My girlfriend can't come until next summer because she's finishing her degree. She says I should go. If I were braver, I'd say yes today! What would you do?",
+    "question_es": "¿Qué dice del dinero?",
+    "answers": [
+     "He'd earn a bit less but also pay less rent"
+    ],
+    "distractors": [
+     "He'd earn more",
+     "He'd pay more rent"
+    ],
+    "why_es": "\"Slightly lower\" el sueldo, y el alquiler también.",
+    "item_ids": [
+     "gr-b1u6-l04"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex03",
+    "type": "read",
+    "title": "Email from a friend",
+    "text": "Hey! I need your advice. My company has offered me a job in Lisbon. The salary is slightly lower, but the rent is lower too, and I'd be near the sea. If I accept, I'll have to decide by Friday. My girlfriend can't come until next summer because she's finishing her degree. She says I should go. If I were braver, I'd say yes today! What would you do?",
+    "question_es": "¿Ha aceptado ya?",
+    "answers": [
+     "No, he's still thinking about it"
+    ],
+    "distractors": [
+     "Yes, this morning",
+     "No, he has said no"
+    ],
+    "why_es": "\"If I were braver, I'd say yes today\": todavía no.",
+    "item_ids": [
+     "gr-b1u8-l02"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex04",
+    "type": "read",
+    "title": "How noise-cancelling headphones work",
+    "text": "Small microphones, which are placed on the outside of the headphones, listen to the noise around you. This sound is analysed by a chip that creates the opposite sound wave. When both waves meet, they cancel each other. The system works best with constant noises, such as a plane engine. Voices change too quickly, so they aren't completely removed. That's why you can still hear the person next to you, unless your music is on.",
+    "question_es": "¿Qué hace el chip?",
+    "answers": [
+     "It produces a sound that cancels the noise"
+    ],
+    "distractors": [
+     "It turns the music up",
+     "It records your voice"
+    ],
+    "why_es": "\"Creates the opposite sound wave.\"",
+    "item_ids": [
+     "gr-u01-l05"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex05",
+    "type": "read",
+    "title": "How noise-cancelling headphones work",
+    "text": "Small microphones, which are placed on the outside of the headphones, listen to the noise around you. This sound is analysed by a chip that creates the opposite sound wave. When both waves meet, they cancel each other. The system works best with constant noises, such as a plane engine. Voices change too quickly, so they aren't completely removed. That's why you can still hear the person next to you, unless your music is on.",
+    "question_es": "¿Con qué ruido funcionan mejor?",
+    "answers": [
+     "The steady sound of an engine"
+    ],
+    "distractors": [
+     "People talking",
+     "Sudden noises"
+    ],
+    "why_es": "\"Constant noises, such as a plane engine.\"",
+    "item_ids": [
+     "gr-b1u7-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex06",
+    "type": "read",
+    "title": "How noise-cancelling headphones work",
+    "text": "Small microphones, which are placed on the outside of the headphones, listen to the noise around you. This sound is analysed by a chip that creates the opposite sound wave. When both waves meet, they cancel each other. The system works best with constant noises, such as a plane engine. Voices change too quickly, so they aren't completely removed. That's why you can still hear the person next to you, unless your music is on.",
+    "question_es": "¿Cuándo dejas de oír a la persona de al lado?",
+    "answers": [
+     "When you are playing music"
+    ],
+    "distractors": [
+     "When the plane takes off",
+     "Always"
+    ],
+    "why_es": "\"Unless your music is on\" = salvo que tengas música.",
+    "item_ids": [
+     "gr-b1u6-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex07",
+    "type": "listen",
+    "say": "I'd love to come on Saturday, but I'm working until eight. How about Sunday instead? Either lunch or dinner works for me.",
+    "question_es": "¿Qué propone?",
+    "answers": [
+     "To meet on Sunday"
+    ],
+    "distractors": [
+     "To meet after work on Saturday",
+     "To cancel the plan"
+    ],
+    "why_es": "\"How about Sunday instead?\"",
+    "item_ids": [
+     "gr-b1u5-l07",
+     "gr-b1u5-l11"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex08",
+    "type": "listen",
+    "say": "The lights are on and I can hear music, so they must be at home. Maybe they can't hear the bell.",
+    "question_es": "¿Qué cree la persona?",
+    "answers": [
+     "Someone is in the house"
+    ],
+    "distractors": [
+     "The house is empty",
+     "The bell is broken for sure"
+    ],
+    "why_es": "\"They must be at home\" = casi seguro que están.",
+    "item_ids": [
+     "gr-b1u7-l11"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex09",
+    "type": "listen",
+    "say": "You don't have to bring food, but you must bring a warm jacket. It gets really cold at night.",
+    "question_es": "¿Qué es obligatorio?",
+    "answers": [
+     "A warm jacket"
+    ],
+    "distractors": [
+     "Food",
+     "Both things"
+    ],
+    "why_es": "Don't have to = no hace falta. Must = obligatorio.",
+    "item_ids": [
+     "gr-b1u8-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex10",
+    "type": "listen",
+    "say": "If we save two hundred a month, we'll have enough for the trip by June. Unless the car breaks down again, of course.",
+    "question_es": "¿Qué podría arruinar el plan?",
+    "answers": [
+     "A problem with the car"
+    ],
+    "distractors": [
+     "The price of the trip",
+     "Losing the job"
+    ],
+    "why_es": "\"Unless the car breaks down\" = salvo que se rompa el coche.",
+    "item_ids": [
+     "gr-b1u6-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex11",
+    "type": "fill_gap",
+    "sentence": "Look at those clouds! It ___ rain.",
+    "answers": [
+     "'s going to"
+    ],
+    "distractors": [
+     "will to",
+     "is raining to"
+    ],
+    "why_es": "Hay evidencia a la vista: going to.",
+    "item_ids": [
+     "gr-b1u5-l02"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex12",
+    "type": "fill_gap",
+    "sentence": "If I ___ more time, I'd learn to sail.",
+    "answers": [
+     "had"
+    ],
+    "distractors": [
+     "have",
+     "would have"
+    ],
+    "why_es": "Condicional 2: if + pasado.",
+    "item_ids": [
+     "gr-b1u8-l02"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex13",
+    "type": "fill_gap",
+    "sentence": "I'll call you as soon as I ___.",
+    "answers": [
+     "arrive"
+    ],
+    "distractors": [
+     "will arrive",
+     "arrived"
+    ],
+    "why_es": "Tras as soon as, presente aunque sea futuro.",
+    "item_ids": [
+     "gr-b1u6-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex14",
+    "type": "fill_gap",
+    "sentence": "She avoids ___ to her boss.",
+    "answers": [
+     "talking"
+    ],
+    "distractors": [
+     "to talk",
+     "talk"
+    ],
+    "why_es": "Avoid + -ing.",
+    "item_ids": [
+     "gr-b1u8-l04"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex15",
+    "type": "fill_gap",
+    "sentence": "The bridge ___ in 1932.",
+    "answers": [
+     "was built"
+    ],
+    "distractors": [
+     "built",
+     "has built"
+    ],
+    "why_es": "Pasiva en pasado: was + participio.",
+    "item_ids": [
+     "gr-u01-l05"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex16",
+    "type": "fill_gap",
+    "sentence": "That's the café ___ we met.",
+    "answers": [
+     "where"
+    ],
+    "distractors": [
+     "which",
+     "who"
+    ],
+    "why_es": "Lugar: where.",
+    "item_ids": [
+     "gr-b1u7-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex17",
+    "type": "fill_gap",
+    "sentence": "They called ___ the match because of the rain.",
+    "answers": [
+     "off"
+    ],
+    "distractors": [
+     "up",
+     "out"
+    ],
+    "why_es": "Call off = cancelar.",
+    "item_ids": [
+     "gr-b1u5-l03"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex18",
+    "type": "fill_gap",
+    "sentence": "Could you tell me how much ___?",
+    "answers": [
+     "this costs"
+    ],
+    "distractors": [
+     "does this cost",
+     "costs this"
+    ],
+    "why_es": "Pregunta indirecta: sujeto + verbo.",
+    "item_ids": [
+     "gr-b1u8-l11"
+    ]
+   },
+   {
+    "id": "ctl-b1-2-ex19",
+    "type": "write",
+    "task_es": "Un amigo duda si dejar su trabajo para viajar un año. Escríbele (80 a 100 palabras): pros, contras y tu consejo.",
+    "must": [
+     "If"
+    ],
+    "answers": [
+     "Hi Leo! That's a big decision. On the one hand, travelling for a year would be an amazing experience, and you'd meet people from all over the world. On the other hand, you might spend all your savings, and it could be hard to find a job when you come back. If I were you, I'd talk to your boss first. Maybe you can take six months off. You should also make a budget before you decide. Whatever you choose, I'll support you!"
+    ],
+    "item_ids": [
+     "gr-b1u8-l10",
+     "gr-b1u8-l05"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ctl-b2-1",
+  "section_id": "b2-1",
+  "title_es": "Control B2.1",
+  "intro_es": "Textos más largos y respuestas con matiz.",
+  "exercises": [
+   {
+    "id": "ctl-b2-1-ex01",
+    "type": "read",
+    "title": "The interview I failed",
+    "text": "I had prepared for weeks. I'd read everything about the company and I had practised my answers so many times that my cat could have given them. When the interviewer asked me to describe a failure, I said I couldn't think of one. She smiled politely, and I knew it was over. Looking back, I realise she wasn't looking for perfection. She wanted to know whether I could learn. Two years later I applied again and told her about that very interview. I've been working there ever since.",
+    "question_es": "¿Por qué fue mala su respuesta?",
+    "answers": [
+     "It suggested he couldn't reflect on his mistakes"
+    ],
+    "distractors": [
+     "It was too long",
+     "It showed he hadn't read about the company"
+    ],
+    "why_es": "Buscaba ver si sabía aprender de un fallo.",
+    "item_ids": [
+     "gr-b2u2-l06"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex02",
+    "type": "read",
+    "title": "The interview I failed",
+    "text": "I had prepared for weeks. I'd read everything about the company and I had practised my answers so many times that my cat could have given them. When the interviewer asked me to describe a failure, I said I couldn't think of one. She smiled politely, and I knew it was over. Looking back, I realise she wasn't looking for perfection. She wanted to know whether I could learn. Two years later I applied again and told her about that very interview. I've been working there ever since.",
+    "question_es": "¿Qué contó en la segunda entrevista?",
+    "answers": [
+     "The story of his first interview there"
+    ],
+    "distractors": [
+     "A success from another job",
+     "A joke about his cat"
+    ],
+    "why_es": "\"Told her about that very interview.\"",
+    "item_ids": [
+     "gr-b2u1-l05"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex03",
+    "type": "read",
+    "title": "The interview I failed",
+    "text": "I had prepared for weeks. I'd read everything about the company and I had practised my answers so many times that my cat could have given them. When the interviewer asked me to describe a failure, I said I couldn't think of one. She smiled politely, and I knew it was over. Looking back, I realise she wasn't looking for perfection. She wanted to know whether I could learn. Two years later I applied again and told her about that very interview. I've been working there ever since.",
+    "question_es": "¿Cuál es su situación ahora?",
+    "answers": [
+     "He works at that company"
+    ],
+    "distractors": [
+     "He is waiting for an answer",
+     "He left the company two years ago"
+    ],
+    "why_es": "\"I've been working there ever since\" = desde entonces y hasta hoy.",
+    "item_ids": [
+     "gr-b2u2-l02"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex04",
+    "type": "read",
+    "title": "Should you check your investments every day?",
+    "text": "Research suggests that investors who check their accounts daily tend to earn less than those who look once a year. The reason is emotional rather than mathematical. On any single day, a market is almost as likely to fall as to rise, and losses hurt roughly twice as much as gains please us. The more often you look, the more pain you feel, and the more likely you are to sell at the worst moment. None of this means that you should ignore your money. It means that a boring plan, followed patiently, will probably beat a clever one that keeps you awake.",
+    "question_es": "Según el texto, ¿por qué ganan menos quienes miran a diario?",
+    "answers": [
+     "They react emotionally and sell at bad times"
+    ],
+    "distractors": [
+     "They make mistakes with the maths",
+     "They pay higher fees"
+    ],
+    "why_es": "\"Emotional rather than mathematical.\"",
+    "item_ids": [
+     "gr-b2u4-l03"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex05",
+    "type": "read",
+    "title": "Should you check your investments every day?",
+    "text": "Research suggests that investors who check their accounts daily tend to earn less than those who look once a year. The reason is emotional rather than mathematical. On any single day, a market is almost as likely to fall as to rise, and losses hurt roughly twice as much as gains please us. The more often you look, the more pain you feel, and the more likely you are to sell at the worst moment. None of this means that you should ignore your money. It means that a boring plan, followed patiently, will probably beat a clever one that keeps you awake.",
+    "question_es": "¿Qué dice de las pérdidas?",
+    "answers": [
+     "They affect us more strongly than gains"
+    ],
+    "distractors": [
+     "They are twice as frequent as gains",
+     "They happen once a year"
+    ],
+    "why_es": "Duelen el doble; no ocurren el doble.",
+    "item_ids": [
+     "gr-b2u4-l11"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex06",
+    "type": "read",
+    "title": "Should you check your investments every day?",
+    "text": "Research suggests that investors who check their accounts daily tend to earn less than those who look once a year. The reason is emotional rather than mathematical. On any single day, a market is almost as likely to fall as to rise, and losses hurt roughly twice as much as gains please us. The more often you look, the more pain you feel, and the more likely you are to sell at the worst moment. None of this means that you should ignore your money. It means that a boring plan, followed patiently, will probably beat a clever one that keeps you awake.",
+    "question_es": "¿Cuál es la conclusión del autor?",
+    "answers": [
+     "A simple plan you can stick to is best"
+    ],
+    "distractors": [
+     "You should never look at your money",
+     "Clever plans always fail"
+    ],
+    "why_es": "\"Will probably beat\": matiza, no dice always.",
+    "item_ids": [
+     "gr-b2u4-l08"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex07",
+    "type": "listen",
+    "say": "Marta said she'd finish the slides by Monday, but she warned me that the figures might change. She suggested waiting before we send anything.",
+    "question_es": "¿Qué recomienda Marta?",
+    "answers": [
+     "Not sending the slides yet"
+    ],
+    "distractors": [
+     "Changing the figures",
+     "Sending the slides on Monday"
+    ],
+    "why_es": "\"Suggested waiting before we send anything.\"",
+    "item_ids": [
+     "gr-b2u3-l04"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex08",
+    "type": "listen",
+    "say": "By the time we got to the theatre, the play had already started, so they made us wait until the break. I wish we'd taken the train.",
+    "question_es": "¿Qué lamenta?",
+    "answers": [
+     "How they travelled"
+    ],
+    "distractors": [
+     "Which play they chose",
+     "Leaving during the break"
+    ],
+    "why_es": "\"I wish we'd taken the train\": llegaron tarde por otro medio.",
+    "item_ids": [
+     "gr-b2u3-l11",
+     "gr-u02-l01"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex09",
+    "type": "listen",
+    "say": "At first I couldn't stand the cold. It took me a whole winter, but I've got used to it, and now I even swim in the sea.",
+    "question_es": "¿Cómo lleva el frío ahora?",
+    "answers": [
+     "It no longer bothers her"
+    ],
+    "distractors": [
+     "She still hates it",
+     "She avoids going outside"
+    ],
+    "why_es": "\"I've got used to it\" = ya me acostumbré.",
+    "item_ids": [
+     "gr-b2u1-l03"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex10",
+    "type": "listen",
+    "say": "This time next month I'll be living in Oslo. I'll have sold the car by then, so if you know anyone who needs one, tell them.",
+    "question_es": "¿Qué pasará antes de mudarse?",
+    "answers": [
+     "The car will be sold"
+    ],
+    "distractors": [
+     "She'll buy a car",
+     "She'll visit Oslo"
+    ],
+    "why_es": "Future perfect: \"I'll have sold the car by then.\"",
+    "item_ids": [
+     "gr-b2u4-l02"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex11",
+    "type": "fill_gap",
+    "sentence": "She asked me where I ___.",
+    "answers": [
+     "worked"
+    ],
+    "distractors": [
+     "did work",
+     "do I work"
+    ],
+    "why_es": "Pregunta indirecta: orden normal y un paso atrás en el tiempo.",
+    "item_ids": [
+     "gr-b2u3-l03"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex12",
+    "type": "fill_gap",
+    "sentence": "He denied ___ the window.",
+    "answers": [
+     "breaking"
+    ],
+    "distractors": [
+     "to break",
+     "break"
+    ],
+    "why_es": "Deny + -ing.",
+    "item_ids": [
+     "gr-b2u3-l04"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex13",
+    "type": "fill_gap",
+    "sentence": "I ___ emails all morning and I still have twenty left.",
+    "answers": [
+     "'ve been answering"
+    ],
+    "distractors": [
+     "'ve answered",
+     "answer"
+    ],
+    "why_es": "Actividad en curso con duración: present perfect continuous.",
+    "item_ids": [
+     "gr-b2u2-l02"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex14",
+    "type": "fill_gap",
+    "sentence": "When I got home, I realised I ___ my keys at work.",
+    "answers": [
+     "had left"
+    ],
+    "distractors": [
+     "have left",
+     "was leaving"
+    ],
+    "why_es": "Anterior a otro pasado: past perfect.",
+    "item_ids": [
+     "gr-u02-l01"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex15",
+    "type": "fill_gap",
+    "sentence": "The concert was ___ incredible.",
+    "answers": [
+     "absolutely"
+    ],
+    "distractors": [
+     "very",
+     "slightly"
+    ],
+    "why_es": "Incredible es extremo: absolutely.",
+    "item_ids": [
+     "gr-b2u1-l11"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex16",
+    "type": "fill_gap",
+    "sentence": "The new model is ___ faster than the old one.",
+    "answers": [
+     "far"
+    ],
+    "distractors": [
+     "very",
+     "by far the"
+    ],
+    "why_es": "Con comparativos: far, much.",
+    "item_ids": [
+     "gr-b2u4-l11"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex17",
+    "type": "fill_gap",
+    "sentence": "There has been a big ___ in our sales.",
+    "answers": [
+     "improvement"
+    ],
+    "distractors": [
+     "improve",
+     "improving"
+    ],
+    "why_es": "Hace falta el sustantivo: improvement.",
+    "item_ids": [
+     "gr-b2u2-l11"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex18",
+    "type": "fill_gap",
+    "sentence": "With so many clients leaving, the shop is ___ to close.",
+    "answers": [
+     "bound"
+    ],
+    "distractors": [
+     "probable",
+     "surely"
+    ],
+    "why_es": "Be bound to = es casi seguro que.",
+    "item_ids": [
+     "gr-b2u4-l03"
+    ]
+   },
+   {
+    "id": "ctl-b2-1-ex19",
+    "type": "write",
+    "task_es": "Cuenta (120 a 150 palabras) una situación en la que las cosas no salieron como esperabas: qué había pasado antes, qué te dijeron y qué aprendiste.",
+    "must": [
+     "had"
+    ],
+    "answers": [
+     "Three years ago I organised a surprise party for my best friend. I had planned everything for weeks: I'd booked a restaurant, ordered a cake and invited twenty people. What I hadn't done was check his calendar. When I called him that evening, he told me that he was at the airport because his boss had asked him to travel that same day. I was absolutely devastated. All of a sudden, I had twenty hungry guests and no birthday boy. In the end, we decided to celebrate without him and we called him by video while he was waiting for his flight. He laughed so much that he almost missed it. Looking back, I realise that the party was better than the one I had imagined. I wish I had asked him one simple question, but I learned that a good group of friends matters more than a perfect plan."
+    ],
+    "item_ids": [
+     "gr-b2u1-l08",
+     "gr-b2u3-l02"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ctl-b2-2",
+  "section_id": "b2-2",
+  "title_es": "Control final B2",
+  "intro_es": "Simulacro final. Si apruebas, haz después el EF SET gratis para confirmar tu nivel desde fuera.",
+  "exercises": [
+   {
+    "id": "ctl-b2-2-ex01",
+    "type": "read",
+    "title": "Letters to the editor: phones in restaurants",
+    "text": "Sir, I read with interest your article praising the restaurant that has banned phones. Admittedly, it is unpleasant to dine next to somebody shouting at a screen. Nevertheless, a ban strikes me as the wrong tool. Parents need to be reachable, and some of us, myself included, use our phones to read a menu we would otherwise be unable to see. What restaurants need is not a rule but a culture: staff who kindly ask a noisy guest to step outside. Had the owner consulted her customers, she might have found a solution that treated us as adults.",
+    "question_es": "¿Qué opina el autor de la prohibición?",
+    "answers": [
+     "It's a mistake, although he understands the reason"
+    ],
+    "distractors": [
+     "It's a perfect solution",
+     "It doesn't go far enough"
+    ],
+    "why_es": "Concede (admittedly) y luego rechaza (nevertheless).",
+    "item_ids": [
+     "gr-b2u7-l06"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex02",
+    "type": "read",
+    "title": "Letters to the editor: phones in restaurants",
+    "text": "Sir, I read with interest your article praising the restaurant that has banned phones. Admittedly, it is unpleasant to dine next to somebody shouting at a screen. Nevertheless, a ban strikes me as the wrong tool. Parents need to be reachable, and some of us, myself included, use our phones to read a menu we would otherwise be unable to see. What restaurants need is not a rule but a culture: staff who kindly ask a noisy guest to step outside. Had the owner consulted her customers, she might have found a solution that treated us as adults.",
+    "question_es": "¿Qué se deduce sobre el autor?",
+    "answers": [
+     "He probably has poor eyesight"
+    ],
+    "distractors": [
+     "He owns a restaurant",
+     "He shouts on the phone"
+    ],
+    "why_es": "Usa el móvil para leer una carta que de otro modo no vería.",
+    "item_ids": [
+     "gr-b2u7-l02"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex03",
+    "type": "read",
+    "title": "Letters to the editor: phones in restaurants",
+    "text": "Sir, I read with interest your article praising the restaurant that has banned phones. Admittedly, it is unpleasant to dine next to somebody shouting at a screen. Nevertheless, a ban strikes me as the wrong tool. Parents need to be reachable, and some of us, myself included, use our phones to read a menu we would otherwise be unable to see. What restaurants need is not a rule but a culture: staff who kindly ask a noisy guest to step outside. Had the owner consulted her customers, she might have found a solution that treated us as adults.",
+    "question_es": "¿Qué reprocha a la dueña?",
+    "answers": [
+     "She didn't ask her customers first"
+    ],
+    "distractors": [
+     "She treated her staff badly",
+     "She used her phone at work"
+    ],
+    "why_es": "\"Had the owner consulted…\" = si hubiera consultado; no lo hizo.",
+    "item_ids": [
+     "gr-b2u5-l02"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex04",
+    "type": "read",
+    "title": "What a good apology sounds like",
+    "text": "When a payment system crashed last spring, two companies apologised on the same day. The first wrote that \"mistakes were made\" and that it \"regretted any inconvenience\". The second explained what had happened, said who had been affected, and listed three changes that were already being introduced. Customers forgave the second company within weeks, whereas the first is still losing them. The lesson seems to be that people do not expect perfection. They expect to be told the truth, in plain language, by someone who appears to have understood the damage.",
+    "question_es": "¿Qué falló en la primera disculpa?",
+    "answers": [
+     "It was vague and avoided responsibility"
+    ],
+    "distractors": [
+     "It arrived too late",
+     "It was too technical"
+    ],
+    "why_es": "\"Mistakes were made\": pasiva que esconde al responsable.",
+    "item_ids": [
+     "gr-b2u5-l11"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex05",
+    "type": "read",
+    "title": "What a good apology sounds like",
+    "text": "When a payment system crashed last spring, two companies apologised on the same day. The first wrote that \"mistakes were made\" and that it \"regretted any inconvenience\". The second explained what had happened, said who had been affected, and listed three changes that were already being introduced. Customers forgave the second company within weeks, whereas the first is still losing them. The lesson seems to be that people do not expect perfection. They expect to be told the truth, in plain language, by someone who appears to have understood the damage.",
+    "question_es": "¿Qué hizo bien la segunda empresa?",
+    "answers": [
+     "It gave details and described real changes"
+    ],
+    "distractors": [
+     "It offered money back",
+     "It blamed the payment system"
+    ],
+    "why_es": "Explicó, dijo a quién afectó y enumeró cambios.",
+    "item_ids": [
+     "gr-b2u5-l08"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex06",
+    "type": "read",
+    "title": "What a good apology sounds like",
+    "text": "When a payment system crashed last spring, two companies apologised on the same day. The first wrote that \"mistakes were made\" and that it \"regretted any inconvenience\". The second explained what had happened, said who had been affected, and listed three changes that were already being introduced. Customers forgave the second company within weeks, whereas the first is still losing them. The lesson seems to be that people do not expect perfection. They expect to be told the truth, in plain language, by someone who appears to have understood the damage.",
+    "question_es": "¿Qué tono usa el autor en su conclusión?",
+    "answers": [
+     "Cautious but clear"
+    ],
+    "distractors": [
+     "Angry",
+     "Completely certain"
+    ],
+    "why_es": "\"Seems to be\", \"appears to\": suaviza con hedging.",
+    "item_ids": [
+     "gr-b2u8-l02"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex07",
+    "type": "listen",
+    "say": "Look, I see where you're coming from, but we can't lower the price any further. What we could do is include the delivery, provided that you sign this week.",
+    "question_es": "¿Qué ofrece?",
+    "answers": [
+     "Free delivery if they sign soon"
+    ],
+    "distractors": [
+     "A lower price",
+     "More time to decide"
+    ],
+    "why_es": "\"Provided that you sign this week\" es la condición.",
+    "item_ids": [
+     "gr-b2u6-l07"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex08",
+    "type": "listen",
+    "say": "They can't have received the email, or they would have answered by now. Let me call them.",
+    "question_es": "¿Qué cree la persona?",
+    "answers": [
+     "The email never arrived"
+    ],
+    "distractors": [
+     "They are ignoring the email",
+     "They answered by phone"
+    ],
+    "why_es": "Can't have received = es imposible que lo recibieran.",
+    "item_ids": [
+     "gr-b2u5-l04"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex09",
+    "type": "listen",
+    "say": "I'm having my kitchen repainted this week, so I'm working from my sister's place. Her cat has already deleted two files.",
+    "question_es": "¿Quién pinta la cocina?",
+    "answers": [
+     "Someone she's paying"
+    ],
+    "distractors": [
+     "She is",
+     "Her sister"
+    ],
+    "why_es": "\"Have something repainted\": lo hace otra persona.",
+    "item_ids": [
+     "gr-b2u6-l04"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex10",
+    "type": "listen",
+    "say": "I remember telling you about the meeting, but I forgot to send you the address. Sorry, that one's on me.",
+    "question_es": "¿Qué no hizo?",
+    "answers": [
+     "Send the address"
+    ],
+    "distractors": [
+     "Mention the meeting",
+     "Go to the meeting"
+    ],
+    "why_es": "Forgot to send = se le olvidó hacerlo. Remember telling = sí lo dijo.",
+    "item_ids": [
+     "gr-b2u8-l04"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex11",
+    "type": "fill_gap",
+    "sentence": "If I had saved more, I ___ worried now.",
+    "answers": [
+     "wouldn't be"
+    ],
+    "distractors": [
+     "wouldn't have been",
+     "won't be"
+    ],
+    "why_es": "Condicional mixto: causa pasada, efecto presente.",
+    "item_ids": [
+     "gr-b2u5-l03"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex12",
+    "type": "fill_gap",
+    "sentence": "___ the rain, the match went ahead.",
+    "answers": [
+     "Despite"
+    ],
+    "distractors": [
+     "Although",
+     "Whereas"
+    ],
+    "why_es": "Despite + sustantivo.",
+    "item_ids": [
+     "gr-b2u6-l02"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex13",
+    "type": "fill_gap",
+    "sentence": "___ finished the report, she went for a walk.",
+    "answers": [
+     "Having"
+    ],
+    "distractors": [
+     "Has",
+     "Had"
+    ],
+    "why_es": "Participle clause: Having + participio = tras terminar.",
+    "item_ids": [
+     "gr-b2u7-l03"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex14",
+    "type": "fill_gap",
+    "sentence": "My neighbour, ___ dog barks all night, says he sleeps well.",
+    "answers": [
+     "whose"
+    ],
+    "distractors": [
+     "who",
+     "which"
+    ],
+    "why_es": "Posesión: whose.",
+    "item_ids": [
+     "gr-b2u7-l02"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex15",
+    "type": "fill_gap",
+    "sentence": "The results are ___ right now.",
+    "answers": [
+     "being analysed"
+    ],
+    "distractors": [
+     "been analysed",
+     "analysing"
+    ],
+    "why_es": "Pasiva en curso: are being + participio.",
+    "item_ids": [
+     "gr-b2u5-l11"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex16",
+    "type": "fill_gap",
+    "sentence": "The two sides finally ___ an agreement.",
+    "answers": [
+     "reached"
+    ],
+    "distractors": [
+     "did",
+     "arrived"
+    ],
+    "why_es": "Reach an agreement.",
+    "item_ids": [
+     "gr-b2u6-l11"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex17",
+    "type": "fill_gap",
+    "sentence": "He spends money as ___ he were a millionaire.",
+    "answers": [
+     "if"
+    ],
+    "distractors": [
+     "like",
+     "well"
+    ],
+    "why_es": "As if + pasado para algo irreal.",
+    "item_ids": [
+     "gr-b2u7-l11"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex18",
+    "type": "fill_gap",
+    "sentence": "I stopped ___ a coffee because I was falling asleep at the wheel.",
+    "answers": [
+     "to have"
+    ],
+    "distractors": [
+     "having",
+     "have"
+    ],
+    "why_es": "Stop to + verbo = parar para hacer algo.",
+    "item_ids": [
+     "gr-b2u8-l04"
+    ]
+   },
+   {
+    "id": "ctl-b2-2-ex19",
+    "type": "write",
+    "task_es": "Escribe un ensayo de opinión (150 a 180 palabras): \"Todas las empresas deberían permitir el trabajo a distancia\". Postura, dos argumentos, un contraargumento y conclusión.",
+    "must": [
+     "however"
+    ],
+    "answers": [
+     "Remote work has changed the way we think about offices. In my view, companies whose tasks allow it should let employees work from home, at least part of the week. To begin with, remote work saves time. People who used to spend two hours a day on a bus can now sleep more, exercise or see their families. Moreover, companies can hire talented candidates who live in other cities, which makes teams more diverse. Admittedly, working from home has its drawbacks. New employees tend to learn more slowly without colleagues nearby, and some people feel isolated. However, these problems can be reduced if the team meets regularly and if managers communicate clearly. It is also true that nurses, cooks or drivers cannot work remotely, so the rule cannot apply to everybody. On balance, I believe that flexibility benefits both sides. Rather than forcing one model on everyone, companies should trust their employees and judge them by their results, not by the number of hours they spend at a desk."
+    ],
+    "item_ids": [
+     "gr-b2u7-l08",
+     "gr-b2u8-l03"
+    ]
+   }
+  ]
+ }
+]

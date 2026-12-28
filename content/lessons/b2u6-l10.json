@@ -3,7 +3,6 @@
   "unit_id": "b2u6",
   "position": 10,
   "cefr": "B2",
-  "character": "pastor",
   "title_es": "Misión: negocia un salario o un alquiler",
   "theme_es": "Dinero y negociación",
   "grammar_es": "todo lo de la unidad B2-6",
@@ -60,7 +59,7 @@
       "id": "b2u6-l10-ex02",
       "type": "listen",
       "say": "And remember: the first offer is rarely the last.",
-      "question_es": "¿Qué recuerda Pastor?",
+      "question_es": "¿Qué recuerda {name}?",
       "answers": [
         "The first offer can usually be improved"
       ],
@@ -76,7 +75,6 @@
     {
       "id": "b2u6-l10-ex03",
       "type": "conversation",
-      "character": "pastor",
       "turns": [
         {
           "say": "I'm the HR manager. We're offering you two thousand dollars a month.",

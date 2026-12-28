@@ -3,7 +3,6 @@
   "unit_id": "b2u8",
   "position": 4,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Remember doing o remember to do",
   "theme_es": "Registro y vida",
   "grammar_es": "verbos con cambio de significado: remember, forget, stop, try, regret + -ing o + to",
@@ -42,11 +41,11 @@
       "id": "b2u8-l04-ex01",
       "type": "story",
       "lines": [
-        "Final experiment: verbs that change meaning. Dangerous. Precise. My favorite.",
+        "Final list: verbs that change meaning. Dangerous. Precise. My favorite.",
         "Remember to do: a task, before. Remember to lock the door.",
         "Remember doing: a memory, after. I remember locking the door. I think.",
         "Stop doing: quit. I stopped drinking coffee. Lie. Stop to do: pause in order to do. I stopped to drink coffee. Truth.",
-        "Try doing: experiment. Try restarting it. Try to do: make an effort. I tried to fix it. It exploded."
+        "Try doing: test an idea. Try restarting it. Try to do: make an effort. I tried to fix it. It exploded."
       ],
       "glossary": {
         "lock": "cerrar con llave",
@@ -110,7 +109,6 @@
     {
       "id": "b2u8-l04-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "The app is frozen. What do you suggest?",
@@ -118,12 +116,12 @@
             {
               "text": "Try restarting it. If that doesn't work, try clearing the cache.",
               "ok": true,
-              "reply": "Experiments suggested. Correct form."
+              "reply": "Ideas suggested. Correct form."
             },
             {
               "text": "Try to restart it, maybe works.",
               "ok": false,
-              "reply": "For an experiment: try restarting. And: maybe it works."
+              "reply": "To test an idea: try restarting. And: maybe it works."
             }
           ]
         },

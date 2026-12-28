@@ -3,8 +3,7 @@
   "unit_id": "b1u7",
   "position": 1,
   "cefr": "B1",
-  "character": "tuerca",
-  "title_es": "El robot de Tuerca",
+  "title_es": "Un robot en el taller",
   "theme_es": "Tecnología",
   "grammar_es": "pasiva simple (primer contacto) y relativas",
   "can_do_es": "Entender la descripción de un aparato.",
@@ -21,8 +20,8 @@
     {
       "id": "it-b1u7-l01-k1",
       "kind": "chunk",
-      "text_en": "It was designed to clean the lab.",
-      "meaning_es": "Fue diseñado para limpiar el laboratorio."
+      "text_en": "It was designed to clean the workshop.",
+      "meaning_es": "Fue diseñado para limpiar el taller."
     },
     {
       "id": "it-b1u7-l01-k2",
@@ -43,10 +42,10 @@
       "type": "story",
       "lines": [
         "Introducing Unit Seven. A robot. Designed by me. Built by me.",
-        "It was designed to clean the lab. It is controlled by an app on my phone.",
+        "It was designed to clean the workshop. It is controlled by an app on my phone.",
         "It has a sensor that detects dirt, and an arm which picks up objects.",
-        "Yesterday it picked up Kiko. He was asleep. He was not happy.",
-        "Version two will have a \"do not pick up Kiko\" setting."
+        "Yesterday it picked up my cousin Leo. He was asleep. He was not happy.",
+        "Version two will have a \"do not pick up Leo\" setting."
       ],
       "glossary": {
         "designed": "diseñado",
@@ -61,16 +60,16 @@
     {
       "id": "b1u7-l01-ex02",
       "type": "listen",
-      "say": "Yesterday it picked up Kiko. He was asleep.",
+      "say": "Yesterday it picked up my cousin Leo. He was asleep.",
       "question_es": "¿Qué pasó ayer con el robot?",
       "answers": [
-        "It picked up Kiko"
+        "It picked up Leo"
       ],
       "distractors": [
         "It made coffee",
         "It broke down"
       ],
-      "why_es": "El robot levantó a Kiko mientras dormía.",
+      "why_es": "El robot levantó a Leo mientras dormía.",
       "item_ids": [
         "gr-b1u7-l01"
       ]
@@ -96,7 +95,7 @@
     {
       "id": "b1u7-l01-ex04",
       "type": "fill_gap",
-      "sentence": "The robot ___ designed to clean the lab.",
+      "sentence": "The robot ___ designed to clean the workshop.",
       "answers": [
         "was"
       ],
@@ -113,7 +112,6 @@
     {
       "id": "b1u7-l01-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "What do you think of my robot?",
@@ -136,7 +134,7 @@
             {
               "text": "Very useful. Can it be controlled from my phone too?",
               "ok": true,
-              "reply": "Yes. Download the app. Password: tuerca123. Do not tell Kiko."
+              "reply": "Yes. Download the app. Password: threewheels. Do not tell Leo."
             },
             {
               "text": "Very useful. Can it control from my phone?",
@@ -154,7 +152,7 @@
     {
       "id": "b1u7-l01-ex06",
       "type": "dictation",
-      "text": "It was designed to clean the lab. It's controlled by an app.",
+      "text": "It was designed to clean the workshop. It's controlled by an app.",
       "item_ids": [
         "it-b1u7-l01-k1"
       ]

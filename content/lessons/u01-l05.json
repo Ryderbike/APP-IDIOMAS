@@ -3,7 +3,6 @@
   "unit_id": "b1u7",
   "position": 2,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Cómo funciona",
   "theme_es": "Ingeniería",
   "grammar_es": "voz pasiva, first, then, finally",
@@ -42,7 +41,7 @@
       "id": "u01-l05-ex01",
       "type": "story",
       "lines": [
-        "Let's be precise. This is how coffee is made in my lab.",
+        "Let's be precise. This is how coffee is made in my workshop.",
         "First, the beans are roasted at two hundred degrees.",
         "Then they are ground, and hot water is pushed through them.",
         "Finally, the coffee is served. Calibrated. Delicious."

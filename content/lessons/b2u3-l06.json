@@ -3,12 +3,11 @@
   "unit_id": "b2u3",
   "position": 6,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Malentendidos en pareja y cómo arreglarlos",
   "theme_es": "Parejas entre culturas",
   "grammar_es": "estilo indirecto para aclarar: What I meant was, I thought you said, I didn't mean to",
   "can_do_es": "Aclarar un malentendido con tu pareja sin pelear.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,10 +41,10 @@
       "id": "b2u3-l06-ex01",
       "type": "story",
       "lines": [
-        "Cian and I had our first real argument. About... dinner.",
-        "I thought he said he would cook. He thought I said I would cook. Nobody cooked.",
+        "My partner and I had our first real argument. About... dinner.",
+        "I thought Sam said dinner was covered. Sam thought I said I would cook. Nobody cooked.",
         "Two hungry people, one empty kitchen, a lot of drama.",
-        "Then we slowed down. I said: I thought you said you'd cook. He said: what I meant was, I'd cook on Friday.",
+        "Then we slowed down. I said: I thought you said you'd cook. Sam said: what I meant was, I'd cook on Friday.",
         "We laughed and ordered pizza. Lesson: when in doubt, repeat what you heard."
       ],
       "glossary": {
@@ -60,14 +59,14 @@
     {
       "id": "b2u3-l06-ex02",
       "type": "listen",
-      "say": "I thought he said he would cook. He thought I said I would cook. Nobody cooked.",
+      "say": "I thought Sam said dinner was covered. Sam thought I said I would cook. Nobody cooked.",
       "question_es": "¿Cuál fue el malentendido?",
       "answers": [
         "Each one thought the other would cook"
       ],
       "distractors": [
         "They didn't like pizza",
-        "Cian forgot dinner on purpose"
+        "Sam forgot dinner on purpose"
       ],
       "why_es": "Cada uno creía que cocinaba el otro.",
       "item_ids": [
@@ -112,7 +111,6 @@
     {
       "id": "b2u3-l06-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Your partner is upset: \"You said you'd call me after work!\" What do you say?",

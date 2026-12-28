@@ -3,7 +3,6 @@
   "unit_id": "b1u8",
   "position": 4,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Enjoy doing o decide to do",
   "theme_es": "Planes y vida",
   "grammar_es": "gerundio vs infinitivo: enjoy, avoid, mind, keep + -ing; decide, plan, want, hope + to",
@@ -111,7 +110,6 @@
     {
       "id": "b1u8-l04-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "What do you enjoy doing on Sundays?",

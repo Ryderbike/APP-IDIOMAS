@@ -3,7 +3,6 @@
   "unit_id": "b2u8",
   "position": 10,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Misión: charla final de 3 minutos",
   "theme_es": "Autoconocimiento y vivir fuera",
   "grammar_es": "todo B2: narración, argumentación, hedging, registro, condicionales",
@@ -46,7 +45,7 @@
         "Three minutes. Topic: my next chapter.",
         "Structure: a hook, a short story from your past, where you are now, your goals, and a closing message.",
         "Use everything: past perfect, conditionals, hedging, strong verbs, one idiom.",
-        "The whole cast is in the front row. Pastor brought tissues. Kiko is awake. That's how important this is."
+        "All my friends are in the front row. Marco brought tissues. Leo is awake. That's how important this is."
       ],
       "glossary": {
         "front row": "primera fila",
@@ -59,16 +58,16 @@
     {
       "id": "b2u8-l10-ex02",
       "type": "listen",
-      "say": "The whole cast is in the front row. Pastor brought tissues. Kiko is awake.",
+      "say": "All my friends are in the front row. Marco brought tissues. Leo is awake.",
       "question_es": "¿Qué demuestra que la charla es importante?",
       "answers": [
-        "Even Kiko is awake"
+        "Even Leo is awake"
       ],
       "distractors": [
-        "Tuerca brought a stopwatch",
-        "Lía is late"
+        "Rita brought a stopwatch",
+        "Emma is late"
       ],
-      "why_es": "Si Kiko está despierto, es algo serio.",
+      "why_es": "Si Leo está despierto, es algo serio.",
       "item_ids": [
         "gr-b2u8-l10"
       ]
@@ -76,7 +75,6 @@
     {
       "id": "b2u8-l10-ex03",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "The stage is yours. Start.",
@@ -114,7 +112,7 @@
             {
               "text": "Now I lead calls with clients. This brings me to my next point: I'm aiming to work abroad, and by 2028, I'll have moved.",
               "ok": true,
-              "reply": "Future perfect on stage. Tuerca approves."
+              "reply": "Future perfect on stage. I approve."
             },
             {
               "text": "This brings me to next point. By 2028, I'll move.",
@@ -129,7 +127,7 @@
             {
               "text": "To sum up, if I hadn't started this journey, I wouldn't be here now. Mistakes are just data. Thank you.",
               "ok": true,
-              "reply": "Standing ovation. Chispa fakes a faint from joy. Season complete."
+              "reply": "Standing ovation. I'm crying on my handlebars. Season complete."
             },
             {
               "text": "To sum up, if I didn't start this journey, I won't be here.",
@@ -181,7 +179,7 @@
     {
       "id": "b2u8-l10-ex06",
       "type": "dictation",
-      "text": "Today I'd like to talk about my next chapter. To sum up, mistakes are just data.",
+      "text": "Today I'd like to talk about my next chapter. To sum up, mistakes are just bumps in the road.",
       "item_ids": [
         "it-b2u8-l10-k1"
       ]
@@ -209,7 +207,7 @@
         "To sum up"
       ],
       "answers": [
-        "Today I'd like to talk about my next chapter, but first, a short story. Two years ago, I was sitting in a meeting with clients from Canada, and I didn't say a single word. I had prepared everything, but when they asked me a question, I froze. I used to think my English was the problem. It turned out that fear was the problem. That night, I decided to practice every day, even for ten minutes. At first, it felt useless. Then, little by little, things changed. Having practiced with stories, conversations and real missions, I started to speak in meetings, and later I started to lead them. This brings me to my next point: where I am now. Today, I tend to feel calm when I speak English, although there is always room for improvement. I've led five projects with international clients, and I've learned that clear ideas matter more than a perfect accent. So, what's next? I'm aiming to work abroad within two years, ideally in Canada, in the energy sector. My girlfriend and I are planning this together, because we want to grow together, not apart. By 2028, I'll have moved, and I'll be working on projects that help cities use cleaner energy. To sum up, if I hadn't decided to practice that night, I wouldn't be here now. Learning a language seems slow, but it's a long-term game. And remember: mistakes are just data. Thank you."
+        "Today I'd like to talk about my next chapter, but first, a short story. Two years ago, I was sitting in a meeting with clients from Canada, and I didn't say a single word. I had prepared everything, but when they asked me a question, I froze. I used to think my English was the problem. It turned out that fear was the problem. That night, I decided to practice every day, even for ten minutes. At first, it felt useless. Then, little by little, things changed. Having practiced with stories, conversations and real missions, I started to speak in meetings, and later I started to lead them. This brings me to my next point: where I am now. Today, I tend to feel calm when I speak English, although there is always room for improvement. I've led five projects with international clients, and I've learned that clear ideas matter more than a perfect accent. So, what's next? I'm aiming to work abroad within two years, ideally in Canada, in the energy sector. My girlfriend and I are planning this together, because we want to grow together, not apart. By 2028, I'll have moved, and I'll be working on projects that help cities use cleaner energy. To sum up, if I hadn't decided to practice that night, I wouldn't be here now. Learning a language seems slow, but it's a long-term game. And remember: mistakes are just bumps in the road. Thank you."
       ],
       "item_ids": [
         "gr-b2u8-l10",

@@ -3,7 +3,6 @@
   "unit_id": "b1u4",
   "position": 1,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "El prototipo no arranca",
   "theme_es": "Ingeniería",
   "grammar_es": "present perfect para resultados presentes",
@@ -45,7 +44,7 @@
         "Status report. The prototype won't start.",
         "I have checked the battery twice. Voltage is normal.",
         "I have replaced two cables. No change.",
-        "Kiko has offered to help. He has not stood up yet.",
+        "Leo has offered to help. He has not stood up yet.",
         "Conclusion: something has gone wrong, and I have not found it. Yet."
       ],
       "glossary": {
@@ -61,13 +60,13 @@
       "id": "b1u4-l01-ex02",
       "type": "listen",
       "say": "I have checked the battery twice. Voltage is normal.",
-      "question_es": "¿Qué ha revisado Tuerca?",
+      "question_es": "¿Qué ha revisado {name}?",
       "answers": [
         "The battery"
       ],
       "distractors": [
         "The wheels",
-        "Kiko's hammock"
+        "Leo's hammock"
       ],
       "why_es": "\"I have checked the battery twice\" = ha revisado la batería dos veces.",
       "item_ids": [
@@ -112,7 +111,6 @@
     {
       "id": "b1u4-l01-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Report. What have you done this morning?",
@@ -161,11 +159,11 @@
     {
       "id": "b1u4-l01-ex07",
       "type": "spot_error",
-      "sentence": "Kiko have fixed the light, so we can work now.",
+      "sentence": "Leo have fixed the light, so we can work now.",
       "wrong": [
         1
       ],
-      "fixed": "Kiko has fixed the light, so we can work now.",
+      "fixed": "Leo has fixed the light, so we can work now.",
       "why_es": "Con he, she o it va has.",
       "item_ids": [
         "gr-b1u4-l01"

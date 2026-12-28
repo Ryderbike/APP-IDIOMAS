@@ -3,12 +3,11 @@
   "unit_id": "b1u1",
   "position": 4,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Tu rutina en 5 frases",
   "theme_es": "Autoconocimiento",
   "grammar_es": "adverbios de frecuencia y presente simple",
   "can_do_es": "Describir tu rutina con detalle.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,14 +41,13 @@
       "id": "b1u1-l04-ex01",
       "type": "story",
       "lines": [
-        "Data collection time. I need your routine.",
-        "Here's mine: I usually wake up at noon. Opossums are night people.",
-        "I always check my experiments before lunch.",
-        "I hardly ever skip a nap. Naps are science.",
-        "Once a week, I clean the lab. Okay, once a month."
+        "Routine time. Tell me yours.",
+        "Here's mine: I usually wake up at noon. I'm a night person.",
+        "I always check my brakes before lunch.",
+        "I hardly ever skip a nap. Naps are sacred.",
+        "Once a week, I clean the workshop. Okay, once a month."
       ],
       "glossary": {
-        "data collection": "recogida de datos",
         "noon": "mediodía",
         "hardly ever": "casi nunca",
         "nap": "siesta",
@@ -60,8 +58,8 @@
     {
       "id": "b1u1-l04-ex02",
       "type": "listen",
-      "say": "I hardly ever skip a nap. Naps are science.",
-      "question_es": "¿Con qué frecuencia se salta Chispa la siesta?",
+      "say": "I hardly ever skip a nap. Naps are sacred.",
+      "question_es": "¿Con qué frecuencia se salta {name} la siesta?",
       "answers": [
         "Almost never"
       ],

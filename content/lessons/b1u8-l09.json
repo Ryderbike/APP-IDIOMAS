@@ -3,7 +3,6 @@
   "unit_id": "b1u8",
   "position": 9,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Constelación 8",
   "theme_es": "Repaso",
   "grammar_es": "repaso de todo B1",
@@ -42,7 +41,7 @@
       "id": "b1u8-l09-ex01",
       "type": "listen",
       "say": "It's a tough call. Both options are good.",
-      "question_es": "¿Qué quiere decir Chispa?",
+      "question_es": "¿Qué quiere decir {name}?",
       "answers": [
         "The decision is difficult"
       ],
@@ -146,7 +145,6 @@
     {
       "id": "b1u8-l09-ex08",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Last night review of B1! Tell me one thing you've learned this year.",

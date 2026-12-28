@@ -3,7 +3,6 @@
   "unit_id": "b2u3",
   "position": 8,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Escribir: el resumen de una reunión",
   "theme_es": "Trabajo",
   "grammar_es": "resumen escrito: verbos de reporte, connectors, action items",
@@ -44,7 +43,7 @@
       "lines": [
         "A meeting summary has four parts.",
         "One: opening. Here's a quick summary of today's meeting.",
-        "Two: key points, with reporting verbs. Tuerca explained that... Pastor suggested...",
+        "Two: key points, with reporting verbs. Rita explained that... Marco suggested...",
         "Three: action items. Who does what, and by when.",
         "Four: closing. Let me know if I missed anything. Neutral, clear, no gossip."
       ],
@@ -94,7 +93,7 @@
     {
       "id": "b2u3-l08-ex04",
       "type": "fill_gap",
-      "sentence": "Tuerca ___ that the server needed an upgrade.",
+      "sentence": "Rita ___ that the server needed an upgrade.",
       "answers": [
         "explained"
       ],
@@ -110,7 +109,6 @@
     {
       "id": "b2u3-l08-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "How do you start the summary email?",
@@ -131,14 +129,14 @@
           "say": "How do you write an action item?",
           "options": [
             {
-              "text": "Action items: Pastor will contact two investors by Friday.",
+              "text": "Action items: Marco will contact two investors by Friday.",
               "ok": true,
               "reply": "Who, what, when. Ideal."
             },
             {
-              "text": "Action items: Pastor contact investors maybe soon.",
+              "text": "Action items: Marco contact investors maybe soon.",
               "ok": false,
-              "reply": "Be specific: Pastor will contact two investors by Friday."
+              "reply": "Be specific: Marco will contact two investors by Friday."
             }
           ]
         }
@@ -159,11 +157,11 @@
     {
       "id": "b2u3-l08-ex07",
       "type": "spot_error",
-      "sentence": "Chispa explained us that the budget was limited.",
+      "sentence": "Nora explained us that the budget was limited.",
       "wrong": [
         2
       ],
-      "fixed": "Chispa explained that the budget was limited.",
+      "fixed": "Nora explained that the budget was limited.",
       "why_es": "Explain no lleva persona directa. Si quieres, explained to us.",
       "item_ids": [
         "gr-b2u3-l08"

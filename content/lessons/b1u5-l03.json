@@ -3,7 +3,6 @@
   "unit_id": "b1u5",
   "position": 3,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Phrasal verbs de planes",
   "theme_es": "Planes y tiempo libre",
   "grammar_es": "hang out, show up, call off, put off, come over, catch up",
@@ -46,7 +45,7 @@
         "Hang out: spend time together, no plan. My favorite sport.",
         "Show up: arrive. Usually late, in my case.",
         "Call off: cancel. Put off: move it to later.",
-        "Come over: come to my place. The hammock has space for two. Barely."
+        "Come over: come to my place. My tricycle has space for two. Barely."
       ],
       "glossary": {
         "spend time": "pasar tiempo",
@@ -111,7 +110,6 @@
     {
       "id": "b1u5-l03-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Hey, want to hang out tonight?",
@@ -119,7 +117,7 @@
             {
               "text": "Sure! Why don't you come over to my place?",
               "ok": true,
-              "reply": "Bringing snacks. And the hammock. Joking. Maybe."
+              "reply": "Bringing snacks. And the tricycle. Joking. Maybe."
             },
             {
               "text": "Sure! Why don't you come on to my place?",

@@ -3,7 +3,6 @@
   "unit_id": "b1u7",
   "position": 8,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Cazar el error: un manual mal traducido",
   "theme_es": "Tecnología",
   "grammar_es": "repaso: pasiva, relativas, imperativos",
@@ -45,7 +44,7 @@
         "I bought a lamp online. The manual was written by a confused robot.",
         "\"The lamp must to be plug to the wall.\" Two errors in eight words. A record.",
         "\"Children which play with the lamp is not recommended.\"",
-        "\"Keep away of water and of Kiko.\" The last part is good advice.",
+        "\"Keep away of water and of Leo.\" The last part is good advice.",
         "Your task: fix the manual. Precision is kindness."
       ],
       "glossary": {
@@ -61,16 +60,16 @@
     {
       "id": "b1u7-l08-ex02",
       "type": "listen",
-      "say": "Keep away of water and of Kiko. The last part is good advice.",
-      "question_es": "¿Qué parte del manual le parece buena a Tuerca?",
+      "say": "Keep away of water and of Leo. The last part is good advice.",
+      "question_es": "¿Qué parte del manual le parece buena a {name}?",
       "answers": [
-        "Keeping it away from Kiko"
+        "Keeping it away from Leo"
       ],
       "distractors": [
         "Plugging it into the wall",
         "The part about children"
       ],
-      "why_es": "Le parece buen consejo alejarlo de Kiko. Pero ojo: se dice \"keep away from\".",
+      "why_es": "Le parece buen consejo alejarlo de Leo. Pero ojo: se dice \"keep away from\".",
       "item_ids": [
         "gr-b1u7-l08",
         "it-b1u7-l08-k3"
@@ -112,7 +111,6 @@
     {
       "id": "b1u7-l08-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "\"The lamp must to be plug to the wall.\" Fix it.",

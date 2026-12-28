@@ -1,0 +1,204 @@
+{
+  "id": "b2u1-l11",
+  "unit_id": "b2u1",
+  "position": 7,
+  "cefr": "B2",
+  "title_es": "Cansado no es agotado",
+  "theme_es": "Historias",
+  "grammar_es": "adjetivos graduables y extremos: very tired / absolutely exhausted; quite, really, completely",
+  "can_do_es": "Dar intensidad a una historia sin repetir very.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u1-l11",
+      "kind": "grammar",
+      "text_en": "adjetivos graduables y extremos: very tired / absolutely exhausted; quite, really, completely",
+      "meaning_es": "Dar intensidad a una historia sin repetir very."
+    },
+    {
+      "id": "it-b2u1-l11-k1",
+      "kind": "chunk",
+      "text_en": "I was absolutely exhausted.",
+      "meaning_es": "Estaba completamente agotado."
+    },
+    {
+      "id": "it-b2u1-l11-k2",
+      "kind": "chunk",
+      "text_en": "It was a really difficult year.",
+      "meaning_es": "Fue un año dificilísimo."
+    },
+    {
+      "id": "it-b2u1-l11-k3",
+      "kind": "chunk",
+      "text_en": "The view was completely different.",
+      "meaning_es": "La vista era completamente distinta."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u1-l11-ex01",
+      "type": "story",
+      "lines": [
+        "My first invention was not very bad. It was absolutely terrible.",
+        "I was very tired at noon. By midnight, I was absolutely exhausted.",
+        "The workshop was really cold, and then it was freezing. My coffee became a sculpture.",
+        "You can be very hungry, but you can't be very starving. Starving is already the maximum.",
+        "So give extreme words an extreme friend: absolutely, completely, totally."
+      ],
+      "glossary": {
+        "noon": "mediodía",
+        "freezing": "helado",
+        "starving": "muerto de hambre",
+        "became": "se convirtió en"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u1-l11-ex02",
+      "type": "listen",
+      "say": "The workshop was really cold, and then it was freezing.",
+      "question_es": "¿Qué pasó con la temperatura?",
+      "answers": [
+        "It got even colder"
+      ],
+      "distractors": [
+        "It got warmer",
+        "It didn't change"
+      ],
+      "why_es": "Freezing es el extremo de cold: hizo todavía más frío.",
+      "item_ids": [
+        "gr-b2u1-l11"
+      ]
+    },
+    {
+      "id": "b2u1-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Estaba completamente agotado.",
+      "answers": [
+        "I was absolutely exhausted",
+        "I was completely exhausted"
+      ],
+      "distractors": [
+        "very",
+        "tired",
+        "been"
+      ],
+      "item_ids": [
+        "gr-b2u1-l11",
+        "it-b2u1-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u1-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "The news was ___ devastating.",
+      "answers": [
+        "absolutely"
+      ],
+      "distractors": [
+        "very",
+        "a bit"
+      ],
+      "why_es": "Devastating ya es extremo: absolutely, no very.",
+      "item_ids": [
+        "gr-b2u1-l11"
+      ]
+    },
+    {
+      "id": "b2u1-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "After ten hours without food, I was absolutely ___.",
+      "answers": [
+        "starving"
+      ],
+      "distractors": [
+        "hungry",
+        "a bit hungry"
+      ],
+      "why_es": "Absolutely pide un adjetivo extremo: starving, no hungry.",
+      "item_ids": [
+        "gr-b2u1-l11"
+      ]
+    },
+    {
+      "id": "b2u1-l11-ex06",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "So, how was your first week in the new job?",
+          "options": [
+            {
+              "text": "Absolutely exhausting, but really interesting.",
+              "ok": true,
+              "reply": "Two precise intensifiers. I'm absolutely delighted."
+            },
+            {
+              "text": "Very exhausting and absolutely interesting.",
+              "ok": false,
+              "reply": "Swap them: absolutely exhausting, really interesting."
+            }
+          ]
+        },
+        {
+          "say": "And the food at the office?",
+          "options": [
+            {
+              "text": "It was pretty good, but the coffee was absolutely awful.",
+              "ok": true,
+              "reply": "Awful coffee builds character."
+            },
+            {
+              "text": "It was pretty good, but the coffee was very awful.",
+              "ok": false,
+              "reply": "\"Awful\" is extreme: absolutely awful."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u1-l11"
+      ]
+    },
+    {
+      "id": "b2u1-l11-ex07",
+      "type": "dictation",
+      "text": "It was a really difficult year, and I was absolutely exhausted.",
+      "item_ids": [
+        "it-b2u1-l11-k1",
+        "it-b2u1-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u1-l11-ex08",
+      "type": "spot_error",
+      "sentence": "The hotel was nice, but the water was very freezing.",
+      "wrong": [
+        8
+      ],
+      "fixed": "The hotel was nice, but the water was absolutely freezing.",
+      "why_es": "Freezing es un adjetivo extremo: absolutely freezing o very cold.",
+      "item_ids": [
+        "gr-b2u1-l11"
+      ]
+    },
+    {
+      "id": "b2u1-l11-ex09",
+      "type": "write",
+      "task_es": "Cuenta el momento más intenso de un viaje con al menos dos adjetivos extremos.",
+      "must": [
+        "absolutely"
+      ],
+      "answers": [
+        "The road was absolutely terrifying and we were completely lost. When we finally arrived, the view was absolutely stunning.",
+        "I was absolutely starving after the hike, and the soup was really simple, but it was absolutely delicious."
+      ],
+      "item_ids": [
+        "gr-b2u1-l11",
+        "it-b2u1-l11-k1",
+        "it-b2u1-l11-k3"
+      ]
+    }
+  ]
+}

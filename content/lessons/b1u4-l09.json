@@ -3,7 +3,6 @@
   "unit_id": "b1u4",
   "position": 9,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Constelación 4",
   "theme_es": "Repaso",
   "grammar_es": "repaso de las unidades 1 a 4",
@@ -130,7 +129,6 @@
     {
       "id": "b1u4-l09-ex07",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Have you ever used a 3D printer?",

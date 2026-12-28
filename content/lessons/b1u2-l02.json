@@ -3,7 +3,6 @@
   "unit_id": "b1u2",
   "position": 2,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Lo que pasó y lo que estaba pasando",
   "theme_es": "Vivir fuera",
   "grammar_es": "pasado continuo para el fondo, pasado simple para la acción; while y when",
@@ -42,7 +41,7 @@
       "id": "b1u2-l02-ex01",
       "type": "story",
       "lines": [
-        "Chispa asked me to run an experiment. Here are two sentences.",
+        "My friend Nora is a teacher. She gave me two sentences.",
         "One: I was walking home. That's a long scene, like a movie background.",
         "Two: I got lost. That's a short event that interrupts it.",
         "Put them together: while I was walking home, I got lost.",
@@ -114,7 +113,7 @@
       "type": "conversation",
       "turns": [
         {
-          "say": "Experiment time! What were you doing at eight last night?",
+          "say": "Your turn! What were you doing at eight last night?",
           "options": [
             {
               "text": "I was cooking dinner and listening to music.",

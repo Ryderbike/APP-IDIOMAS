@@ -3,12 +3,11 @@
   "unit_id": "b1u5",
   "position": 4,
   "cefr": "B1",
-  "character": "kiko",
   "title_es": "Proponer una cita y decir que no con cariño",
   "theme_es": "Planes y pareja",
   "grammar_es": "proponer, aceptar y rechazar con suavidad: how about, I'd love to, I'm afraid I can't",
   "can_do_es": "Proponer planes de pareja y decir no sin herir.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -42,7 +41,7 @@
       "id": "b1u5-l04-ex01",
       "type": "story",
       "lines": [
-        "Love tip from the hammock. Saying no is fine. How you say it matters.",
+        "Love tip from the tricycle. Saying no is fine. How you say it matters.",
         "Bad: no. Just no. Ouch.",
         "Good: I'd love to, but I can't this week. Can I take a rain check?",
         "Rain check means: not now, but I really want to, later.",
@@ -112,7 +111,6 @@
     {
       "id": "b1u5-l04-ex05",
       "type": "conversation",
-      "character": "kiko",
       "turns": [
         {
           "say": "Pretend I'm your girlfriend. \"Do you want to go to the cinema tonight?\"",

@@ -3,12 +3,11 @@
   "unit_id": "b2u5",
   "position": 6,
   "cefr": "B2",
-  "character": "tuerca",
   "title_es": "Causa raíz y compromisos técnicos",
   "theme_es": "Ingeniería",
   "grammar_es": "vocabulario de ingeniería: root cause, trade-off, bottleneck, workaround; due to, as a result of, led to",
   "can_do_es": "Explicar causas y compromisos técnicos con precisión.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [
@@ -112,7 +111,6 @@
     {
       "id": "b2u5-l06-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Explain the difference between a workaround and a fix.",

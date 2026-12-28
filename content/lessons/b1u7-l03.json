@@ -3,7 +3,6 @@
   "unit_id": "b1u7",
   "position": 3,
   "cefr": "B1",
-  "character": "tuerca",
   "title_es": "Who, which, that, where",
   "theme_es": "Tecnología",
   "grammar_es": "relativas especificativas: who, which, that, where",
@@ -42,10 +41,10 @@
       "id": "b1u7-l03-ex01",
       "type": "story",
       "lines": [
-        "Experiment. Joining sentences. Fewer words, same data.",
-        "Person: who. Kiko is the coconut who sleeps in meetings.",
+        "Quick test. Joining sentences. Fewer words, same data.",
+        "Person: who. Leo is the man who sleeps in meetings.",
         "Thing: which or that. This is the cable that charges the robot.",
-        "Place: where. The lab is the place where everything explodes.",
+        "Place: where. The workshop is the place where everything explodes.",
         "Rule complete. Efficiency increased by thirty percent."
       ],
       "glossary": {
@@ -60,10 +59,10 @@
     {
       "id": "b1u7-l03-ex02",
       "type": "listen",
-      "say": "Kiko is the coconut who sleeps in meetings.",
+      "say": "Leo is the man who sleeps in meetings.",
       "question_es": "¿Por qué se usa \"who\"?",
       "answers": [
-        "Because Kiko is a person, sort of"
+        "Because Leo is a person"
       ],
       "distractors": [
         "Because it is a place",
@@ -112,7 +111,6 @@
     {
       "id": "b1u7-l03-ex05",
       "type": "conversation",
-      "character": "tuerca",
       "turns": [
         {
           "say": "Define a smartphone in one sentence.",
@@ -130,15 +128,15 @@
           ]
         },
         {
-          "say": "Who is Chispa? Use a relative clause.",
+          "say": "Who is Nora? Use a relative clause.",
           "options": [
             {
-              "text": "Chispa is the scientist who runs the lab.",
+              "text": "Nora is the teacher who helps me.",
               "ok": true,
               "reply": "Correct. And who drinks cold coffee."
             },
             {
-              "text": "Chispa is the scientist which runs the lab.",
+              "text": "Nora is the teacher which helps me.",
               "ok": false,
               "reply": "For people: who."
             }

@@ -1,0 +1,209 @@
+{
+  "id": "b2u3-l11",
+  "unit_id": "b2u3",
+  "position": 7,
+  "cefr": "B2",
+  "title_es": "Ojalá",
+  "theme_es": "Relaciones",
+  "grammar_es": "wish e if only: presente (I wish I knew), pasado (I wish I had known) y quejas (I wish you would)",
+  "can_do_es": "Expresar deseos, arrepentimientos y quejas suaves.",
+  "experiment_type": "adivinar la regla",
+  "xp_base": 20,
+  "status": "active",
+  "items": [
+    {
+      "id": "gr-b2u3-l11",
+      "kind": "grammar",
+      "text_en": "wish e if only: presente (I wish I knew), pasado (I wish I had known) y quejas (I wish you would)",
+      "meaning_es": "Expresar deseos, arrepentimientos y quejas suaves."
+    },
+    {
+      "id": "it-b2u3-l11-k1",
+      "kind": "chunk",
+      "text_en": "I wish I had more time.",
+      "meaning_es": "Ojalá tuviera más tiempo."
+    },
+    {
+      "id": "it-b2u3-l11-k2",
+      "kind": "chunk",
+      "text_en": "I wish I had told you sooner.",
+      "meaning_es": "Ojalá te lo hubiera dicho antes."
+    },
+    {
+      "id": "it-b2u3-l11-k3",
+      "kind": "chunk",
+      "text_en": "I wish you would listen.",
+      "meaning_es": "Ojalá escucharas."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "b2u3-l11-ex01",
+      "type": "story",
+      "lines": [
+        "I wish I lived closer to home. Video calls don't smell like Sunday lunch.",
+        "Last week my friend was upset. I wish I had called her that same night.",
+        "And my flatmate leaves his shoes everywhere. I wish he would stop!",
+        "One word, three feelings: a dream, a regret and a complaint.",
+        "If only wishes had wheels."
+      ],
+      "glossary": {
+        "smell": "huelen",
+        "upset": "disgustada",
+        "regret": "arrepentimiento",
+        "complaint": "queja"
+      },
+      "item_ids": []
+    },
+    {
+      "id": "b2u3-l11-ex02",
+      "type": "listen",
+      "say": "I wish I had called her that same night.",
+      "question_es": "¿Llamó {name} a su amiga esa noche?",
+      "answers": [
+        "No, and {he} regrets it"
+      ],
+      "distractors": [
+        "Yes, right away",
+        "No, but {he} isn't sorry"
+      ],
+      "why_es": "I wish + past perfect: algo que no pasó y ahora lamentas.",
+      "item_ids": [
+        "gr-b2u3-l11",
+        "it-b2u3-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l11-ex03",
+      "type": "word_bank",
+      "prompt_es": "Ojalá tuviera más tiempo.",
+      "answers": [
+        "I wish I had more time"
+      ],
+      "distractors": [
+        "have",
+        "would",
+        "hope"
+      ],
+      "item_ids": [
+        "gr-b2u3-l11",
+        "it-b2u3-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l11-ex04",
+      "type": "fill_gap",
+      "sentence": "I don't speak French. I wish I ___.",
+      "answers": [
+        "did"
+      ],
+      "distractors": [
+        "do",
+        "had"
+      ],
+      "why_es": "Deseo sobre el presente: wish + pasado simple.",
+      "item_ids": [
+        "gr-b2u3-l11",
+        "it-b2u3-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l11-ex05",
+      "type": "fill_gap",
+      "sentence": "I ate the whole cake. I wish I ___ it.",
+      "answers": [
+        "hadn't eaten"
+      ],
+      "distractors": [
+        "didn't eat",
+        "wouldn't eat"
+      ],
+      "why_es": "Arrepentimiento sobre el pasado: wish + past perfect.",
+      "item_ids": [
+        "gr-b2u3-l11",
+        "it-b2u3-l11-k2"
+      ]
+    },
+    {
+      "id": "b2u3-l11-ex06",
+      "type": "conversation",
+      "turns": [
+        {
+          "say": "You look sad. What happened?",
+          "options": [
+            {
+              "text": "I wish I hadn't said that to my sister.",
+              "ok": true,
+              "reply": "It happens. You can still call her."
+            },
+            {
+              "text": "I wish I didn't said that to my sister.",
+              "ok": false,
+              "reply": "For a past regret: I wish I hadn't said."
+            }
+          ]
+        },
+        {
+          "say": "Is there anything your flatmate could change?",
+          "options": [
+            {
+              "text": "I wish he would wash his dishes.",
+              "ok": true,
+              "reply": "Universal problem. Even for leaves."
+            },
+            {
+              "text": "I wish he will wash his dishes.",
+              "ok": false,
+              "reply": "After \"wish\", use \"would\"."
+            }
+          ]
+        }
+      ],
+      "item_ids": [
+        "gr-b2u3-l11"
+      ]
+    },
+    {
+      "id": "b2u3-l11-ex07",
+      "type": "dictation",
+      "text": "I wish I had told you sooner. I wish you would listen.",
+      "item_ids": [
+        "it-b2u3-l11-k2",
+        "it-b2u3-l11-k3"
+      ]
+    },
+    {
+      "id": "b2u3-l11-ex08",
+      "type": "spot_error",
+      "sentence": "I wish I would have more free time these days.",
+      "wrong": [
+        3,
+        4
+      ],
+      "fixed": "I wish I had more free time these days.",
+      "why_es": "Sobre tu propia situación actual: wish + pasado simple.",
+      "item_ids": [
+        "gr-b2u3-l11",
+        "it-b2u3-l11-k1"
+      ]
+    },
+    {
+      "id": "b2u3-l11-ex09",
+      "type": "write",
+      "task_es": "Escribe un deseo sobre tu presente, un arrepentimiento y una queja amable.",
+      "must": [
+        "I wish"
+      ],
+      "answers": [
+        "I wish I lived near the sea. I wish I had studied abroad when I was younger. And I wish my neighbour would turn the music down.",
+        "I wish I had more energy. I wish I hadn't sold my guitar. I wish my brother would answer my messages."
+      ],
+      "item_ids": [
+        "gr-b2u3-l11",
+        "it-b2u3-l11-k1",
+        "it-b2u3-l11-k2",
+        "it-b2u3-l11-k3"
+      ]
+    }
+  ]
+}

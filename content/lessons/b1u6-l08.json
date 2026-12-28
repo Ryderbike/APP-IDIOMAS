@@ -3,7 +3,6 @@
   "unit_id": "b1u6",
   "position": 8,
   "cefr": "B1",
-  "character": "chispa",
   "title_es": "Escribir: tu plan de ahorro",
   "theme_es": "Inversiones básicas",
   "grammar_es": "going to y will para metas; condicional 1; porcentajes",
@@ -42,7 +41,7 @@
       "id": "b1u6-l08-ex01",
       "type": "story",
       "lines": [
-        "A savings plan has four parts. Write them like a lab report.",
+        "A savings plan has four parts. Write them like a work report.",
         "One: the goal. How much, and for what.",
         "Two: the method. I'm going to set aside ten percent of my salary.",
         "Three: the risks. If I lose my job, I'll pause the plan.",
@@ -50,7 +49,7 @@
       ],
       "glossary": {
         "savings plan": "plan de ahorro",
-        "lab report": "informe de laboratorio",
+        "work report": "informe de trabajo",
         "set aside": "apartar",
         "pause": "pausar",
         "courage": "valentía"
@@ -112,7 +111,6 @@
     {
       "id": "b1u6-l08-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "What's your goal?",

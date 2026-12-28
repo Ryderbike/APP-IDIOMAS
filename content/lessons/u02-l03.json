@@ -3,7 +3,6 @@
   "unit_id": "b2u5",
   "position": 5,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Sesgos e inversiones",
   "theme_es": "Dinero y mente",
   "grammar_es": "segundo y tercer condicional, I wish, if I were you",
@@ -115,7 +114,7 @@
             {
               "text": "If I were you, I'd only invest what I can afford to lose.",
               "ok": true,
-              "reply": "Wise. Writing that on the lab wall."
+              "reply": "Wise. Writing that on my wall."
             },
             {
               "text": "If I was you, I will invest less.",

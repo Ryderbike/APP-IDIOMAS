@@ -3,12 +3,11 @@
   "unit_id": "b1u2",
   "position": 5,
   "cefr": "B1",
-  "character": "lia",
   "title_es": "Moverse por la ciudad",
   "theme_es": "Vivir fuera",
   "grammar_es": "pedir y dar direcciones; transporte; how long does it take",
   "can_do_es": "Preguntar cómo llegar y entender la respuesta.",
-  "experiment_type": "laboratorio de frases",
+  "experiment_type": "taller de frases",
   "xp_base": 20,
   "status": "active",
   "items": [

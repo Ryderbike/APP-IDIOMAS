@@ -3,7 +3,6 @@
   "unit_id": "b2u3",
   "position": 4,
   "cefr": "B2",
-  "character": "lia",
   "title_es": "Suggest, admit, deny, warn, refuse",
   "theme_es": "Vivir fuera",
   "grammar_es": "verbos de reporte con su estructura: suggest + -ing, admit + -ing, deny + -ing, warn + to, refuse + to",
@@ -111,7 +110,6 @@
     {
       "id": "b2u3-l04-ex05",
       "type": "conversation",
-      "character": "lia",
       "turns": [
         {
           "say": "Your friend said: \"Okay, okay, I broke your mug.\" Report it with a strong verb.",

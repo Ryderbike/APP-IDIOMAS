@@ -3,7 +3,6 @@
   "unit_id": "b2u1",
   "position": 8,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Escribir: tu historia en 150 palabras",
   "theme_es": "Autoconocimiento",
   "grammar_es": "narración escrita: tiempos del pasado, emociones, conectores",
@@ -42,7 +41,7 @@
       "id": "b2u1-l08-ex01",
       "type": "story",
       "lines": [
-        "Writing lab. Your story, 150 words, maximum impact.",
+        "Writing workshop. Your story, 150 words, maximum impact.",
         "Open with a hook: I'll never forget the day I quit my job.",
         "Set the scene with past continuous: it was raining, I was sitting in my car.",
         "Add the background with past perfect: I had been unhappy for months.",
@@ -110,7 +109,6 @@
     {
       "id": "b2u1-l08-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Give me a hook. One sentence.",

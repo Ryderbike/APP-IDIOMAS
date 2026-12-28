@@ -3,7 +3,6 @@
   "unit_id": "b2u6",
   "position": 2,
   "cefr": "B2",
-  "character": "chispa",
   "title_es": "Although, despite, whereas, therefore",
   "theme_es": "Dinero y negociación",
   "grammar_es": "conectores: although/though, despite/in spite of + -ing o sustantivo, whereas, therefore, however",
@@ -42,10 +41,10 @@
       "id": "b2u6-l02-ex01",
       "type": "story",
       "lines": [
-        "Connector lab. Four tools, four jobs.",
+        "Connector workshop. Four tools, four jobs.",
         "Although plus a full sentence: although it was raining, we went out.",
         "Despite plus a noun or -ing: despite the rain, despite being tired. Never despite plus a sentence. Never.",
-        "Whereas compares two people or things: Pastor loves risk, whereas Tuerca loves spreadsheets.",
+        "Whereas compares two people or things: Marco loves risk, whereas Rita loves spreadsheets.",
         "Therefore shows a result, a bit formal: costs went up; therefore, we raised prices."
       ],
       "glossary": {
@@ -110,7 +109,6 @@
     {
       "id": "b2u6-l02-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Compare yourself with someone you know.",
@@ -118,7 +116,7 @@
             {
               "text": "I plan everything, whereas my brother improvises all the time.",
               "ok": true,
-              "reply": "Classic family experiment."
+              "reply": "Classic family story."
             },
             {
               "text": "I plan everything, despite my brother improvises.",

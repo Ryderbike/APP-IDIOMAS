@@ -3,8 +3,7 @@
   "unit_id": "b2u1",
   "position": 1,
   "cefr": "B2",
-  "character": "chispa",
-  "title_es": "El día que Chispa se hizo la muerta de verdad",
+  "title_es": "El día que me desmayé",
   "theme_es": "Autoconocimiento",
   "grammar_es": "past perfect y past perfect continuous (primer contacto)",
   "can_do_es": "Seguir una historia personal con saltos en el tiempo.",
@@ -43,7 +42,7 @@
       "type": "story",
       "lines": [
         "Season two. The Puente project begins. But first, a confession.",
-        "Two years ago, I fainted in the middle of a presentation. Not the dramatic opossum act. A real one.",
+        "Two years ago, I fainted in the middle of a presentation. Not for drama. For real.",
         "I had been working nonstop for weeks, and I hadn't slept properly in days.",
         "By the time I woke up, the investors had left and someone had eaten my sandwich.",
         "It was a wake-up call. That's when I started taking rest as seriously as research."
@@ -61,13 +60,13 @@
       "id": "b2u1-l01-ex02",
       "type": "listen",
       "say": "I had been working nonstop for weeks, and I hadn't slept properly in days.",
-      "question_es": "¿Por qué se desmayó Chispa?",
+      "question_es": "¿Por qué se desmayó {name}?",
       "answers": [
-        "She had been overworking and not sleeping"
+        "{He} had been overworking and not sleeping"
       ],
       "distractors": [
-        "She was pretending, as usual",
-        "She had eaten a bad sandwich"
+        "{He} was pretending, as usual",
+        "{He} had eaten a bad sandwich"
       ],
       "why_es": "\"Had been working nonstop\" = llevaba tiempo trabajando sin parar antes del desmayo.",
       "item_ids": [
@@ -112,7 +111,6 @@
     {
       "id": "b2u1-l01-ex05",
       "type": "conversation",
-      "character": "chispa",
       "turns": [
         {
           "say": "Has anything ever been a wake-up call for you?",
