@@ -3,6 +3,7 @@
  * Falla con un mensaje claro si algo no cuadra: ids repetidos, ítems inexistentes, respuestas vacías…
  * Uso: npm run content
  */
+import { createHash } from 'node:crypto';
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -130,4 +131,20 @@ if (errors.length) {
 const out = { ...course, lessons, characters, controls };
 mkdirSync(join(root, 'public/content'), { recursive: true });
 writeFileSync(join(root, 'public/content/course.json'), JSON.stringify(out));
+
+// Resumen para las dimensiones de la base (src/worker/catalog.ts). Las filas son listas en el orden de sus columnas.
+let order = 0;
+const byCefr = (cefr) => course.units.filter((u) => u.cefr === cefr);
+// Mismos tramos que src/shared/path.ts › sections().
+const sectionOf = (u) => `${u.cefr}.${byCefr(u.cefr).indexOf(u) < Math.ceil(byCefr(u.cefr).length / 2) ? 1 : 2}`;
+const catalog = JSON.stringify({
+  lessons: course.units.flatMap((u, n) => u.lessons.map((id) => byId.get(id)).map((l) =>
+    [l.id, ++order, l.position, l.title_es, l.theme_es, l.grammar_es, u.id, n + 1, u.title_es, sectionOf(u), l.cefr])),
+  items: lessons.flatMap((l) => l.items.map((i) => [i.id, l.id, i.kind, i.text_en, i.meaning_es])),
+  exercises: [...lessons, ...controls].flatMap((s) => s.exercises.map((e) => [e.id, s.id, e.type])),
+});
+// D1 admite hasta 2 MB por texto.
+if (Buffer.byteLength(catalog) > 1_900_000) { console.error('El catálogo no cabe en una consulta de D1: hay que partirlo.'); process.exit(1); }
+writeFileSync(join(root, 'public/content/catalog.json'), catalog);
+writeFileSync(join(root, 'public/content/catalog.txt'), createHash('sha256').update(catalog).digest('hex').slice(0, 16));
 console.log(`Contenido ${course.version}: ${course.units.length} unidades, ${lessons.length} lecciones, ${lessons.reduce((n, l) => n + l.exercises.length, 0)} ejercicios. OK.`);
