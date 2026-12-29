@@ -1,4 +1,5 @@
 import { sessionOwner } from './auth';
+import { refreshAnalysis } from './catalog';
 import type { Ctx, Env } from './env';
 import { HttpError, json } from './http';
 import { Router } from './router';
@@ -34,6 +35,7 @@ export async function handleApi(req: Request, env: Env, waitUntil: Ctx['waitUnti
     await ensureSchema(env.DB);
     const session = await sessionOwner(env, req);
     if (route.auth && !session) throw new HttpError(401, 'Inicia sesión');
+    if (session) waitUntil(refreshAnalysis(env, url.origin));
     const res = await route.handler({ req, env, url, params, user: session?.owner ?? null, waitUntil });
     if (session?.renew && !res.headers.has('set-cookie')) {
       const out = new Response(res.body, res);

@@ -25,7 +25,7 @@ La app se llamaba Puente. Los nombres técnicos siguen siendo `puente` (Worker, 
 Basada en la estructura de App pololos.
 - **Pantallas:** Svelte 5 + TypeScript (`src/client`).
 - **Servidor:** un Cloudflare Worker (`src/worker`) que sirve la app y la API, con base D1.
-- **Datos:** local primero. Cada aparato guarda todo en IndexedDB; D1 une los aparatos. Esquema en estrella con `fact_answer` al centro: solo se añaden filas, así dos aparatos nunca chocan. Racha, repaso y tablas se recalculan desde las respuestas (`src/shared/stats.ts`).
+- **Datos:** local primero. Cada aparato guarda todo en IndexedDB; D1 une los aparatos. Esquema en estrella con `fact_answer` al centro: solo se añaden filas, así dos aparatos nunca chocan. Racha, repaso y tablas se recalculan desde las respuestas (`src/shared/stats.ts`). Para analizar hay un modelo estrella con una tabla maestra: ver [docs/base-de-datos.md](docs/base-de-datos.md).
 - **IA:** el Worker guarda la clave de Gemini como secreto, rota modelos al agotarse la cuota (3.5/3.1 Flash Lite → Gemma 4 26B/31B; revisión a fondo con 3.8 Flash → 3.6 Flash → 3 Flash) y lleva la cuenta del día en D1. A Gemini solo va la frase y el ejercicio.
 - **Contenido:** `content/` (un JSON por lección). `npm run content` lo valida y genera `public/content/course.json`.
 - **Seguridad:** cookie `HttpOnly` + `Secure` + `SameSite=Strict`, defensa CSRF, 5 intentos por IP y 20 en total cada 15 minutos, CSP estricta sin scripts externos (las fuentes van incluidas).
