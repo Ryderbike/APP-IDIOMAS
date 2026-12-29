@@ -3,11 +3,18 @@
  * Tablas de progreso: copia en la nube de la estrella (fact_answer al centro). Solo se añaden filas,
  * y cada fila recibe un número de orden (seq) para que cada aparato descargue lo que le falta.
  */
-const SCHEMA = [
-  // Una sola fila: el código de seguridad (hash) y el id del usuario.
+export const SCHEMA = [
+  // Anterior a las varias cuentas: una sola fila. Se conserva como respaldo; la app usa account.
   `CREATE TABLE IF NOT EXISTS owner (
     id INTEGER PRIMARY KEY CHECK (id = 1), user_id TEXT NOT NULL, code_hash TEXT NOT NULL, code_salt TEXT NOT NULL,
     created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL)`,
+  // Una fila por persona. role: 'owner' (dueño, administra la clave de IA) o 'guest' (invitado, solo su propio progreso).
+  // Todas comparten code_salt, así entrar calcula un solo hash y UNIQUE impide que dos personas tengan el mismo código.
+  `CREATE TABLE IF NOT EXISTS account (
+    user_id TEXT PRIMARY KEY, name TEXT NOT NULL DEFAULT '', role TEXT NOT NULL CHECK (role IN ('owner', 'guest')),
+    code_hash TEXT NOT NULL UNIQUE, code_salt TEXT NOT NULL, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL)`,
+  `INSERT OR IGNORE INTO account (user_id, role, code_hash, code_salt, created_at, updated_at)
+   SELECT user_id, 'owner', code_hash, code_salt, created_at, updated_at FROM owner`,
   `CREATE TABLE IF NOT EXISTS sessions (
     id TEXT PRIMARY KEY, token_hash TEXT NOT NULL UNIQUE, user_id TEXT NOT NULL, device_id TEXT NOT NULL, device_name TEXT NOT NULL,
     created_at INTEGER NOT NULL, last_seen_at INTEGER NOT NULL, expires_at INTEGER NOT NULL)`,

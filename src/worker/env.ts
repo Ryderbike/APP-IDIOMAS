@@ -15,7 +15,8 @@ export interface Env {
   GEMINI_BASE?: string;
 }
 
-export interface Owner { user_id: string; device_id: string; session_id: string }
+/** Quién hace el pedido. */
+export interface Owner { user_id: string; device_id: string; session_id: string; role: 'owner' | 'guest' }
 
 export interface Ctx {
   req: Request;

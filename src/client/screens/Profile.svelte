@@ -82,10 +82,10 @@
   }
 
   // ---------- clave de la IA ----------
-  let keyInfo = $state<null | { enabled: boolean; source: 'app' | 'cloudflare' | null; hint: string }>(null);
+  let keyInfo = $state<null | { enabled: boolean; source: 'app' | 'cloudflare' | null; hint: string; canEdit: boolean }>(null);
   let keyInput = $state(''), keyMsg = $state(''), keyBusy = $state(false);
   async function loadKey() {
-    try { const s = await api.get<{ enabled: boolean; source: 'app' | 'cloudflare' | null; hint: string }>('/api/ai/status'); keyInfo = { enabled: s.enabled, source: s.source, hint: s.hint }; }
+    try { const s = await api.get<{ enabled: boolean; source: 'app' | 'cloudflare' | null; hint: string; canEdit: boolean }>('/api/ai/status'); keyInfo = { enabled: s.enabled, source: s.source, hint: s.hint, canEdit: s.canEdit }; }
     catch { keyInfo = null; }
   }
   async function saveKey(e: SubmitEvent) {
@@ -215,6 +215,9 @@
 {/if}
 
 <h2 class="section-title">Corrección con IA</h2>
+{#if keyInfo && !keyInfo.canEdit}
+  <p class="muted">{keyInfo.enabled ? 'Activa. La IA revisa lo que escribes en los ejercicios.' : 'Por ahora está apagada. Puedes seguir con todas las lecciones igual.'}</p>
+{:else}
 <form class="card settings" onsubmit={saveKey}>
   {#if keyInfo?.enabled}
     <p class="small ok">Activa, con la clave que termina en <b>{keyInfo.hint}</b>{keyInfo.source === 'cloudflare' ? ' (puesta en Cloudflare)' : ''}.</p>
@@ -230,6 +233,7 @@
     {#if keyInfo?.source === 'app'}<button type="button" class="btn ghost" disabled={keyBusy} onclick={removeKey}>Quitar clave</button>{/if}
   </div>
 </form>
+{/if}
 
 <h2 class="section-title">Tus aparatos</h2>
 {#if devError}<p class="muted">{devError}</p>{/if}

@@ -1,5 +1,5 @@
 /**
- * Acceso con un solo código de seguridad (adaptado de App pololos).
+ * Acceso con un código de seguridad por persona (adaptado de App pololos).
  * El código se guarda solo como hash PBKDF2; cada aparato recibe su propia sesión en una cookie
  * HttpOnly + Secure + SameSite=Strict, guardada en la base solo como hash.
  */
@@ -80,15 +80,15 @@ export async function sessionOwner(env: Env, req: Request): Promise<{ owner: Own
   const token = readCookie(req);
   if (!token || token.length > 100 || !/^[A-Za-z0-9_-]+$/.test(token)) return null;
   const hash = await sha256(token);
-  const row = await env.DB.prepare('SELECT id, user_id, device_id, expires_at FROM sessions WHERE token_hash = ?')
-    .bind(hash).first<{ id: string; user_id: string; device_id: string; expires_at: number }>();
+  const row = await env.DB.prepare('SELECT s.id, s.user_id, s.device_id, s.expires_at, a.role FROM sessions s JOIN account a ON a.user_id = s.user_id WHERE s.token_hash = ?')
+    .bind(hash).first<{ id: string; user_id: string; device_id: string; expires_at: number; role: Owner['role'] }>();
   if (!row) return null;
   const now = Date.now();
   if (row.expires_at <= now) {
     await env.DB.prepare('DELETE FROM sessions WHERE token_hash = ?').bind(hash).run();
     return null;
   }
-  const owner: Owner = { user_id: row.user_id, device_id: row.device_id, session_id: row.id };
+  const owner: Owner = { user_id: row.user_id, device_id: row.device_id, session_id: row.id, role: row.role };
   if (row.expires_at - now < RENEW_BELOW_MS) {
     await env.DB.prepare('UPDATE sessions SET expires_at = ?, last_seen_at = ? WHERE token_hash = ?').bind(now + SESSION_MS, now, hash).run();
     return { owner, token, renew: cookieHeader(token, SESSION_MS / 1000) };
