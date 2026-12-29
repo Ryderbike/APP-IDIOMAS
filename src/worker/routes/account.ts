@@ -10,8 +10,18 @@ import type { Router } from '../router';
 
 const DUMMY_SALT = 'AAAAAAAAAAAAAAAAAAAAAA==';
 
-interface OwnerRow { user_id: string; code_hash: string; code_salt: string }
-const getOwner = (c: Ctx) => c.env.DB.prepare('SELECT user_id, code_hash, code_salt FROM owner WHERE id = 1').first<OwnerRow>();
+interface AccountRow { user_id: string; code_hash: string; code_salt: string }
+const hasAccount = async (c: Ctx) => !!(await c.env.DB.prepare('SELECT 1 AS n FROM account LIMIT 1').first());
+
+/** Busca de quién es un código. El salt es común a todas las cuentas, así que basta un hash. */
+async function findByCode(c: Ctx, code: string) {
+  const { results } = await c.env.DB.prepare('SELECT user_id, code_hash, code_salt FROM account ORDER BY created_at').all<AccountRow>();
+  // Siempre se calcula un hash para que la respuesta tarde lo mismo haya o no código creado.
+  const hash = await hashCode(code, results[0]?.code_salt ?? DUMMY_SALT);
+  let found: AccountRow | null = null;
+  for (const a of results) if (await safeEqual(hash, a.code_hash)) found = a;
+  return found;
+}
 
 function device(body: Record<string, unknown>) {
   const id = typeof body.deviceId === 'string' && ULID_RE.test(body.deviceId) ? body.deviceId : ulid();
@@ -21,10 +31,10 @@ function device(body: Record<string, unknown>) {
 
 export function accountRoutes(r: Router) {
   r.open('GET', '/api/status', async (c) => {
-    const owner = await getOwner(c);
+    const needsSetup = !(await hasAccount(c));
     return json({
-      needsSetup: !owner,
-      setupNeedsKey: !owner && !!c.env.SETUP_CODE,
+      needsSetup,
+      setupNeedsKey: needsSetup && !!c.env.SETUP_CODE,
       signedIn: !!c.user,
       userId: c.user?.user_id ?? null,
       deviceId: c.user?.device_id ?? null,
@@ -32,10 +42,10 @@ export function accountRoutes(r: Router) {
     });
   });
 
-  /** Crea el código de seguridad. Solo funciona mientras no exista uno. */
+  /** Crea la cuenta del dueño con su código. Solo funciona mientras no exista uno. */
   r.open('POST', '/api/setup', async (c) => {
     const body = await readJson(c.req);
-    if (await getOwner(c)) throw new HttpError(409, 'El código ya está creado. Entra con él.');
+    if (await hasAccount(c)) throw new HttpError(409, 'El código ya está creado. Entra con él.');
     if (c.env.SETUP_CODE) {
       const reserved = await reserveAttempt(c.env, [{ key: `setup:${clientIp(c.req)}`, max: LIMITS.ip }, { key: 'setup:all', max: LIMITS.all }]);
       if (typeof body.setupKey !== 'string' || !(await safeEqual(body.setupKey, c.env.SETUP_CODE))) {
@@ -50,8 +60,8 @@ export function accountRoutes(r: Router) {
     const now = Date.now();
     // La condición en el INSERT evita un segundo código aunque lleguen dos pedidos a la vez.
     const res = await c.env.DB.prepare(
-      `INSERT INTO owner (id, user_id, code_hash, code_salt, created_at, updated_at)
-       SELECT 1, ?, ?, ?, ?, ? WHERE NOT EXISTS (SELECT 1 FROM owner)`,
+      `INSERT INTO account (user_id, role, code_hash, code_salt, created_at, updated_at)
+       SELECT ?, 'owner', ?, ?, ?, ? WHERE NOT EXISTS (SELECT 1 FROM account)`,
     ).bind(userId, await hashCode(code, salt), salt, now, now).run().catch(() => ({ meta: { changes: 0 } }));
     if (!res.meta.changes) throw new HttpError(409, 'El código ya está creado. Entra con él.');
     return json({ userId, deviceId: dev.id }, 201, { 'set-cookie': await createSession(c.env, userId, dev.id, dev.name) });
@@ -61,13 +71,11 @@ export function accountRoutes(r: Router) {
     const body = await readJson(c.req);
     const reserved = await reserveAttempt(c.env, [{ key: `login:${clientIp(c.req)}`, max: LIMITS.ip }, { key: 'login:all', max: LIMITS.all }]);
     const code = typeof body.code === 'string' ? body.code.slice(0, 200) : '';
-    const owner = await getOwner(c);
-    // Siempre se calcula un hash para que la respuesta tarde lo mismo haya o no código creado.
-    const hash = await hashCode(code, owner?.code_salt ?? DUMMY_SALT);
-    if (!owner || !(await safeEqual(hash, owner.code_hash))) throw new HttpError(401, 'Ese no es el código. Revisa mayúsculas y espacios.');
+    const account = await findByCode(c, code);
+    if (!account) throw new HttpError(401, 'Ese no es el código. Revisa mayúsculas y espacios.');
     await releaseAttempt(c.env, reserved);
     const dev = device(body);
-    return json({ userId: owner.user_id, deviceId: dev.id }, 200, { 'set-cookie': await createSession(c.env, owner.user_id, dev.id, dev.name) });
+    return json({ userId: account.user_id, deviceId: dev.id }, 200, { 'set-cookie': await createSession(c.env, account.user_id, dev.id, dev.name) });
   });
 
   r.open('POST', '/api/logout', async (c) => {
@@ -76,21 +84,26 @@ export function accountRoutes(r: Router) {
     return noContent({ 'set-cookie': clearCookie() });
   });
 
-  /** Cambiar el código. Puede cerrar la sesión en los demás aparatos. */
+  /** Cambiar el código propio. Puede cerrar la sesión en los demás aparatos de esa misma persona. */
   r.on('POST', '/api/code', async (c) => {
     const body = await readJson(c.req);
     const next = validateCode(body.next);
     const reserved = await reserveAttempt(c.env, [{ key: `code:${c.user!.user_id}`, max: LIMITS.ip }]);
-    const owner = await getOwner(c);
+    const account = await c.env.DB.prepare('SELECT user_id, code_hash, code_salt FROM account WHERE user_id = ?').bind(c.user!.user_id).first<AccountRow>();
     const current = typeof body.current === 'string' ? body.current.slice(0, 200) : '';
-    if (!owner || !(await safeEqual(await hashCode(current, owner.code_salt), owner.code_hash))) {
+    if (!account || !(await safeEqual(await hashCode(current, account.code_salt), account.code_hash))) {
       throw new HttpError(403, 'El código actual no es correcto');
     }
     await releaseAttempt(c.env, reserved);
-    const salt = randomB64(16);
-    const stmts = [c.env.DB.prepare('UPDATE owner SET code_hash = ?, code_salt = ?, updated_at = ? WHERE id = 1').bind(await hashCode(next, salt), salt, Date.now())];
-    if (body.closeOthers === true) stmts.push(c.env.DB.prepare('DELETE FROM sessions WHERE id != ?').bind(c.user!.session_id));
-    await c.env.DB.batch(stmts);
+    // Se conserva el salt porque es común a todas las cuentas.
+    const stmts = [c.env.DB.prepare('UPDATE account SET code_hash = ?, updated_at = ? WHERE user_id = ?').bind(await hashCode(next, account.code_salt), Date.now(), account.user_id)];
+    if (body.closeOthers === true) stmts.push(c.env.DB.prepare('DELETE FROM sessions WHERE user_id = ? AND id != ?').bind(account.user_id, c.user!.session_id));
+    try {
+      await c.env.DB.batch(stmts);
+    } catch (e) {
+      if (String(e).includes('UNIQUE')) throw new HttpError(409, 'Ese código no se puede usar. Prueba con otro.');
+      throw e;
+    }
     return noContent();
   });
 

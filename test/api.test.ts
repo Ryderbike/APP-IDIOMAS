@@ -2,7 +2,9 @@ import { env, exports } from 'cloudflare:workers';
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { ulid } from '../src/shared/ids';
 import type { FactAnswer } from '../src/shared/types';
+import { hashCode } from '../src/worker/auth';
 import type { Env } from '../src/worker/env';
+import { SCHEMA } from '../src/worker/schema';
 
 /**
  * Pruebas de la API y de seguridad, dentro del mismo motor de Cloudflare (Workers + D1 locales).
@@ -70,7 +72,7 @@ describe('crear el código de seguridad', () => {
     expect(r.res.headers.get('set-cookie')).toMatch(/__Host-puente=.+; Path=\/; HttpOnly; Secure; SameSite=Strict/);
     cookieA = r.cookie;
     userId = r.data.userId;
-    const row = await E.DB.prepare('SELECT code_hash FROM owner').first<{ code_hash: string }>();
+    const row = await E.DB.prepare('SELECT code_hash FROM account').first<{ code_hash: string }>();
     expect(row!.code_hash).not.toContain(CODE);
     const tokens = await E.DB.prepare('SELECT token_hash FROM sessions').all<{ token_hash: string }>();
     expect(tokens.results.map((t) => t.token_hash)).not.toContain(cookieA.split('=')[1]);
@@ -300,12 +302,71 @@ describe('corrección con Gemini', () => {
   });
 });
 
+describe('segunda cuenta en la misma base', () => {
+  const GUEST = 'codigo-de-invitada-26';
+  let guest = '', guestId = '';
+
+  it('entra con su propio código a otra cuenta vacía', async () => {
+    const { code_salt } = (await E.DB.prepare('SELECT code_salt FROM account').first<{ code_salt: string }>())!;
+    guestId = ulid();
+    await E.DB.prepare("INSERT INTO account (user_id, name, role, code_hash, code_salt, created_at, updated_at) VALUES (?, 'Invitada', 'guest', ?, ?, 1, 1)")
+      .bind(guestId, await hashCode(GUEST, code_salt), code_salt).run();
+    const r = await api('/api/login', { body: { code: GUEST, deviceName: 'Su iPhone' } });
+    expect(r.status).toBe(200);
+    expect(r.data.userId).toBe(guestId);
+    guest = r.cookie;
+    const p = await api('/api/sync/pull', { cookie: guest });
+    expect(p.data).toMatchObject({ answers: [], sessions: [], settings: [] });
+    // El código de siempre sigue entrando a la cuenta de siempre.
+    expect((await api('/api/login', { body: { code: CODE } })).data.userId).toBe(userId);
+  });
+
+  it('lo que ella avanza no aparece en la otra cuenta, ni ve sus aparatos', async () => {
+    const mine = answer();
+    await api('/api/sync/push', { cookie: guest, body: { answers: [mine] } });
+    expect((await api('/api/sync/pull', { cookie: guest })).data.answers).toHaveLength(1);
+    const row = await E.DB.prepare('SELECT user_id FROM fact_answer WHERE answer_id = ?').bind(mine.answer_id).first();
+    expect(row).toEqual({ user_id: guestId });
+    expect((await api('/api/devices', { cookie: guest })).data.devices).toHaveLength(1);
+  });
+
+  it('no puede ver, cambiar ni borrar la clave de la IA', async () => {
+    expect((await api('/api/ai/status', { cookie: guest })).data).toMatchObject({ enabled: true, canEdit: false, hint: '' });
+    expect((await api('/api/ai/status', { cookie: cookieA })).data.canEdit).toBe(true);
+    expect((await api('/api/ai/key', { cookie: guest, body: { key: 'AIzaClaveDeOtraPersona_1234567890' } })).status).toBe(403);
+    expect((await api('/api/ai/key', { cookie: guest, method: 'DELETE' })).status).toBe(403);
+  });
+
+  it('cambiar su código solo afecta su cuenta y sus aparatos', async () => {
+    const count = async () => (await E.DB.prepare('SELECT COUNT(*) AS n FROM sessions WHERE user_id = ?').bind(userId).first<{ n: number }>())!.n;
+    const before = await count();
+    expect((await api('/api/code', { cookie: guest, body: { current: GUEST, next: CODE } })).status).toBe(409);
+    expect((await api('/api/code', { cookie: guest, body: { current: GUEST, next: 'su-codigo-nuevo-27', closeOthers: true } })).status).toBe(204);
+    expect(await count()).toBe(before);
+    expect((await api('/api/login', { body: { code: 'su-codigo-nuevo-27' } })).data.userId).toBe(guestId);
+    expect((await api('/api/login', { body: { code: CODE } })).data.userId).toBe(userId);
+  });
+});
+
+describe('pasar de una cuenta a varias', () => {
+  it('copia el código y el usuario que ya existían, sin pisar nada al repetirse', async () => {
+    const [copy] = SCHEMA.filter((s) => s.startsWith('INSERT'));
+    await E.DB.prepare("INSERT INTO owner VALUES (1, 'usuario-antiguo', 'hash-antiguo', 'salt', 5, 6)").run();
+    await E.DB.prepare(copy).run();
+    await E.DB.prepare("UPDATE account SET code_hash = 'hash-nuevo' WHERE user_id = 'usuario-antiguo'").run();
+    await E.DB.prepare(copy).run();
+    const { results } = await E.DB.prepare("SELECT role, code_hash, created_at FROM account WHERE user_id = 'usuario-antiguo'").all();
+    expect(results).toEqual([{ role: 'owner', code_hash: 'hash-nuevo', created_at: 5 }]);
+    await E.DB.batch([E.DB.prepare('DELETE FROM owner'), E.DB.prepare("DELETE FROM account WHERE user_id = 'usuario-antiguo'")]);
+  });
+});
+
 describe('cambiar el código y cerrar sesiones', () => {
   it('exige el código actual y puede cerrar los demás aparatos', async () => {
     expect((await api('/api/code', { cookie: cookieA, body: { current: 'equivocado-123', next: 'nuevo-codigo-2027' } })).status).toBe(403);
     const r = await api('/api/code', { cookie: cookieA, body: { current: CODE, next: 'nuevo-codigo-2027', closeOthers: true } });
     expect(r.status).toBe(204);
-    const left = await E.DB.prepare('SELECT COUNT(*) AS n FROM sessions').first<{ n: number }>();
+    const left = await E.DB.prepare('SELECT COUNT(*) AS n FROM sessions WHERE user_id = ?').bind(userId).first<{ n: number }>();
     expect(left!.n).toBe(1);
     expect((await api('/api/login', { body: { code: CODE } })).status).toBe(401);
     expect((await api('/api/login', { body: { code: 'nuevo-codigo-2027' } })).status).toBe(200);

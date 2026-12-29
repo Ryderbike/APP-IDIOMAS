@@ -7,7 +7,7 @@ Uso personal, sin fines comerciales. Personajes, dibujos, sonidos y frases son o
 La app se llamaba Puente. Los nombres técnicos siguen siendo `puente` (Worker, base D1, cookie, IndexedDB, copias de seguridad) para no perder la dirección, las sesiones ni el progreso. En las lecciones de B2, "Puente" es el proyecto que construyen los personajes.
 
 ## Qué trae
-- **Entrar con un código de seguridad** que eliges tú la primera vez. Se guarda solo como hash (PBKDF2). Cada aparato queda recordado un año; desde Perfil ves tus aparatos y puedes cerrar la sesión de uno perdido o cambiar el código.
+- **Entrar con un código de seguridad** que eliges tú la primera vez. Se guarda solo como hash (PBKDF2). Cada aparato queda recordado un año; desde Perfil ves tus aparatos y puedes cerrar la sesión de uno perdido o cambiar el código. Puede haber más de una cuenta en la misma base (tabla `account`): cada código entra a la suya, con su progreso aparte.
 - **384 palabras** con ejemplo, 24 por unidad (`content/vocab.json`).
 - **176 lecciones** en 16 unidades (8 de B1, temporada "Primer año fuera", y 8 de B2, "El proyecto Puente") con historia, escuchar y responder, armar la frase, completar, conversación con ramas, dictado, cazar el error y **escribir tú**, corregido con la IA gratis de Gemini. Los fallos vuelven al final de la lección.
 - **Ruta** por subniveles (B1.1, B1.2, B2.1, B2.2). Cada nivel tiene tres sesiones de unos 4 minutos (Descubre, Practica, Úsalo) que empiezan repasando algo anterior, y un reto dorado opcional con tres vidas. Hay una prueba para saltar a cada unidad y un control al final de cada subnivel (`src/shared/path.ts`).
