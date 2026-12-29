@@ -104,6 +104,7 @@ describe('tabla maestra', () => {
     ]);
     const facts = await one('SELECT COUNT(*) n, SUM(xp_share) xp FROM fact_answer');
     expect(await one('SELECT COUNT(*) n, SUM(xp) xp FROM tabla_maestra')).toEqual(facts);
+    expect(await one("SELECT actividad, sesion_terminada FROM tabla_maestra WHERE persona = 'Beto'")).toEqual({ actividad: null, sesion_terminada: null });
     const row = await one('SELECT * FROM tabla_maestra WHERE session_id = ? AND correcto = 1', s.session_id);
     expect(row).toMatchObject({ fecha: '2026-12-28', dia_semana: 'lunes', semana: '2026-12-28', persona: 'Ana', tramo: 'B1.1', leccion_n: 1, actividad: 'sesión 1', tipo_ejercicio: 'listen', segundos: 30 });
   });

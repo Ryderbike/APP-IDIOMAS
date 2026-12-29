@@ -23,6 +23,7 @@ const EXERCISE_TYPE = `CASE
 
 /** Qué se hizo en la sesión: dim_session lo guarda dentro de lesson_id ("b1u1-l01-s2", "ctl-b1-1"). */
 const ACTIVITY = `CASE
+    WHEN s.session_id IS NULL THEN NULL
     WHEN s.kind = 'review' THEN 'repaso' WHEN s.kind = 'practice' THEN 'práctica'
     WHEN s.lesson_id GLOB 'ctl-*' THEN 'control' WHEN s.lesson_id GLOB 'jump-*' THEN 'prueba para saltar'
     WHEN s.lesson_id GLOB '*-oro' THEN 'reto dorado' WHEN s.lesson_id GLOB '*-s[1-3]' THEN 'sesión ' || substr(s.lesson_id, -1)
